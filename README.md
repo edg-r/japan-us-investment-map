@@ -41,6 +41,7 @@ node scripts/build.mjs
 - **Both** is the default. **Heat map** and **Flows** turn one layer off.
 - Click or focus a state for its total and records. Click a flow for that record.
 - Arrow keys move between states. Enter opens the record list. Escape closes it.
+- **日本語 / English** (top right of the header) switches the interface language. The choice is remembered. Share a Japanese view with `?lang=ja` or `#lang=ja`; the hash form combines with other state, for example `#company=toyota&lang=ja`. All interface strings, including Japanese state, company, project and city names, live in one table in `js/i18n.js`. Source titles, the citation and the downloads stay in English.
 - The dollar figure in the header opens **About these figures**. The footer’s **Download data** link opens the download tab with format descriptions and a citation. The dialog has a sticky close button, closes with Escape or a backdrop click, and restores focus to its opener.
 
 ## Data

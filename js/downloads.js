@@ -1,5 +1,6 @@
 /* Research downloads stay independent of map rendering. */
 (function () {
+  const i18n = window.I18N;
   const notes = document.getElementById("notes");
   const tabs = [...notes.querySelectorAll('[role="tab"]')];
   let opener = null;
@@ -54,15 +55,24 @@
     const status = document.getElementById("citation-status");
     try {
       await navigator.clipboard.writeText(citation.textContent.trim());
-      status.textContent = "Citation copied.";
+      status.textContent = i18n.t("citationCopied");
     } catch (error) {
       const selection = window.getSelection();
       const range = document.createRange();
       range.selectNodeContents(citation);
       selection.removeAllRanges();
       selection.addRange(range);
-      status.textContent = document.execCommand("copy") ? "Citation copied." : "Citation selected. Press Ctrl+C or ⌘C to copy.";
+      status.textContent = i18n.t(document.execCommand("copy") ? "citationCopied" : "citationSelected");
     }
+  });
+  function byteTitles() {
+    document.querySelectorAll(".download-list a[data-bytes]").forEach((link) => {
+      link.title = i18n.t("fileBytes", { n: Number(link.dataset.bytes).toLocaleString(i18n.lang === "ja" ? "ja-JP" : "en-US") });
+    });
+  }
+  i18n.onChange(() => {
+    byteTitles();
+    document.getElementById("citation-status").textContent = "";
   });
   if (location.protocol !== "file:") {
     fetch("data/manifest.json").then((response) => {
@@ -74,8 +84,9 @@
         if (!file) return;
         const kb = file.bytes / 1024;
         link.querySelector(".file-size").textContent = (kb < 10 ? kb.toFixed(1) : Math.round(kb)) + " KB";
-        link.title = file.bytes.toLocaleString("en-US") + " bytes";
+        link.dataset.bytes = file.bytes;
       });
+      byteTitles();
     }).catch(() => { /* Static size labels also work when opened directly. */ });
   }
 })();

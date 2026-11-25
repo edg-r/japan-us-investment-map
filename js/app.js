@@ -5,29 +5,23 @@
   /* Log ramps: more green means more documented funding. Blank totals use the hatch, not the low stop. */
   const LIGHT = ["#e7f6ec", "#b7e4c7", "#6fbf8d", "#2d9a58", "#15723c", "#08472a"];
   const DARK = ["#143528", "#20573c", "#328254", "#4eaf76", "#75cf99", "#9be5b4"];
+  const i18n = window.I18N;
+  const t = i18n.t;
+  const tn = i18n.tn;
+  // Values are keys in the strings table (js/i18n.js).
   const BASIS = {
-    announced_project_total: "Announced commitment",
-    completed_project_total: "Completed project",
-    acquisition_price: "Acquisition",
+    announced_project_total: "basisAnnounced",
+    completed_project_total: "basisCompleted",
+    acquisition_price: "basisAcquisition",
   };
   const STATUS = {
-    announced: "Announced",
-    operating: "Operating",
-    completed: "Completed",
-    unknown: "Status unresolved",
-    under_construction: "Under construction",
-    "closed subsequently": "Later closed",
-    "status uncertain; models canceled": "Plans later canceled",
-  };
-  const ROUTE = {
-    "target headquarters; deal not state-allocated":
-      "Headquarters marker. This deal is not allocated to the state.",
-    "company reference; spending not state-allocated":
-      "Company reference. Spending is not allocated to the state.",
-    "existing presence; no investment amount established":
-      "Operating presence. No investment amount is established.",
-    "cooperation agreement; no investment amount established":
-      "Cooperation agreement. No investment amount is established.",
+    announced: "statusAnnounced",
+    operating: "statusOperating",
+    completed: "statusCompletedState",
+    unknown: "statusUnknown",
+    under_construction: "statusUnderConstruction",
+    "closed subsequently": "statusLaterClosed",
+    "status uncertain; models canceled": "statusCanceled",
   };
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -62,7 +56,7 @@
       return { name, slug: logoSlug(name), records,
         total: allocated.length ? d3.sum(allocated, (p) => p.amount) : null,
         states: new Set(records.map((p) => p.state)),
-        search: [name, ...records.flatMap((p) => [p.firm, p.parent])].join(" ").toLocaleLowerCase() };
+        search: i18n.foldKana([name, i18n.companySearchText(name), ...records.flatMap((p) => [p.firm, p.parent])].join(" ")) };
     });
   const companyByName = new Map(companies.map((c) => [c.name, c]));
   const companyBySlug = new Map(companies.map((c) => [c.slug, c]));
@@ -120,17 +114,22 @@
   let sheetDrag = null;
   const rankingButton = document.getElementById("ranking-open");
 
-  document.getElementById("stat-value").textContent = formatLong(data.total);
-  document.getElementById("methods-total").textContent = "The " + formatLong(data.total);
   const largestProject = data.projects.filter((p) => p.amount != null).sort((a, b) => b.amount - a.amount)[0];
-  if (largestProject && data.total > 0) {
-    const share = largestProject.amount / data.total;
-    const fraction = Math.abs(share - 1 / 3) < 0.035 ? "about a third" : "about " + Math.round(share * 100) + "%";
-    const isBattery = /batter/i.test(largestProject.project);
-    document.getElementById("headline").textContent = "One " + (largestProject.firmGroup || largestProject.firm) +
-      (isBattery ? " battery campus in " : " project in ") + stateByCode.get(largestProject.state).name +
-      " is " + fraction + " of the total.";
+  function renderHeaderText() {
+    document.getElementById("stat-value").textContent = formatLong(data.total);
+    document.getElementById("methods-total").textContent = t("methodsTotal", { amount: formatLong(data.total) });
+    if (largestProject && data.total > 0) {
+      const share = largestProject.amount / data.total;
+      const fraction = Math.abs(share - 1 / 3) < 0.035 ? t("fractionThird") : t("fractionPercent", { pct: Math.round(share * 100) });
+      const isBattery = /batter/i.test(largestProject.project);
+      document.getElementById("headline").textContent = t(isBattery ? "headlineBattery" : "headlineProject", {
+        company: i18n.companyName(largestProject.firmGroup || largestProject.firm),
+        state: stateName(largestProject.state),
+        fraction,
+      });
+    }
   }
+  renderHeaderText();
 
   function theme() {
     return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
@@ -146,20 +145,17 @@
     const t = Math.max(0, Math.min(1, norm(total)));
     return d3.interpolateRgbBasis(theme() === "light" ? LIGHT : DARK)(t);
   }
-  function formatAmount(m, long = false, tick = false) {
-    if (m == null) return long ? "No state total" : "Not disclosed";
-    const billions = Math.abs(m) >= 1000;
-    const text = billions ? (Math.round(m / 10) / 100).toFixed(2) : tick && m >= 100
-      ? String(Math.round(m)) : (Math.round(m * 10) / 10).toFixed(1).replace(/\.0$/, "");
-    return "$" + text + (long ? (billions ? " billion" : " million") : (billions ? "B" : "M"));
+  // Rounding and locale formatting live in js/i18n.js.
+  function formatShort(m) { return i18n.money(m, "short"); }
+  function formatLabel(m) { return i18n.money(m, "short"); }
+  function formatTick(m) { return i18n.money(m, "tick"); }
+  function formatLong(m) { return i18n.money(m, "long"); }
+  function stateName(code) {
+    const s = stateByCode.get(code);
+    return i18n.stateName(code, s ? s.name : code);
   }
-  function formatShort(m) { return formatAmount(m); }
-  function formatLabel(m) { return formatAmount(m); }
-  function formatTick(m) {
-    return formatAmount(m, false, true);
-  }
-  function formatLong(m) {
-    return formatAmount(m, true);
+  function companyLabel(name) {
+    return i18n.companyName(name);
   }
   function esc(s) {
     return String(s ?? "").replace(/[&<>"']/g, (c) => ({
@@ -175,39 +171,31 @@
     const kinds = new Set(priced.map((p) => p.qualifier));
     if (priced.length && kinds.size === 1) {
       const q = [...kinds][0];
-      if (q === "at least") return "At least";
-      if (q === "about") return "About";
+      if (q === "at least" || q === "about") return q;
     }
     return "";
+  }
+  function qualifierLabel(q) {
+    return q === "at least" ? t("atLeast") : q === "about" ? t("about") : "";
   }
   function chipsFor(p) {
     const chips = [];
     const basis = BASIS[p.basis];
-    if (basis) chips.push({ strong: true, text: basis });
-    const status = STATUS[p.status];
+    if (basis) chips.push({ strong: true, text: t(basis) });
+    const status = STATUS[p.status] && t(STATUS[p.status]);
     const repeat =
       (p.status === "announced" && p.basis === "announced_project_total") ||
       (p.status === "completed" && p.basis === "completed_project_total");
     if (status && !repeat) chips.push({ text: status });
-    if (p.qualifier === "at least") chips.push({ text: "At least" });
-    if (p.qualifier === "about") chips.push({ text: "About" });
-    if (p.recordKind === "existing presence") chips.push({ text: "Presence only" });
-    if (p.recordKind === "cooperation agreement") chips.push({ text: "Cooperation" });
+    if (p.qualifier === "at least") chips.push({ text: t("atLeast") });
+    if (p.qualifier === "about") chips.push({ text: t("about") });
+    if (p.recordKind === "existing presence") chips.push({ text: t("chipPresence") });
+    if (p.recordKind === "cooperation agreement") chips.push({ text: t("chipCooperation") });
     if (p.recordKind === "ownership transfer between Japanese-affiliated parties") {
-      chips.push({ text: "Ownership transfer" });
+      chips.push({ text: t("chipOwnership") });
     }
-    if (p.year) chips.push({ text: p.year });
+    if (p.year) chips.push({ text: t("chipYear", { year: p.year }) });
     return chips;
-  }
-  function routeLine(p) {
-    const state = stateByCode.get(p.state);
-    const special = ROUTE[p.route];
-    if (special) return special;
-    if (p.destKind === "state") {
-      return (p.originLabel || "Japan") + " → " + state.name + ". No city in the source, so the arc ends at the state center.";
-    }
-    const place = p.city ? p.city : state.name;
-    return (p.originLabel || "Japan") + " → " + place;
   }
 
   function clearTimers() {
@@ -267,15 +255,15 @@
     const at = (t) => MIN * Math.pow(MAX / MIN, t);
     legend.innerHTML =
       '<div class="heat-key">' +
-      '<p class="legend-title">Amount, log scale</p>' +
+      '<p class="legend-title">' + esc(t("legendTitle")) + '</p>' +
       '<div class="bar" style="background:linear-gradient(90deg,' + stops + ')"></div>' +
       '<div class="ticks"><span>' + formatTick(at(0)) + "</span><span>" + formatTick(at(0.5)) + "</span><span>" + formatTick(at(1)) + "</span></div>" +
-      '<div class="key-row"><span class="swatch"></span><span>No state total</span></div>' +
+      '<div class="key-row"><span class="swatch"></span><span>' + esc(t("noStateTotal")) + '</span></div>' +
       "</div>" +
       '<div class="flow-key">' +
-      '<div class="key-row"><span class="strokes" aria-hidden="true"><i style="height:1.6px"></i><i style="height:4px"></i><i style="height:7.5px"></i></span><span>Width follows amount</span></div>' +
-      '<div class="key-row"><span class="dash-sample" aria-hidden="true"></span><span>No amount</span></div>' +
-      '<p class="motion-note">Moving dots show direction of investment, not traced transfers.</p>' +
+      '<div class="key-row"><span class="strokes" aria-hidden="true"><i style="height:1.6px"></i><i style="height:4px"></i><i style="height:7.5px"></i></span><span>' + esc(t("widthFollows")) + '</span></div>' +
+      '<div class="key-row"><span class="dash-sample" aria-hidden="true"></span><span>' + esc(t("noAmount")) + '</span></div>' +
+      '<p class="motion-note">' + esc(t("motionNote")) + '</p>' +
       "</div>";
     const bar = legend.querySelector(".bar");
     if (previousGradient && previousGradient !== bar.style.background && !reduced()) {
@@ -296,7 +284,7 @@
 
   function applyFocus() {
     companyChip.hidden = !selectedCompany;
-    document.getElementById("company-focus-label").textContent = selectedCompany ? "Showing: " + selectedCompany : "";
+    document.getElementById("company-focus-label").textContent = selectedCompany ? t("showing", { name: companyLabel(selectedCompany) }) : "";
     const company = hoverCompany || selectedCompany;
     // A temporary state preview takes precedence over a selected company.
     const states = hoverCompany ? companyByName.get(hoverCompany).states : hoverCode ? null : companyStates();
@@ -374,15 +362,15 @@
       if (running && f.animation.playState !== "running") f.animation.play();
       else if (!running && f.animation.playState !== "paused") f.animation.pause();
     }
-    const label = motionPaused ? "Play motion" : "Pause motion";
+    const label = t(motionPaused ? "motionPlay" : "motionPause");
     motionButton.setAttribute("aria-label", label);
     motionButton.setAttribute("aria-pressed", String(motionPaused));
     motionButton.title = label;
     motionButton.querySelector(".control-tip").textContent = label;
     motionButton.disabled = reduced();
     if (reduced()) {
-      motionButton.setAttribute("aria-label", "Motion off: reduced motion preference");
-      motionButton.title = "Motion off: reduced motion preference";
+      motionButton.setAttribute("aria-label", t("motionReduced"));
+      motionButton.title = t("motionReduced");
       motionButton.querySelector(".control-tip").textContent = motionButton.title;
     }
   }
@@ -490,21 +478,26 @@
     const q = stateQualifier(code);
     tip.hidden = false;
     tip.innerHTML =
-      '<p class="tip-name">' + esc(s.name) + "</p>" +
-      '<p class="tip-total">' + esc((q ? q + " " : "") + formatLong(s.total)) + "</p>" +
-      '<p class="tip-meta">' + s.records + (s.records === 1 ? " record" : " records") + "</p>";
+      '<p class="tip-name">' + esc(stateName(code)) + "</p>" +
+      '<p class="tip-total">' + esc(i18n.qualified(q, formatLong(s.total))) + "</p>" +
+      '<p class="tip-meta">' + esc(tn("records", s.records)) + "</p>";
   }
   function showFlowTip(id) {
     if (touchInput.matches) return;
     const p = projectById.get(id);
-    const s = stateByCode.get(p.state);
-    const where = p.city || (p.destKind === "state" ? "State reference" : s.name);
+    const ja = i18n.lang === "ja";
+    // Japanese names the company group first; the U.S. entity keeps its legal name.
+    const company = p.firmGroup || p.firm;
+    const place = p.city ? (ja && p.state === "DC" ? stateName(p.state) : t("tipPlace", { place: i18n.city(p.city), state: stateName(p.state) })) :
+      p.destKind === "state" ? t("tipStateReference", { state: stateName(p.state) }) :
+      ja ? stateName(p.state) : t("tipPlace", { place: stateName(p.state), state: stateName(p.state) });
     tip.hidden = false;
     tip.innerHTML =
-      '<p class="tip-name">' + esc(p.firm) + "</p>" +
-      '<p class="tip-total">' + esc(p.amount == null ? "Undisclosed" : (p.qualifier === "about" ? "About " : p.qualifier === "at least" ? "At least " : "") + formatLong(p.amount)) + "</p>" +
-      '<p class="tip-meta">' + esc(p.project) + "</p>" +
-      '<p class="tip-meta">' + esc(where) + ", " + esc(s.name) + "</p>";
+      '<p class="tip-name">' + esc(ja ? companyLabel(company) : p.firm) + "</p>" +
+      '<p class="tip-total">' + esc(p.amount == null ? t("undisclosed") : i18n.qualified(p.qualifier, formatLong(p.amount))) + "</p>" +
+      (ja && p.firm !== company ? '<p class="tip-meta">' + esc(i18n.firm(p.firm)) + "</p>" : "") +
+      '<p class="tip-meta">' + esc(i18n.project(p)) + "</p>" +
+      '<p class="tip-meta">' + esc(place) + "</p>";
   }
   function moveTip(event) {
     if (tip.hidden) return;
@@ -521,7 +514,7 @@
   }
 
   function sheetHandle() {
-    return '<button type="button" class="grabber" aria-label="Expand details; drag or use arrow keys to resize" aria-expanded="false"></button>';
+    return '<button type="button" class="grabber" aria-label="' + esc(t("sheetExpand")) + '" aria-expanded="false"></button>';
   }
 
   function frameBesidePanel() {
@@ -587,7 +580,7 @@
     const handle = panel.querySelector(".grabber");
     if (handle) {
       handle.setAttribute("aria-expanded", String(expanded));
-      handle.setAttribute("aria-label", expanded ? "Collapse details; drag or use arrow keys to resize" : "Expand details; drag or use arrow keys to resize");
+      handle.setAttribute("aria-label", t(expanded ? "sheetCollapse" : "sheetExpand"));
     }
     frameBesidePanel();
   }
@@ -617,23 +610,24 @@
   function renderRanking(focusTitle = true) {
     const rows = data.states.slice().sort((a, b) => {
       if ((a.total == null) !== (b.total == null)) return a.total == null ? 1 : -1;
-      const diff = rankingSort === "state" ? a.name.localeCompare(b.name) :
+      const byName = i18n.compare(stateName(a.code), stateName(b.code));
+      const diff = rankingSort === "state" ? byName :
         rankingSort === "records" ? a.records - b.records : (a.total || 0) - (b.total || 0);
-      return (rankingAscending ? diff : -diff) || a.name.localeCompare(b.name);
+      return (rankingAscending ? diff : -diff) || byName;
     });
     const column = (key, label) => '<th scope="col" aria-sort="' +
       (rankingSort === key ? (rankingAscending ? "ascending" : "descending") : "none") +
       '"><button type="button" data-sort="' + key + '">' + label +
       (rankingSort === key ? (rankingAscending ? " ↑" : " ↓") : "") + '</button></th>';
     panel.innerHTML = sheetHandle() + '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="Close ranking">×</button>' +
-      '<h2 id="panel-title" tabindex="-1">State ranking</h2>' +
-      '<p class="quiet">Select a state to explore its records. Sort with the column buttons.</p></div>' +
-      '<div class="panel-scroll"><table class="ranking-table"><caption class="sr">States ranked by documented amount. States without a total follow quantified states.</caption><thead><tr>' +
-      column("state", "State") + column("amount", "Amount") + column("records", "Records") +
+      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeRanking")) + '">×</button>' +
+      '<h2 id="panel-title" tabindex="-1">' + esc(t("rankingTitle")) + '</h2>' +
+      '<p class="quiet">' + esc(t("rankingHint")) + '</p></div>' +
+      '<div class="panel-scroll"><table class="ranking-table"><caption class="sr">' + esc(t("rankingCaption")) + '</caption><thead><tr>' +
+      column("state", esc(t("colState"))) + column("amount", esc(t("colAmount"))) + column("records", esc(t("colRecords"))) +
       '</tr></thead><tbody>' + rows.map((s) => '<tr data-ranking-state="' + s.code + '"><td><button type="button" data-select-state="' + s.code +
-        '" aria-label="Open ' + esc(s.name) + ', ' + esc(formatLong(s.total)) + ', ' + s.records + ' records">' + esc(s.name) +
-        '</button></td><td class="ranking-amount' + (s.total == null ? ' no-total' : '') + '">' + esc(s.total == null ? "No state total" : formatShort(s.total)) +
+        '" aria-label="' + esc(t("openStateLabel", { name: stateName(s.code), total: formatLong(s.total), n: s.records })) + '">' + esc(stateName(s.code)) +
+        '</button></td><td class="ranking-amount' + (s.total == null ? ' no-total' : '') + '">' + esc(s.total == null ? t("noStateTotal") : formatShort(s.total)) +
         (s.total == null ? '' : '<span class="ranking-bar" aria-hidden="true"><i style="width:' + (s.total / MAX * 100) + '%"></i></span>') +
         '</td><td>' + s.records + '</td></tr>').join("") + '</tbody></table></div>';
     showPanel("ranking");
@@ -645,7 +639,7 @@
     panelOpener = rankingButton;
     selectedCode = selectedFlow = selectedCompany = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", location.pathname + location.search);
+    history.replaceState(null, "", i18n.url(""));
     renderRanking();
     frameBesidePanel();
     applyFocus();
@@ -653,19 +647,20 @@
 
   function renderCompanyRows() {
     resetPanelPreview();
-    const rows = companies.filter((c) => c.search.includes(companySearch.trim().toLocaleLowerCase()))
+    const query = i18n.foldKana(companySearch.trim());
+    const rows = companies.filter((c) => c.search.includes(query))
       .sort((a, b) => {
         if (companySort === "amount" && (a.total == null) !== (b.total == null)) return a.total == null ? 1 : -1;
-        const diff = companySort === "name" ? a.name.localeCompare(b.name) :
+        const byName = i18n.compare(i18n.companySortKey(a.name), i18n.companySortKey(b.name));
+        const diff = companySort === "name" ? byName :
           companySort === "states" ? a.states.size - b.states.size : (a.total || 0) - (b.total || 0);
-        return (companyAscending ? diff : -diff) || a.name.localeCompare(b.name);
+        return (companyAscending ? diff : -diff) || byName;
       });
-    document.getElementById("company-count").textContent = rows.length + " of " + companies.length + " companies";
+    document.getElementById("company-count").textContent = t("companyCount", { shown: rows.length, all: companies.length });
     document.getElementById("company-list").innerHTML = rows.map((c) =>
       '<li><button type="button" class="company-row" data-company="' + esc(c.name) + '">' + logoMark(c.name) +
-      '<span class="company-row-body"><span class="company-row-name">' + esc(c.name) + '</span>' +
-      '<span class="company-row-metrics"><span>' + esc(formatLong(c.total)) + '</span><span>' + c.states.size +
-      (c.states.size === 1 ? ' state' : ' states') + '</span></span>' +
+      '<span class="company-row-body"><span class="company-row-name">' + esc(companyLabel(c.name)) + '</span>' +
+      '<span class="company-row-metrics"><span>' + esc(formatLong(c.total)) + '</span><span>' + esc(tn("states", c.states.size)) + '</span></span>' +
       '<span class="ranking-bar" aria-hidden="true"><i style="width:' + ((c.total || 0) / maxCompanyTotal * 100) +
       '%"></i></span></span></button></li>').join("");
     document.getElementById("company-empty").hidden = !!rows.length;
@@ -674,20 +669,21 @@
 
   function renderCompanies(focusTitle = true) {
     const sortButton = (key, label) => '<button type="button" data-company-sort="' + key +
-      '" aria-pressed="' + (companySort === key) + '" aria-label="Sort by ' + label.toLowerCase() +
-      (companySort === key ? (companyAscending ? ', ascending' : ', descending') : '') + '">' + label +
+      '" aria-pressed="' + (companySort === key) + '" aria-label="' +
+      esc(t(companySort === key ? (companyAscending ? "sortByAsc" : "sortByDesc") : "sortBy",
+        { label: i18n.lang === "en" ? label.toLowerCase() : label })) + '">' + esc(label) +
       (companySort === key ? (companyAscending ? ' ↑' : ' ↓') : '') + '</button>';
     panel.innerHTML = sheetHandle() + '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="Close companies">×</button>' +
-      '<h2 id="panel-title" tabindex="-1">Companies</h2>' +
-      '<p class="quiet">Select a company to see its U.S. investments.</p></div>' +
-      '<div class="company-controls"><label for="company-search">Search companies or Japanese parents</label>' +
-      '<input type="search" id="company-search" autocomplete="off" placeholder="Company or parent name" value="' + esc(companySearch) + '">' +
-      '<div class="company-sort" role="group" aria-label="Sort companies">' + sortButton("amount", "Total") +
-      sortButton("name", "Name") + sortButton("states", "States") + '</div>' +
+      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeCompanies")) + '">×</button>' +
+      '<h2 id="panel-title" tabindex="-1">' + esc(t("companiesTitle")) + '</h2>' +
+      '<p class="quiet">' + esc(t("companiesHint")) + '</p></div>' +
+      '<div class="company-controls"><label for="company-search">' + esc(t("searchLabel")) + '</label>' +
+      '<input type="search" id="company-search" autocomplete="off" placeholder="' + esc(t("searchPlaceholder")) + '" value="' + esc(companySearch) + '">' +
+      '<div class="company-sort" role="group" aria-label="' + esc(t("sortCompanies")) + '">' + sortButton("amount", t("sortTotal")) +
+      sortButton("name", t("sortName")) + sortButton("states", t("sortStates")) + '</div>' +
       '<p id="company-count" class="quiet" role="status" aria-live="polite"></p></div>' +
-      '<div class="panel-scroll"><ul id="company-list" class="company-list" aria-label="Companies"></ul>' +
-      '<p id="company-empty" class="quiet" hidden>No matching companies. Try another name.</p></div>';
+      '<div class="panel-scroll"><ul id="company-list" class="company-list" aria-label="' + esc(t("companiesList")) + '"></ul>' +
+      '<p id="company-empty" class="quiet" hidden>' + esc(t("noCompanies")) + '</p></div>';
     renderCompanyRows();
     showPanel("companies");
     if (focusTitle) document.getElementById("panel-title").focus({ preventScroll: true });
@@ -698,7 +694,7 @@
     panelOpener = companiesButton;
     selectedCompany = selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", location.pathname + location.search);
+    history.replaceState(null, "", i18n.url(""));
     renderCompanies();
     frameBesidePanel();
     applyFocus();
@@ -708,11 +704,11 @@
     if (!selectedCompany) return;
     selectedCompany = selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", location.pathname + location.search);
+    history.replaceState(null, "", i18n.url(""));
     renderCompanies(false);
     frameBesidePanel();
     applyFocus();
-    selectionStatus.textContent = "Company focus cleared. Showing all investments.";
+    selectionStatus.textContent = t("statusCleared");
     const row = [...panel.querySelectorAll("[data-company]")].find((el) => el.dataset.company === lastCompany);
     (row || document.getElementById("company-search")).focus({ preventScroll: true });
     row?.scrollIntoView({ block: "nearest" });
@@ -723,24 +719,24 @@
     const rows = projectsByState.get(selectedCode) || [];
     const q = stateQualifier(selectedCode);
     const parts = [
-      ["Announced", s.announced, "var(--mix-ann)"],
-      ["Completed", s.completed, "var(--mix-comp)"],
-      ["Acquisition", s.acquisition, "var(--mix-acq)"],
+      ["mixAnnounced", s.announced, "var(--mix-ann)"],
+      ["mixCompleted", s.completed, "var(--mix-comp)"],
+      ["mixAcquisition", s.acquisition, "var(--mix-acq)"],
     ].filter((d) => d[1]);
-    let count = rows.length + " record" + (rows.length === 1 ? "" : "s");
-    if (s.total != null && s.unpriced) count += " · " + s.unpriced + " not in the total";
+    let count = tn("records", rows.length);
+    if (s.total != null && s.unpriced) count = t("notInTotal", { count, n: s.unpriced });
     const mix = parts.length > 1
       ? '<div class="mix">' + parts.map((d) =>
           '<span style="width:' + (d[1] / s.total) * 100 + "%;background:" + d[2] + '"></span>'
         ).join("") + "</div>" +
-        '<p class="mix-label">' + parts.map((d) => esc(formatShort(d[1]) + " " + d[0].toLowerCase())).join(" · ") + "</p>"
+        '<p class="mix-label">' + parts.map((d) => esc(t(d[0], { amount: formatShort(d[1]) }))).join(" · ") + "</p>"
       : "";
     panel.innerHTML =
       sheetHandle() +
       '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="Close details">×</button>' +
-      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(s.name) + "</h2>" +
-      (q ? '<p class="kicker">' + esc(q) + "</p>" : "") +
+      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeDetails")) + '">×</button>' +
+      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(stateName(s.code)) + "</h2>" +
+      (q ? '<p class="kicker">' + esc(qualifierLabel(q)) + "</p>" : "") +
       '<p class="big" id="panel-total">' + esc(formatLong(s.total)) + "</p>" +
       '<p class="quiet">' + esc(count) + "</p>" +
       mix +
@@ -754,14 +750,14 @@
         return (
           '<article class="record' + (p.id === selectedFlow ? " is-current" : "") + '" id="rec-' + esc(p.id) + '">' +
           '<div class="record-top">' +
-          '<button type="button" class="company-btn" data-company="' + esc(company) + '" aria-label="Show ' + esc(company) + ' across the Pacific">' +
+          '<button type="button" class="company-btn" data-company="' + esc(company) + '" aria-label="' + esc(t("showCompanyAcross", { company: companyLabel(company) })) + '">' +
           logoMark(company) +
-          '<span class="name">' + esc(company) + "</span></button>" +
-          '<p class="amt">' + esc(p.amount == null ? "Undisclosed" : formatLong(p.amount)) + "</p></div>" +
-          '<p class="project">' + esc(p.project) + "</p>" +
-          (p.firm && p.firm !== company ? '<p class="parent">' + esc(p.firm) + "</p>" : "") +
+          '<span class="name">' + esc(companyLabel(company)) + "</span></button>" +
+          '<p class="amt">' + esc(p.amount == null ? t("undisclosed") : formatLong(p.amount)) + "</p></div>" +
+          '<p class="project">' + esc(i18n.project(p)) + "</p>" +
+          (p.firm && p.firm !== company ? '<p class="parent">' + esc(i18n.firm(p.firm)) + "</p>" : "") +
           '<ul class="chips">' + chipHtml + "</ul>" +
-          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(p.sourceTitle) + "</a>" +
+          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.sourceTitle) + "</a>" +
           "</article>"
         );
       }).join("") +
@@ -809,13 +805,13 @@
     panel.innerHTML =
       sheetHandle() +
       '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="Close details">×</button>' +
-      '<button type="button" class="text-btn" data-company-back>← All companies</button>' +
-      '<p class="kicker">Company</p>' +
+      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeDetails")) + '">×</button>' +
+      '<button type="button" class="text-btn" data-company-back>' + esc(t("allCompanies")) + '</button>' +
+      '<p class="kicker">' + esc(t("companyKicker")) + '</p>' +
       '<div class="company-lockup">' + logoMark(selectedCompany) +
-      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(selectedCompany) + "</h2></div>" +
+      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(companyLabel(selectedCompany)) + "</h2></div>" +
       '<p class="big">' + esc(formatLong(total)) + "</p>" +
-      '<p class="quiet">' + states.size + (states.size === 1 ? " state" : " states") + " · " + rows.length + (rows.length === 1 ? " record" : " records") + "</p>" +
+      '<p class="quiet">' + esc(t("statesRecords", { states: tn("states", states.size), records: tn("records", rows.length) })) + "</p>" +
       "</div>" +
       '<div class="panel-scroll">' +
       rows.map((p) => {
@@ -825,12 +821,12 @@
         ).join("");
         return (
           '<article class="record" data-preview-state="' + esc(p.state) + '">' +
-          '<div class="record-top"><h3><button type="button" class="state-link" data-company-state="' + esc(p.state) + '">' + esc(state ? state.name : p.state) + "</button></h3>" +
-          '<p class="amt">' + esc(p.amount == null ? "Undisclosed" : formatLong(p.amount)) + "</p></div>" +
-          '<p class="project">' + esc(p.project) + "</p>" +
-          '<p class="parent">Status: ' + esc(STATUS[p.status] || p.status || "Status unresolved") + '</p>' +
+          '<div class="record-top"><h3><button type="button" class="state-link" data-company-state="' + esc(p.state) + '">' + esc(state ? stateName(p.state) : p.state) + "</button></h3>" +
+          '<p class="amt">' + esc(p.amount == null ? t("undisclosed") : formatLong(p.amount)) + "</p></div>" +
+          '<p class="project">' + esc(i18n.project(p)) + "</p>" +
+          '<p class="parent">' + esc(t("statusLine", { status: STATUS[p.status] ? t(STATUS[p.status]) : p.status || t("statusUnknown") })) + '</p>' +
           '<ul class="chips">' + chipHtml + "</ul>" +
-          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(p.sourceTitle) + "</a>" +
+          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.sourceTitle) + "</a>" +
           "</article>"
         );
       }).join("") +
@@ -850,9 +846,8 @@
     selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
     renderCompanyPanel(focusTitle !== false);
-    history.replaceState(null, "", "#company=" + encodeURIComponent(company.slug));
-    selectionStatus.textContent = "Showing: " + name + ", " + formatLong(company.total) + ", " + company.states.size +
-      (company.states.size === 1 ? " state." : " states.");
+    history.replaceState(null, "", i18n.url("company=" + encodeURIComponent(company.slug)));
+    selectionStatus.textContent = tn("statusCompany", company.states.size, { name: companyLabel(name), total: formatLong(company.total) });
     frameBesidePanel();
     applyFocus();
   }
@@ -865,7 +860,7 @@
     lastFocus = code;
     hideTip();
     renderPanel(focusTitle !== false);
-    history.replaceState(null, "", "#" + code);
+    history.replaceState(null, "", i18n.url(code));
     frameBesidePanel();
     applyFocus();
   }
@@ -879,7 +874,7 @@
     lastFocus = p.state;
     hideTip();
     renderPanel(focusTitle !== false);
-    history.replaceState(null, "", "#" + encodeURIComponent(id));
+    history.replaceState(null, "", i18n.url(encodeURIComponent(id)));
     frameBesidePanel();
     applyFocus();
   }
@@ -893,7 +888,7 @@
     document.body.classList.remove("has-panel");
     rankingButton.setAttribute("aria-expanded", "false");
     companiesButton.setAttribute("aria-expanded", "false");
-    history.replaceState(null, "", location.pathname + location.search);
+    history.replaceState(null, "", i18n.url(""));
     frameBesidePanel();
     applyFocus();
     const hit = hits.get(lastFocus);
@@ -905,7 +900,7 @@
     hoverCode = hoverFlow = null;
     applyFocus();
     hideTip();
-    selectionStatus.textContent = "Showing all investments.";
+    selectionStatus.textContent = t("statusAll");
   }
 
   function curve(a, b, fan, inset) {
@@ -982,7 +977,7 @@
     const usTopo = window.US_ATLAS;
     const matched = stateFeatures;
     if (matched.length !== 51) {
-      stage.insertAdjacentHTML("beforeend", '<p class="noscript">The state shapes did not match the ledger.</p>');
+      stage.insertAdjacentHTML("beforeend", '<p class="noscript">' + esc(t("shapesMismatch")) + '</p>');
       return;
     }
     const lowerFeatures = matched.filter((f) => f.properties.code !== "AK" && f.properties.code !== "HI");
@@ -1080,7 +1075,7 @@
       .attr("text-anchor", "middle")
       .attr("x", (jpFrame[0] + jpFrame[2]) / 2)
       .attr("y", jpFrame[1] + 17)
-      .text("Japan");
+      .text(t("japan"));
 
     const fills = svg.append("g").attr("class", "fills");
     function addStates(features, projection) {
@@ -1144,6 +1139,8 @@
       return p[1] >= 37 ? "Tsuruoka" : p[0] >= 138 ? "Tokyo area" :
         p[0] >= 136 ? "Nagoya area" : p[0] >= 134 ? "Osaka area" : "Western Japan";
     });
+    const REGION_KEYS = { "Tsuruoka": "regionTsuruoka", "Tokyo area": "regionTokyo", "Nagoya area": "regionNagoya",
+      "Osaka area": "regionOsaka", "Western Japan": "regionWestern" };
     const ports = [...regions].sort((a, b) => d3.mean(a[1], (d) => d.origin[1]) - d3.mean(b[1], (d) => d.origin[1]));
     const portLocations = {
       "Tsuruoka": [139.830214, 38.700414], "Tokyo area": [139.749462, 35.686963],
@@ -1287,7 +1284,7 @@
         .attr("text-anchor", name === "Osaka area" ? "middle" : "start")
         .attr("x", name === "Western Japan" || (name === "Tokyo area" && !box.mobile) ? dx : d.origin[0] + dx)
         .attr("y", southern ? dy : d.origin[1] + dy)
-        .text(name);
+        .text(t(REGION_KEYS[name]));
       // Clamp measured text, including its halo, to a safe screen-pixel inset.
       let b = text.node().getBBox();
       const shift = Math.max(0, 18 - b.x) - Math.max(0, b.x + b.width - (w - 18));
@@ -1326,11 +1323,11 @@
         .attr("y", c[1] + 4)
         .attr("fill", "var(--ink)")
         .attr("stroke", "var(--bg)")
-        .text(s.code + "  " + formatLabel(s.total))
+        .text(t("stateLabel", { code: s.code, amount: formatLabel(s.total) }))
         .node();
       // Measure once per text size. Candidate placement is numeric, so moving
       // the camera does not force SVG text layout for every trial position.
-      const metricKey = (w < 600 ? "small:" : "desktop:") + node.textContent;
+      const metricKey = i18n.lang + (w < 600 ? ":small:" : ":desktop:") + node.textContent;
       let metrics = labelMetrics.get(metricKey);
       if (!metrics) {
         const b = node.getBBox();
@@ -1398,8 +1395,7 @@
       const code = d.properties.code;
       const s = stateByCode.get(code);
       const q = stateQualifier(code);
-      const label = s.name + ", " + (q ? q + " " : "") + formatLong(s.total) + ", " +
-        s.records + (s.records === 1 ? " record" : " records");
+      const label = tn("stateHitLabel", s.records, { name: stateName(code), total: i18n.qualified(q, formatLong(s.total)) });
       const hit = interaction.append("path")
         .attr("class", "hit")
         .attr("data-state", code)
@@ -1555,10 +1551,7 @@
   function setTheme(next) {
     document.documentElement.setAttribute("data-theme", next);
     try { localStorage.setItem("ji-theme-v4", next); } catch (e) {}
-    document.getElementById("theme").setAttribute(
-      "aria-label",
-      next === "dark" ? "Switch to light theme" : "Switch to dark theme"
-    );
+    document.getElementById("theme").setAttribute("aria-label", t(next === "dark" ? "themeToLight" : "themeToDark"));
     applyFocus();
     renderLegend();
   }
@@ -1579,10 +1572,7 @@
   document.getElementById("theme").addEventListener("click", () => {
     setTheme(theme() === "dark" ? "light" : "dark");
   });
-  document.getElementById("theme").setAttribute(
-    "aria-label",
-    theme() === "dark" ? "Switch to light theme" : "Switch to dark theme"
-  );
+  document.getElementById("theme").setAttribute("aria-label", t(theme() === "dark" ? "themeToLight" : "themeToDark"));
   document.getElementById("replay").addEventListener("click", () => {
     if (mode === "heat") setMode("both");
     introStarted = true;
@@ -1595,8 +1585,11 @@
   });
   document.addEventListener("visibilitychange", syncFlowMotion);
   function openHash() {
+    // A ?lang= query outranks #lang=, as it does on first load.
+    const hashLang = i18n.hashLang();
+    if (hashLang && !i18n.queryLang() && hashLang !== i18n.lang) i18n.setLang(hashLang, { fromHash: true });
     let hash;
-    try { hash = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    try { hash = decodeURIComponent(i18n.hashBase()); } catch { return; }
     if (hash.startsWith("company=")) {
       const company = companyBySlug.get(hash.slice(8));
       if (company) openCompany(company.name, false);
@@ -1742,6 +1735,22 @@
       else closePanel();
     }
     if (event.key === "Escape") hideTip();
+  });
+  // Re-render every generated string in place when the language changes.
+  i18n.onChange(() => {
+    hideTip();
+    renderHeaderText();
+    document.getElementById("theme").setAttribute("aria-label", t(theme() === "dark" ? "themeToLight" : "themeToDark"));
+    syncFlowMotion();
+    if (!panel.hidden) {
+      if (panelView === "ranking") renderRanking(false);
+      else if (panelView === "companies") renderCompanies(false);
+      else if (panelView === "company" && selectedCompany) renderCompanyPanel(false);
+      else if (panelView === "details" && selectedCode) renderPanel(false);
+    }
+    renderLegend();
+    if (fontsReady) draw();
+    applyFocus();
   });
   setMode(mode);
   new ResizeObserver(schedule).observe(stage);

@@ -855,3 +855,60 @@ input:focus-visible { outline: 2px solid var(--control-focus); outline-offset: 2
   .ranking-toggle { padding-inline: 6px; }
   .tools .icon { width: 28px; }
 }
+
+/* Japanese interface. Inter and Newsreader carry Latin text and numerals;
+   Japanese falls through to native gothic (sans) and mincho (serif) faces. */
+:root {
+  --ja-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", "Yu Gothic", Meiryo, system-ui, sans-serif;
+  --ja-serif: "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif CJK JP", "Yu Mincho", "YuMincho", serif;
+}
+:root[lang="ja"] body,
+:root[lang="ja"] .place,
+:root[lang="ja"] .origin-label,
+:root[lang="ja"] .state-label { font-family: Inter, var(--ja-sans); }
+:root[lang="ja"] h1,
+:root[lang="ja"] .stat-value,
+:root[lang="ja"] .tip-name,
+:root[lang="ja"] #panel-title,
+:root[lang="ja"] .big,
+:root[lang="ja"] .dialog-heading h2 { font-family: Newsreader, var(--ja-serif); }
+/* Negative Latin tracking makes kana and kanji collide. */
+:root[lang="ja"] body,
+:root[lang="ja"] body *:not(.logo):not(.mono) { letter-spacing: 0; }
+:root[lang="ja"] .place { letter-spacing: 0.2em; }
+:root[lang="ja"] h1 { font-weight: 600; letter-spacing: 0.01em; }
+:root[lang="ja"] .sub, :root[lang="ja"] .headline { line-height: 1.55; max-width: 48em; }
+/* Break short Japanese UI text at phrase boundaries, not mid-word. */
+:root[lang="ja"] :is(h1, h2, h3, .sub, .headline, .quiet, .project, .company-row-name, .stat-label, .motion-note, .tip-meta) { word-break: auto-phrase; }
+:root[lang="ja"] #notes p { line-height: 1.75; }
+:root[lang="ja"] .record .project { line-height: 1.55; }
+.lang-toggle :lang(ja), .lang-toggle:lang(ja) { font-family: Inter, var(--ja-sans); }
+
+/* Language switch: top-right of the header, labelled in the other language. */
+header { position: relative; }
+.lang-toggle {
+  position: absolute;
+  top: 14px;
+  right: 28px;
+  min-height: 30px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--seg);
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.lang-toggle:hover { color: var(--ink); border-color: var(--line-strong); }
+.lang-toggle:focus-visible { outline: 2px solid var(--control-focus); outline-offset: 2px; }
+@media (max-width: 860px) {
+  .lang-toggle { top: 12px; right: 16px; }
+  .brand h1 { padding-right: 84px; }
+}
+@media (max-width: 599px) {
+  .lang-toggle { position: static; grid-column: 2; grid-row: 1; align-self: center; min-height: 28px; padding: 3px 10px; font-size: 11.5px; }
+  h1 { grid-column: 1; }
+  .brand h1 { padding-right: 0; }
+  :root[lang="ja"] h1 { font-size: 21px; line-height: 1.25; }
+}
