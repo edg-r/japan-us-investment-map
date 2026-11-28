@@ -1,0 +1,3192 @@
+{
+  "shard": "Greenfield, expansion, joint venture and real estate events sited in California, Oregon, Washington, Alaska, Hawaii",
+  "researcher_model": "gpt-6.2-sol",
+  "completed": "2026-11-28T14:07:00+00:00",
+  "records": [
+    {
+      "id": "hi-resorttrust-kahala-initial-2014",
+      "parent_en": "Resorttrust",
+      "parent_ja": "リゾートトラスト株式会社",
+      "investing_entity": "Resorttrust Hawaii, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Kahala Hotel & Resort property purchase",
+      "project_ja": "ザ・カハラ・ホテル＆リゾートの不動産取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 300,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 300,
+      "announce_date": "2014-07-31",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-04-07",
+      "status_source": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=40&NCODE=28",
+          "title": "Notice concerning the acquisition of the real property The Kahala Hotel & Resort",
+          "publisher": "Resorttrust",
+          "date": "2014-07-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.travelweekly.com/Hawaii-Travel/Kahala-Hotel-on-Oahu-sold-for-300M",
+          "title": "Kahala Hotel on Oahu sold for $300M",
+          "publisher": "Travel Weekly",
+          "date": "2014-08-11",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+          "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
+          "publisher": "The Kahala Hotel & Resort",
+          "date": "2026-04-07",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The original conditional contract was priced at $300 million. The October 9 revision supersedes this record. The purchaser acquired the hotel property via a wholly owned subsidiary.",
+      "notes_ja": "当初の条件付き契約額は3億ドル。10月9日の改定発表で本記録を更新。完全子会社を通じてホテル不動産を取得。"
+    },
+    {
+      "id": "hi-resorttrust-kahala-2014",
+      "parent_en": "Resorttrust",
+      "parent_ja": "リゾートトラスト株式会社",
+      "investing_entity": "Resorttrust Hawaii, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Kahala Hotel & Resort property purchase",
+      "project_ja": "ザ・カハラ・ホテル＆リゾートの不動産取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 290,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 290,
+      "announce_date": "2014-10-09",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-04-07",
+      "status_source": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "jobs_announced": null,
+      "supersedes": "hi-resorttrust-kahala-initial-2014",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=2&NCODE=63",
+          "title": "固定資産「ザ・カハラ・ホテル＆リゾート」の取得予定日決定に関するお知らせ",
+          "publisher": "Resorttrust",
+          "date": "2014-10-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.travelweekly.com/Hawaii-Travel/Landmark-no-longer-managing-Kahala-Hotel",
+          "title": "Landmark no longer managing Kahala Hotel",
+          "publisher": "Travel Weekly",
+          "date": "2014-10-17",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+          "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
+          "publisher": "The Kahala Hotel & Resort",
+          "date": "2026-04-07",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.resorttrust.co.jp/english/corporate/news/pdf/141217.pdf",
+          "title": "Kahala Hotel & Resort acquisition to serve as springboard for Resorttrust global expansion",
+          "publisher": "Resorttrust",
+          "date": "2014-12-16",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent",
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Revised purchase price announced October 9, following the July 31 initial announcement. The asset purchase closed October 14. The hotel was operating in April 2026.",
+      "notes_ja": "7月31日の当初発表後、10月9日に取得額を改定。10月14日に不動産取得を完了し、2026年4月時点でホテルの営業を確認。"
+    },
+    {
+      "id": "ak-unisea-dock-2015",
+      "parent_en": "Nissui",
+      "parent_ja": "株式会社ニッスイ",
+      "investing_entity": "UniSea, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "AK",
+      "city": "Unalaska",
+      "lat": 53.8774,
+      "lon": -166.5492,
+      "geo_precision": "site",
+      "project_en": "UniSea G1 dock reconstruction",
+      "project_ja": "ユニシーG1岸壁の再建",
+      "sector_naics2": "48",
+      "record_kind": "expansion",
+      "value_usd_m": 20,
+      "value_basis": "reported_cost",
+      "value_qualifier": "at_least",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2015-01-09",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2023-02-07",
+      "status_source": "https://www.portofastoria.com/files/904a06829/2023%2B0207%2BRegular%2BSession%2BPacket%2B%28WEB%29.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://www.unisea.com/about-us-2/",
+          "title": "UniSea company history",
+          "publisher": "UniSea",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.poa.usace.army.mil/Portals/34/docs/regulatory/publicnotices/POA-1988-735-M6%2C%20Iliuliuk%20Harbor_PN.pdf",
+          "title": "Public notice of application for permit POA-1988-735-M6",
+          "publisher": "U.S. Army Corps of Engineers",
+          "date": "2015-06-19",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nissui.co.jp/corporate/group/overseas.html",
+          "title": "海外グループ会社一覧",
+          "publisher": "Nissui",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://archive.kucb.org/news/article/enlow-takes-over-as-unisea-president/",
+          "title": "Enlow takes over as UniSea president",
+          "publisher": "KUCB",
+          "date": "2015-01-09",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.portofastoria.com/files/904a06829/2023%2B0207%2BRegular%2BSession%2BPacket%2B%28WEB%29.pdf",
+          "title": "UniSea G1 dock replacement case study, Port of Astoria February 7 meeting packet",
+          "publisher": "Orion Marine Contractors",
+          "date": "2023-02-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/",
+          "title": "Engineering excellence: UniSea G1 dock replacement",
+          "publisher": "Alaska Business",
+          "date": "2018",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Version 1 carryover. The January 2015 interview reported a $20 million project. UniSea gives spending of over $20 million for the dock area. Orion’s narrower construction contract closed at $14.1 million and records completion in October 2016. The permit history predates the 2015 funding announcement.",
+      "notes_ja": "旧版から継承。2015年1月の取材では事業費を2,000万ドルと報道。ユニシーは岸壁周辺の再建に2,000万ドル超を支出したと記載。工事請負の対象範囲は事業全体より狭く、最終契約額は約1,410万ドル、工事完了は2016年10月。許認可手続きは2015年の事業費公表に先行。"
+    },
+    {
+      "id": "ca-mitsui-figueroa-eight-2016",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Mitsui Fudosan America, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "geo_precision": "city",
+      "project_en": "Figueroa Eight residential tower development",
+      "project_ja": "フィゲロア・エイト賃貸住宅タワー開発",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 438,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2016-06-08",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-05-02",
+      "status_source": "https://www.latimes.com/business/story/2024-05-02/a-tale-of-two-downtowns-office-towers-are-empty-but-apartments-are-full",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0258_misc_06-13-2019.pdf",
+          "title": "8th & Figueroa economic and fiscal impacts",
+          "publisher": "Los Angeles City Clerk project docket",
+          "date": "2019-06-13",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.connectcre.com/stories/mitsui-fudosan-proposes-43-story-dtla-tower/",
+          "title": "Mitsui Fudosan proposes 43-story DTLA tower",
+          "publisher": "Connect CRE",
+          "date": "2016-06-08",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2020/0227_02/",
+          "title": "Construction starts on rental residential development project 8th & Figueroa",
+          "publisher": "Mitsui Fudosan",
+          "date": "2020-02-27",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.latimes.com/business/story/2024-05-02/a-tale-of-two-downtowns-office-towers-are-empty-but-apartments-are-full",
+          "title": "As offices languish, luxury apartments thrive in downtown L.A.",
+          "publisher": "Los Angeles Times",
+          "date": "2024-05-02",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown.",
+      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。"
+    },
+    {
+      "id": "ca-takenaka-california-street-2016",
+      "parent_en": "Takenaka",
+      "parent_ja": "株式会社竹中工務店",
+      "investing_entity": "400 California LLC",
+      "target": null,
+      "partners": "Kennedy Wilson",
+      "state_code": "CA",
+      "city": "San Francisco",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "geo_precision": "city",
+      "project_en": "400/430 California Street acquisition",
+      "project_ja": "カリフォルニア通り400・430番地のオフィスビル等取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 135,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2016-12-20",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2016-12-22",
+      "status_source": "https://www.takenaka.co.jp/news/2016/12/03/index.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://ir.kennedywilson.com/press-releases/archive/12-20-2016-114511566",
+          "title": "Kennedy Wilson and Takenaka Corporation acquire San Francisco landmark bank branch and office tower for $135M",
+          "publisher": "Kennedy Wilson",
+          "date": "2016-12-20",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://rebusinessonline.com/kennedy-wilson-takenaka-corp-buy-san-francisco-office-tower-for-135m/",
+          "title": "Kennedy Wilson, Takenaka Corp. buy San Francisco office tower for $135M",
+          "publisher": "REBusinessOnline",
+          "date": "2016-12-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.takenaka.co.jp/news/2016/12/03/index.html",
+          "title": "米国・サンフランシスコにてオフィスビル「400/430 California Street」を取得",
+          "publisher": "Takenaka",
+          "date": "2016-12-22",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Closed December 14. The disclosed amount is the joint venture’s total property price. Kennedy Wilson disclosed contributing $13.5 million, and the Japanese voting share was undisclosed.",
+      "notes_ja": "12月14日に取得完了。公表額は合弁会社による不動産取得の総額。ケネディ・ウィルソンは1,350万ドルの拠出を公表したが、日本側の議決権比率は非公表。"
+    },
+    {
+      "id": "wa-takenaka-tilt49-2017",
+      "parent_en": "Takenaka",
+      "parent_ja": "株式会社竹中工務店",
+      "investing_entity": "Tilt 49 Realty LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "WA",
+      "city": "Seattle",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "geo_precision": "city",
+      "project_en": "Tilt49 office tower acquisition",
+      "project_ja": "Tilt 49オフィスビル取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 268.5,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2017-12-20",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2017-12-25",
+      "status_source": "https://www.takenaka.co.jp/news/2017/12/09/index.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.takenaka.co.jp/news/2017/12/09/index.html",
+          "title": "米国・シアトル ビジネス地区のオフィスビル「Tilt 49」を取得",
+          "publisher": "Takenaka",
+          "date": "2017-12-25",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://rebusinessonline.com/takenaka-corp-buys-290573-sf-office-building-in-seattle-for-268-5m/",
+          "title": "Takenaka Corp. buys 290,573 SF office building in Seattle for $268.5M",
+          "publisher": "REBusinessOnline",
+          "date": "2017-12-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower",
+          "title": "Takenaka buys newly constructed Tilt49 office tower",
+          "publisher": "CoStar",
+          "date": "2017-12-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The price covers the office tower at 1812 Boren Avenue. The company confirmed the purchase December 25 after the December 20 press report.",
+      "notes_ja": "取得額はボレン通り1812番地のオフィス棟が対象。12月20日の報道後、12月25日に会社が取得を公表。"
+    },
+    {
+      "id": "hi-mitsui-halepuna-2019",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Halekulani Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Halepuna Waikiki hotel renovation",
+      "project_ja": "ハレプナ ワイキキへの改装",
+      "sector_naics2": "72",
+      "record_kind": "expansion",
+      "value_usd_m": 60,
+      "value_basis": "reported_cost",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2018-10-03",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2021-07-06",
+      "status_source": "https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1003_03/",
+          "title": "Waikiki Parc Hotel to undergo major remodeling",
+          "publisher": "Mitsui Fudosan",
+          "date": "2018-10-03",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening",
+          "title": "Halepuna Waikiki by Halekulani debuts in Hawaii",
+          "publisher": "Northstar Meetings Group",
+          "date": "2019-10-29",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2019/1029_01/",
+          "title": "Halepuna Waikiki opens",
+          "publisher": "Mitsui Fudosan",
+          "date": "2019-10-29",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hotel-online.com/news/halepuna-waikiki-the-former-waikiki-parc-hotel-set-for-fall-opening",
+          "title": "Halepuna Waikiki, the former Waikiki Parc Hotel, set for fall opening",
+          "publisher": "Hotel Online",
+          "date": "2019-04",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens",
+          "title": "Halepuna Waikiki reopens",
+          "publisher": "Travel Weekly",
+          "date": "2021-07-06",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The hotel reopened October 25, 2019. Trade reporting gives $60 million; company releases describe a multimillion-dollar renovation. A 2014 environmental assessment was for an earlier plan reducing the hotel to 126 units. The delivered project opened with 288 rooms and suites. Travel Weekly confirmed the hotel reopened in 2021 after a pandemic closure.",
+      "notes_ja": "2019年10月25日に営業開始。業界紙は改装費を6,000万ドルと報道し、会社資料は数百万ドル規模と記載。2014年の環境評価書は126室に減らす旧計画を対象とし、実際には客室とスイート計288室で開業。 パンデミックに伴う休業後、2021年に営業を再開したことを業界紙で確認。"
+    },
+    {
+      "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+      "parent_en": "Kokusai Kogyo",
+      "parent_ja": "国際興業株式会社",
+      "investing_entity": "Kyo-ya Hotels & Resorts",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Sheraton Waikiki guest-room renovation",
+      "project_ja": "シェラトン・ワイキキの客室改装",
+      "sector_naics2": "72",
+      "record_kind": "expansion",
+      "value_usd_m": 200,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019",
+      "date_precision": "year",
+      "status": "operating",
+      "status_date": "2023-09-30",
+      "status_source": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=18318",
+          "title": "Kyo-ya / Osano Family: major investment milestones",
+          "publisher": "Kyo-ya (Honolulu public hearing submission)",
+          "date": "2023",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
+          "title": "Sheraton Waikiki unveils $200 million renovation",
+          "publisher": "Travel Weekly",
+          "date": "2023-09-30",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5d289e4caad70300015b6415/t/5fa5b0f3b915971f2f267d8b/1604694303324/WWW2020_Nov2020_DRAFT2.pdf",
+          "title": "Waikīkī Improvement Association annual meeting: Kyo-ya Hotels and Resorts",
+          "publisher": "Waikīkī Improvement Association",
+          "date": "2020-11",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kokusaikogyo.co.jp/corporateprofilebook/pageindices/index49.html",
+          "title": "Kokusai Kogyo Group corporate profile: overseas hotels",
+          "publisher": "Kokusai Kogyo",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Work began in January 2019. The earliest contemporaneous announcement date was not established, so the ledger uses the documented project start year. A 2023 report confirms completed room renovations. A prior renovation was completed in 2010.",
+      "notes_ja": "2019年1月着工。初回公表日は確認できないため、資料で確認した着工年を使用。2023年の報道で客室改装の完了を確認。2010年に完了した改装とは別案件。"
+    },
+    {
+      "id": "or-ntt-sunpower-2019",
+      "parent_en": "NTT",
+      "parent_ja": "日本電信電話株式会社",
+      "investing_entity": "NTT Global Data Centers HI LLC (RagingWire affiliate)",
+      "target": null,
+      "partners": null,
+      "state_code": "OR",
+      "city": "Hillsboro",
+      "lat": 45.5229,
+      "lon": -122.9898,
+      "geo_precision": "city",
+      "project_en": "SunPower factory property acquisition",
+      "project_ja": "サンパワーのヒルズボロ工場不動産取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 63.5,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019-09-06",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2019-10-31",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000066/spwr0929201910-q.htm",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000066/spwr0929201910-q.htm",
+          "title": "SunPower Form 10-Q, quarter ended September 29, 2019",
+          "publisher": "SunPower",
+          "date": "2019-10-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://washcotax.co.washington.or.us/Property-Detail/PropertyQuickRefID/R685967",
+          "title": "Property R685967 and sale history",
+          "publisher": "Washington County Assessment and Taxation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "date",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.group.ntt/en/ir/library/annual/pdf/annual_report_19.pdf",
+          "title": "NTT Annual Report 2019",
+          "publisher": "NTT",
+          "date": "2019",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://group.ntt/jp/newsrelease/2021/09/01/210901c.html",
+          "title": "NTTがデータセンターを面積ベースで2割拡大",
+          "publisher": "NTT",
+          "date": "2021-09-01",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The county recording dated September 6 is the earliest dated public sale record located. The price covers buildings and land with a partial leaseback to SunPower. Later data center construction is separate.",
+      "notes_ja": "確認した最初の公的な売買記録は9月6日付の郡登記。取得額は建物と土地の対価で、サンパワーへの一部賃貸を伴う。後年のデータセンター建設は別案件。"
+    },
+    {
+      "id": "ca-astellas-innovation-center-2022",
+      "parent_en": "Astellas Pharma",
+      "parent_ja": "アステラス製薬株式会社",
+      "investing_entity": "Astellas Pharma Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "South San Francisco",
+      "lat": 37.6547,
+      "lon": -122.4077,
+      "geo_precision": "city",
+      "project_en": "West Coast Innovation Center",
+      "project_ja": "米国西海岸イノベーションセンター新設",
+      "sector_naics2": "54",
+      "record_kind": "greenfield",
+      "value_usd_m": 70,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-07-22",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-12-09",
+      "status_source": "https://jp.newsroom.astellas.com/2024-12-09-2",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://newsroom.astellas.com/2022-07-22-Astellas-Unveils-Plans-to-Open-New-Biotech-Campus-in-South-San-Francisco",
+          "title": "Astellas unveils plans to open new biotech campus in South San Francisco",
+          "publisher": "Astellas",
+          "date": "2022-07-22",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/astellas-biotech-center-san-francisco-cell-gene-therapy/627912/",
+          "title": "Astellas to bring research units under one roof in new West Coast center",
+          "publisher": "BioPharma Dive",
+          "date": "2022-07-22",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://jp.newsroom.astellas.com/2024-12-09-2",
+          "title": "米国の東西に最先端のイノベーションセンターを設立",
+          "publisher": "Astellas",
+          "date": "2024-12-09",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Original estimate at announcement. The later $90 million opening announcement supersedes this record.",
+      "notes_ja": "発表時の当初見込み額。開設時に公表された9,000万ドルの記録で更新。"
+    },
+    {
+      "id": "hi-fpg-queen-kapiolani-2022",
+      "parent_en": "Financial Partners Group",
+      "parent_ja": "株式会社FPG",
+      "investing_entity": "US Property Investment Fund (HI 1) LP",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Queen Kapiolani Hotel leasehold acquisition",
+      "project_ja": "クイーン・カピオラニ・ホテルの借地権付き施設取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 134,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-12-14",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-09-17",
+      "status_source": "https://www.fpg.jp/news/2024/09/hawaii-magazine-1.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1967945/000153949723000419/n3489_x1-premktts.htm",
+          "title": "BANK5 2023-5YR1 free writing prospectus: Queen Kapiolani Hotel mortgage loan",
+          "publisher": "Wells Fargo Commercial Mortgage Securities",
+          "date": "2023-03-13",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hawaiipublicradio.org/local-news/2022-12-16/japanese-investors-buy-waikikis-queen-kapiolani-hotel",
+          "title": "Japanese investors buy Waikīkī’s Queen Kapiolani Hotel",
+          "publisher": "Hawaiʻi Public Radio",
+          "date": "2022-12-16",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.fpg.jp/news/2024/09/hawaii-magazine-1.html",
+          "title": "クイーン・カピオラニ・ホテルが、Hawaiʻi Magazine誌でベスト・ブティック・ホテルに選出されました",
+          "publisher": "FPG",
+          "date": "2024-09-17",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hawaiinewsnow.com/2022/12/14/following-recent-renovation-major-waikiki-hotel-now-has-new-owners/",
+          "title": "Following recent renovation, major Waikiki hotel now has new owners",
+          "publisher": "Hawaii News Now",
+          "date": "2022-12-14",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The mortgage prospectus reports $134 million for the leasehold purchase in December 2022 and identifies FPG as the Tokyo-based sponsor and owner. Japanese voting shares of the individual fund participants were undisclosed.",
+      "notes_ja": "商業用不動産ローン担保証券の目論見書によると、2022年12月の借地権付き施設の取得額は1億3,400万ドル。東京に本社を置くFPGをスポンサー兼所有者と記載。個別出資者の議決権比率は非公表。"
+    },
+    {
+      "id": "ca-mitsui-bake-freeway-land-2024",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Tishman Speyer–Mitsui Fudosan America Logistics Venture",
+      "target": null,
+      "partners": "Tishman Speyer",
+      "state_code": "CA",
+      "city": "Irvine",
+      "lat": 33.6846,
+      "lon": -117.8265,
+      "geo_precision": "city",
+      "project_en": "Bake Freeway Business Park land acquisition",
+      "project_ja": "ベイク・フリーウェイ・ビジネスパーク用地取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 145.9,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-01-16",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2024-01-16",
+      "status_source": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/",
+          "title": "当社初となる米国物流施設事業に参画",
+          "publisher": "Mitsui Fudosan",
+          "date": "2024-03-04",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+          "title": "Tishman Speyer buys industrial project site in SoCal for $146M",
+          "publisher": "Commercial Observer",
+          "date": "2024-01-16",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/",
+          "title": "FivePoint sells 2 Irvine industrial sites: $174M",
+          "publisher": "Orange County Business Journal",
+          "date": "2024-01",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The joint venture closed on the Irvine land in December 2023 and publicly announced the purchase in January 2024. The amount is the total site acquisition price. The partners did not disclose site-level voting or ownership shares.",
+      "notes_ja": "合弁事業体は2023年12月にアーバインの用地を取得し、2024年1月に公表。金額は用地取得の総額。本物件に係る議決権・持分比率は非公表。"
+    },
+    {
+      "id": "ca-astellas-innovation-center-2024",
+      "parent_en": "Astellas Pharma",
+      "parent_ja": "アステラス製薬株式会社",
+      "investing_entity": "Astellas Pharma Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "South San Francisco",
+      "lat": 37.6547,
+      "lon": -122.4077,
+      "geo_precision": "city",
+      "project_en": "West Coast Innovation Center",
+      "project_ja": "米国西海岸イノベーションセンター新設",
+      "sector_naics2": "54",
+      "record_kind": "greenfield",
+      "value_usd_m": 90,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-05-08",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-12-09",
+      "status_source": "https://jp.newsroom.astellas.com/2024-12-09-2",
+      "jobs_announced": null,
+      "supersedes": "ca-astellas-innovation-center-2022",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/astellas-unveils-new-state-of-the-art-90-million-west-coast-innovation-center-in-the-south-san-francisco-biotech-corridor-302140046.html",
+          "title": "Astellas unveils new $90 million West Coast Innovation Center",
+          "publisher": "Astellas",
+          "date": "2024-05-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.commercialsearch.com/news/astellas-pharma-opens-bay-area-innovation-center/",
+          "title": "Astellas Pharma opens Bay Area Innovation Center",
+          "publisher": "Commercial Property Executive",
+          "date": "2024-05-09",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://jp.newsroom.astellas.com/2024-12-09-2",
+          "title": "米国の東西に最先端のイノベーションセンターを設立",
+          "publisher": "Astellas",
+          "date": "2024-12-09",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://medcitynews.com/2024/05/astellas-ceo-qa-part-1-there-is-no-playbook-on-cell-and-gene-therapies/",
+          "title": "Astellas CEO Q&A, part 1",
+          "publisher": "MedCity News",
+          "date": "2024-05-10",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The new center at 480 Forbes Boulevard was announced as open in May 2024 at $90 million, revising the original $70 million estimate. This is Astellas’s center within a larger campus.",
+      "notes_ja": "フォーブズ通り480番地の新拠点は2024年5月に開設を発表。公表額は9,000万ドルで、当初見込みの7,000万ドルを改定。対象は大規模キャンパスのうちアステラスの拠点。"
+    },
+    {
+      "id": "wa-shreit-ivey-2024",
+      "parent_en": "Sekisui House REIT",
+      "parent_ja": "積水ハウス・リート投資法人",
+      "investing_entity": "SHR Boren Avenue Partners I, LLC and SHR Boren Avenue Partners II, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "WA",
+      "city": "Seattle",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "geo_precision": "city",
+      "project_en": "Ivey on Boren residential property acquisition",
+      "project_ja": "ザ アイビー オン ボーレンの住宅部分取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 328,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-05-28",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2024-06-14",
+      "status_source": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf",
+          "title": "Notice concerning investment in an overseas real estate holding corporation (The Ivey on Boren)",
+          "publisher": "Sekisui House REIT",
+          "date": "2024-05-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://portal.djc.com/news/re/12164113.html",
+          "title": "Ivey on Boren trades for $328M",
+          "publisher": "Seattle Daily Journal of Commerce",
+          "date": "2024-05-31",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
+          "title": "2024年4月期決算短信",
+          "publisher": "Sekisui House REIT",
+          "date": "2024-06-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Closed May 29. The disclosed price covers the residential portion and associated land interest. The buyer acquired the property interest from a Sekisui House-affiliated developer in a related-party transaction.",
+      "notes_ja": "5月29日に取得完了。取得額の対象は住宅部分および関連する土地持分。積水ハウス系の開発事業者を売主とする関連当事者間取引。"
+    },
+    {
+      "id": "ca-takeda-la-plasma-2024",
+      "parent_en": "Takeda Pharmaceutical",
+      "parent_ja": "武田薬品工業株式会社",
+      "investing_entity": "Baxalta US Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "geo_precision": "city",
+      "project_en": "Los Angeles plasma-derived therapies facility expansion",
+      "project_ja": "ロサンゼルスの血漿分画設備増強",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 230,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-06-11",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-06-17",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+      "jobs_announced": 125,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/",
+          "title": "Takeda invests 230 million US dollars in expanding production capacity at Los Angeles manufacturing site",
+          "publisher": "Takeda",
+          "date": "2024-06-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.bioprocessintl.com/facilities-capacity/takeda-bolsters-plasma-biz-with-230m-la-plant",
+          "title": "Takeda bolsters plasma biz with $230m LA plant",
+          "publisher": "BioProcess International",
+          "date": "2024-06-24",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf",
+          "title": "Takeda celebrates $230 million expansion",
+          "publisher": "California State Treasurer",
+          "date": "2024-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+          "title": "Takeda Form 20-F, fiscal year ended March 31, 2026",
+          "publisher": "Takeda",
+          "date": "2026-06-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Original $230 million announcement, covering a construction project that began in January 2024. The company announced 125 or more long-term jobs. Later filings revise the budget.",
+      "notes_ja": "2024年1月着工の事業について当初公表された2億3,000万ドル。長期雇用を125人以上創出する計画。後続の提出書類で予算を改定。"
+    },
+    {
+      "id": "wa-apa-hilton-seattle-2024",
+      "parent_en": "APA Hotel",
+      "parent_ja": "アパホテル株式会社",
+      "investing_entity": "APA Hotel USA, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "WA",
+      "city": "Seattle",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "geo_precision": "city",
+      "project_en": "Hilton Seattle hotel acquisition",
+      "project_ja": "ヒルトン・シアトルのホテル不動産取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 68.75,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 68.75,
+      "announce_date": "2024-06-13",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-06-14",
+      "status_source": "https://www.apa.co.jp/slide_new/177228",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.apa.co.jp/slide_new/177228",
+          "title": "アパグループ アメリカにてホテル初取得",
+          "publisher": "APA Group",
+          "date": "2024-06-14",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years",
+          "title": "Seattle Hilton Hotel trades in one of area’s priciest sales in recent years",
+          "publisher": "CoStar",
+          "date": "2024-06-17",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://document-tc.galaxy.tf/wdpdf-d70pihwvcachz1omatobmo6et/apa-group-and-apa-hotel-usa-make-landmark-acquisition-of-downtown-seattle-hotel.pdf",
+          "title": "APA Group and APA Hotel USA make landmark acquisition of downtown Seattle hotel",
+          "publisher": "APA Group",
+          "date": "2024-06-13",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://kidder.com/wp-content/uploads/market_report/hotel-market-research-seattle-2024-2q.pdf",
+          "title": "Seattle hotel market report, Q2 2024",
+          "publisher": "Kidder Mathews",
+          "date": "2024",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "APA confirmed the acquisition through a wholly owned U.S. subsidiary and reopened the property as Coast Seattle Downtown Hotel by APA. Kidder Mathews gives the exact $68.75 million price, consistent with CoStar’s rounded figure.",
+      "notes_ja": "アパホテルは米国完全子会社を通じて取得し、「コースト・シアトル・ダウンタウン・ホテル by APA」として営業を開始。キダー・マシューズが示した取得額6,875万ドルは、コスターの概算額と整合。"
+    },
+    {
+      "id": "ca-sumitomo-montclair-clara-2024",
+      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu Electric Railway",
+      "parent_ja": "住友林業株式会社／芙蓉総合リース株式会社／小田急電鉄株式会社",
+      "investing_entity": "Special-purpose venture of Trammell Crow Residential, SFA MF Holdings, Fuyo General Lease (USA), and Odakyu USA",
+      "target": null,
+      "partners": "Trammell Crow Residential",
+      "state_code": "CA",
+      "city": "Montclair",
+      "lat": 34.0775,
+      "lon": -117.6898,
+      "geo_precision": "city",
+      "project_en": "The Clara wood-frame apartment development",
+      "project_ja": "モントクレアの木造賃貸集合住宅「ザ・クララ」開発",
+      "sector_naics2": "53",
+      "record_kind": "joint_venture",
+      "value_usd_m": 145.3,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-07-05",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-07-20",
+      "status_source": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sfcus.com/files/20240705_01.pdf",
+          "title": "Development of a wooden multi-family housing near Los Angeles",
+          "publisher": "Sumitomo Forestry / Fuyo General Lease / Odakyu",
+          "date": "2024-07-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+          "title": "Montclair City Council meeting packet: The Clara under construction",
+          "publisher": "City of Montclair",
+          "date": "2026-07-20",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://heysocal.com/2026/04/29/montclair-officials-say-new-housing-ordinance-complies-with-state-law/",
+          "title": "Montclair officials say new housing ordinance complies with state law",
+          "publisher": "Hey SoCal",
+          "date": "2026-04-29",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Total project budget covers 302 units at The Clara, previously called Alexan Marlowe. Japanese participation was announced in July 2024. The city confirmed construction in July 2026. The equity split was undisclosed.",
+      "notes_ja": "総事業費は旧称アレクサン・マーロウの「ザ・クララ」302戸が対象。日本企業の参画は2024年7月に公表。2026年7月に市が工事中であることを確認。持分比率は非公表。"
+    },
+    {
+      "id": "ca-takeda-la-plasma-2025",
+      "parent_en": "Takeda Pharmaceutical",
+      "parent_ja": "武田薬品工業株式会社",
+      "investing_entity": "Baxalta US Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "geo_precision": "city",
+      "project_en": "Los Angeles plasma-derived therapies facility expansion",
+      "project_ja": "ロサンゼルスの血漿分画設備増強",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 233.5943,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": "JPY",
+      "orig_value_m": 34009,
+      "fx_rate": 145.59,
+      "fx_date": "2025-06-25",
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-06-25",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-06-17",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+      "jobs_announced": 125,
+      "supersedes": "ca-takeda-la-plasma-2024",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/",
+          "title": "Takeda invests 230 million US dollars in expanding production capacity at Los Angeles manufacturing site",
+          "publisher": "Takeda",
+          "date": "2024-06-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf",
+          "title": "Takeda celebrates $230 million expansion",
+          "publisher": "California State Treasurer",
+          "date": "2024-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506425000095/tak-20250331.htm",
+          "title": "Takeda Form 20-F, fiscal year ended March 31, 2025",
+          "publisher": "Takeda",
+          "date": "2025-06-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+          "title": "Takeda Form 20-F, fiscal year ended March 31, 2026",
+          "publisher": "Takeda",
+          "date": "2026-06-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026.",
+      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。"
+    },
+    {
+      "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
+      "parent_en": "Mitsubishi Corporation / ENEOS",
+      "parent_ja": "三菱商事株式会社／ENEOS株式会社",
+      "investing_entity": "Alohi Renewable Energy LLC",
+      "target": null,
+      "partners": "Par Pacific Holdings",
+      "state_code": "HI",
+      "city": "Kapolei",
+      "lat": 21.3355,
+      "lon": -158.0582,
+      "geo_precision": "city",
+      "project_en": "Hawaii Renewables fuel facility joint venture",
+      "project_ja": "カポレイ製油所の再生可能燃料製造合弁事業",
+      "sector_naics2": "32",
+      "record_kind": "joint_venture",
+      "value_usd_m": 120,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 36.5,
+      "jp_value_usd_m": 43.8,
+      "announce_date": "2025-07-21",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-11-03",
+      "status_source": "https://www.parpacific.com/press-releases/par-pacific-holdings-reports-third-quarter-2026-results",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mitsubishicorp.com/jp/ja/news/release/2025/20250722001.html",
+          "title": "米Par Pacific社ハワイ州Renewable Fuel製造・販売事業への三菱商事・ENEOSによる共同参画について",
+          "publisher": "Mitsubishi Corporation",
+          "date": "2025-07-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.parpacific.com/sites/par-pacific-holdings/files/2026-03/parpacific-2025-annual-report.pdf",
+          "title": "Par Pacific 2025 Annual Report",
+          "publisher": "Par Pacific",
+          "date": "2026-03",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ogj.com/refining-processing/article/55376176/hawaii-renewables-commissions-plant-at-par-pacifics-kapolei-refinery?trk=article-ssr-frontend-pulse_little-text-block",
+          "title": "Hawaii Renewables commissions plant at Par Pacific’s Kapolei refinery",
+          "publisher": "Oil & Gas Journal",
+          "date": "2026-05",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm",
+          "title": "Par Pacific Form 10-Q, quarter ended September 30, 2026",
+          "publisher": "Par Pacific",
+          "date": "2026-11",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821483/000119312525161924/d93285d8k.htm",
+          "title": "Par Pacific Form 8-K: Hawaii Renewables contribution agreement",
+          "publisher": "Par Pacific",
+          "date": "2025-07-21",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.parpacific.com/press-releases/par-pacific-holdings-reports-third-quarter-2026-results",
+          "title": "Par Pacific reports third quarter 2026 results",
+          "publisher": "Par Pacific",
+          "date": "2026-11-03",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Par Pacific estimates the full facility construction cost at approximately $120 million. Alohi separately contributed $100 million for 36.5% of the joint venture. The $43.8 million implied pro rata construction value is a calculation on the facility cost. Commercial operations began in April 2026.",
+      "notes_ja": "パー・パシフィックが推計した施設建設費の総額は約1億2,000万ドル。アロヒはこれと別に持分36.5%の対価として1億ドルを出資。建設費に持分比率を乗じた参考値は4,380万ドル。2026年4月に商業運転開始。"
+    },
+    {
+      "id": "hi-daisho-royal-hawaiian-land-2025",
+      "parent_en": "Daisho Co.",
+      "parent_ja": "株式会社ダイショウ",
+      "investing_entity": "Daisho Co., Ltd.",
+      "target": null,
+      "partners": null,
+      "state_code": "HI",
+      "city": "Honolulu",
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "geo_precision": "city",
+      "project_en": "Royal Hawaiian Hotel underlying land acquisition",
+      "project_ja": "ロイヤル・ハワイアン・ホテル底地取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 510,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-11-07",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2026-03",
+      "status_source": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel",
+          "title": "Kamehameha Schools sells its remaining interest in the Royal Hawaiian Hotel",
+          "publisher": "Kamehameha Schools",
+          "date": "2025-11-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
+          "title": "Big deal for land under Waikiki hotel keeps historical landmark intact",
+          "publisher": "CoStar",
+          "date": "2026-03",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ao-aoyama.com/info/",
+          "title": "会社概要",
+          "publisher": "Daisho Co.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.daisho-aus.com/profile/",
+          "title": "Daisho company profile",
+          "publisher": "Daisho Co.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The seller confirmed the November 6 closing and $510 million price for the land interest. Kyo-ya retained the hotel under its existing ground lease. The Japanese name is matched to the reported Tokyo-based, family-owned hospitality property investor through its official Tokyo and group profiles.",
+      "notes_ja": "売主によると11月6日に底地を5億1,000万ドルで取得。ホテルは京屋が既存の借地契約に基づき引き続き保有。日本語社名は、東京を拠点とする同族系ホテル不動産投資会社としての報道と、東京およびグループの公式会社概要を照合した。"
+    },
+    {
+      "id": "ca-shokken-seasoning-phase-two-2026",
+      "parent_en": "Nihon Shokken Holdings",
+      "parent_ja": "日本食研ホールディングス株式会社",
+      "investing_entity": "Nippon Shokken U.S.A. Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "West Sacramento",
+      "lat": 38.5805,
+      "lon": -121.5302,
+      "geo_precision": "city",
+      "project_en": "Liquid seasoning factory second building",
+      "project_ja": "液体ブレンド調味料工場の第二期棟建設",
+      "sector_naics2": "31",
+      "record_kind": "expansion",
+      "value_usd_m": 113.2717,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": "JPY",
+      "orig_value_m": 18000,
+      "fx_rate": 158.91,
+      "fx_date": "2026-04-14",
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2026-04-14",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-07-15",
+      "status_source": "https://hoodline.com/2026/07/sauce-giant-s-mega-build-spices-up-west-sacramento-food-hub/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.nihonshokken.co.jp/news/2026/04/post-38.html",
+          "title": "日本食研、高まる米国需要に対応　米国でブレンド調味料製造工場の第二期棟を着工",
+          "publisher": "Nihon Shokken",
+          "date": "2026-04-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://hoodline.com/2026/07/sauce-giant-s-mega-build-spices-up-west-sacramento-food-hub/",
+          "title": "Sauce giant’s mega build spices up West Sacramento food hub",
+          "publisher": "Hoodline",
+          "date": "2026-07-15",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The parent put initial investment at approximately ¥18 billion. Hoodline repeats that figure and reports that local coverage cited $12.9 million, with the scope of the smaller figure unclear. Conversion uses the Federal Reserve H.10 April 14 rate of ¥158.91 per dollar. Construction began March 11.",
+      "notes_ja": "親会社の公表による初期投資額は約180億円。現地報道が伝えた1,290万ドルの対象範囲は不明。米連邦準備制度の4月14日公表値（1ドル＝158.91円）で換算。3月11日着工。"
+    },
+    {
+      "id": "ca-takeda-la-plasma-2026",
+      "parent_en": "Takeda Pharmaceutical",
+      "parent_ja": "武田薬品工業株式会社",
+      "investing_entity": "Baxalta US Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "CA",
+      "city": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "geo_precision": "city",
+      "project_en": "Los Angeles plasma-derived therapies facility expansion",
+      "project_ja": "ロサンゼルスの血漿分画設備増強",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 243.2031,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": "JPY",
+      "orig_value_m": 38966,
+      "fx_rate": 160.22,
+      "fx_date": "2026-06-17",
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2026-06-17",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-06-17",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+      "jobs_announced": 125,
+      "supersedes": "ca-takeda-la-plasma-2025",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/",
+          "title": "Takeda invests 230 million US dollars in expanding production capacity at Los Angeles manufacturing site",
+          "publisher": "Takeda",
+          "date": "2024-06-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf",
+          "title": "Takeda celebrates $230 million expansion",
+          "publisher": "California State Treasurer",
+          "date": "2024-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506425000095/tak-20250331.htm",
+          "title": "Takeda Form 20-F, fiscal year ended March 31, 2025",
+          "publisher": "Takeda",
+          "date": "2025-06-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm",
+          "title": "Takeda Form 20-F, fiscal year ended March 31, 2026",
+          "publisher": "Takeda",
+          "date": "2026-06-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar.",
+      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。"
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate": "CA-honda-firstelement-2014",
+      "state_code": "CA",
+      "parent_en": "Honda Motor",
+      "value_usd_m": 13.8,
+      "reason": "Financing assistance to independent station developer, with no voting equity established.",
+      "urls": [
+        "https://global.honda/en/newsroom/news/2014/4141121eng.html"
+      ]
+    },
+    {
+      "candidate": "wa-nlm-2023",
+      "state_code": "WA",
+      "parent_en": "Tokyo Ohka Kogyo / Hamamatsu Photonics",
+      "value_usd_m": 1,
+      "reason": "Company financing round without disclosed Japanese voting share or project site. Version 1 does not establish a qualifying below-threshold transaction.",
+      "urls": [
+        "https://www.nlmphotonics.com/zh-hant/2023/06/27/nlm-secures-1m-from-tok-and-hamamatsu/",
+        "https://www.tok.co.jp/eng/news/2023/230628"
+      ]
+    },
+    {
+      "candidate": "Bank of Hawaii Waikiki Center land purchase",
+      "state_code": "HI",
+      "parent_en": "Shoei Global",
+      "value_usd_m": 67,
+      "reason": "Transaction and Japanese origin verified. Official Japanese legal name and ultimate parent remain unverified.",
+      "urls": [
+        "https://www.bizjournals.com/pacific/news/2026/03/30/bank-of-hawaii-waikiki-center-sells.html",
+        "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf"
+      ]
+    },
+    {
+      "candidate": "Kapolei power plant and offshore LNG infrastructure proposal",
+      "state_code": "HI",
+      "parent_en": "JERA",
+      "value_usd_m": 2000,
+      "reason": "Proposal and letter of intent; firm investment commitment was unverified by cutoff.",
+      "urls": [
+        "https://energy.hawaii.gov/wp-content/uploads/2026/03/JERA_Proposal_State_of_Hawaii_March_17_2026.pdf",
+        "https://alohastatedaily.com/2026/08/10/liquid-natural-gas-proposal-builds-momentum/"
+      ]
+    },
+    {
+      "candidate": "Alaska LNG Japanese letters of intent",
+      "state_code": "AK",
+      "parent_en": "JERA / Tokyo Gas",
+      "value_usd_m": null,
+      "reason": "Preliminary supply and offtake agreements. No qualifying Japanese equity commitment established.",
+      "urls": [
+        "https://alaska-lng.com/wp-content/uploads/2026/04/2025-09-JERA-Glenfarne-Final-Release-web.pdf",
+        "https://www.tokyo-gas.co.jp/en/IR/support/pdf/20251024-01e.pdf"
+      ]
+    },
+    {
+      "candidate": "Pogo gold mine exploration and drilling in 2014–2015",
+      "state_code": "AK",
+      "parent_en": "Sumitomo Metal Mining / Sumitomo Corporation",
+      "value_usd_m": 32,
+      "reason": "Below threshold across both years; original mine development and buyout predate the study window.",
+      "urls": [
+        "https://www.miningnewsnorth.com/story/2016/11/06/news/alaska-mines-celebrate/3984.html",
+        "https://www.sumitomocorp.com/en/jp/news/release/2018/group/10650"
+      ]
+    },
+    {
+      "candidate": "Yakult Fountain Valley factory",
+      "state_code": "CA",
+      "parent_en": "Yakult Honsha",
+      "value_usd_m": null,
+      "reason": "First public announcement June 18, 2010. Production started in 2014.",
+      "urls": [
+        "https://www.yakult.co.jp/company/news/article.php?num=482",
+        "https://www.yakult.co.jp/english/news/article.php?num=91"
+      ]
+    },
+    {
+      "candidate": "Resonac US-JOINT Union City semiconductor research center",
+      "state_code": "CA",
+      "parent_en": "Resonac Holdings",
+      "value_usd_m": null,
+      "reason": "Named site and operating status verified. No disclosed project value located.",
+      "urls": [
+        "https://am.resonac.com/wp-content/uploads/2024/07/20240708_Resonac_news_USJ_e.pdf",
+        "https://www.sf.us.emb-japan.go.jp/itpr_en/26_0420.html"
+      ]
+    },
+    {
+      "candidate": "Athos I and II solar and later battery projects",
+      "state_code": "CA",
+      "parent_en": "SoftBank Group / SB Energy",
+      "value_usd_m": null,
+      "reason": "Portfolio purchase and project debt figures do not establish qualifying event amounts for Athos projects.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/sb-energy-and-intersect-power-partner-on-1-7-gw-of-us-solar-projects-300949311.html",
+        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026059639/sbenergy-sx1.htm",
+        "https://content.govdelivery.com/accounts/CARIVERSIDECO/bulletins/428286d"
+      ]
+    },
+    {
+      "candidate": "Hercules Campus / Spruce Goose hangar purchase",
+      "state_code": "CA",
+      "parent_en": "Aso Group",
+      "value_usd_m": 270,
+      "reason": "No primary deed or buyer disclosure opened. Independent press gives conflicting $270 million deed-based and above-$300 million estimates.",
+      "urls": [
+        "https://www.latimes.com/business/la-fi-spruce-goose-hangar-sold-20161223-story.html",
+        "https://labusinessjournal.com/news/weekly-news/spruce-goose-hangar-wings-way-new-owner/"
+      ]
+    },
+    {
+      "candidate": "270 Brannan Street acquisition and office development",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": 27.225,
+      "reason": "Reported land price below threshold; development expenditure unverified.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2014/0108/",
+        "https://realmo.com/property/270-brannan-st-san-francisco-ca-94107-2007/us09-6170034",
+        "https://www.mfamerica.com/projects/270-brannan"
+      ]
+    },
+    {
+      "candidate": "Mission Rock Phase I development participation",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": null,
+      "reason": "Japanese participation and four-building scope verified; complete, comparable Phase I cost at Japanese entry not established. Debt and appraisal are different bases.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2021/1102_01/",
+        "https://www.sfport.com/media/5044/download",
+        "https://www.sec.gov/Archives/edgar/data/1013611/000153949725001481/n4935_x4-premktts.htm"
+      ]
+    },
+    {
+      "candidate": "8th, Grand and Hope residential tower",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": null,
+      "reason": "Development rights charge and regional output estimates cannot establish project cost.",
+      "urls": [
+        "https://planning.lacity.gov/eir/nops/8thGrandAndHope/is.pdf",
+        "https://la.urbanize.city/post/mitsui-fudosan-america-gets-approval-50-story-dtla-tower-754-s-hope-street"
+      ]
+    },
+    {
+      "candidate": "San Francisco Dogpatch / 650 Indiana apartments",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": null,
+      "reason": "Project announced as part of two-city development; site-level capital amount not verified.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2015/0224/"
+      ]
+    },
+    {
+      "candidate": "Press Blocks Portland mixed-use development",
+      "state_code": "OR",
+      "parent_en": "Takenaka / Chuo-Nittochi / Nomura Real Estate / Iino Kaiun",
+      "value_usd_m": null,
+      "reason": "Joint investment disclosed but no full comparable cost verified; $20 million was an earlier unrelated land purchase.",
+      "urls": [
+        "https://www.nomura-re-hd.co.jp/news/pdf/n2022102602115.pdf",
+        "https://www.urbanrengroup.com/final-phase-of-press-blocks-development-tops-off-construction/"
+      ]
+    },
+    {
+      "candidate": "NTT Hillsboro campus development after SunPower purchase",
+      "state_code": "OR",
+      "parent_en": "NTT",
+      "value_usd_m": null,
+      "reason": "Campus construction is separate from the recorded $63.5 million acquisition; a project construction budget was not verified.",
+      "urls": [
+        "https://group.ntt/jp/newsrelease/2021/09/01/210901c.html",
+        "https://www.bdcnetwork.com/building-sector-reports/data-centers/news/55164065/japans-ntt-pushes-us-data-center-expansion"
+      ]
+    },
+    {
+      "candidate": "NTT Santa Clara SV1 data center development",
+      "state_code": "CA",
+      "parent_en": "NTT",
+      "value_usd_m": null,
+      "reason": "Construction and operating status reported but site investment amount unverified.",
+      "urls": [
+        "https://group.ntt/jp/newsrelease/2021/09/01/210901c.html",
+        "https://www.commercialsearch.com/news/ntt-delivers-16-mw-silicon-valley-data-center/"
+      ]
+    },
+    {
+      "candidate": "Tokyo Ohka Kogyo Hillsboro expansion",
+      "state_code": "OR",
+      "parent_en": "Tokyo Ohka Kogyo",
+      "value_usd_m": 20,
+      "reason": "Phase 1 budget below threshold. Phase 2 has delayed completion and a qualifying capital amount was not established.",
+      "urls": [
+        "https://www.oregon.gov/biz/Publications/OR_CHIPS_Report%203_March_2026.pdf"
+      ]
+    },
+    {
+      "candidate": "Toray Frederickson composites expansion",
+      "state_code": "WA",
+      "parent_en": "Toray Industries",
+      "value_usd_m": null,
+      "reason": "Award category indicates $25–50 million construction scale; qualifying total not verified and 2013 state materials already refer to the expansion.",
+      "urls": [
+        "https://www.toraycma.com/tca-completes-capacity-expansion-in-washington-state/",
+        "https://www.djc.com/news/co/12089623.html",
+        "https://app.leg.wa.gov/committeeschedules/Home/Document/184266"
+      ]
+    },
+    {
+      "candidate": "Mitsui Fudosan 2nd & Pike / West Edge Seattle apartments",
+      "state_code": "WA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": null,
+      "reason": "Qualifying site project cost not verified.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2015/0224/"
+      ]
+    },
+    {
+      "candidate": "Sumitomo Forestry Alexan Bothell",
+      "state_code": "WA",
+      "parent_en": "Sumitomo Forestry and Japanese partners",
+      "value_usd_m": null,
+      "reason": "Land deal of $12.75 million and site development confirmed; full project cost unverified.",
+      "urls": [
+        "https://sfc.jp/information/news/pdf/2021-10-07.pdf",
+        "https://www.djc.com/news/re/12143158.html"
+      ]
+    },
+    {
+      "candidate": "Sumitomo Forestry Alexan Woodinville",
+      "state_code": "WA",
+      "parent_en": "Sumitomo Forestry and Japanese partners",
+      "value_usd_m": null,
+      "reason": "Qualifying project cost unverified.",
+      "urls": [
+        "https://sfc.jp/information/news/2022/2022-06-21.html",
+        "https://www.re-port.net/article/news/0000069451/"
+      ]
+    },
+    {
+      "candidate": "Sumitomo Forestry Alexan Shoreline",
+      "state_code": "WA",
+      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu",
+      "value_usd_m": null,
+      "reason": "Qualifying project cost unverified.",
+      "urls": [
+        "https://sfc.jp/information/news/pdf/2023-07-05.pdf",
+        "https://www.zenchin.com/news/content-1172.php"
+      ]
+    },
+    {
+      "candidate": "Princess Kaiulani Hotel redevelopment",
+      "state_code": "HI",
+      "parent_en": "Kokusai Kogyo",
+      "value_usd_m": null,
+      "reason": "2019 redesigned redevelopment and entitlement verified. The $550 million figure concerns the predecessor 2010 design announced outside the window, and a comparable current budget was not established.",
+      "urls": [
+        "https://www.kyoyahotelsandresorts.com/princess-kaiulani/",
+        "https://files.hawaii.gov/dbedt/erp/The_Environmental_Notice/2019-03-23-TEN.pdf",
+        "https://www.hawaiibusiness.com/waikiki-construction-refreshes-hotels/"
+      ]
+    },
+    {
+      "candidate": "Pelican’s Jaw solar and battery project",
+      "state_code": "CA",
+      "parent_en": "SoftBank Group / SB Energy",
+      "value_usd_m": null,
+      "reason": "Kern County project and construction confirmed. Project debt in the registration statement does not establish comparable construction cost.",
+      "urls": [
+        "https://sbenergy.com/project/pelicans-jaw/",
+        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm",
+        "https://sanjose.legistar.com/View.ashx?G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF&GUID=0BB43C23-19CE-4337-9460-95B2BC3E3FCA&ID=15340400&M=F"
+      ]
+    },
+    {
+      "candidate": "Toyota / FuelCell Energy Port of Long Beach Tri-gen",
+      "state_code": "CA",
+      "parent_en": "Toyota Motor",
+      "value_usd_m": null,
+      "reason": "FuelCell Energy owns the generating facility. Toyota buys the output under a contract; a qualifying project investment by Toyota was unverified.",
+      "urls": [
+        "https://pressroom.toyota.com/fuelcell-energy-and-toyota-announce-completion-of-worlds-first-tri-gen-production-system/",
+        "https://www.energy.gov/cmei/fuels/may-h2iq-hour-megawatt-scale-tri-gen-system-produces-clean-hydrogen-electricity-and-0"
+      ]
+    },
+    {
+      "candidate": "Unnamed Japanese manufacturing project canceled in Washington",
+      "state_code": "WA",
+      "parent_en": null,
+      "value_usd_m": null,
+      "reason": "single source",
+      "urls": [
+        "https://www.commerce.wa.gov/wp-content/uploads/2019/11/Senate-Trade-Presentation-112119.pdf"
+      ]
+    },
+    {
+      "candidate": "LAVLE Anacortes maritime battery joint venture",
+      "state_code": "WA",
+      "parent_en": "3DOM",
+      "value_usd_m": null,
+      "reason": "single source",
+      "urls": [
+        "https://www.areadevelopment.com/newsItems/10-19-2018/lavle-usa-headquarters-anacortes-washington.shtml"
+      ]
+    },
+    {
+      "candidate": "Fujifilm Thousand Oaks component of joint $200 million expansion",
+      "state_code": "CA",
+      "parent_en": "Fujifilm Holdings",
+      "value_usd_m": null,
+      "reason": "No California-specific amount disclosed. The companion shard allocates the combined program to the primary new Madison headquarters and plant under the main-site rule. The 2022 asset acquisition at the California site is separate.",
+      "urls": [
+        "https://www.fujifilm.com/sg/en/news/hq/10925",
+        "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-diosynth-biotechnologies-celebrates-the-expansion-completion-at-its-california-cell-therapy-facility/"
+      ]
+    },
+    {
+      "candidate": "Idemitsu Central 40 solar facility",
+      "state_code": "CA",
+      "parent_en": "Idemitsu Kosan",
+      "value_usd_m": null,
+      "reason": "The published $60 million is a debt financing amount. Qualifying project value was unverified.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/idemitsu-renewables-completes-60-million-financing-for-50-megawatt-central-40-solar-project-in-california-301084673.html",
+        "https://www.idemitsu.com/jp/news/2022/220531.html"
+      ]
+    },
+    {
+      "candidate": "Idemitsu Luciana solar facility",
+      "state_code": "CA",
+      "parent_en": "Idemitsu Kosan",
+      "value_usd_m": null,
+      "reason": "Qualifying project value was unverified.",
+      "urls": [
+        "https://www.idemitsu.com/jp/news/2022/220531.html",
+        "https://avaenergy.org/wp-content/uploads/2025/04/10.-Item-10-Accelerating-Renewable-Procurementv1-1.pdf"
+      ]
+    },
+    {
+      "candidate": "Idemitsu Mustang Two solar development rights acquisition and construction",
+      "state_code": "CA",
+      "parent_en": "Idemitsu Kosan",
+      "value_usd_m": null,
+      "reason": "Public filings establish acquisition and development, with no qualifying project value verified.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1375877/000110465919016446/a19-6994_1ex99d1.htm",
+        "https://www.idemitsu.com/jp/news/2022/220531.html"
+      ]
+    },
+    {
+      "candidate": "Idemitsu Azalea solar and storage facility",
+      "state_code": "CA",
+      "parent_en": "Idemitsu Kosan",
+      "value_usd_m": null,
+      "reason": "single source",
+      "urls": [
+        "https://idemitsurenewables.com/idemitsu-renewables-announces-azalea-solar/"
+      ]
+    },
+    {
+      "candidate": "Takeda San Diego global research center",
+      "state_code": "CA",
+      "parent_en": "Takeda Pharmaceutical",
+      "value_usd_m": null,
+      "reason": "single source",
+      "urls": [
+        "https://www.takeda.com/en-us/newsroom/news-releases/2019/takeda-opens-new-global-research-center-in-san-diego/"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "candidate": "Hitachi acquisition of GlobalLogic (CA-hitachi-globallogic-2021-unallocated)",
+      "state_code": "CA",
+      "record_kind": "acquisition",
+      "url": "https://www.hitachi.com/New/cnews/month/2021/06/210608/20210608_01_it_presentation_en.pdf"
+    },
+    {
+      "candidate": "Sekisui Chemical acquisition of AIM Aerospace (wa-sekisui-aim-2019)",
+      "state_code": "WA",
+      "record_kind": "acquisition",
+      "url": "https://www.sekisuichemical.com/news/2019/__icsFiles/afieldfile/2019/06/17/190617_en1.pdf"
+    },
+    {
+      "candidate": "Yakult Georgia second U.S. factory ($397 million)",
+      "state_code": "GA",
+      "record_kind": "greenfield",
+      "url": "https://www.yakult.co.jp/english/news/file.php?id=172231447825.pdf&type=release"
+    },
+    {
+      "candidate": "Fujifilm Holly Springs 2024 expansion ($1.2 billion)",
+      "state_code": "NC",
+      "record_kind": "expansion",
+      "url": "https://apnews.com/article/39d1c875a158dae9c45688eb2b6c4e22"
+    },
+    {
+      "candidate": "Mitsui Fudosan / Tishman Speyer Peabody industrial site acquisition ($77 million)",
+      "state_code": "MA",
+      "record_kind": "real_estate",
+      "url": "https://www.mfamerica.com/press/tishman-speyer-eyes-700k-sf-redev-for-healthcare-hq-in-boston-suburb"
+    },
+    {
+      "candidate": "Sumitomo Forestry purchase of Tri Pointe Homes, headquartered in Incline Village",
+      "state_code": "NV",
+      "record_kind": "acquisition",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561680/000119312526222960/d317054d8k.htm"
+    },
+    {
+      "candidate": "Kikkoman Jefferson third U.S. plant ($560 million ten-year planned spend)",
+      "state_code": "WI",
+      "record_kind": "greenfield",
+      "url": "https://www.kikkoman.com/en/news/2026/20260918_1591.html"
+    },
+    {
+      "candidate": "Seibu Prince acquisition of Ace Group International (target headquarters to verify)",
+      "state_code": "WA",
+      "record_kind": "acquisition",
+      "url": "https://www.princehotels.com/wp-content/uploads/2025/09/SeibuPrinceHotelsWorldwide_Acquires_AceGroupInternational.pdf"
+    },
+    {
+      "candidate": "Fujifilm acquisition of Atara’s ATOM manufacturing operations ($100 million), including an assigned site lease, equipment and staff",
+      "state_code": "CA",
+      "record_kind": "acquisition",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm"
+    }
+  ],
+  "search_log": [
+    {
+      "avenue": "Version 1 screening",
+      "query_or_url": "data/japan_us_investment_records.csv: CA OR WA AK HI",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 9,
+      "notes": "Nine rows with Pacific state codes; two company acquisitions handed off, NLM and Honda financing excluded. Kahala and SunPower are real property purchases. Ivey is a site-specific real estate holding vehicle acquisition."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "SunPower Hillsboro RagingWire 63.5 million September 2019 data center",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Verified named buyer and price in the 10-Q; county recording independently corroborates the price."
+    },
+    {
+      "avenue": "Trade press",
+      "query_or_url": "Kahala Resorttrust 290 million Pacific Business News July 2014 300 million deal Honolulu hotel",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Found initial and amended price and asset purchase form."
+    },
+    {
+      "avenue": "Local business press",
+      "query_or_url": "Ivey Boren 328 million Sekisui May 2024 Seattle Daily Journal Bisnow",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Independent coverage matched $328 million disclosure."
+    },
+    {
+      "avenue": "Trade press and permitting",
+      "query_or_url": "Waikiki Parc to close 2016 renovation first announcement $60 million Halepuna Star Advertiser 2015",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Prior environmental assessment differs in scope from delivered 288-room hotel. Trade reporting gives $60 million."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (CA)",
+      "query_or_url": "(site:business.ca.gov OR site:gov.ca.gov OR site:ltg.ca.gov) California (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2025-12-31 before:2027-01-01",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned bilateral trade and GO-Biz office materials; no additional site amount in this query. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (OR)",
+      "query_or_url": "site:oregon.gov (Oregon OR Business Oregon) (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2025-12-31 before:2027-01-01",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and unrelated agriculture results; separate CHIPS report review logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (WA)",
+      "query_or_url": "(site:commerce.wa.gov OR site:governor.wa.gov OR site:app.leg.wa.gov) Washington (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2025-12-31 before:2027-01-01",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade missions and promotion. The separate 2019 legislative briefing yielded an unnamed cancellation. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (AK)",
+      "query_or_url": "(site:commerce.alaska.gov OR site:gov.alaska.gov OR site:alaska.gov) Alaska (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2025-12-31 before:2027-01-01",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned historical trade and unrelated grants. Separate governor LNG and regulator permit searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State development and governor web index (HI)",
+      "query_or_url": "(site:invest.hawaii.gov OR site:governor.hawaii.gov OR site:dbedt.hawaii.gov) Hawaii (Japan OR Japanese) (investment OR expansion OR plant OR acquisition OR construction) after:2025-12-31 before:2027-01-01",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Archive index repeatedly returned trade shows. Separate state economic and energy report searches logged. Batched search results did not reliably respect year filters or return per-query counts."
+    },
+    {
+      "avenue": "State government follow-up",
+      "query_or_url": "Japanese company investment site:business.ca.gov OR site:gov.ca.gov Japan Japanese investment project factory California $ million hydrogen Panasonic Toyota Fujifilm",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "Trade desk and climate cooperation identified without a qualifying site amount."
+    },
+    {
+      "avenue": "State government follow-up",
+      "query_or_url": "Japanese investment site:oregon.gov Oregon Japanese company $ million Japan Ajinomoto Sanyo NTT Japan office Hillsboro",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Oregon CHIPS Tokyo Ohka Kogyo expansion excluded for value."
+    },
+    {
+      "avenue": "State government follow-up",
+      "query_or_url": "Japanese investment site:commerce.wa.gov OR site:governor.wa.gov Japanese Japan factory investment million Toray Mitsubishi Washington",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Unnamed canceled factory and Toray candidate investigated."
+    },
+    {
+      "avenue": "State government follow-up",
+      "query_or_url": "site:gov.alaska.gov Japan Alaska LNG Tokyo Japanese investment state office 2014 2026 Japan",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Alaska LNG Tokyo outreach and offtake only; no qualifying stake."
+    },
+    {
+      "avenue": "State government follow-up",
+      "query_or_url": "Japan Japanese investment site:gov.alaska.gov OR site:commerce.alaska.gov OR site:invest.hawaii.gov OR site:governor.hawaii.gov Japan project hotel seafood LNG investment",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Hawaii regulator/state energy office JERA proposal followed independently."
+    },
+    {
+      "avenue": "State Japan offices",
+      "query_or_url": "Japan office Business Oregon Washington State Japan Investment Office Hawaii Tokyo Alaska Japan trade office news investment JETRO",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "Reviewed American State Offices Association directory and state trade mission leads. California Tokyo desk and Washington Japan Representative Office located; available material was chiefly promotional. No separate qualifying office announcements verified."
+    },
+    {
+      "avenue": "State Japan offices",
+      "query_or_url": "https://business.ca.gov/recap-lieutenant-governor-eleni-kounalakis-and-go-biz-director-dee-dee-myers-lead-california-trade-delegation-to-japan/",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "California Tokyo trade desk and supplier contracts surfaced. Fuji Electric contract for equipment delivery does not establish Japanese equity at the project site."
+    },
+    {
+      "avenue": "Japan External Trade Organization",
+      "query_or_url": "site:jetro.go.jp 米国 カリフォルニア オレゴン ワシントン 日系 新工場 投資 万ドル 新設",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Resonac Union City surfaced from Japanese government material. Named site confirmed; project value missing."
+    },
+    {
+      "avenue": "Japan External Trade Organization",
+      "query_or_url": "site:jetro.go.jp 米国 ハワイ アラスカ 日本 投資 出資 液化天然ガス 不動産 新設",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "JERA Hawaii $2 billion proposal surfaced; opened the state-hosted original and local reporting. The indexed JETRO article returned 403 on direct open."
+    },
+    {
+      "avenue": "Japan External Trade Organization",
+      "query_or_url": "https://www.jetro.go.jp/world/n_america/us/gtir.html",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Recent annual investment summaries surfaced Kikkoman Wisconsin, routed to the regional shard."
+    },
+    {
+      "avenue": "SelectUSA",
+      "query_or_url": "Japanese investment Pacific states site:trade.gov SelectUSA success story Japanese facility Oregon California Washington Japan SelectUSA manufacturing investment",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "Japan road show, national resources, state development directory and out-of-region case studies. No new qualifying Pacific event."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "米国 ワシントン州 オレゴン州 カリフォルニア州 新工場 建設 億ドル 日系 企業 設備投資 2024 2025 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Nihon Shokken construction; official ¥18 billion and later local coverage."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "site:sfc.jp 米国 賃貸住宅 オレゴン ワシントン カリフォルニア 事業費 総事業費 万ドル 住友林業",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 4,
+      "notes": "Montclair budget corroborated as a physical project; Seattle-area site budgets generally undisclosed."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "site:nomura-re-hd.co.jp Press Blocks Portland 2022 Takenaka The Olivia 2025 住宅 工事",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Press Blocks consortium confirmed; full project value remains unverified."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "site:mitsubishicorp.com Hawaii Renewables ハワイ 再生可能 ENEOS site:mitsubishicorp.com OR site:eneos.co.jp",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Hawaii Renewables contribution and Japanese ownership established; full construction value from later annual report."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "site:fpg.jp クイーン カピオラニ ホテル 2022 12 取得 FPG ファイナンシャル",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "FPG official Japanese name and hotel fund attribution corroborated."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "Daisho royal hawaiian アジア 不動産 ダイショー 豪州 オーナー 大商 大昌",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Tokyo AO Building profile resolves the legal name of the matching property group."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "site:sec.gov SB Energy Athos I II capital expenditures \"Athos\" $ construction amount Softbank revenue",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Athos and Pelican’s Jaw site and funding verified; disclosed financings are not investment values."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "Hawaii Renewables Par Pacific $ project investment $350 million March 2026 operated Kapolei SEC",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Found July 2025 transaction filing, annual report and 2026 operating report."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "Queen Kapiolani Hotel Japan 2022 2023 $ million Kintetsu BlackSand Japanese investors",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Mortgage prospectus established $134 million leasehold transaction price and FPG identity."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "10-K \"Tri Pointe Homes\" headquarters Incline Village Nevada sumitomo merger 2026 primary",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Verified Nevada principal executive office; handoff to recent acquisitions."
+    },
+    {
+      "avenue": "Trade and site-selection press",
+      "query_or_url": "Japanese investment site:siteselection.com OR site:areadevelopment.com (California OR Oregon OR Washington OR Hawaii OR Alaska) Japanese company million construction",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "LAVLE Anacortes surfaced; Area Development detail returned 403, and a qualifying amount was not found."
+    },
+    {
+      "avenue": "Trade and site-selection press",
+      "query_or_url": "Japanese property investment Seattle California 2014 2025 Mitsui Fudosan Mitsubishi Estate Sumitomo Sekisui Tokyu $ million Los Angeles San Francisco Seattle acquisition development Japan",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 6,
+      "notes": "Targeted follow-ups verified Figueroa Eight, Irvine, Takenaka sites and Seattle hotel; other project amounts unverified."
+    },
+    {
+      "avenue": "Financial and wire press",
+      "query_or_url": "site:reuters.com OR site:asia.nikkei.com OR site:bloomberg.com Japanese investment Alaska Hawaii California Oregon Washington Softbank JERA data center power plant purchase U.S. site $ million",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "No new qualifying site commitment verified. Nikkei Asia blocked automated access."
+    },
+    {
+      "avenue": "Financial and wire press",
+      "query_or_url": "Alaska LNG Japanese investment equity signed 2026 November 2026 Tokyo JERA Inpex Mitsubishi Glenfarne project stake",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Associated Press and official financing/developer material distinguish project-level cost, proposed foreign participation and Japanese purchase letters."
+    },
+    {
+      "avenue": "Financial and wire press",
+      "query_or_url": "SB Energy California Intersect 2019 Juno Athos Athos III Blythe 2023 project cost millions Softbank Athos I II",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Issuer-supplied wire gives project location and size; facility budgets unverified."
+    },
+    {
+      "avenue": "Trade and local press",
+      "query_or_url": "UniSea G1 dock 2015 2016 2017 Unalaska PND construction completed contractor Orion dock project",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Orion closeout corroborates 2016 completion; local radio supplies contemporaneous value and date."
+    },
+    {
+      "avenue": "Trade and local press",
+      "query_or_url": "Hawaii Japanese investors real estate $ million acquisition Hawaii Japanese resort 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Seibu Prince Ken Corp Kyo-ya Hawaii",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Property and hotel leads include $200 million Sheraton renovation, Royal Hawaiian land and Queen Kapiolani leasehold."
+    },
+    {
+      "avenue": "Trade press",
+      "query_or_url": "Japanese California biotechnology \"million\" new research center Astellas Takeda Eisai Otsuka California 2014 2026 Japanese investment",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 4,
+      "notes": "Verified Astellas and Takeda site costs; Takeda San Diego cost missing. Fujifilm’s $100 million acquisition of Atara operations is a handoff."
+    },
+    {
+      "avenue": "State economic development evidence",
+      "query_or_url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "State Treasurer independently corroborates the $230 million Takeda expansion and groundbreaking."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "site:sec.gov/Archives/edgar/data/1395064 tak-20250331 Takeda June 25 SEC annual report",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Verified the same Los Angeles construction project and its 2025 and 2026 disclosed budgets."
+    },
+    {
+      "avenue": "Federal Reserve H.10",
+      "query_or_url": "https://www.federalreserve.gov/RELEASES/H10/hist/dat00_ja.htm",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Verified JPY per USD rates: 158.91 on April 14, 2026; 145.59 on June 25, 2025; 160.22 on June 17, 2026."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "site:idemitsu.com 米国 カリフォルニア オレゴン 太陽光 発電 事業費 出光 2020 2022",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 4,
+      "notes": "Central 40, Luciana, Mustang Two and Azalea surfaced. California solar values absent or debt only."
+    },
+    {
+      "avenue": "Commercial property sales",
+      "query_or_url": "Seattle Times Hilton APA June 20 2024 $68.75 million hotel Japanese Seattle downtown Hilton price",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Kidder Mathews independently reports $68.75 million, consistent with the other rounded sale prices."
+    }
+  ],
+  "open_questions": [
+    "Coverage remains incomplete. Year-filtered search indexes often returned common or out-of-year results, especially for Alaska and Hawaii. A manual pass through historical state and governor archives, predecessor sites, Japan offices and paywalled Japanese and trade press is outstanding.",
+    "Pacific data center, technology and renewable energy projects often disclose capacity or debt rather than site capital costs. The largest unresolved items include NTT Hillsboro and Santa Clara, SoftBank Athos and Pelican’s Jaw, the Fujifilm two-site expansion split, and the full Press Blocks and Mission Rock budgets.",
+    "The $2 billion JERA Hawaii proposal and Alaska LNG letters lack evidence of firm Japanese investment commitments by the cutoff. The $67 million Shoei purchase needs a buyer legal-name and ownership crosswalk.",
+    "Some construction projects and property transfers use the earliest dated public filing or report found. Check for earlier dated investment releases where dates remain approximate, and obtain exact JV voting shares where public sources name Japanese investors without disclosing shares.",
+    "Sheraton Waikiki trade reporting gives an earlier $110 million budget and later $200 million renovation cost; the original investor announcement and exact date of a budget revision remain unverified.",
+    "UniSea’s 2015 funding announcement follows earlier permits. The documented project had a $14.1 million construction contract within the more-than-$20-million dock-area spend.",
+    "Sourcing gaps remain for some exclusion leads. A 403 prevented opening the Area Development LAVLE item; this candidate is uncounted."
+  ]
+}
