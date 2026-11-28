@@ -62,7 +62,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20261116042120/https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/fujifilm-completes-88-million-expansion-of-its-facility-in-mesa-arizona-to-supply-the-semiconductor-industry.html"
         },
         {
           "url": "https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground",
@@ -75,7 +75,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20240329144002/https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground"
         },
         {
           "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
@@ -87,7 +87,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20261016074700/https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx"
         },
         {
           "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
@@ -99,11 +99,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://85209.com/mesanews/fujifilm-breaks-ground-on-massive-expansion-in-east-mesa-more-jobs-planned/",
+          "title": "Fujifilm Breaks Ground on Massive Expansion in East Mesa",
+          "publisher": "85209.com",
+          "date": "2019-03-04",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The 2019 release gave $91 million across Arizona and Rhode Island. The $88 million here is the Mesa-specific completion figure.",
-      "notes_ja": "2019年発表の9,100万ドルはアリゾナ州とロードアイランド州の合計。メサ拠点分は完成時に公表された8,800万ドル。"
+      "notes_ja": "2019年発表の9,100万ドルはアリゾナ州とロードアイランド州の合計。メサ拠点分は完成時に公表された8,800万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with 85209.com evidence. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "CO-terumo-douglas-2022",
@@ -195,7 +215,13 @@
       ],
       "confidence": "medium",
       "notes": "The opening announcement is the earliest project-specific disclosure located. The site has a Littleton mailing address.",
-      "notes_ja": "確認できた案件固有の最初の公表資料は開所時の発表。工場の郵便住所はリトルトン。"
+      "notes_ja": "確認できた案件固有の最初の公表資料は開所時の発表。工場の郵便住所はリトルトン。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "3 citation(s) still need a publicly accessible copy: https://www.terumo.co.jp/about/who-we-are, https://www.terumo.com/newsrelease/detail/20220525/5271, https://www.terumo.com/newsrelease/detail/20240710/6226. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "tx-daikin-waller",
@@ -298,7 +324,13 @@
       ],
       "confidence": "medium",
       "notes": "The initial commitment was approximately $417 million. Later sources give different figures for the same campus. A distinct restatement is unverified.",
-      "notes_ja": "当初発表は約4億1,700万ドル。後年の資料では同じ施設に異なる金額が示されるが、改定発表の有無は未確認。"
+      "notes_ja": "当初発表は約4億1,700万ドル。後年の資料では同じ施設に異なる金額が示されるが、改定発表の有無は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "MT-pastamontana-line-2017",
@@ -379,7 +411,13 @@
       ],
       "confidence": "high",
       "notes": "Legacy below-threshold event. The parent was named Nippon Flour Mills at announcement.",
-      "notes_ja": "旧版から引き継いだ基準額未満の案件。発表当時の親会社名は日本製粉株式会社。"
+      "notes_ja": "旧版から引き継いだ基準額未満の案件。発表当時の親会社名は日本製粉株式会社。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "tx-toyota-sanantonio-drivetrain",
@@ -406,7 +444,7 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2024-06-21",
+      "announce_date": "2024-05-21",
       "date_precision": "day",
       "status": "under_construction",
       "status_date": "2026-10-29",
@@ -428,7 +466,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20261108072732/https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/"
         },
         {
           "url": "https://www.expressnews.com/business/article/toyota-texas-san-antonio-rear-axle-plant-21938809.php/",
@@ -465,11 +503,45 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://bexarcountytx.new.swagit.com/videos/305843",
+          "title": "Bexar County Commissioners Court presentation on Toyota plant expansion",
+          "publisher": "Bexar County Commissioners Court",
+          "date": "2024-05-21",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://sanantonioreport.org/toyota-expansion-south-side-plant/",
+          "title": "Toyota planning expansion at its Southside plant",
+          "publisher": "San Antonio Report",
+          "date": "2024-05-21",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
-      "notes": "Toyota announced more than 400 jobs. Actual production by the cutoff remains unverified.",
-      "notes_ja": "当初の雇用計画は400人超。基準日までの生産開始実績は未確認。"
+      "notes": "Toyota announced more than 400 jobs. Actual production by the cutoff remains unverified. The May 21 county hearing first disclosed the project and an approximately $531.7 million proposal. Toyota’s June release gives $531 million.",
+      "notes_ja": "当初の雇用計画は400人超。基準日までの生産開始実績は未確認。5月21日の郡の公聴会で事業と約5億3,170万ドルの計画額が公表された。トヨタの6月の発表額は5億3,100万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the county’s public hearing one month before Toyota’s release."
+      }
     },
     {
       "id": "tx-aisin-cibolo-2019",
@@ -620,7 +692,7 @@
           "url": "https://global.toyota/en/newsroom/corporate/29711694.html",
           "title": "Toyota Injects $391 Million New Investment In Its San Antonio Assembly Plant | Corporate | Global Newsroom | Toyota Motor Corporation Official Global Website",
           "publisher": "Toyota",
-          "date": "2019-09-17",
+          "date": "2019-09-18",
           "type": "primary",
           "supports": [
             "date",
@@ -654,7 +726,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260418235412/https://pressroom.toyota.com/?generate_pdf=70831"
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -670,7 +742,13 @@
       ],
       "confidence": "high",
       "notes": "Modernization of the existing truck assembly line.",
-      "notes_ja": "既存トラック組立ラインの近代化。"
+      "notes_ja": "既存トラック組立ラインの近代化。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "tx-toyota-sanantonio-line2-2026",
@@ -714,7 +792,6 @@
           "date": "2026-07-07",
           "type": "primary",
           "supports": [
-            "date",
             "value",
             "location",
             "parent",
@@ -746,11 +823,33 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=115849",
+          "title": "Toyota announces $3.6B expansion and 2,000 new jobs at its San Antonio plant",
+          "publisher": "Toyota",
+          "date": "2026-07-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "Second vehicle assembly line to support Tacoma production.",
-      "notes_ja": "タコマ生産用の第2車両組立ラインを増設する計画。"
+      "notes_ja": "タコマ生産用の第2車両組立ラインを増設する計画。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Added Toyota’s U.S.-dated announcement."
+      }
     },
     {
       "id": "tx-toyota-plano-hq-2014",
@@ -807,7 +906,6 @@
           "date": "2017-07-06",
           "type": "primary",
           "supports": [
-            "date",
             "value",
             "location",
             "status"
@@ -821,7 +919,6 @@
           "date": "2017-07-06",
           "type": "secondary",
           "supports": [
-            "date",
             "value",
             "location",
             "status"
@@ -841,8 +938,14 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Texas identifies $350 million for the facility. Toyota's broader $1 billion figure includes relocations.",
-      "notes_ja": "テキサス州が示す施設投資額は3億5,000万ドル。トヨタの約10億ドルには移転費用も含まれる。"
+      "notes": "Texas identifies $350 million for the facility. Toyota's broader $1 billion figure includes relocations. The state publication confirms the facility amount at opening. It does not establish that the facility amount was disclosed on the relocation announcement date.",
+      "notes_ja": "テキサス州が示す施設投資額は3億5,000万ドル。トヨタの約10億ドルには移転費用も含まれる。州の資料で確認できる施設建設費は開所時の公表額であり、本社移転の発表時点での公表額は確認できない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "UT-nippn-utahflour-2023",
@@ -1016,26 +1119,27 @@
       "announce_date": "2024-01-16",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2024",
-      "status_source": "https://www.edd.newmexico.gov/wp-content/uploads/2026/03/JTIP-FY24-Awarded-companies.pdf",
+      "status_date": "2024-09-13",
+      "status_source": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015",
       "jobs_announced": 16,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://edd.newmexico.gov/press-releases/calgon-carbon-corp-picks-new-mexico-for-expansion/",
-          "title": "Calgon Carbon Corp. Picks New Mexico for Expansion - NM Economic Development Department",
+          "url": "https://edd.newmexico.gov/wp-content/uploads/2024/01/Calgon-LEDA.pdf",
+          "title": "Calgon Carbon Corp. Picks New Mexico for Expansion (release PDF)",
           "publisher": "New Mexico Economic Development Department",
           "date": "2024-01-16",
           "type": "primary",
           "supports": [
-            "date",
             "value",
+            "date",
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.abqjournal.com/business/carbon-technology-company-announces-expansion-into-new-mexico/384996",
@@ -1073,11 +1177,30 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015",
+          "title": "Calgon Carbon Corporation Bloomfield site inspection",
+          "publisher": "Occupational Safety and Health Administration",
+          "date": "2024-09-13",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "Estimated investment at the Bloomfield site over ten years. The asset purchase price was not disclosed separately.",
-      "notes_ja": "ブルームフィールド拠点での10年間の投資見込額。資産取得価格の個別公表はない。"
+      "notes_ja": "ブルームフィールド拠点での10年間の投資見込額。資産取得価格の個別公表はない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Occupational Safety and Health Administration evidence. Updated the dated status evidence. Added or replaced a citation with New Mexico Economic Development Department evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "az-komatsu-mesa-service-2024",
@@ -1163,7 +1286,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260212000615/https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/"
         },
         {
           "url": "https://www.komatsu.jp/ja/aboutus/profile",
@@ -1175,11 +1298,32 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.komatsu.com/en-us/newsroom/2025/komatsu-breaks-ground-on-new-mining-sales-and-service-facility-in-mesa-arizona",
+          "title": "Komatsu breaks ground on new mining sales and service facility in Mesa, Arizona",
+          "publisher": "Komatsu",
+          "date": "2025-04-03",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The greenfield facility replaces a smaller Mesa site.",
-      "notes_ja": "メサの既存小規模拠点を移転・拡張する新施設。"
+      "notes_ja": "メサの既存小規模拠点を移転・拡張する新施設。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Komatsu evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "az-ntt-pecos-crismon-2025",
@@ -1197,7 +1341,7 @@
       "project_ja": "メサのデータセンター用地取得",
       "sector_naics2": "53",
       "record_kind": "real_estate",
-      "value_usd_m": 300,
+      "value_usd_m": 296.3788,
       "value_basis": "reported_cost",
       "value_qualifier": "exact",
       "orig_currency": null,
@@ -1206,11 +1350,11 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2025-03",
-      "date_precision": "month",
+      "announce_date": "2025-03-28",
+      "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2025-03-29",
-      "status_source": "https://ktar.com/arizona-technology-news/ntt-data-group-buys-land",
+      "status_date": "2025-04",
+      "status_source": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1234,7 +1378,7 @@
           "url": "https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/",
           "title": "NTT acquires 173-acre planned data center park in Mesa, Arizona, for $300m - DCD",
           "publisher": "Data Center Dynamics",
-          "date": "2025-03",
+          "date": "2025-03-28",
           "type": "secondary",
           "supports": [
             "date",
@@ -1242,7 +1386,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
         },
         {
           "url": "https://mesa.legistar.com/LegislationDetail.aspx?GUID=1C637793-42B6-4D6D-B9B3-B34657005237&ID=8008694",
@@ -1265,11 +1409,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf",
+          "title": "Dobson redevelopment appraisal, comparable sale 5",
+          "publisher": "Davis Valuation Group",
+          "date": "2025-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
-      "confidence": "high",
-      "notes": "This is the completed land purchase for the PH10 proposal. Construction cost and data center operating status are separate.",
-      "notes_ja": "PH10計画の用地取得は完了。建設費とデータセンターの稼働状況は別。"
+      "confidence": "medium",
+      "notes": "This is the completed land purchase for the PH10 proposal. Construction cost and data center operating status are separate. The appraisal records $296.3788 million and a March 25, 2025 escrow closing. Trade press rounded the amount to $300 million.",
+      "notes_ja": "PH10計画の用地取得は完了。建設費とデータセンターの稼働状況は別。鑑定書による売買価格は2億9,637万8,800ドルで、決済日は2025年3月25日。業界報道では約3億ドルとされた。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Added or replaced a citation with Davis Valuation Group evidence. Corrected first public disclosure. Appraisal records a $296.3788 million sale and March 25 escrow closing. Press rounded the amount to $300 million. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "nv-panasonic-gigafactory-cells-2014",
@@ -1466,17 +1630,25 @@
           "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
           "title": "KYOEI STEEL",
           "publisher": "Kyoei Steel Ltd.",
-          "date": null,
+          "date": "2024-07-19",
           "type": "primary",
           "supports": [
-            "parent"
+            "parent",
+            "value",
+            "date"
           ],
           "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Initial company estimate of about $230 million. The state later publicized $229 million on its incentive basis. Superseded by the January 2025 revision.",
-      "notes_ja": "当初の会社見積額は約2億3,000万ドル。州の優遇措置発表では2億2,900万ドル。2025年1月に計画改定。"
+      "notes_ja": "当初の会社見積額は約2億3,000万ドル。州の優遇措置発表では2億2,900万ドル。2025年1月に計画改定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "tx-kyoei-vinton-2025",
@@ -1549,22 +1721,17 @@
             "status"
           ],
           "archived_url": null
-        },
-        {
-          "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
-          "title": "KYOEI STEEL",
-          "publisher": "Kyoei Steel Ltd.",
-          "date": null,
-          "type": "primary",
-          "supports": [
-            "parent"
-          ],
-          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation.",
-      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。"
+      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "tx-kyoei-vinton-2026",
@@ -1655,7 +1822,13 @@
       ],
       "confidence": "high",
       "notes": "The company raised its estimate by $72 million after equipment changes and higher costs, with foundation work underway.",
-      "notes_ja": "設備仕様の変更と費用上昇に伴い、会社は投資総額を7,200万ドル増額。基礎工事が進行中。"
+      "notes_ja": "設備仕様の変更と費用上昇に伴い、会社は投資総額を7,200万ドル増額。基礎工事が進行中。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "tx-kubota-grapevine-hq-2015",
@@ -1746,7 +1919,13 @@
       ],
       "confidence": "high",
       "notes": "The state projected $51 million in capital investment and at least 344 new jobs.",
-      "notes_ja": "州の発表では、設備投資5,100万ドル、新規雇用344人以上を見込む。"
+      "notes_ja": "州の発表では、設備投資5,100万ドル、新規雇用344人以上を見込む。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     }
   ],
   "exclusions": [

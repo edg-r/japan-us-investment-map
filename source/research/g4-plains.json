@@ -47,7 +47,8 @@
             "value",
             "date",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
@@ -59,7 +60,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location"
           ],
           "archived_url": null
@@ -84,8 +84,7 @@
           "date": "2022-10-26",
           "type": "primary",
           "supports": [
-            "location",
-            "status"
+            "location"
           ],
           "archived_url": null
         },
@@ -97,7 +96,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "status"
           ],
@@ -118,7 +116,13 @@
       ],
       "confidence": "medium",
       "notes": "The state’s January 2026 report classified the project as not proceeding and the contract as terminated, and retained the original $101.4 million value. A 2021 city address listed $105 million. Spiber was to own the equipment and buildings, and ADM was to assist with operations.",
-      "notes_ja": "州の2026年1月付報告書によると、事業は中止され、契約は終了。州の記載額は当初の1億140万ドルで、2021年の市政報告では1億500万ドル。設備と建屋はSpiberが保有し、ADMが運営に協力する計画だった。"
+      "notes_ja": "州の2026年1月付報告書によると、事業は中止され、契約は終了。州の記載額は当初の1億140万ドルで、2021年の市政報告では1億500万ドル。設備と建屋はSpiberが保有し、ADMが運営に協力する計画だった。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ks-kubota-salina-2020",
@@ -176,11 +180,9 @@
           "date": "2020-08-19",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260511150147/https://www.kansascommerce.gov/2020/08/governor-laura-kelly-applauds-great-plains-manufacturing-salina-expansion/"
         },
         {
           "url": "https://www.kubota.com/news/2022/20221017.html",
@@ -213,7 +215,13 @@
       ],
       "confidence": "medium",
       "notes": "Kubota disclosed approximately $53 million for the project. Kansas reported more than $43 million for building acquisition and renovation. Production began in October 2022.",
-      "notes_ja": "クボタの発表した事業投資額は約5,300万ドル。州は建物の取得・改修に4,300万ドル超と報告。2022年10月に生産開始。"
+      "notes_ja": "クボタの発表した事業投資額は約5,300万ドル。州は建物の取得・改修に4,300万ドル超と報告。2022年10月に生産開始。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ks-panasonic-desoto",
@@ -355,7 +363,7 @@
       "announce_date": "2019-02-06",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2019-02-01",
+      "status_date": "2019-02-06",
       "status_source": "https://www.startribune.com/sps-tower-in-downtown-minneapolis-sells-for-144m-to-japanese-buyer/505427012",
       "jobs_announced": null,
       "supersedes": null,
@@ -402,7 +410,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20230411093058/https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/"
         },
         {
           "url": "https://www.sumitomocorp.com/ja/jp/about/company",
@@ -418,7 +426,13 @@
       ],
       "confidence": "high",
       "notes": "The buyer confirmed the purchase. Two trade and local news publishers reported the $144 million property price. The Star Tribune reported completion on February 1.",
-      "notes_ja": "買主が取得を公表し、地元紙と業界紙が売買価格を1億4,400万ドルと報道。地元紙によると取引完了は2月1日。"
+      "notes_ja": "買主が取得を公表し、地元紙と業界紙が売買価格を1億4,400万ドルと報道。地元紙によると取引完了は2月1日。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "mn-sanken-polar-2023",
@@ -487,17 +501,21 @@
           "date": "2024-05-13",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Initial state disclosure of the capacity expansion. The later $525 million plan supersedes this estimate.",
-      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。"
+      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "The $372 million amount is established by the state and the subsequent company announcement covers a revised plan. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "mn-sanken-polar-2024",
@@ -523,7 +541,7 @@
       "fx_rate": null,
       "fx_date": null,
       "jp_share_pct": 70,
-      "jp_value_usd_m": 367.5,
+      "jp_value_usd_m": null,
       "announce_date": "2024-05-13",
       "date_precision": "day",
       "status": "under_construction",
@@ -557,8 +575,7 @@
           "supports": [
             "value",
             "location",
-            "parent",
-            "status"
+            "parent"
           ],
           "archived_url": null
         },
@@ -593,7 +610,8 @@
           "type": "primary",
           "supports": [
             "location",
-            "status"
+            "status",
+            "value"
           ],
           "archived_url": null
         },
@@ -608,11 +626,29 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://investors.allegromicro.com/static-files/4d64af06-5a4e-4d4a-97ed-78982af7e121",
+          "title": "September 2024 Form 8-K on the Polar recapitalization",
+          "publisher": "Allegro MicroSystems",
+          "date": "2024-09-24",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "medium",
       "notes": "Sanken directly held 70% as of June 2024, before the associated equity recapitalization. The $525 million reflects the full project estimate across private and public funding sources. The federal award describes more than $525 million. The expansion led to majority U.S. ownership. The contractor documented renovation and equipment installation in October 2026. Full completion of the investment program was not verified.",
-      "notes_ja": "2024年6月時点のサンケンの直接持分比率は70％で、その後に資本再編を実施。5億2,500万ドルは官民の資金を含む総事業費の見積額。連邦政府の発表では同額超。資本再編後は米国側が過半を保有。 施工会社は2026年10月に改修工事と設備導入について報告。投資計画全体の完了は未確認。"
+      "notes_ja": "2024年6月時点のサンケンの直接持分比率は70％で、その後に資本再編を実施。5億2,500万ドルは官民の資金を含む総事業費の見積額。連邦政府の発表では同額超。資本再編後は米国側が過半を保有。 施工会社は2026年10月に改修工事と設備導入について報告。投資計画全体の完了は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Allegro MicroSystems evidence. The filing documents a change in control after the initial Japanese-led announcement. The funding package does not disclose Sanken’s pro rata spending. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "MN-daikin-plymouth-rd-2025",
@@ -766,10 +802,10 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2026-06-18",
+      "announce_date": "2026-06-19",
       "date_precision": "day",
       "status": "under_construction",
-      "status_date": "2026-06-18",
+      "status_date": "2026-06-19",
       "status_source": "https://www.daikin.com/press/2026/20260618",
       "jobs_announced": null,
       "supersedes": null,
@@ -817,7 +853,13 @@
       ],
       "confidence": "high",
       "notes": "Legacy below-threshold event. The company release is dated June 19 and reports a June 18 groundbreaking in Minnesota.",
-      "notes_ja": "第1版から引き継いだ基準額未満の案件。6月19日付の発表によると、現地で6月18日に着工。"
+      "notes_ja": "第1版から引き継いだ基準額未満の案件。6月19日付の発表によると、現地で6月18日に着工。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Corrected first public disclosure. Updated the dated status evidence."
+      }
     },
     {
       "id": "MO-ajinomoto-joplin-2017",
@@ -861,7 +903,6 @@
           "date": "2017-04-26",
           "type": "primary",
           "supports": [
-            "value",
             "date",
             "location",
             "parent"
@@ -875,7 +916,6 @@
           "date": "2017-10-25",
           "type": "primary",
           "supports": [
-            "value",
             "location"
           ],
           "archived_url": null
@@ -901,7 +941,6 @@
           "date": "2017-04-27",
           "type": "primary",
           "supports": [
-            "value",
             "parent",
             "location"
           ],
@@ -910,7 +949,13 @@
       ],
       "confidence": "medium",
       "notes": "The initial release projected $39 million and 220–240 jobs. The city recorded a higher bond-financed construction and equipment budget in October 2017. Ajinomoto's retrospective gives approximately $50.1 million spent and production starting in November 2017. The legacy record represents the realized value for this single project, which was below the threshold at its initial announcement.",
-      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。"
+      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "mo-toyota-troy-2019",
@@ -955,7 +1000,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -969,16 +1013,36 @@
           "type": "secondary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=10231",
+          "title": "Toyota Solidifies Its Substantial and Growing Investment in U.S.",
+          "publisher": "Toyota",
+          "date": "2019-03-14",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The Missouri allocation is part of a multi-state Toyota announcement. Completion of this specific increment was not established.",
-      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。"
+      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "mo-toyota-troy-2022",
@@ -1041,11 +1105,32 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=74090",
+          "title": "Toyota Invests $383 Million in US Production",
+          "publisher": "Toyota",
+          "date": "2022-04-19",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "Missouri allocation for new equipment on three production lines.",
-      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。"
+      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+      }
     },
     {
       "id": "mo-toyoda-perryville-2024",
@@ -1104,7 +1189,6 @@
           "date": "2024-12-17",
           "type": "primary",
           "supports": [
-            "date",
             "location"
           ],
           "archived_url": null
@@ -1124,7 +1208,13 @@
       ],
       "confidence": "medium",
       "notes": "The city approved up to $110 million in bond authority on December 17. The governor disclosed approximately $97 million over three years the next day. The relationship to a $21 million Perryville plan disclosed in January 2024 remains unclear.",
-      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。"
+      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "mo-toyota-troy-2025",
@@ -1183,7 +1273,6 @@
           "type": "secondary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -1202,123 +1291,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/facility/toyota-motor-manufacturing-missouri/",
+          "title": "Toyota Motor Manufacturing Missouri facility profile",
+          "publisher": "Toyota",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The Missouri allocation adds a cylinder head production line scheduled to start in 2027. Spectrum News reported $57.1 million and KCUR rounded the amount to $57 million.",
-      "notes_ja": "ミズーリ州分はシリンダーヘッド生産ラインの新設で、2027年の稼働を予定。Spectrum Newsは5,710万ドル、KCURは丸めた5,700万ドルと報道。"
-    },
-    {
-      "id": "nd-itochu-casselton-2021",
-      "parent_en": "ITOCHU Corporation / JA Zen-Noh",
-      "parent_ja": "伊藤忠商事株式会社／全国農業協同組合連合会",
-      "investing_entity": "North Dakota Soybean Processors, LLC",
-      "target": null,
-      "partners": "Minnesota Soybean Processors",
-      "state_code": "ND",
-      "city": "Casselton",
-      "lat": 46.9005,
-      "lon": -97.2115,
-      "geo_precision": "city",
-      "project_en": "Casselton soybean crushing plant",
-      "project_ja": "キャッセルトンの大豆搾油工場新設",
-      "sector_naics2": "31",
-      "record_kind": "joint_venture",
-      "value_usd_m": 400,
-      "value_basis": "announced_total",
-      "value_qualifier": "about",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2021-12-22",
-      "date_precision": "day",
-      "status": "operating",
-      "status_date": "2024-08-07",
-      "status_source": "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.governor.nd.gov/news/burgum-welcomes-announcement-soybean-processing-plant-near-casselton",
-          "title": "Burgum welcomes announcement of soybean processing plant near Casselton",
-          "publisher": "North Dakota Governor's Office",
-          "date": "2021-12-22",
-          "type": "primary",
-          "supports": [
-            "date",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
-          "title": "Burgum: New North Dakota Soybean Processors facility brings better prices for growers, jobs for region",
-          "publisher": "North Dakota Governor's Office",
-          "date": "2024-08-07",
-          "type": "primary",
-          "supports": [
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.itochu.co.jp/en/business/food/project/09.html",
-          "title": "CGB Enterprises, Inc. invests in a soybean oil extraction and refinement plant",
-          "publisher": "ITOCHU",
-          "date": null,
-          "type": "primary",
-          "supports": [
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2022/05/20/soaring-soy-crush-spawns-opposition",
-          "title": "Soaring Soy Crush Spawns Opposition and Benefits",
-          "publisher": "DTN Progressive Farmer",
-          "date": "2022-05-20",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://2022annualreport.gfmedc.com/story-highlight/",
-          "title": "Cass County's Largest Primary-Sector Project Breaks Ground in Casselton",
-          "publisher": "Greater Fargo Moorhead Economic Development Corporation",
-          "date": "2022",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.cramer.senate.gov/news/press-releases/senator-cramer-welcomes-new-soybean-processing-facility-to-casselton",
-          "title": "Senator Cramer Welcomes New Soybean Processing Facility to Casselton",
-          "publisher": "Office of Senator Kevin Cramer",
-          "date": "2024-08-07",
-          "type": "primary",
-          "supports": [
-            "parent",
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "high",
-      "notes": "CGB Enterprises and Minnesota Soybean Processors developed the plant. The value is the full project estimate. The exact indirect Japanese voting share was not established.",
-      "notes_ja": "CGBエンタープライゼズとミネソタ・ソイビーン・プロセッサーズによる共同事業。金額は事業全体の見積額。日本側の間接議決権比率の詳細は未確認。"
+      "notes_ja": "ミズーリ州分はシリンダーヘッド生産ラインの新設で、2027年の稼働を予定。Spectrum Newsは5,710万ドル、KCURは丸めた5,700万ドルと報道。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ne-kawasaki-lincoln",
@@ -1338,7 +1335,7 @@
       "record_kind": "expansion",
       "value_usd_m": 200,
       "value_basis": "announced_total",
-      "value_qualifier": "about",
+      "value_qualifier": "at_least",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -1363,10 +1360,8 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
-            "parent",
-            "status"
+            "parent"
           ],
           "archived_url": null
         },
@@ -1399,7 +1394,13 @@
       ],
       "confidence": "high",
       "notes": "The 550 jobs announced in 2021 covered both consumer products and railcars. Subsequent testimony confirmed the project and gave an equipment count but did not establish completion of the full program.",
-      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。"
+      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The original release described upward of $200 million. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+      }
     },
     {
       "id": "wi-fujifilm-madison-cell-2023",
@@ -1467,7 +1468,13 @@
       ],
       "confidence": "high",
       "notes": "The program covers the new 175,000-square-foot Madison headquarters and plant and improvements at the existing Thousand Oaks, California, facility. No state split was disclosed. The full program is assigned to Madison as the main new site. Operating status refers to Madison.",
-      "notes_ja": "マディソンの新本社・製造施設（17万5,000平方フィート）と、カリフォルニア州サウザンドオークスの既存施設の改修を含む。州別の内訳は非公表。新設の主拠点であるマディソンに全額を配分し、稼働状況も同拠点に基づく。"
+      "notes_ja": "マディソンの新本社・製造施設（17万5,000平方フィート）と、カリフォルニア州サウザンドオークスの既存施設の改修を含む。州別の内訳は非公表。新設の主拠点であるマディソンに全額を配分し、稼働状況も同拠点に基づく。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "WI-kikkoman-jefferson-2024",
@@ -1513,7 +1520,8 @@
           "supports": [
             "value",
             "date",
-            "parent"
+            "parent",
+            "location"
           ],
           "archived_url": null
         },
@@ -1561,7 +1569,13 @@
       ],
       "confidence": "high",
       "notes": "The January announcement identified Wisconsin; Jefferson was confirmed in April. The plant opened September 18, 2026. The $560 million is a ten-year plan.",
-      "notes_ja": "1月の発表ではウィスコンシン州とされ、4月にジェファーソンに決定。工場は2026年9月18日に開所。5億6,000万ドルは10年間の投資計画額。"
+      "notes_ja": "1月の発表ではウィスコンシン州とされ、4月にジェファーソンに決定。工場は2026年9月18日に開所。5億6,000万ドルは10年間の投資計画額。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "wi-kikkoman-wisconsin-program-2024",
@@ -1591,8 +1605,8 @@
       "announce_date": "2024-04-23",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2026-09-18",
-      "status_source": "https://content.govdelivery.com/accounts/WIGOV/bulletins/429db79",
+      "status_date": "2026-10-23",
+      "status_source": "https://www.kikkoman.com/en/news/2026/20261023_1611.html",
       "jobs_announced": 83,
       "supersedes": "WI-kikkoman-jefferson-2024",
       "allocation_rule": "site",
@@ -1645,7 +1659,6 @@
           "date": "2026-09-18",
           "type": "primary",
           "supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -1664,11 +1677,30 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html",
+          "title": "Kikkoman Holds Grand Opening Events for New Jefferson Plant",
+          "publisher": "Kikkoman",
+          "date": "2026-10-23",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The statewide program covers the operating Jefferson plant and the Walworth expansion. The state disclosed at least $800 million in aggregate. Kikkoman provided a $560 million Jefferson estimate, but no final standalone Walworth budget was corroborated. Jefferson is the program’s main site. Operating status refers to Jefferson.",
-      "notes_ja": "稼働済みのジェファーソン新工場とウォルワース工場の増強を含む州内投資計画。州の発表による総額は8億ドル以上。キッコーマンはジェファーソン分を5億6,000万ドルとしたが、ウォルワース単独の最終予算は確認できなかった。主拠点のジェファーソンに配分し、稼働状況も同拠点に基づく。"
+      "notes_ja": "稼働済みのジェファーソン新工場とウォルワース工場の増強を含む州内投資計画。州の発表による総額は8億ドル以上。キッコーマンはジェファーソン分を5億6,000万ドルとしたが、ウォルワース単独の最終予算は確認できなかった。主拠点のジェファーソンに配分し、稼働状況も同拠点に基づく。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated the dated status evidence. Added or replaced a citation with Kikkoman evidence. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "wi-yaskawa-franklin-2025",
@@ -1728,7 +1760,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -1751,7 +1782,13 @@
       ],
       "confidence": "high",
       "notes": "The company plans to expand the existing Franklin campus and consolidate facilities, including its regional headquarters.",
-      "notes_ja": "既存のフランクリン拠点を拡張し、北米本社を含む拠点を集約する計画。"
+      "notes_ja": "既存のフランクリン拠点を拡張し、北米本社を含む拠点を集約する計画。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     }
   ],
   "exclusions": [
@@ -1895,6 +1932,30 @@
         "https://www.whitehouse.gov/releases/2026/09/icymi-president-trump-announces-largest-ever-steel-plant-coming-to-iowa/",
         "https://www.jetro.go.jp/biznews/2026/09/cf116781eb2f89d7.html?_previewDate_=null&_tmpCssPreview_=0%2Fevents%2F.html&revision=0&viewForce=1"
       ]
+    },
+    {
+      "id": "nd-itochu-casselton-2021",
+      "candidate": "Casselton soybean crushing plant",
+      "state_code": "ND",
+      "parent_en": "ITOCHU Corporation / JA Zen-Noh",
+      "value_usd_m": 400,
+      "reason": "The company documents the CGB–Minnesota Soybean Processors joint venture, but the available disclosures do not establish 10% Japanese voting equity in the project entity.",
+      "urls": [
+        "https://www.governor.nd.gov/news/burgum-welcomes-announcement-soybean-processing-plant-near-casselton",
+        "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
+        "https://www.itochu.co.jp/en/business/food/project/09.html",
+        "https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2022/05/20/soaring-soy-crush-spawns-opposition",
+        "https://2022annualreport.gfmedc.com/story-highlight/",
+        "https://www.cramer.senate.gov/news/press-releases/senator-cramer-welcomes-new-soybean-processing-facility-to-casselton",
+        "https://ndsoy.com/our-company/",
+        "https://www.itochu.co.jp/ja/business/food/project/09.html"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The company documents the CGB–Minnesota Soybean Processors joint venture, but the available disclosures do not establish 10% Japanese voting equity in the project entity."
+      }
     }
   ],
   "handoffs": [

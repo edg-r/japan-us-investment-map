@@ -1,0 +1,4586 @@
+[
+  {
+    "id": "IA-spiber-clinton-2020",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://cityofclintoniowa.civicweb.net/document/33511/"
+  },
+  {
+    "id": "IA-spiber-clinton-2020",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location"
+    ],
+    "new": [
+      "value",
+      "location"
+    ],
+    "evidence_url": "https://opportunityiowa.gov/media/6493/download?inline="
+  },
+  {
+    "id": "IA-spiber-clinton-2020",
+    "field": "sources.supports",
+    "old": [
+      "location",
+      "status"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://programs.iowadnr.gov/stormwater/pages/permit?permitid=52808"
+  },
+  {
+    "id": "IA-spiber-clinton-2020",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://www.legis.iowa.gov/docs/publications/DF/1600580.pdf"
+  },
+  {
+    "id": "IA-spiber-clinton-2020",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.legis.iowa.gov/docs/publications/DF/1600580.pdf"
+  },
+  {
+    "id": "ks-kubota-salina-2020",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://web.archive.org/web/20260511150147/https://www.kansascommerce.gov/2020/08/governor-laura-kelly-applauds-great-plains-manufacturing-salina-expansion/"
+  },
+  {
+    "id": "ks-kubota-salina-2020",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260511150147/https://www.kansascommerce.gov/2020/08/governor-laura-kelly-applauds-great-plains-manufacturing-salina-expansion/",
+    "evidence_url": "https://web.archive.org/web/20260511150147/https://www.kansascommerce.gov/2020/08/governor-laura-kelly-applauds-great-plains-manufacturing-salina-expansion/"
+  },
+  {
+    "id": "ks-kubota-salina-2020",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.kubota.com/news/2022/20221017.html"
+  },
+  {
+    "id": "mn-sumitomo-sps-tower-2019",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20230411093058/https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/",
+    "evidence_url": "https://web.archive.org/web/20230411093058/https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/"
+  },
+  {
+    "id": "mn-sumitomo-sps-tower-2019",
+    "field": "status_date",
+    "old": "2019-02-01",
+    "new": "2019-02-06",
+    "evidence_url": "https://www.startribune.com/sps-tower-in-downtown-minneapolis-sells-for-144m-to-japanese-buyer/505427012"
+  },
+  {
+    "id": "mn-sumitomo-sps-tower-2019",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.sumitomocorp.com/-/media/Files/us/news/release/2019/SPS-Press-Release.pdf"
+  },
+  {
+    "id": "mn-sanken-polar-2023",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://polarsemi.com/news/polar-semiconductor-announces-plans-to-expand-semiconductor-manufacturing-facility-in-minnesota/"
+  },
+  {
+    "id": "mn-sanken-polar-2023",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://mn.gov/governor/newsroom/press-releases/?id=1055-591903"
+  },
+  {
+    "id": "mn-sanken-polar-2023",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "The $372 million amount is established by the state and the subsequent company announcement covers a revised plan. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://mn.gov/governor/newsroom/press-releases/?id=1055-591903"
+  },
+  {
+    "id": "mn-sanken-polar-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://content.govdelivery.com/accounts/USDOC/bulletins/3b7ac73"
+  },
+  {
+    "id": "mn-sanken-polar-2024",
+    "field": "sources.supports",
+    "old": [
+      "location",
+      "status"
+    ],
+    "new": [
+      "location",
+      "status",
+      "value"
+    ],
+    "evidence_url": "https://www.mortenson.com/projects/polar-semiconductor-manufacturing-facility-renovation"
+  },
+  {
+    "id": "mn-sanken-polar-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://investors.allegromicro.com/static-files/4d64af06-5a4e-4d4a-97ed-78982af7e121",
+      "title": "September 2024 Form 8-K on the Polar recapitalization",
+      "publisher": "Allegro MicroSystems",
+      "date": "2024-09-24",
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://investors.allegromicro.com/static-files/4d64af06-5a4e-4d4a-97ed-78982af7e121"
+  },
+  {
+    "id": "mn-sanken-polar-2024",
+    "field": "jp_value_usd_m",
+    "old": 367.5,
+    "new": null,
+    "evidence_url": "https://investors.allegromicro.com/static-files/4d64af06-5a4e-4d4a-97ed-78982af7e121"
+  },
+  {
+    "id": "mn-sanken-polar-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Allegro MicroSystems evidence. The filing documents a change in control after the initial Japanese-led announcement. The funding package does not disclose Sanken’s pro rata spending. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://polarsemi.com/news/polar-semiconductor-announces-plans-to-expand-semiconductor-manufacturing-facility-in-minnesota/"
+  },
+  {
+    "id": "MN-daikin-technical-institute-2026",
+    "field": "announce_date",
+    "old": "2026-06-18",
+    "new": "2026-06-19",
+    "evidence_url": "https://www.daikin.com/press/2026/20260618"
+  },
+  {
+    "id": "MN-daikin-technical-institute-2026",
+    "field": "status_date",
+    "old": "2026-06-18",
+    "new": "2026-06-19",
+    "evidence_url": "https://www.daikin.com/press/2026/20260618"
+  },
+  {
+    "id": "MN-daikin-technical-institute-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Corrected first public disclosure. Updated the dated status evidence."
+    },
+    "evidence_url": "https://www.daikin.com/press/2026/20260618"
+  },
+  {
+    "id": "MO-ajinomoto-joplin-2017",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "date",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.ajinomotofoods.com/news/april-26-2017/"
+  },
+  {
+    "id": "MO-ajinomoto-joplin-2017",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://www.joplinmo.org/AgendaCenter/ViewFile/Item/3184?fileID=12211"
+  },
+  {
+    "id": "MO-ajinomoto-joplin-2017",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "parent",
+      "location"
+    ],
+    "new": [
+      "parent",
+      "location"
+    ],
+    "evidence_url": "https://www.ajinomoto.co.jp/company/jp/presscenter/press/detail/2017_04_27.html"
+  },
+  {
+    "id": "MO-ajinomoto-joplin-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2.-Food-business-Consumer-food-business-in-Japan-and-overseas-seasoningspackaged-foodsfrozen-foods.pdf"
+  },
+  {
+    "id": "mo-toyota-troy-2019",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://global.toyota/en/newsroom/corporate/27055398.html"
+  },
+  {
+    "id": "mo-toyota-troy-2019",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.missourinet.com/2019/03/15/toyota-to-drive-62-million-into-companys-lone-missouri-plant/"
+  },
+  {
+    "id": "mo-toyota-troy-2019",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://pressroom.toyota.com/?generate_pdf=10231",
+      "title": "Toyota Solidifies Its Substantial and Growing Investment in U.S.",
+      "publisher": "Toyota",
+      "date": "2019-03-14",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://pressroom.toyota.com/?generate_pdf=10231"
+  },
+  {
+    "id": "mo-toyota-troy-2019",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://global.toyota/en/newsroom/corporate/27055398.html"
+  },
+  {
+    "id": "mo-toyota-troy-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://pressroom.toyota.com/?generate_pdf=74090",
+      "title": "Toyota Invests $383 Million in US Production",
+      "publisher": "Toyota",
+      "date": "2022-04-19",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://pressroom.toyota.com/?generate_pdf=74090"
+  },
+  {
+    "id": "mo-toyota-troy-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+    },
+    "evidence_url": "https://missouripartnership.com/toyota-investing-100-million-in-missouri-facility/"
+  },
+  {
+    "id": "mo-toyoda-perryville-2024",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "location"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://www.cityofperryville.com/AgendaCenter/ViewFile/Minutes/_12172024-1011"
+  },
+  {
+    "id": "mo-toyoda-perryville-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://content.govdelivery.com/accounts/MOGOV/bulletins/3c80d36"
+  },
+  {
+    "id": "mo-toyota-troy-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.kcur.org/housing-development-section/2025-11-19/toyota-hybrid-missouri-factory"
+  },
+  {
+    "id": "mo-toyota-troy-2025",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://pressroom.toyota.com/facility/toyota-motor-manufacturing-missouri/",
+      "title": "Toyota Motor Manufacturing Missouri facility profile",
+      "publisher": "Toyota",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://pressroom.toyota.com/facility/toyota-motor-manufacturing-missouri/"
+  },
+  {
+    "id": "mo-toyota-troy-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://global.toyota/en/newsroom/corporate/43577463.html"
+  },
+  {
+    "id": "nd-itochu-casselton-2021",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://ndsoy.com/our-company/",
+      "title": "North Dakota Soybean Processors company profile",
+      "publisher": "North Dakota Soybean Processors",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent",
+        "location"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://ndsoy.com/our-company/"
+  },
+  {
+    "id": "nd-itochu-casselton-2021",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.itochu.co.jp/ja/business/food/project/09.html",
+      "title": "CGB Enterprisesの事業紹介",
+      "publisher": "伊藤忠商事",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.itochu.co.jp/ja/business/food/project/09.html"
+  },
+  {
+    "id": "nd-itochu-casselton-2021",
+    "field": "confidence",
+    "old": "high",
+    "new": "low",
+    "evidence_url": "https://www.itochu.co.jp/en/business/food/project/09.html"
+  },
+  {
+    "id": "nd-itochu-casselton-2021",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Added or replaced a citation with North Dakota Soybean Processors evidence. Japanese participation is documented through CGB, but the ownership chain does not establish a minimum indirect voting percentage in the project entity. Added or replaced a citation with 伊藤忠商事 evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.itochu.co.jp/en/business/food/project/09.html"
+  },
+  {
+    "id": "ne-kawasaki-lincoln",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.nebraskalegislature.gov/FloorDocs/108/PDF/Transcripts/Revenue/2024-02-02.pdf"
+  },
+  {
+    "id": "ne-kawasaki-lincoln",
+    "field": "value_qualifier",
+    "old": "about",
+    "new": "at_least",
+    "evidence_url": "https://www.1011now.com/2021/07/19/kawasaki-add-550-jobs-amid-expansion-lincoln-plant/"
+  },
+  {
+    "id": "ne-kawasaki-lincoln",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "The original release described upward of $200 million. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+    },
+    "evidence_url": "https://www.nebraskalegislature.gov/FloorDocs/108/PDF/Transcripts/Revenue/2024-02-02.pdf"
+  },
+  {
+    "id": "wi-fujifilm-madison-cell-2023",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/41748a6"
+  },
+  {
+    "id": "WI-kikkoman-jefferson-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "date",
+      "parent",
+      "location"
+    ],
+    "evidence_url": "https://www.kikkoman.com/en/news/2024/20240111_476.html"
+  },
+  {
+    "id": "WI-kikkoman-jefferson-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html"
+  },
+  {
+    "id": "wi-kikkoman-wisconsin-program-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.kikkoman.com/jp/news/2026/20260918.html"
+  },
+  {
+    "id": "wi-kikkoman-wisconsin-program-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html",
+      "title": "Kikkoman Holds Grand Opening Events for New Jefferson Plant",
+      "publisher": "Kikkoman",
+      "date": "2026-10-23",
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html"
+  },
+  {
+    "id": "wi-kikkoman-wisconsin-program-2024",
+    "field": "status_date",
+    "old": "2026-09-18",
+    "new": "2026-10-23",
+    "evidence_url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html"
+  },
+  {
+    "id": "wi-kikkoman-wisconsin-program-2024",
+    "field": "status_source",
+    "old": "https://content.govdelivery.com/accounts/WIGOV/bulletins/429db79",
+    "new": "https://www.kikkoman.com/en/news/2026/20261023_1611.html",
+    "evidence_url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html"
+  },
+  {
+    "id": "wi-kikkoman-wisconsin-program-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated the dated status evidence. Added or replaced a citation with Kikkoman evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html"
+  },
+  {
+    "id": "wi-yaskawa-franklin-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.yaskawa.co.jp/newsrelease/news/1422177"
+  },
+  {
+    "id": "wi-yaskawa-franklin-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/3e4733a"
+  },
+  {
+    "id": "AZ-fujifilm-mesa-2022",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20261116042120/https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/fujifilm-completes-88-million-expansion-of-its-facility-in-mesa-arizona-to-supply-the-semiconductor-industry.html",
+    "evidence_url": "https://web.archive.org/web/20261116042120/https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/fujifilm-completes-88-million-expansion-of-its-facility-in-mesa-arizona-to-supply-the-semiconductor-industry.html"
+  },
+  {
+    "id": "AZ-fujifilm-mesa-2022",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20240329144002/https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground",
+    "evidence_url": "https://web.archive.org/web/20240329144002/https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground"
+  },
+  {
+    "id": "AZ-fujifilm-mesa-2022",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20261016074700/https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
+    "evidence_url": "https://web.archive.org/web/20261016074700/https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx"
+  },
+  {
+    "id": "AZ-fujifilm-mesa-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://85209.com/mesanews/fujifilm-breaks-ground-on-massive-expansion-in-east-mesa-more-jobs-planned/",
+      "title": "Fujifilm Breaks Ground on Massive Expansion in East Mesa",
+      "publisher": "85209.com",
+      "date": "2019-03-04",
+      "type": "secondary",
+      "supports": [
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://85209.com/mesanews/fujifilm-breaks-ground-on-massive-expansion-in-east-mesa-more-jobs-planned/"
+  },
+  {
+    "id": "AZ-fujifilm-mesa-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with 85209.com evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx"
+  },
+  {
+    "id": "CO-terumo-douglas-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "3 citation(s) still need a publicly accessible copy: https://www.terumo.co.jp/about/who-we-are, https://www.terumo.com/newsrelease/detail/20220525/5271, https://www.terumo.com/newsrelease/detail/20240710/6226. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.terumo.com/newsrelease/detail/20220525/5271"
+  },
+  {
+    "id": "tx-daikin-waller",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://www.northamerica-daikin.com/assets/files/2026-daikin-u-s-business-and-innovation-report.pdf"
+  },
+  {
+    "id": "MT-pastamontana-line-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://theelectricgf.com/2017/08/23/pasta-montana-opens-6-5-million-processing-line-in-great-falls/"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20261108072732/https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/",
+    "evidence_url": "https://web.archive.org/web/20261108072732/https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the county’s public hearing one month before Toyota’s release."
+    },
+    "evidence_url": "https://bexarcountytx.new.swagit.com/videos/305843"
+  },
+  {
+    "id": "tx-toyota-sanantonio-tundra-2019",
+    "field": "sources.date",
+    "old": "2019-09-17",
+    "new": "2019-09-18",
+    "evidence_url": "https://global.toyota/en/newsroom/corporate/29711694.html"
+  },
+  {
+    "id": "tx-toyota-sanantonio-tundra-2019",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260418235412/https://pressroom.toyota.com/?generate_pdf=70831",
+    "evidence_url": "https://web.archive.org/web/20260418235412/https://pressroom.toyota.com/?generate_pdf=70831"
+  },
+  {
+    "id": "tx-toyota-sanantonio-tundra-2019",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://pressroom.toyota.com/?generate_pdf=70831"
+  },
+  {
+    "id": "tx-toyota-sanantonio-line2-2026",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://global.toyota/en/newsroom/corporate/44599187.html?padid=ag478_from_popular"
+  },
+  {
+    "id": "tx-toyota-sanantonio-line2-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Added Toyota’s U.S.-dated announcement."
+    },
+    "evidence_url": "https://pressroom.toyota.com/?generate_pdf=115849"
+  },
+  {
+    "id": "tx-toyota-plano-hq-2014",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "value",
+      "location",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-"
+  },
+  {
+    "id": "tx-toyota-plano-hq-2014",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "value",
+      "location",
+      "status"
+    ],
+    "new": [
+      "value",
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://www.cbsnews.com/texas/news/grand-opening-toyota-headquarters-plano/"
+  },
+  {
+    "id": "tx-toyota-plano-hq-2014",
+    "field": "notes",
+    "old": "Texas identifies $350 million for the facility. Toyota's broader $1 billion figure includes relocations.",
+    "new": "Texas identifies $350 million for the facility. Toyota's broader $1 billion figure includes relocations. The state publication confirms the facility amount at opening. It does not establish that the facility amount was disclosed on the relocation announcement date.",
+    "evidence_url": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-"
+  },
+  {
+    "id": "tx-toyota-plano-hq-2014",
+    "field": "notes_ja",
+    "old": "テキサス州が示す施設投資額は3億5,000万ドル。トヨタの約10億ドルには移転費用も含まれる。",
+    "new": "テキサス州が示す施設投資額は3億5,000万ドル。トヨタの約10億ドルには移転費用も含まれる。州の資料で確認できる施設建設費は開所時の公表額であり、本社移転の発表時点での公表額は確認できない。",
+    "evidence_url": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-"
+  },
+  {
+    "id": "tx-toyota-plano-hq-2014",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "sources",
+    "old": {
+      "url": "https://edd.newmexico.gov/press-releases/calgon-carbon-corp-picks-new-mexico-for-expansion/",
+      "title": "Calgon Carbon Corp. Picks New Mexico for Expansion - NM Economic Development Department",
+      "publisher": "New Mexico Economic Development Department",
+      "date": "2024-01-16",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://edd.newmexico.gov/press-releases/calgon-carbon-corp-picks-new-mexico-for-expansion/"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://edd.newmexico.gov/wp-content/uploads/2024/01/Calgon-LEDA.pdf",
+      "title": "Calgon Carbon Corp. Picks New Mexico for Expansion (release PDF)",
+      "publisher": "New Mexico Economic Development Department",
+      "date": "2024-01-16",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://edd.newmexico.gov/wp-content/uploads/2024/01/Calgon-LEDA.pdf"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015",
+      "title": "Calgon Carbon Corporation Bloomfield site inspection",
+      "publisher": "Occupational Safety and Health Administration",
+      "date": "2024-09-13",
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "status_date",
+    "old": "2024",
+    "new": "2024-09-13",
+    "evidence_url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "status_source",
+    "old": "https://www.edd.newmexico.gov/wp-content/uploads/2026/03/JTIP-FY24-Awarded-companies.pdf",
+    "new": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015",
+    "evidence_url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015"
+  },
+  {
+    "id": "nm-kuraray-calgon-bloomfield-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Occupational Safety and Health Administration evidence. Updated the dated status evidence. Added or replaced a citation with New Mexico Economic Development Department evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://edd.newmexico.gov/wp-content/uploads/2024/01/Calgon-LEDA.pdf"
+  },
+  {
+    "id": "az-komatsu-mesa-service-2024",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260212000615/https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/",
+    "evidence_url": "https://web.archive.org/web/20260212000615/https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/"
+  },
+  {
+    "id": "az-komatsu-mesa-service-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.komatsu.com/en-us/newsroom/2025/komatsu-breaks-ground-on-new-mining-sales-and-service-facility-in-mesa-arizona",
+      "title": "Komatsu breaks ground on new mining sales and service facility in Mesa, Arizona",
+      "publisher": "Komatsu",
+      "date": "2025-04-03",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.komatsu.com/en-us/newsroom/2025/komatsu-breaks-ground-on-new-mining-sales-and-service-facility-in-mesa-arizona"
+  },
+  {
+    "id": "az-komatsu-mesa-service-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Komatsu evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.komatsu.com/en-us/newsroom/2024/komatsu-announces-expansion-plans-in-arizona"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "sources.date",
+    "old": "2025-03",
+    "new": "2025-03-28",
+    "evidence_url": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/",
+    "evidence_url": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf",
+      "title": "Dobson redevelopment appraisal, comparable sale 5",
+      "publisher": "Davis Valuation Group",
+      "date": "2025-04",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "value_usd_m",
+    "old": 300,
+    "new": 296.3788,
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "announce_date",
+    "old": "2025-03",
+    "new": "2025-03-28",
+    "evidence_url": "https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "date_precision",
+    "old": "month",
+    "new": "day",
+    "evidence_url": "https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "status_date",
+    "old": "2025-03-29",
+    "new": "2025-04",
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "status_source",
+    "old": "https://ktar.com/arizona-technology-news/ntt-data-group-buys-land",
+    "new": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf",
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "notes",
+    "old": "This is the completed land purchase for the PH10 proposal. Construction cost and data center operating status are separate.",
+    "new": "This is the completed land purchase for the PH10 proposal. Construction cost and data center operating status are separate. The appraisal records $296.3788 million and a March 25, 2025 escrow closing. Trade press rounded the amount to $300 million.",
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "notes_ja",
+    "old": "PH10計画の用地取得は完了。建設費とデータセンターの稼働状況は別。",
+    "new": "PH10計画の用地取得は完了。建設費とデータセンターの稼働状況は別。鑑定書による売買価格は2億9,637万8,800ドルで、決済日は2025年3月25日。業界報道では約3億ドルとされた。",
+    "evidence_url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf"
+  },
+  {
+    "id": "az-ntt-pecos-crismon-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Added or replaced a citation with Davis Valuation Group evidence. Corrected first public disclosure. Appraisal records a $296.3788 million sale and March 25 escrow closing. Press rounded the amount to $300 million. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://ktar.com/arizona-technology-news/ntt-data-group-buys-land"
+  },
+  {
+    "id": "tx-kyoei-vinton-2024",
+    "field": "sources.date",
+    "old": null,
+    "new": "2024-07-19",
+    "evidence_url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf"
+  },
+  {
+    "id": "tx-kyoei-vinton-2024",
+    "field": "sources.supports",
+    "old": [
+      "parent"
+    ],
+    "new": [
+      "parent",
+      "value",
+      "date"
+    ],
+    "evidence_url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf"
+  },
+  {
+    "id": "tx-kyoei-vinton-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html"
+  },
+  {
+    "id": "tx-kyoei-vinton-2025",
+    "field": "sources.supports",
+    "old": [
+      "parent"
+    ],
+    "new": [],
+    "evidence_url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf"
+  },
+  {
+    "id": "tx-kyoei-vinton-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html"
+  },
+  {
+    "id": "tx-kyoei-vinton-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://www.kyoeisteel.co.jp/en/ir/news/auto_20260116535200/pdfFile.pdf"
+  },
+  {
+    "id": "tx-kubota-grapevine-hq-2015",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://www.kubota.com/news/2017/20170410.html"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "sources",
+    "old": {
+      "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
+      "publisher": "The Kahala Hotel & Resort",
+      "date": "2026-04-07",
+      "type": "primary",
+      "supports": [
+        "status",
+        "location"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.kahalaresort.com/luxury-hotel/press-releases/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+      "title": "Alan Wong’s is Open at The Kāhala Hotel & Resort",
+      "publisher": "HAWAIʻI Magazine",
+      "date": "2026-04-14",
+      "type": "secondary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "value_basis",
+    "old": "reported_cost",
+    "new": "announced_total",
+    "evidence_url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=40&NCODE=28"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "status_date",
+    "old": "2026-04-07",
+    "new": "2026-04-14",
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "status_source",
+    "old": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+    "new": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=40&NCODE=28"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "sources",
+    "old": {
+      "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
+      "publisher": "The Kahala Hotel & Resort",
+      "date": "2026-04-07",
+      "type": "primary",
+      "supports": [
+        "status",
+        "location"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.kahalaresort.com/luxury-hotel/press-releases/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+      "title": "Alan Wong’s is Open at The Kāhala Hotel & Resort",
+      "publisher": "HAWAIʻI Magazine",
+      "date": "2026-04-14",
+      "type": "secondary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "status_date",
+    "old": "2026-04-07",
+    "new": "2026-04-14",
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "status_source",
+    "old": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+    "new": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+    "evidence_url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=2&NCODE=63"
+  },
+  {
+    "id": "ak-unisea-dock-2015",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "status",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "status",
+      "parent"
+    ],
+    "evidence_url": "https://www.unisea.com/about-us-2/"
+  },
+  {
+    "id": "ak-unisea-dock-2015",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "location"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://www.poa.usace.army.mil/Portals/34/docs/regulatory/publicnotices/POA-1988-735-M6%2C%20Iliuliuk%20Harbor_PN.pdf"
+  },
+  {
+    "id": "ak-unisea-dock-2015",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "status"
+    ],
+    "new": [
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://www.portofastoria.com/files/904a06829/2023%2B0207%2BRegular%2BSession%2BPacket%2B%28WEB%29.pdf"
+  },
+  {
+    "id": "ak-unisea-dock-2015",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260412170217/https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/",
+    "evidence_url": "https://web.archive.org/web/20260412170217/https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/"
+  },
+  {
+    "id": "ak-unisea-dock-2015",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.unisea.com/about-us-2/"
+  },
+  {
+    "id": "ca-mitsui-figueroa-eight-2016",
+    "field": "sources",
+    "old": {
+      "url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0258_misc_06-13-2019.pdf",
+      "title": "8th & Figueroa economic and fiscal impacts",
+      "publisher": "Los Angeles City Clerk project docket",
+      "date": "2019-06-13",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0258_misc_06-13-2019.pdf"
+  },
+  {
+    "id": "ca-mitsui-figueroa-eight-2016",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.latimes.com/business/story/2024-05-02/a-tale-of-two-downtowns-office-towers-are-empty-but-apartments-are-full"
+  },
+  {
+    "id": "ca-mitsui-figueroa-eight-2016",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0397_pc_06-17-19.pdf",
+      "title": "Los Angeles planning docket: Figueroa & 8th economic impact analysis",
+      "publisher": "Los Angeles City Clerk project docket",
+      "date": "2019-06-17",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0397_pc_06-17-19.pdf"
+  },
+  {
+    "id": "ca-mitsui-figueroa-eight-2016",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "The cited city docket link redirects and the Los Angeles Times reports a different, up-to-$350 million amount. The $438 million figure needs a recoverable primary document. Added or replaced a citation with Los Angeles City Clerk project docket evidence. Recovered the economic impact analysis specifying the $438 million budget; the Los Angeles Times gives a different spending estimate. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0397_pc_06-17-19.pdf"
+  },
+  {
+    "id": "ca-takenaka-california-street-2016",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://www.takenaka.co.jp/news/2016/12/03/index.html"
+  },
+  {
+    "id": "ca-takenaka-california-street-2016",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "1 citation(s) still need a publicly accessible copy: https://www.takenaka.co.jp/news/2016/12/03/index.html. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://ir.kennedywilson.com/press-releases/archive/12-20-2016-114511566"
+  },
+  {
+    "id": "wa-takenaka-tilt49-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "2 citation(s) still need a publicly accessible copy: https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower, https://www.takenaka.co.jp/news/2017/12/09/index.html. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.takenaka.co.jp/news/2017/12/09/index.html"
+  },
+  {
+    "id": "hi-mitsui-halepuna-2019",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "2 citation(s) still need a publicly accessible copy: https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening, https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1003_03/"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "sources",
+    "old": {
+      "url": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
+      "title": "Sheraton Waikiki unveils $200 million renovation",
+      "publisher": "Travel Weekly",
+      "date": "2023-09-30",
+      "type": "secondary",
+      "supports": [
+        "value",
+        "location",
+        "status"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii",
+      "title": "Sheraton Waikiki Completes $200 Million Room Renovation",
+      "publisher": "Meetings & Conventions",
+      "date": "2023-09",
+      "type": "secondary",
+      "supports": [
+        "value",
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.kyoyahotelsandresorts.com/history/",
+      "title": "Kyo-ya corporate history",
+      "publisher": "Kyo-ya Hotels & Resorts",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.kyoyahotelsandresorts.com/history/"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "status_date",
+    "old": "2023-09-30",
+    "new": "2023-09",
+    "evidence_url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "status_source",
+    "old": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
+    "new": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii",
+    "evidence_url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii"
+  },
+  {
+    "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Kyo-ya Hotels & Resorts evidence. The date is the documented start year; the first public project announcement could not be established. Added or replaced a citation with Meetings & Conventions evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=18318"
+  },
+  {
+    "id": "ca-astellas-innovation-center-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://jp.newsroom.astellas.com/2024-12-09-2"
+  },
+  {
+    "id": "ca-mitsui-bake-freeway-land-2024",
+    "field": "sources.date",
+    "old": "2024-01",
+    "new": "2024-01-15",
+    "evidence_url": "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/"
+  },
+  {
+    "id": "ca-mitsui-bake-freeway-land-2024",
+    "field": "announce_date",
+    "old": "2024-01-16",
+    "new": "2024-01-15",
+    "evidence_url": "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/"
+  },
+  {
+    "id": "ca-mitsui-bake-freeway-land-2024",
+    "field": "confidence",
+    "old": "high",
+    "new": "low",
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/"
+  },
+  {
+    "id": "ca-mitsui-bake-freeway-land-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Corrected first public disclosure. Mitsui disclosed participation and a commitment across developments, but the cited sources do not establish 10% voting equity in the entity that bought this parcel. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/"
+  },
+  {
+    "id": "ca-astellas-innovation-center-2024",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20240603214016/https://www.commercialsearch.com/news/astellas-pharma-opens-bay-area-innovation-center/",
+    "evidence_url": "https://web.archive.org/web/20240603214016/https://www.commercialsearch.com/news/astellas-pharma-opens-bay-area-innovation-center/"
+  },
+  {
+    "id": "ca-astellas-innovation-center-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.prnewswire.com/news-releases/astellas-unveils-new-state-of-the-art-90-million-west-coast-innovation-center-in-the-south-san-francisco-biotech-corridor-302140046.html"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260720003030/https://www.apa.co.jp/slide_new/177228",
+    "evidence_url": "https://web.archive.org/web/20260720003030/https://www.apa.co.jp/slide_new/177228"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260117221046/https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years",
+    "evidence_url": "https://web.archive.org/web/20260117221046/https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "status_date",
+    "old": "2024-06-14",
+    "new": "2024-06-13",
+    "evidence_url": "https://document-tc.galaxy.tf/wdpdf-d70pihwvcachz1omatobmo6et/apa-group-and-apa-hotel-usa-make-landmark-acquisition-of-downtown-seattle-hotel.pdf"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "status_source",
+    "old": "https://www.apa.co.jp/slide_new/177228",
+    "new": "https://www.apa.co.jp/company/history",
+    "evidence_url": "https://www.apa.co.jp/company/history"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://document-tc.galaxy.tf/wdpdf-d70pihwvcachz1omatobmo6et/apa-group-and-apa-hotel-usa-make-landmark-acquisition-of-downtown-seattle-hotel.pdf"
+  },
+  {
+    "id": "ca-sumitomo-montclair-clara-2024",
+    "field": "confidence",
+    "old": "medium",
+    "new": "low",
+    "evidence_url": "https://www.sfcus.com/files/20240705_01.pdf"
+  },
+  {
+    "id": "ca-sumitomo-montclair-clara-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "The sponsors disclosed their joint participation but did not identify enough voting ownership to establish the 10% test."
+    },
+    "evidence_url": "https://www.sfcus.com/files/20240705_01.pdf"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260617190733/https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel",
+    "evidence_url": "https://web.archive.org/web/20260617190733/https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.hawaiipublicradio.org/local-news/2025-11-14/kamehameha-schools-sells-waikiki-land-under-the-royal-hawaiian-for-510m",
+      "title": "Kamehameha Schools sells Waikīkī land under the Royal Hawaiian for $510M",
+      "publisher": "Hawai‘i Public Radio",
+      "date": "2025-11-14",
+      "type": "secondary",
+      "supports": [
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.hawaiipublicradio.org/local-news/2025-11-14/kamehameha-schools-sells-waikiki-land-under-the-royal-hawaiian-for-510m"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf",
+      "title": "Hawai‘i–Japan Economic Relationship and Impacts",
+      "publisher": "Hawai‘i Department of Business, Economic Development and Tourism",
+      "date": "2026-05",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "status_date",
+    "old": "2026-03",
+    "new": "2026-05",
+    "evidence_url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "status_source",
+    "old": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
+    "new": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf",
+    "evidence_url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf"
+  },
+  {
+    "id": "hi-daisho-royal-hawaiian-land-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Hawai‘i Public Radio evidence. Added or replaced a citation with Hawai‘i Department of Business, Economic Development and Tourism evidence. Updated the dated status evidence. The official Japanese profile identifies the buyer as Daisho. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel"
+  },
+  {
+    "id": "ca-shokken-seasoning-phase-two-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://hoodline.com/2026/07/sauce-giant-s-mega-build-spices-up-west-sacramento-food-hub/"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2026",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2026",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.treasurer.ca.gov/newsletter/2024/july-2024.pdf"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2026",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506425000095/tak-20250331.htm"
+  },
+  {
+    "id": "ca-takeda-la-plasma-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.takeda.com/en-us/newsroom/news-releases/2024/expanding-production-capacity-for-pdt-at-la-manufacturing-site/"
+  },
+  {
+    "id": "ct-indeed-stamford-2017",
+    "field": "sources",
+    "old": {
+      "url": "https://recruit-holdings.com/en/about/company/",
+      "title": "Company Profile",
+      "publisher": "Recruit Holdings",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://recruit-holdings.com/en/about/company/"
+  },
+  {
+    "id": "ct-indeed-stamford-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recruit documented acquisition of 100% ownership of Indeed."
+    },
+    "evidence_url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20250627191731/https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+    "evidence_url": "https://web.archive.org/web/20250627191731/https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.tai.inc/project/digital-printing-plant-construction/",
+      "title": "Digital Printing Plant Construction",
+      "publisher": "TAI",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.tai.inc/project/digital-printing-plant-construction/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/",
+      "title": "Fujifilm company profile and 2025 commissioning update",
+      "publisher": "Ink World Magazine",
+      "date": "2025",
+      "type": "secondary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "status",
+    "old": "under_construction",
+    "new": "operating",
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "status_date",
+    "old": "2023-05-03",
+    "new": "2025",
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "status_source",
+    "old": "https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+    "new": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/",
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "notes",
+    "old": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period.",
+    "new": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period. Ink World subsequently reported commissioning of the second phase.",
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "notes_ja",
+    "old": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。",
+    "new": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。その後、Ink Worldが第2期設備の稼働開始を報じた。",
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "de-fujifilm-inkjet-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with TAI evidence. Added or replaced a citation with Ink World Magazine evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf",
+      "title": "D1 Offshore Wind Symposium: New England Aqua Ventus update",
+      "publisher": "Diamond Offshore Wind",
+      "date": "2022-06",
+      "type": "primary",
+      "supports": [
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://americas.rwe.com/press/2023-07-03-rwe-sells-its-shares-in-maine-offshore-wind-projects/",
+      "title": "RWE Sells its Shares in Maine Offshore Wind Projects",
+      "publisher": "RWE",
+      "date": "2023-07-03",
+      "type": "primary",
+      "supports": [
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://americas.rwe.com/press/2023-07-03-rwe-sells-its-shares-in-maine-offshore-wind-projects/"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://offshorewindpowerhub.org/project/new-england-aqua-ventus",
+      "title": "New England Aqua Ventus project tracker",
+      "publisher": "Clean Energy States Alliance",
+      "date": null,
+      "type": "secondary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://offshorewindpowerhub.org/project/new-england-aqua-ventus"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "investing_entity",
+    "old": "Diamond Offshore Wind",
+    "new": "New England Aqua Ventus, LLC",
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "lat",
+    "old": 43.765,
+    "new": 43.708412,
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "lon",
+    "old": -69.316,
+    "new": -69.311023,
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "geo_precision",
+    "old": "city",
+    "new": "site",
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "jp_share_pct",
+    "old": null,
+    "new": 50,
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "jp_value_usd_m",
+    "old": null,
+    "new": 50,
+    "evidence_url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "status_date",
+    "old": null,
+    "new": "2024-12",
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "status_source",
+    "old": null,
+    "new": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology",
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "confidence",
+    "old": "high",
+    "new": "low",
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "notes",
+    "old": "The $100 million is the announced developer partnership commitment. The separately reported $147 million includes federal funds. Japanese equity share was undisclosed. The mapped point is the nearest island, not the offshore turbine site.",
+    "new": "The $100 million is the developers’ announced commitment. The June 2022 developer presentation identifies a 50/50 Diamond–RWE joint venture. RWE agreed to sell its share to Diamond in July 2023. The project tracker lists the power contract as terminated without a date. Project cancellation or completion was not established. In December 2024, the U.S. Department of Energy reported that it had ended funding and canceled its environmental assessment. The developer still lists the project. The investment is omitted from totals pending evidence that the project remained active.",
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "notes_ja",
+    "old": "1億ドルは開発事業者の拠出予定額。別途報じられた1億4,700万ドルには連邦資金を含む。日本側の持分比率は非公表。地図の座標は最寄りの島を示す。",
+    "new": "1億ドルは開発事業者の拠出予定額。2022年6月の事業者資料では、ダイヤモンドとRWEの出資比率は各50％。2023年7月にRWEは持分をダイヤモンドに売却することで合意した。事業データベースは売電契約の終了を記載しているが、終了日は不明。事業の中止・完成は確認できていない。米エネルギー省は2024年12月、資金提供を終了し、環境評価を中止したと発表した。事業者の事業一覧には引き続き掲載されている。事業の継続を示す資料が得られるまで集計対象外とする。",
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Added or replaced a citation with Diamond Offshore Wind evidence. Added or replaced a citation with RWE evidence. Added or replaced a citation with Clean Energy States Alliance evidence. Developer presentation documents a 50/50 ownership split and the project tracker identifies the offshore site. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://composites.umaine.edu/2020/08/05/diamond-offshore-wind-rwe-renewables-join-the-university-of-maine-to-lead-development-of-maine-floating-offshore-wind-demonstration-project/"
+  },
+  {
+    "id": "dc-mori-601mass-2022",
+    "field": "value_basis",
+    "old": "transaction_equity",
+    "new": "reported_cost",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642322000043/bxp-20220930.htm"
+  },
+  {
+    "id": "dc-mori-601mass-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "The disclosed price was consideration for the physical property. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://www.mori-trust.co.jp/english/news/2022/20230312/"
+  },
+  {
+    "id": "pa-nippon-mon-valley-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+  },
+  {
+    "id": "pa-nippon-mon-valley-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+  },
+  {
+    "id": "pa-nippon-mon-valley-2025",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260825102541/https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437",
+    "evidence_url": "https://web.archive.org/web/20260825102541/https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437"
+  },
+  {
+    "id": "pa-nippon-mon-valley-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437"
+  },
+  {
+    "id": "pa-nippon-mon-valley-hotstrip-2026",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.nipponsteel.com/newsroom/news/2026/20261023_100.html"
+  },
+  {
+    "id": "pa-nippon-mon-valley-hotstrip-2026",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.alleghenyfront.org/u-s-steel-proposed-hot-strip-mill-braddock-air-pollution/"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-2016",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www4.erie.gov/exec/press/erie-county-announces-establishment-task-force-address-consequences-closure-sumitomo-rubber",
+      "title": "Erie County announces closure task force",
+      "publisher": "Erie County Executive",
+      "date": "2024-11-26",
+      "type": "primary",
+      "supports": [
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www4.erie.gov/exec/press/erie-county-announces-establishment-task-force-address-consequences-closure-sumitomo-rubber"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-2016",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Erie County Executive evidence. The $87 million plan was announced, but later incentive and closure documents do not verify realization of the full plan. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. The state authority’s minutes describe at least $87 million."
+    },
+    "evidence_url": "https://prod-www.nypa.gov/-/media/nypa/documents/document-library/meeting-minutes/2017-05-02trusteesmin.pdf"
+  },
+  {
+    "id": "ma-olympus-westborough-2021",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location"
+    ],
+    "new": [
+      "date",
+      "location"
+    ],
+    "evidence_url": "https://westboroughma.gov/Archive/ViewFile/Item/115"
+  },
+  {
+    "id": "ma-olympus-westborough-2021",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://www.medical.olympusamerica.com/articles/olympus-westborough-celebrates-virtual-grand-opening"
+  },
+  {
+    "id": "ma-olympus-westborough-2021",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "The company’s opening release provides the nearly $45 million figure; the incentive proceedings establish project timing. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.medical.olympusamerica.com/articles/olympus-westborough-celebrates-virtual-grand-opening"
+  },
+  {
+    "id": "md-hitachi-rail-factory-2022",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.hitachi.com/en/press/articles/2025/09/0909/"
+  },
+  {
+    "id": "md-hitachi-rail-factory-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.hitachi.com/en/press/articles/2025/09/0909/"
+  },
+  {
+    "id": "md-hitachi-rail-factory-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://governor.maryland.gov/news/press-releases/hitachi-rail-digital-rail-factory-grand-opening-create-more-500-direct-advanced-manufacturing-jobs"
+  },
+  {
+    "id": "pa-mitsubishi-electric-switchgear-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://us.mitsubishielectric.com/en/pr/local/2026/pdf/261117-local-en-us.pdf"
+  },
+  {
+    "id": "pa-mitsubishi-electric-switchgear-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://dced.pa.gov/newsroom/shapiro-administration-invests-more-than-6-7-million-to-support-mitsubishi-electric-power-products-inc-s-expansion-in-pennsylvania-creating-200-new-jobs-in-the-pittsburgh-region/"
+  },
+  {
+    "id": "ny-mitsui-50-hudson-2017",
+    "field": "sources.supports",
+    "old": [
+      "status",
+      "location"
+    ],
+    "new": [
+      "status",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/"
+  },
+  {
+    "id": "ny-mitsui-50-hudson-2017",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/"
+  },
+  {
+    "id": "ny-mitsui-50-hudson-2017",
+    "field": "notes",
+    "old": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget.",
+    "new": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget. The completion release gives a different total exceeding ¥600 billion at a stated ¥145 per dollar. The September 2017 amount represents original capitalization.",
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/"
+  },
+  {
+    "id": "ny-mitsui-50-hudson-2017",
+    "field": "notes_ja",
+    "old": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。",
+    "new": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。竣工発表では総事業費が6,000億円超（1ドル145円換算）とされている。ここでの金額は2017年9月公表の当初資金調達額。",
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/"
+  },
+  {
+    "id": "ny-mitsui-50-hudson-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Recorded the evidence qualification in both languages. The company disclosed a higher total at completion; the ledger entry retains its original capital basis. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources",
+    "old": {
+      "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-enters-350-million-transaction-uniqlo",
+      "title": "Vornado’s Retail JV Enters into $350 Million Transaction with UNIQLO",
+      "publisher": "Vornado Realty Trust",
+      "date": "2024-08-05",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-enters-350-million-transaction-uniqlo"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources.date",
+    "old": "2024-08-06",
+    "new": "2024-08-05",
+    "evidence_url": "https://commercialobserver.com/2024/08/vornado-joint-venture-sells-portion-of-666-fifth-avenue-uniqlo-350m/"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location"
+    ],
+    "new": [
+      "value",
+      "location",
+      "date"
+    ],
+    "evidence_url": "https://commercialobserver.com/2024/08/vornado-joint-venture-sells-portion-of-666-fifth-avenue-uniqlo-350m/"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources",
+    "old": {
+      "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
+      "title": "Vornado’s Retail JV Completes $350 Million Transaction with UNIQLO",
+      "publisher": "Vornado Realty Trust",
+      "date": "2025-01-08",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "status"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://investors.vno.com/static-files/bbeba2ee-e8d6-4802-9a35-b7e6d8c0cba9",
+      "title": "Vornado Retail JV enters $350 million transaction with UNIQLO",
+      "publisher": "Vornado Realty Trust",
+      "date": "2024-08-05",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://investors.vno.com/static-files/bbeba2ee-e8d6-4802-9a35-b7e6d8c0cba9"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de",
+      "title": "Vornado Form 8-K supplement confirming closing",
+      "publisher": "Vornado Realty Trust",
+      "date": "2025-05-05",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "value_basis",
+    "old": "transaction_equity",
+    "new": "reported_cost",
+    "evidence_url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "status_date",
+    "old": "2025-01-08",
+    "new": "2025-05-05",
+    "evidence_url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "status_source",
+    "old": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
+    "new": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de",
+    "evidence_url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de"
+  },
+  {
+    "id": "ny-fast-retailing-666-fifth-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Vornado Realty Trust evidence. Condominium acquisition is priced as real property. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://investors.vno.com/static-files/bbeba2ee-e8d6-4802-9a35-b7e6d8c0cba9"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+      "title": "Westmoreland County economic development updates, fall 2026",
+      "publisher": "Westmoreland County",
+      "date": "2026-09",
+      "type": "primary",
+      "supports": [
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "status",
+    "old": "announced",
+    "new": "operating",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "status_date",
+    "old": "2025-04-08",
+    "new": "2026-09",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "status_source",
+    "old": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+    "new": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://www.hitachi.com/en/press/articles/2024/09/0925a/"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "notes",
+    "old": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program.",
+    "new": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "notes_ja",
+    "old": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。",
+    "new": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "The state confirms the expanded program, while the company is the source for the original Pennsylvania amount. Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.hitachi.com/en/press/articles/2024/09/0925a/"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+      "title": "Westmoreland County economic development updates, fall 2026",
+      "publisher": "Westmoreland County",
+      "date": "2026-09",
+      "type": "primary",
+      "supports": [
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "status",
+    "old": "announced",
+    "new": "operating",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "status_date",
+    "old": "2025-04-08",
+    "new": "2026-09",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "status_source",
+    "old": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+    "new": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "notes",
+    "old": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable.",
+    "new": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "notes_ja",
+    "old": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。",
+    "new": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+    "evidence_url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates"
+  },
+  {
+    "id": "pa-hitachi-energy-switchgear-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/04/hitachi-energy-boosts-pennsylvania-investments-to-more-than-70-million"
+  },
+  {
+    "id": "ma-shimizu-boylston-2022",
+    "field": "value_basis",
+    "old": "transaction_equity",
+    "new": "reported_cost",
+    "evidence_url": "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition"
+  },
+  {
+    "id": "ma-shimizu-boylston-2022",
+    "field": "confidence",
+    "old": "medium",
+    "new": "low",
+    "evidence_url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html"
+  },
+  {
+    "id": "ma-shimizu-boylston-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Deal counsel reports the gross property price rather than equity consideration. The venture’s Japanese voting equity was not disclosed in the acquisition or counsel releases. A working copy remains unverified for: https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition."
+    },
+    "evidence_url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.westboroughma.gov/DocumentCenter/View/1792/2017-Special-Town-Meeting-Results---Nov-27th-PDF"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://patch.com/massachusetts/westborough/regenerative-medicine-company-moves-headquarters-westborough"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "new": [
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://web.archive.org/web/20241013064057/https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20241013064057/https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/",
+    "evidence_url": "https://web.archive.org/web/20241013064057/https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources.supports",
+    "old": [
+      "status",
+      "location"
+    ],
+    "new": [
+      "location"
+    ],
+    "evidence_url": "https://www.hgpauction.com/auctions/307215/airm/"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download",
+      "title": "Massachusetts FY2018 EDIP annual report",
+      "publisher": "Massachusetts Office of Business Development",
+      "date": "2018",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "value_qualifier",
+    "old": "exact",
+    "new": "about",
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "announce_date",
+    "old": "2017-11-27",
+    "new": "2017-09-20",
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "confidence",
+    "old": "high",
+    "new": "medium",
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "notes",
+    "old": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff.",
+    "new": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff. The state lists the project with a September 20, 2017 award date. The linked successor is the counted record for the same project.",
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "notes_ja",
+    "old": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。",
+    "new": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。州の報告書では認定日は2017年9月20日。同じ事業の後続レコードが集計対象となる。",
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ma-astellas-westborough-2017",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "downgraded",
+      "changes": "Added or replaced a citation with Massachusetts Office of Business Development evidence. Corrected first public disclosure. Corrected the amount to an approximate projection and identified the already superseding record. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+    },
+    "evidence_url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "sources",
+    "old": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
+      "title": "SL Green 2024 Annual Report, investments in unconsolidated joint ventures",
+      "publisher": "SL Green Realty",
+      "date": "2025-02-18",
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f",
+      "title": "SL Green Realty Form 10-Q for the quarter ended June 30, 2023",
+      "publisher": "SL Green Realty",
+      "date": "2023-08-03",
+      "type": "primary",
+      "supports": [
+        "location",
+        "status",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.mori-trust.co.jp/news/2023/20230626/",
+      "title": "森トラスト 米国マンハッタンのオフィスビルへの投資・リノベーション事業参画について",
+      "publisher": "Mori Trust",
+      "date": "2023-06-26",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.mori-trust.co.jp/news/2023/20230626/"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "status_date",
+    "old": "2023-06",
+    "new": "2023-08-03",
+    "evidence_url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "status_source",
+    "old": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
+    "new": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f",
+    "evidence_url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "notes",
+    "old": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase.",
+    "new": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase. The property venture share was 49.9%. The converted amount represents Mori Trust’s own disclosed commitment, so no further pro-rata deduction is applied.",
+    "evidence_url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "notes_ja",
+    "old": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。",
+    "new": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。不動産共同事業での持分は49.9％。換算額は森トラスト自身が公表した投資予定額であり、持分比率による再按分は行わない。",
+    "evidence_url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with SL Green Realty evidence. Added or replaced a citation with Mori Trust evidence. Updated the dated status evidence. The seller’s filing confirms acquisition of a 49.9% property venture interest. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.mori-trust.co.jp/english/news/2023/20230626/"
+  },
+  {
+    "id": "pa-nippon-edgar-thomson-slag-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "confirmed",
+      "changes": "Reviewed the linked source evidence and retained the existing fields."
+    },
+    "evidence_url": "https://www.monvalleyindependent.com/2026/02/24/u-s-steel-secures-permit-to-construct-100m-slag-recycler/"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "sources.supports",
+    "old": [
+      "date",
+      "location",
+      "status"
+    ],
+    "new": [
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://www.ecidany.com/documents/2025%20Committee%20Documents/Policy%20Committe%20Package%20April%202025%20Revised.pdf"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "status",
+      "parent"
+    ],
+    "new": [
+      "location",
+      "status",
+      "parent"
+    ],
+    "evidence_url": "https://www.btpm.org/from-wbfo-and-our-partners/2024-11-07/breaking-sumitomo-rubber-announces-immediate-closure-of-tonawanda-plant"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "status"
+    ],
+    "new": [
+      "location",
+      "status"
+    ],
+    "evidence_url": "https://www.tyrepress.com/2022/07/50-more-tyres-sumitomo-rubber-usa-expanding-plant/"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.ecidany.com/app/file/1616",
+      "title": "ECIDA October 2021 board packet and Sumitomo public hearing",
+      "publisher": "Erie County Industrial Development Agency",
+      "date": "2021-10-27",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "parent",
+        "location"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.ecidany.com/documents/2022%20Polices%20and%20Reports/2021%20Public%20Authorities%20Report.pdf",
+      "title": "2021 Public Authorities Report",
+      "publisher": "Erie County Industrial Development Agency",
+      "date": "2021",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.ecidany.com/documents/2022%20Polices%20and%20Reports/2021%20Public%20Authorities%20Report.pdf"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "value_usd_m",
+    "old": 129,
+    "new": 126,
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "announce_date",
+    "old": "2021",
+    "new": "2021-10-26",
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "date_precision",
+    "old": "year",
+    "new": "day",
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "notes",
+    "old": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified.",
+    "new": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified. The initial incentive proposal was $126 million. Later coverage reported a $129 million plan in 2022. The expansion was publicly discussed by the October 26, 2021 hearing.",
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "notes_ja",
+    "old": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。",
+    "new": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。当初の優遇措置申請に記載された投資額は1億2,600万ドル。2022年の計画額はその後の報道で1億2,900万ドルとされた。2021年10月26日の公聴会までに計画が公表された。",
+    "evidence_url": "https://www.ecidany.com/app/file/1616"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-building-2021",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Erie County Industrial Development Agency evidence. Corrected first public disclosure. The public hearing preceded the board vote; the 2021 agency report identifies a $126 million initial investment. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+    },
+    "evidence_url": "https://www.ecidany.com/documents/2025%20Committee%20Documents/Policy%20Committe%20Package%20April%202025%20Revised.pdf"
+  },
+  {
+    "id": "ny-mori-building-one-vanderbilt-2024",
+    "field": "notes",
+    "old": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property.",
+    "new": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased. Net proceeds already reflect only that interest.",
+    "evidence_url": "https://www.mori.co.jp/en/press/release/mori_building_acquires_stake_i/"
+  },
+  {
+    "id": "ny-mori-building-one-vanderbilt-2024",
+    "field": "notes_ja",
+    "old": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。",
+    "new": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分。純受取額は当該持分のみの金額。",
+    "evidence_url": "https://www.mori.co.jp/en/press/release/mori_building_acquires_stake_i/"
+  },
+  {
+    "id": "ny-mori-building-one-vanderbilt-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "The buyer documents an 11% interest. Recorded the evidence qualification in both languages. Recovered the cited document through the web reader."
+    },
+    "evidence_url": "https://slgreen.gcs-web.com/node/30196/pdf"
+  },
+  {
+    "id": "va-hitachi-south-boston-2025",
+    "field": "value_qualifier",
+    "old": "about",
+    "new": "exact",
+    "evidence_url": "https://www.hitachi.com/en/press/articles/2025/09/0905/"
+  },
+  {
+    "id": "va-hitachi-south-boston-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Company release discloses a stated $457 million budget."
+    },
+    "evidence_url": "https://www.hitachienergy.com/content/news/en/press-releases/2026/06/hitachi-energy-breaks-ground-on-the-nation-s-largest-facility-for-the-production-of-large-power-transformers-in-south-boston-virginia"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "status_date",
+    "old": "2024-10-23",
+    "new": "2026-06-19",
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "status_source",
+    "old": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+    "new": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "notes",
+    "old": "Restates ga-yakult-bartow-2023 (Georgia's July 2023 estimate of USD 305 million). Yakult's own July 2024 release gives USD 397 million (subject to change), construction from October 2024 and production from September 2026 (subject to change), at Highland 75 Industrial Park, Bartow County. Ground was broken on 23 October 2024. No source found confirming that production started by the cutoff, so status stays under construction. The company's live release link now returns a maintenance page; an archived copy is recorded.",
+    "new": "Restates ga-yakult-bartow-2023 (Georgia’s $305 million estimate). Yakult disclosed a revised $397 million budget in July 2024 for its wholly owned U.S. subsidiary’s plant at Highland 75 Industrial Park. The project broke ground in October 2024. The June 2026 annual securities report lists March 2027 as the completion date.",
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "notes_ja",
+    "old": "ga-yakult-bartow-2023（2023年7月のジョージア州による推定3億500万ドル）を改定するレコード。ヤクルト本社の2024年7月発表では投資額3億9,700万ドル（変更の可能性あり）、2024年10月着工、2026年9月生産開始予定（変更の可能性あり）、所在地はバートウ郡ハイランド75工業団地。2024年10月23日に起工。基準日までの生産開始を確認できる資料がないため、状況は建設中とした。同社の公開URLは現在メンテナンス画面のため、アーカイブを併記。",
+    "new": "ga-yakult-bartow-2023（ジョージア州が公表した3億500万ドルの見積額）の改定。ヤクルト本社は2024年7月、完全子会社がハイランド75工業団地に設ける工場の投資予定額を3億9,700万ドルと発表した。2024年10月に起工。2026年6月の有価証券報告書に記載された完成予定は2027年3月。",
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Reopened the 2024 source evidence. Replaced the original startup schedule with the March 2027 completion date in the June 2026 filing, which also disclosed the $451 million revision recorded in the linked successor."
+    },
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ny-seibu-ace-group-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "date",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.princehotels.com/wp-content/uploads/2025/09/SeibuPrinceHotelsWorldwide_Acquires_AceGroupInternational.pdf"
+  },
+  {
+    "id": "ny-seibu-ace-group-2025",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "location",
+      "parent"
+    ],
+    "evidence_url": "https://www.nihon-ma.co.jp/news/20250916_9024-16/"
+  },
+  {
+    "id": "ny-seibu-ace-group-2025",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://www2.jpx.co.jp/disc/90240/140120260513531256.pdf"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "sources",
+    "old": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm",
+      "title": "Atara Biotherapeutics, Inc. Form 8-K (asset purchase agreement with FUJIFILM Diosynth Biotechnologies California)",
+      "publisher": "Atara Biotherapeutics (SEC EDGAR)",
+      "date": "2022-01-26",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-018422/0001193125-22-018422.pdf",
+      "title": "Atara Form 8-K announcing the ATOM asset purchase agreement",
+      "publisher": "Atara Biotherapeutics",
+      "date": "2022-01-26",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-018422/0001193125-22-018422.pdf"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf",
+      "title": "Atara Form 8-K confirming closing of ATOM facility sale",
+      "publisher": "Atara Biotherapeutics",
+      "date": "2022-04-04",
+      "type": "primary",
+      "supports": [
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-expands-its-advanced-therapies-cdmo-business-with-the-acquisition-of-a-dedicated-cell-therapy-manufacturing-facility-from-atara-biotherapeutics-inc/",
+      "title": "Fujifilm announces acquisition of Atara cell therapy manufacturing facility",
+      "publisher": "FUJIFILM Corporation",
+      "date": "2022-01-26",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-expands-its-advanced-therapies-cdmo-business-with-the-acquisition-of-a-dedicated-cell-therapy-manufacturing-facility-from-atara-biotherapeutics-inc/"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "status_source",
+    "old": "https://www.bioprocessonline.com/doc/fujifilm-completes-acquisition-cell-therapy-manufacturing-atara-biotherapeutics-inc-0001",
+    "new": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf",
+    "evidence_url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "value_basis",
+    "old": "transaction_equity",
+    "new": "reported_cost",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "value_qualifier",
+    "old": "exact",
+    "new": "about",
+    "evidence_url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf"
+  },
+  {
+    "id": "ca-fujifilm-atara-atom-2022",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "The deal bought operating assets and liabilities rather than corporate shares. Added or replaced a citation with Atara Biotherapeutics evidence. Added or replaced a citation with FUJIFILM Corporation evidence. Seller’s closing filing discloses approximately $100 million subject to post-closing adjustments. Updated the dated status evidence. Updated source support, dates, or available archive links."
+    },
+    "evidence_url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
+      "title": "Pacific Office Properties Form 8-K confirming Pan Am Building sale",
+      "publisher": "Pacific Office Properties Trust",
+      "date": "2018-08-17",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "status_date",
+    "old": "2018-08-13",
+    "new": "2018-08-17",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "status_source",
+    "old": "https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
+    "new": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "audit",
+    "old": null,
+    "new": {
+      "audited_by": "gpt-6.2-sol",
+      "date": "2026-11-28",
+      "result": "corrected",
+      "changes": "Added or replaced a citation with Pacific Office Properties Trust evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader. Distinguished signing from the first public filing."
+    },
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm"
+  },
+  {
+    "id": "wa-shreit-ivey-2024",
+    "field": "records → exclusions",
+    "old": {
+      "id": "wa-shreit-ivey-2024",
+      "parent_en": "Sekisui House REIT",
+      "parent_ja": "積水ハウス・リート投資法人",
+      "investing_entity": "SHR Boren Avenue Partners I, LLC and SHR Boren Avenue Partners II, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "WA",
+      "city": "Seattle",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "geo_precision": "city",
+      "project_en": "Ivey on Boren residential property acquisition",
+      "project_ja": "ザ アイビー オン ボーレンの住宅部分取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 328,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-05-28",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2024-06-14",
+      "status_source": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf",
+          "title": "Notice concerning investment in an overseas real estate holding corporation (The Ivey on Boren)",
+          "publisher": "Sekisui House REIT",
+          "date": "2024-05-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://portal.djc.com/news/re/12164113.html",
+          "title": "Ivey on Boren trades for $328M",
+          "publisher": "Seattle Daily Journal of Commerce",
+          "date": "2024-05-31",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
+          "title": "2024年4月期決算短信",
+          "publisher": "Sekisui House REIT",
+          "date": "2024-06-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Closed May 29. The disclosed price covers the residential portion and associated land interest. The buyer acquired the property interest from a Sekisui House-affiliated developer in a related-party transaction.",
+      "notes_ja": "5月29日に取得完了。取得額の対象は住宅部分および関連する土地持分。積水ハウス系の開発事業者を売主とする関連当事者間取引。"
+    },
+    "new": {
+      "id": "wa-shreit-ivey-2024",
+      "candidate": "Ivey on Boren residential property acquisition",
+      "state_code": "WA",
+      "parent_en": "Sekisui House REIT",
+      "value_usd_m": 328,
+      "reason": "Transfer between Japanese owners. Sekisui House REIT acquired the Seattle residential property interest from a Sekisui House-affiliated owner.",
+      "urls": [
+        "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf",
+        "https://portal.djc.com/news/re/12164113.html",
+        "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Transfer between Japanese owners. Sekisui House REIT acquired the Seattle residential property interest from a Sekisui House-affiliated owner."
+      }
+    },
+    "evidence_url": "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf"
+  },
+  {
+    "id": "tx-kyoei-vinton-2025",
+    "field": "sources",
+    "old": {
+      "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
+      "title": "KYOEI STEEL",
+      "publisher": "Kyoei Steel Ltd.",
+      "date": null,
+      "type": "primary",
+      "supports": [],
+      "archived_url": null
+    },
+    "new": null,
+    "evidence_url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf"
+  },
+  {
+    "id": "pa-nippon-mon-valley-hotstrip-2026",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "location",
+      "parent",
+      "date"
+    ],
+    "evidence_url": "https://www.nipponsteel.com/newsroom/news/2026/20261023_100.html"
+  },
+  {
+    "id": "ca-takenaka-california-street-2016",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.takenaka.co.jp/corp/outline/index.html",
+      "title": "会社概要",
+      "publisher": "竹中工務店",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.takenaka.co.jp/corp/outline/index.html"
+  },
+  {
+    "id": "wa-takenaka-tilt49-2017",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.takenaka.co.jp/corp/outline/index.html",
+      "title": "会社概要",
+      "publisher": "竹中工務店",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.takenaka.co.jp/corp/outline/index.html"
+  },
+  {
+    "id": "hi-resorttrust-kahala-initial-2014",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.rt-group.jp/corporate/about/outline/",
+      "title": "会社概要／沿革",
+      "publisher": "リゾートトラスト株式会社",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.rt-group.jp/corporate/about/outline/"
+  },
+  {
+    "id": "hi-resorttrust-kahala-2014",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.rt-group.jp/corporate/about/outline/",
+      "title": "会社概要／沿革",
+      "publisher": "リゾートトラスト株式会社",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.rt-group.jp/corporate/about/outline/"
+  },
+  {
+    "id": "wa-apa-hilton-seattle-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.apa.co.jp/company/history",
+      "title": "会社沿革",
+      "publisher": "アパグループ",
+      "date": null,
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://www.apa.co.jp/company/history"
+  },
+  {
+    "id": "me-aqua-ventus-2020",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology",
+      "title": "EA-2049: New England Aqua Ventus I environmental assessment",
+      "publisher": "U.S. Department of Energy",
+      "date": "2024-12",
+      "type": "primary",
+      "supports": [
+        "location",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology"
+  },
+  {
+    "id": "ny-mori-245-park-2023",
+    "field": "sources.supports",
+    "old": [
+      "value",
+      "date",
+      "location",
+      "parent"
+    ],
+    "new": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+    ],
+    "evidence_url": "https://www.mori-trust.co.jp/english/news/2023/20230626/"
+  },
+  {
+    "id": "pa-nippon-mon-valley-2025",
+    "field": "sources.archived_url",
+    "old": null,
+    "new": "https://web.archive.org/web/20260224072103/https://www.axios.com/local/pittsburgh/2025/05/30/trump-pittsburgh-steel-rally-2025",
+    "evidence_url": "https://web.archive.org/web/20260224072103/https://www.axios.com/local/pittsburgh/2025/05/30/trump-pittsburgh-steel-rally-2025"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://bexarcountytx.new.swagit.com/videos/305843",
+      "title": "Bexar County Commissioners Court presentation on Toyota plant expansion",
+      "publisher": "Bexar County Commissioners Court",
+      "date": "2024-05-21",
+      "type": "primary",
+      "supports": [
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://bexarcountytx.new.swagit.com/videos/305843"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://sanantonioreport.org/toyota-expansion-south-side-plant/",
+      "title": "Toyota planning expansion at its Southside plant",
+      "publisher": "San Antonio Report",
+      "date": "2024-05-21",
+      "type": "secondary",
+      "supports": [
+        "date",
+        "location",
+        "parent"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://sanantonioreport.org/toyota-expansion-south-side-plant/"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "announce_date",
+    "old": "2024-06-21",
+    "new": "2024-05-21",
+    "evidence_url": "https://bexarcountytx.new.swagit.com/videos/305843"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "notes",
+    "old": "Toyota announced more than 400 jobs. Actual production by the cutoff remains unverified.",
+    "new": "Toyota announced more than 400 jobs. Actual production by the cutoff remains unverified. The May 21 county hearing first disclosed the project and an approximately $531.7 million proposal. Toyota’s June release gives $531 million.",
+    "evidence_url": "https://bexarcountytx.new.swagit.com/videos/305843"
+  },
+  {
+    "id": "tx-toyota-sanantonio-drivetrain",
+    "field": "notes_ja",
+    "old": "当初の雇用計画は400人超。基準日までの生産開始実績は未確認。",
+    "new": "当初の雇用計画は400人超。基準日までの生産開始実績は未確認。5月21日の郡の公聴会で事業と約5億3,170万ドルの計画額が公表された。トヨタの6月の発表額は5億3,100万ドル。",
+    "evidence_url": "https://bexarcountytx.new.swagit.com/videos/305843"
+  },
+  {
+    "id": "tx-toyota-sanantonio-line2-2026",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://pressroom.toyota.com/?generate_pdf=115849",
+      "title": "Toyota announces $3.6B expansion and 2,000 new jobs at its San Antonio plant",
+      "publisher": "Toyota",
+      "date": "2026-07-06",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://pressroom.toyota.com/?generate_pdf=115849"
+  },
+  {
+    "id": "nd-itochu-casselton-2021",
+    "field": "records → exclusions",
+    "old": {
+      "id": "nd-itochu-casselton-2021",
+      "parent_en": "ITOCHU Corporation / JA Zen-Noh",
+      "parent_ja": "伊藤忠商事株式会社／全国農業協同組合連合会",
+      "investing_entity": "North Dakota Soybean Processors, LLC",
+      "target": null,
+      "partners": "Minnesota Soybean Processors",
+      "state_code": "ND",
+      "city": "Casselton",
+      "lat": 46.9005,
+      "lon": -97.2115,
+      "geo_precision": "city",
+      "project_en": "Casselton soybean crushing plant",
+      "project_ja": "キャッセルトンの大豆搾油工場新設",
+      "sector_naics2": "31",
+      "record_kind": "joint_venture",
+      "value_usd_m": 400,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2021-12-22",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-08-07",
+      "status_source": "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.governor.nd.gov/news/burgum-welcomes-announcement-soybean-processing-plant-near-casselton",
+          "title": "Burgum welcomes announcement of soybean processing plant near Casselton",
+          "publisher": "North Dakota Governor's Office",
+          "date": "2021-12-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
+          "title": "Burgum: New North Dakota Soybean Processors facility brings better prices for growers, jobs for region",
+          "publisher": "North Dakota Governor's Office",
+          "date": "2024-08-07",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.itochu.co.jp/en/business/food/project/09.html",
+          "title": "CGB Enterprises, Inc. invests in a soybean oil extraction and refinement plant",
+          "publisher": "ITOCHU",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2022/05/20/soaring-soy-crush-spawns-opposition",
+          "title": "Soaring Soy Crush Spawns Opposition and Benefits",
+          "publisher": "DTN Progressive Farmer",
+          "date": "2022-05-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://2022annualreport.gfmedc.com/story-highlight/",
+          "title": "Cass County's Largest Primary-Sector Project Breaks Ground in Casselton",
+          "publisher": "Greater Fargo Moorhead Economic Development Corporation",
+          "date": "2022",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.cramer.senate.gov/news/press-releases/senator-cramer-welcomes-new-soybean-processing-facility-to-casselton",
+          "title": "Senator Cramer Welcomes New Soybean Processing Facility to Casselton",
+          "publisher": "Office of Senator Kevin Cramer",
+          "date": "2024-08-07",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://ndsoy.com/our-company/",
+          "title": "North Dakota Soybean Processors company profile",
+          "publisher": "North Dakota Soybean Processors",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.itochu.co.jp/ja/business/food/project/09.html",
+          "title": "CGB Enterprisesの事業紹介",
+          "publisher": "伊藤忠商事",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "ja"
+        }
+      ],
+      "confidence": "high",
+      "notes": "CGB Enterprises and Minnesota Soybean Processors developed the plant. The value is the full project estimate. The exact indirect Japanese voting share was not established.",
+      "notes_ja": "CGBエンタープライゼズとミネソタ・ソイビーン・プロセッサーズによる共同事業。金額は事業全体の見積額。日本側の間接議決権比率の詳細は未確認。"
+    },
+    "new": {
+      "id": "nd-itochu-casselton-2021",
+      "candidate": "Casselton soybean crushing plant",
+      "state_code": "ND",
+      "parent_en": "ITOCHU Corporation / JA Zen-Noh",
+      "value_usd_m": 400,
+      "reason": "The company documents the CGB–Minnesota Soybean Processors joint venture, but the available disclosures do not establish 10% Japanese voting equity in the project entity.",
+      "urls": [
+        "https://www.governor.nd.gov/news/burgum-welcomes-announcement-soybean-processing-plant-near-casselton",
+        "https://www.governor.nd.gov/news/burgum-new-north-dakota-soybean-processors-facility-brings-better-prices-growers-jobs-region",
+        "https://www.itochu.co.jp/en/business/food/project/09.html",
+        "https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2022/05/20/soaring-soy-crush-spawns-opposition",
+        "https://2022annualreport.gfmedc.com/story-highlight/",
+        "https://www.cramer.senate.gov/news/press-releases/senator-cramer-welcomes-new-soybean-processing-facility-to-casselton",
+        "https://ndsoy.com/our-company/",
+        "https://www.itochu.co.jp/ja/business/food/project/09.html"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The company documents the CGB–Minnesota Soybean Processors joint venture, but the available disclosures do not establish 10% Japanese voting equity in the project entity."
+      }
+    },
+    "evidence_url": "https://www.governor.nd.gov/news/burgum-welcomes-announcement-soybean-processing-plant-near-casselton"
+  },
+  {
+    "id": "ca-mitsui-bake-freeway-land-2024",
+    "field": "records → exclusions",
+    "old": {
+      "id": "ca-mitsui-bake-freeway-land-2024",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Tishman Speyer–Mitsui Fudosan America Logistics Venture",
+      "target": null,
+      "partners": "Tishman Speyer",
+      "state_code": "CA",
+      "city": "Irvine",
+      "lat": 33.6846,
+      "lon": -117.8265,
+      "geo_precision": "city",
+      "project_en": "Bake Freeway Business Park land acquisition",
+      "project_ja": "ベイク・フリーウェイ・ビジネスパーク用地取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 145.9,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-01-16",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2024-01-16",
+      "status_source": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/",
+          "title": "当社初となる米国物流施設事業に参画",
+          "publisher": "Mitsui Fudosan",
+          "date": "2024-03-04",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+          "title": "Tishman Speyer buys industrial project site in SoCal for $146M",
+          "publisher": "Commercial Observer",
+          "date": "2024-01-16",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/",
+          "title": "FivePoint sells 2 Irvine industrial sites: $174M",
+          "publisher": "Orange County Business Journal",
+          "date": "2024-01-15",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The joint venture closed on the Irvine land in December 2023 and publicly announced the purchase in January 2024. The amount is the total site acquisition price. The partners did not disclose site-level voting or ownership shares.",
+      "notes_ja": "合弁事業体は2023年12月にアーバインの用地を取得し、2024年1月に公表。金額は用地取得の総額。本物件に係る議決権・持分比率は非公表。"
+    },
+    "new": {
+      "id": "ca-mitsui-bake-freeway-land-2024",
+      "candidate": "Bake Freeway Business Park land acquisition",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": 145.9,
+      "reason": "The joint purchase and $145.9 million land price are documented. The disclosed umbrella commitment does not establish 10% Japanese voting equity in the entity that acquired the parcel.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/",
+        "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+        "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The joint purchase and $145.9 million land price are documented. The disclosed umbrella commitment does not establish 10% Japanese voting equity in the entity that acquired the parcel."
+      }
+    },
+    "evidence_url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/"
+  },
+  {
+    "id": "ca-sumitomo-montclair-clara-2024",
+    "field": "records → exclusions",
+    "old": {
+      "id": "ca-sumitomo-montclair-clara-2024",
+      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu Electric Railway",
+      "parent_ja": "住友林業株式会社／芙蓉総合リース株式会社／小田急電鉄株式会社",
+      "investing_entity": "Special-purpose venture of Trammell Crow Residential, SFA MF Holdings, Fuyo General Lease (USA), and Odakyu USA",
+      "target": null,
+      "partners": "Trammell Crow Residential",
+      "state_code": "CA",
+      "city": "Montclair",
+      "lat": 34.0775,
+      "lon": -117.6898,
+      "geo_precision": "city",
+      "project_en": "The Clara wood-frame apartment development",
+      "project_ja": "モントクレアの木造賃貸集合住宅「ザ・クララ」開発",
+      "sector_naics2": "53",
+      "record_kind": "joint_venture",
+      "value_usd_m": 145.3,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-07-05",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-07-20",
+      "status_source": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sfcus.com/files/20240705_01.pdf",
+          "title": "Development of a wooden multi-family housing near Los Angeles",
+          "publisher": "Sumitomo Forestry / Fuyo General Lease / Odakyu",
+          "date": "2024-07-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+          "title": "Montclair City Council meeting packet: The Clara under construction",
+          "publisher": "City of Montclair",
+          "date": "2026-07-20",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://heysocal.com/2026/04/29/montclair-officials-say-new-housing-ordinance-complies-with-state-law/",
+          "title": "Montclair officials say new housing ordinance complies with state law",
+          "publisher": "Hey SoCal",
+          "date": "2026-04-29",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Total project budget covers 302 units at The Clara, previously called Alexan Marlowe. Japanese participation was announced in July 2024. The city confirmed construction in July 2026. The equity split was undisclosed.",
+      "notes_ja": "総事業費は旧称アレクサン・マーロウの「ザ・クララ」302戸が対象。日本企業の参画は2024年7月に公表。2026年7月に市が工事中であることを確認。持分比率は非公表。"
+    },
+    "new": {
+      "id": "ca-sumitomo-montclair-clara-2024",
+      "candidate": "The Clara wood-frame apartment development",
+      "state_code": "CA",
+      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu Electric Railway",
+      "value_usd_m": 145.3,
+      "reason": "Japanese co-investment is documented. The sponsors did not disclose the voting-equity split between the Japanese-owned vehicle and its U.S. partner, so the 10% threshold could not be verified.",
+      "urls": [
+        "https://www.sfcus.com/files/20240705_01.pdf",
+        "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+        "https://heysocal.com/2026/04/29/montclair-officials-say-new-housing-ordinance-complies-with-state-law/"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Japanese co-investment is documented. The sponsors did not disclose the voting-equity split between the Japanese-owned vehicle and its U.S. partner, so the 10% threshold could not be verified."
+      }
+    },
+    "evidence_url": "https://www.sfcus.com/files/20240705_01.pdf"
+  },
+  {
+    "id": "ma-shimizu-boylston-2022",
+    "field": "records → exclusions",
+    "old": {
+      "id": "ma-shimizu-boylston-2022",
+      "parent_en": "Shimizu Corporation",
+      "parent_ja": "清水建設株式会社",
+      "investing_entity": "Shimizu Realty Development (U.S.A.), Inc.",
+      "target": null,
+      "partners": "Capital Security Advisors, Brickman Associates",
+      "state_code": "MA",
+      "city": "Boston",
+      "lat": 42.36,
+      "lon": -71.059,
+      "geo_precision": "city",
+      "project_en": "535–545 Boylston Street office property purchase",
+      "project_ja": "ボイルストン通り535・545番地のオフィスビル取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 148,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-02-22",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2022-02-22",
+      "status_source": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+          "title": "Capital Security Advisors, Brickman Associates, and Shimizu Jointly Acquire Two Office Buildings in Boston",
+          "publisher": "Shimizu Corporation",
+          "date": "2022-02-22",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition",
+          "title": "DLA Piper represents Shimizu Realty Development in its US$148 million acquisition of 535–545 Boylston Street",
+          "publisher": "DLA Piper",
+          "date": "2022-02-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimz.co.jp/company/about/news-release/2022/2021066.html",
+          "title": "米国ボストンの賃貸オフィスビル2棟を共同取得",
+          "publisher": "Shimizu Corporation",
+          "date": "2022-02-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Deal counsel gave the precise $148 million purchase price. Shimizu rounded it to $150 million. The planned $8 million upgrade is outside the transaction price. Japanese equity share was undisclosed.",
+      "notes_ja": "取引を担当した法律事務所が売買価格を1億4,800万ドルと公表。清水建設の発表は約1億5,000万ドル。改修予定額800万ドルは取得額に含まない。日本側持分比率は非公表。"
+    },
+    "new": {
+      "id": "ma-shimizu-boylston-2022",
+      "candidate": "535–545 Boylston Street office property purchase",
+      "state_code": "MA",
+      "parent_en": "Shimizu Corporation",
+      "value_usd_m": 148,
+      "reason": "The joint property acquisition is documented, but published disclosures do not establish 10% Japanese voting equity in the acquiring entity.",
+      "urls": [
+        "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+        "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition",
+        "https://www.shimz.co.jp/company/about/news-release/2022/2021066.html"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The joint property acquisition is documented, but published disclosures do not establish 10% Japanese voting equity in the acquiring entity."
+      }
+    },
+    "evidence_url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html"
+  },
+  {
+    "id": "ny-mori-building-one-vanderbilt-2024",
+    "field": "sources",
+    "old": {
+      "url": "https://slgreen.gcs-web.com/node/30196/pdf",
+      "title": "SL Green and Mori Building Complete Investment in One Vanderbilt Avenue",
+      "publisher": "SL Green Realty",
+      "date": "2024-11-21",
+      "type": "primary",
+      "supports": [
+        "date",
+        "value",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null
+    },
+    "new": {
+      "url": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one",
+      "title": "SL Green and Mori Building Complete Investment in One Vanderbilt Avenue",
+      "publisher": "SL Green Realty",
+      "date": "2024-11-21",
+      "type": "primary",
+      "supports": [
+        "date",
+        "location",
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one"
+  },
+  {
+    "id": "ny-mori-building-one-vanderbilt-2024",
+    "field": "status_source",
+    "old": "https://slgreen.gcs-web.com/node/30196/pdf",
+    "new": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one",
+    "evidence_url": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one"
+  },
+  {
+    "id": "ct-indeed-stamford-2017",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html",
+      "title": "Acquisition of U.S. online HR Job Search Engine Indeed Inc.",
+      "publisher": "Recruit",
+      "date": "2012-09-25",
+      "type": "primary",
+      "supports": [
+        "parent",
+        "location"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html"
+  },
+  {
+    "id": "ct-indeed-stamford-2017",
+    "field": "jp_share_pct",
+    "old": null,
+    "new": 100,
+    "evidence_url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html"
+  },
+  {
+    "id": "ct-indeed-stamford-2017",
+    "field": "jp_value_usd_m",
+    "old": null,
+    "new": 26.5,
+    "evidence_url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html"
+  },
+  {
+    "id": "ny-sumitomo-tonawanda-2016",
+    "field": "value_qualifier",
+    "old": "exact",
+    "new": "at_least",
+    "evidence_url": "https://prod-www.nypa.gov/-/media/nypa/documents/document-library/meeting-minutes/2017-05-02trusteesmin.pdf"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm",
+      "title": "Pacific Office Properties Form 10-Q disclosing Pan Am Building purchase agreement",
+      "publisher": "Pacific Office Properties Trust",
+      "date": "2016-08-12",
+      "type": "primary",
+      "supports": [
+        "value",
+        "date",
+        "location"
+      ],
+      "archived_url": null,
+      "language": "en"
+    },
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "announce_date",
+    "old": "2016-08-11",
+    "new": "2016-08-12",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "notes",
+    "old": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article.",
+    "new": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article. The seller first disclosed the $78.5 million agreement in its August 12, 2016 filing. The agreement named Don Quijote when filed on November 9.",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm"
+  },
+  {
+    "id": "hi-donquijote-panam-2016",
+    "field": "notes_ja",
+    "old": "ドン・キホーテ（USA）は2016年8月11日、パシフィック・オフィス・プロパティーズ・トラストからパンナム・ビルを現金7,850万ドルで取得する契約を締結。同社が貸し手の一つとなった2億8,050万ドルの融資契約の一環。税務上の保護条項により売却は2018年まで延期され、2018年8月13日に完了。融資は負債性資金のため計上しない。スター・アドバタイザー紙の記事は有料のため、完了日と価格は検索要約から確認。",
+    "new": "ドン・キホーテ（USA）は2016年8月11日、パシフィック・オフィス・プロパティーズ・トラストからパンナム・ビルを現金7,850万ドルで取得する契約を締結。同社が貸し手の一つとなった2億8,050万ドルの融資契約の一環。税務上の保護条項により売却は2018年まで延期され、2018年8月13日に完了。融資は負債性資金のため計上しない。スター・アドバタイザー紙の記事は有料のため、完了日と価格は検索要約から確認。売主は2016年8月12日の提出書類で7,850万ドルの売買契約を初めて公表した。11月9日に提出した契約書にはドン・キホーテの社名が記載されている。",
+    "evidence_url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm"
+  },
+  {
+    "id": "ga-yakult-bartow-397-2024",
+    "field": "sources",
+    "old": null,
+    "new": {
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+      "title": "第74期有価証券報告書（重要な設備の新設等）",
+      "publisher": "Yakult Honsha",
+      "date": "2026-06-19",
+      "type": "primary",
+      "supports": [
+        "parent",
+        "status"
+      ],
+      "archived_url": null,
+      "language": "ja"
+    },
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  },
+  {
+    "id": "ga-yakult-bartow-451-2026",
+    "field": "records",
+    "old": null,
+    "new": {
+      "target": null,
+      "partners": null,
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 451,
+      "status_date": "2026-06-19",
+      "status_source": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+      "jobs_announced": 90,
+      "supersedes": "ga-yakult-bartow-397-2024",
+      "below_threshold": 0,
+      "id": "ga-yakult-bartow-451-2026",
+      "parent_en": "Yakult Honsha Co., Ltd.",
+      "parent_ja": "株式会社ヤクルト本社",
+      "investing_entity": "Yakult U.S.A. Inc.",
+      "state_code": "GA",
+      "city": "Cartersville",
+      "lat": 34.1651,
+      "lon": -84.8,
+      "geo_precision": "city",
+      "project_en": "Bartow County probiotic beverage plant (Plant No. 2), 2026 revised budget",
+      "project_ja": "バートウ郡の乳酸菌飲料工場（第2工場）の新設（2026年改定）",
+      "sector_naics2": "31",
+      "record_kind": "greenfield",
+      "value_usd_m": 451,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "announce_date": "2026-06-19",
+      "date_precision": "day",
+      "status": "under_construction",
+      "allocation_rule": "site",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+          "title": "第74期有価証券報告書（重要な設備の新設等）",
+          "publisher": "Yakult Honsha",
+          "date": "2026-06-19",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "ja"
+        },
+        {
+          "url": "https://www.gray.com/projects/yakult/",
+          "title": "Yakult USA probiotic beverage plant project",
+          "publisher": "Gray",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+          "title": "Yakult Breaks Ground on New Facility",
+          "publisher": "Food Engineering",
+          "date": "2024-10-23",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "notes": "The June 2026 annual securities report states a $451 million planned budget and $326 million paid as of March 31, 2026. It lists completion in March 2027. The filing is the only independent basis for the revised amount found in this review. The contractor separately identifies the project and site.",
+      "notes_ja": "2026年6月の有価証券報告書による投資予定額は4億5,100万ドル。2026年3月31日時点の支払済額は3億2,600万ドルで、完成予定は2027年3月。改定額を確認できた資料は同報告書のみ。施工会社の資料で事業と所在地を確認した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added the June 2026 budget restatement and linked it to the superseded 2024 record. One publisher substantiates the revised amount."
+      }
+    },
+    "evidence_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf"
+  }
+]

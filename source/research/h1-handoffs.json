@@ -32,7 +32,7 @@
       "record_kind": "expansion",
       "value_usd_m": 457,
       "value_basis": "announced_total",
-      "value_qualifier": "about",
+      "value_qualifier": "exact",
       "announce_date": "2025-09-04",
       "date_precision": "day",
       "status": "under_construction",
@@ -93,7 +93,13 @@
         }
       ],
       "notes": "Part of Hitachi's more than USD 1 billion U.S. grid manufacturing program announced 4 September 2025; only the South Boston factory (about USD 457 million, more than 825 jobs) is recorded here. The new factory is built beside Hitachi Energy's existing South Boston campus. Ground was broken on 29 June 2026; the company said in 2025 it should be operational by 2028. Virginia offered a USD 29.4 million performance grant. A separate 2024 South Boston expansion of about USD 25 million is below threshold.",
-      "notes_ja": "2025年9月4日に発表された10億ドル超の米国送配電機器製造投資の一部。本レコードはサウスボストン工場（約4億5,700万ドル、825人超の雇用）のみを計上。既存のサウスボストン拠点に隣接して新設。2026年6月29日に起工し、2025年時点で2028年の稼働を予定。バージニア州は2,940万ドルの業績連動補助金を提示。2024年の別件の拡張（約2,500万ドル）は基準額未満。"
+      "notes_ja": "2025年9月4日に発表された10億ドル超の米国送配電機器製造投資の一部。本レコードはサウスボストン工場（約4億5,700万ドル、825人超の雇用）のみを計上。既存のサウスボストン拠点に隣接して新設。2026年6月29日に起工し、2025年時点で2028年の稼働を予定。バージニア州は2,940万ドルの業績連動補助金を提示。2024年の別件の拡張（約2,500万ドル）は基準額未満。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Company release discloses a stated $457 million budget."
+      }
     },
     {
       "target": "South Mansfield upstream asset (South Mansfield E&P, LLC and GEP Haynesville II interest)",
@@ -242,8 +248,8 @@
       "fx_date": null,
       "jp_share_pct": 100,
       "jp_value_usd_m": 397,
-      "status_date": "2024-10-23",
-      "status_source": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+      "status_date": "2026-06-19",
+      "status_source": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
       "jobs_announced": 90,
       "supersedes": "ga-yakult-bartow-2023",
       "below_threshold": 0,
@@ -308,10 +314,29 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+          "title": "第74期有価証券報告書（重要な設備の新設等）",
+          "publisher": "Yakult Honsha",
+          "date": "2026-06-19",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
-      "notes": "Restates ga-yakult-bartow-2023 (Georgia's July 2023 estimate of USD 305 million). Yakult's own July 2024 release gives USD 397 million (subject to change), construction from October 2024 and production from September 2026 (subject to change), at Highland 75 Industrial Park, Bartow County. Ground was broken on 23 October 2024. No source found confirming that production started by the cutoff, so status stays under construction. The company's live release link now returns a maintenance page; an archived copy is recorded.",
-      "notes_ja": "ga-yakult-bartow-2023（2023年7月のジョージア州による推定3億500万ドル）を改定するレコード。ヤクルト本社の2024年7月発表では投資額3億9,700万ドル（変更の可能性あり）、2024年10月着工、2026年9月生産開始予定（変更の可能性あり）、所在地はバートウ郡ハイランド75工業団地。2024年10月23日に起工。基準日までの生産開始を確認できる資料がないため、状況は建設中とした。同社の公開URLは現在メンテナンス画面のため、アーカイブを併記。"
+      "notes": "Restates ga-yakult-bartow-2023 (Georgia’s $305 million estimate). Yakult disclosed a revised $397 million budget in July 2024 for its wholly owned U.S. subsidiary’s plant at Highland 75 Industrial Park. The project broke ground in October 2024. The June 2026 annual securities report lists March 2027 as the completion date.",
+      "notes_ja": "ga-yakult-bartow-2023（ジョージア州が公表した3億500万ドルの見積額）の改定。ヤクルト本社は2024年7月、完全子会社がハイランド75工業団地に設ける工場の投資予定額を3億9,700万ドルと発表した。2024年10月に起工。2026年6月の有価証券報告書に記載された完成予定は2027年3月。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the 2024 source evidence. Replaced the original startup schedule with the March 2027 completion date in the June 2026 filing, which also disclosed the $451 million revision recorded in the linked successor."
+      }
     },
     {
       "target": null,
@@ -483,7 +508,8 @@
           "supports": [
             "value",
             "date",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
@@ -519,7 +545,6 @@
           "date": "2025-09-16",
           "type": "secondary",
           "supports": [
-            "value",
             "location",
             "parent"
           ],
@@ -539,7 +564,13 @@
         }
       ],
       "notes": "Seibu Prince Hotels Worldwide, a wholly owned Seibu Holdings company, bought all shares of Ace Group International, parent of the Ace Hotel brand, through a new U.S. subsidiary. The price was about USD 90 million (described in Japanese reports as up to about USD 90 million). Seibu's Japanese release places the target in New York; the brand was founded in Seattle in 1999. Seibu Holdings' May 2026 disclosure states the Ace Hotel business was acquired.",
-      "notes_ja": "西武ホールディングスの完全子会社である西武・プリンスホテルズワールドワイドが、米国に新設した子会社を通じ、エースホテルを展開するAce Group Internationalの全株式を取得。取得額は約9,000万ドル（国内報道では最大約9,000万ドル）。同社の日本語発表では対象会社の所在地はニューヨーク。ブランドは1999年にシアトルで創業。2026年5月の西武ホールディングスの開示でエースホテル事業の取得完了を確認。"
+      "notes_ja": "西武ホールディングスの完全子会社である西武・プリンスホテルズワールドワイドが、米国に新設した子会社を通じ、エースホテルを展開するAce Group Internationalの全株式を取得。取得額は約9,000万ドル（国内報道では最大約9,000万ドル）。同社の日本語発表では対象会社の所在地はニューヨーク。ブランドは1999年にシアトルで創業。2026年5月の西武ホールディングスの開示でエースホテル事業の取得完了を確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "target": "Atara Biotherapeutics T-Cell Operations and Manufacturing (ATOM) facility business",
@@ -551,7 +582,7 @@
       "jp_share_pct": 100,
       "jp_value_usd_m": 100,
       "status_date": "2022-04-04",
-      "status_source": "https://www.bioprocessonline.com/doc/fujifilm-completes-acquisition-cell-therapy-manufacturing-atara-biotherapeutics-inc-0001",
+      "status_source": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "below_threshold": 0,
@@ -569,8 +600,8 @@
       "sector_naics2": "32",
       "record_kind": "acquisition",
       "value_usd_m": 100,
-      "value_basis": "transaction_equity",
-      "value_qualifier": "exact",
+      "value_basis": "reported_cost",
+      "value_qualifier": "about",
       "announce_date": "2022-01-26",
       "date_precision": "day",
       "status": "closed_deal",
@@ -578,9 +609,9 @@
       "confidence": "high",
       "sources": [
         {
-          "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm",
-          "title": "Atara Biotherapeutics, Inc. Form 8-K (asset purchase agreement with FUJIFILM Diosynth Biotechnologies California)",
-          "publisher": "Atara Biotherapeutics (SEC EDGAR)",
+          "url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-018422/0001193125-22-018422.pdf",
+          "title": "Atara Form 8-K announcing the ATOM asset purchase agreement",
+          "publisher": "Atara Biotherapeutics",
           "date": "2022-01-26",
           "type": "primary",
           "supports": [
@@ -589,7 +620,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.bioprocessonline.com/doc/fujifilm-completes-acquisition-cell-therapy-manufacturing-atara-biotherapeutics-inc-0001",
@@ -604,10 +636,46 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://investors.atarabio.com/sec-filings/all-sec-filings/content/0001193125-22-095073/0001193125-22-095073.pdf",
+          "title": "Atara Form 8-K confirming closing of ATOM facility sale",
+          "publisher": "Atara Biotherapeutics",
+          "date": "2022-04-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-expands-its-advanced-therapies-cdmo-business-with-the-acquisition-of-a-dedicated-cell-therapy-manufacturing-facility-from-atara-biotherapeutics-inc/",
+          "title": "Fujifilm announces acquisition of Atara cell therapy manufacturing facility",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2022-01-26",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "notes": "Asset purchase of Atara's ATOM facility at 2430 Conejo Spectrum Street, Thousand Oaks: the business, equipment, assumed site lease and staff (134 employees retained at closing), for USD 100 million in cash, subject to inventory and timing adjustments. The business unit sits in Thousand Oaks, so headquarters and site allocation coincide in California. Closed 4 April 2022. A long-term supply agreement with Atara accompanied the deal.",
-      "notes_ja": "アタラ社のATOM施設（サウザンドオークス、2430 Conejo Spectrum Street）の事業、設備、賃借権および従業員（完了時134人を継続雇用）を現金1億ドルで取得する資産譲受。在庫水準と時期による調整条項あり。対象事業はサウザンドオークスに所在し、本社基準と所在地基準はいずれもカリフォルニア州。2022年4月4日に完了。アタラ社との長期製造受託契約を併せて締結。"
+      "notes_ja": "アタラ社のATOM施設（サウザンドオークス、2430 Conejo Spectrum Street）の事業、設備、賃借権および従業員（完了時134人を継続雇用）を現金1億ドルで取得する資産譲受。在庫水準と時期による調整条項あり。対象事業はサウザンドオークスに所在し、本社基準と所在地基準はいずれもカリフォルニア州。2022年4月4日に完了。アタラ社との長期製造受託契約を併せて締結。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The deal bought operating assets and liabilities rather than corporate shares. Added or replaced a citation with Atara Biotherapeutics evidence. Added or replaced a citation with FUJIFILM Corporation evidence. Seller’s closing filing discloses approximately $100 million subject to post-closing adjustments. Updated the dated status evidence. Updated source support, dates, or available archive links."
+      }
     },
     {
       "target": null,
@@ -618,8 +686,8 @@
       "fx_date": null,
       "jp_share_pct": 100,
       "jp_value_usd_m": 78.5,
-      "status_date": "2018-08-13",
-      "status_source": "https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
+      "status_date": "2018-08-17",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
       "jobs_announced": null,
       "supersedes": null,
       "below_threshold": 0,
@@ -639,7 +707,7 @@
       "value_usd_m": 78.5,
       "value_basis": "reported_cost",
       "value_qualifier": "exact",
-      "announce_date": "2016-08-11",
+      "announce_date": "2016-08-12",
       "date_precision": "day",
       "status": "closed_deal",
       "allocation_rule": "site",
@@ -683,10 +751,132 @@
             "location"
           ],
           "archived_url": "http://web.archive.org/web/20250824091207/https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
+          "title": "Pacific Office Properties Form 8-K confirming Pan Am Building sale",
+          "publisher": "Pacific Office Properties Trust",
+          "date": "2018-08-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm",
+          "title": "Pacific Office Properties Form 10-Q disclosing Pan Am Building purchase agreement",
+          "publisher": "Pacific Office Properties Trust",
+          "date": "2016-08-12",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
-      "notes": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article.",
-      "notes_ja": "ドン・キホーテ（USA）は2016年8月11日、パシフィック・オフィス・プロパティーズ・トラストからパンナム・ビルを現金7,850万ドルで取得する契約を締結。同社が貸し手の一つとなった2億8,050万ドルの融資契約の一環。税務上の保護条項により売却は2018年まで延期され、2018年8月13日に完了。融資は負債性資金のため計上しない。スター・アドバタイザー紙の記事は有料のため、完了日と価格は検索要約から確認。"
+      "notes": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article. The seller first disclosed the $78.5 million agreement in its August 12, 2016 filing. The agreement named Don Quijote when filed on November 9.",
+      "notes_ja": "ドン・キホーテ（USA）は2016年8月11日、パシフィック・オフィス・プロパティーズ・トラストからパンナム・ビルを現金7,850万ドルで取得する契約を締結。同社が貸し手の一つとなった2億8,050万ドルの融資契約の一環。税務上の保護条項により売却は2018年まで延期され、2018年8月13日に完了。融資は負債性資金のため計上しない。スター・アドバタイザー紙の記事は有料のため、完了日と価格は検索要約から確認。売主は2016年8月12日の提出書類で7,850万ドルの売買契約を初めて公表した。11月9日に提出した契約書にはドン・キホーテの社名が記載されている。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Pacific Office Properties Trust evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader. Distinguished signing from the first public filing."
+      }
+    },
+    {
+      "target": null,
+      "partners": null,
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 451,
+      "status_date": "2026-06-19",
+      "status_source": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+      "jobs_announced": 90,
+      "supersedes": "ga-yakult-bartow-397-2024",
+      "below_threshold": 0,
+      "id": "ga-yakult-bartow-451-2026",
+      "parent_en": "Yakult Honsha Co., Ltd.",
+      "parent_ja": "株式会社ヤクルト本社",
+      "investing_entity": "Yakult U.S.A. Inc.",
+      "state_code": "GA",
+      "city": "Cartersville",
+      "lat": 34.1651,
+      "lon": -84.8,
+      "geo_precision": "city",
+      "project_en": "Bartow County probiotic beverage plant (Plant No. 2), 2026 revised budget",
+      "project_ja": "バートウ郡の乳酸菌飲料工場（第2工場）の新設（2026年改定）",
+      "sector_naics2": "31",
+      "record_kind": "greenfield",
+      "value_usd_m": 451,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "announce_date": "2026-06-19",
+      "date_precision": "day",
+      "status": "under_construction",
+      "allocation_rule": "site",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBJ.pdf",
+          "title": "第74期有価証券報告書（重要な設備の新設等）",
+          "publisher": "Yakult Honsha",
+          "date": "2026-06-19",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "ja"
+        },
+        {
+          "url": "https://www.gray.com/projects/yakult/",
+          "title": "Yakult USA probiotic beverage plant project",
+          "publisher": "Gray",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+          "title": "Yakult Breaks Ground on New Facility",
+          "publisher": "Food Engineering",
+          "date": "2024-10-23",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "notes": "The June 2026 annual securities report states a $451 million planned budget and $326 million paid as of March 31, 2026. It lists completion in March 2027. The filing is the only independent basis for the revised amount found in this review. The contractor separately identifies the project and site.",
+      "notes_ja": "2026年6月の有価証券報告書による投資予定額は4億5,100万ドル。2026年3月31日時点の支払済額は3億2,600万ドルで、完成予定は2027年3月。改定額を確認できた資料は同報告書のみ。施工会社の資料で事業と所在地を確認した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added the June 2026 budget restatement and linked it to the superseded 2024 record. One publisher substantiates the revised amount."
+      }
     }
   ],
   "exclusions": [

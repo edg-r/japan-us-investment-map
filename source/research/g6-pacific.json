@@ -20,7 +20,7 @@
       "sector_naics2": "53",
       "record_kind": "real_estate",
       "value_usd_m": 300,
-      "value_basis": "reported_cost",
+      "value_basis": "announced_total",
       "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
@@ -31,8 +31,8 @@
       "announce_date": "2014-07-31",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2026-04-07",
-      "status_source": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "status_date": "2026-04-14",
+      "status_source": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -66,21 +66,40 @@
           "archived_url": null
         },
         {
-          "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
-          "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
-          "publisher": "The Kahala Hotel & Resort",
-          "date": "2026-04-07",
+          "url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+          "title": "Alan Wong’s is Open at The Kāhala Hotel & Resort",
+          "publisher": "HAWAIʻI Magazine",
+          "date": "2026-04-14",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.rt-group.jp/corporate/about/outline/",
+          "title": "会社概要／沿革",
+          "publisher": "リゾートトラスト株式会社",
+          "date": null,
           "type": "primary",
           "supports": [
-            "status",
-            "location"
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "ja"
         }
       ],
       "confidence": "high",
       "notes": "The original conditional contract was priced at $300 million. The October 9 revision supersedes this record. The purchaser acquired the hotel property via a wholly owned subsidiary.",
-      "notes_ja": "当初の条件付き契約額は3億ドル。10月9日の改定発表で本記録を更新。完全子会社を通じてホテル不動産を取得。"
+      "notes_ja": "当初の条件付き契約額は3億ドル。10月9日の改定発表で本記録を更新。完全子会社を通じてホテル不動産を取得。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "hi-resorttrust-kahala-2014",
@@ -110,8 +129,8 @@
       "announce_date": "2014-10-09",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2026-04-07",
-      "status_source": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
+      "status_date": "2026-04-14",
+      "status_source": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
       "jobs_announced": null,
       "supersedes": "hi-resorttrust-kahala-initial-2014",
       "allocation_rule": "site",
@@ -145,16 +164,17 @@
           "archived_url": null
         },
         {
-          "url": "https://www.kahalaresort.com/luxury-hotel/press-releases/",
-          "title": "The Kahala Hotel & Resort press releases: Alan Wong’s Restaurant opens",
-          "publisher": "The Kahala Hotel & Resort",
-          "date": "2026-04-07",
-          "type": "primary",
+          "url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
+          "title": "Alan Wong’s is Open at The Kāhala Hotel & Resort",
+          "publisher": "HAWAIʻI Magazine",
+          "date": "2026-04-14",
+          "type": "secondary",
           "supports": [
-            "status",
-            "location"
+            "location",
+            "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.resorttrust.co.jp/english/corporate/news/pdf/141217.pdf",
@@ -169,11 +189,29 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.rt-group.jp/corporate/about/outline/",
+          "title": "会社概要／沿革",
+          "publisher": "リゾートトラスト株式会社",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
       "confidence": "medium",
       "notes": "Revised purchase price announced October 9, following the July 31 initial announcement. The asset purchase closed October 14. The hotel was operating in April 2026.",
-      "notes_ja": "7月31日の当初発表後、10月9日に取得額を改定。10月14日に不動産取得を完了し、2026年4月時点でホテルの営業を確認。"
+      "notes_ja": "7月31日の当初発表後、10月9日に取得額を改定。10月14日に不動産取得を完了し、2026年4月時点でホテルの営業を確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "ak-unisea-dock-2015",
@@ -218,7 +256,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "status",
             "parent"
@@ -232,7 +269,6 @@
           "date": "2015-06-19",
           "type": "primary",
           "supports": [
-            "date",
             "location"
           ],
           "archived_url": null
@@ -268,7 +304,6 @@
           "date": "2023-02-07",
           "type": "primary",
           "supports": [
-            "value",
             "location",
             "status"
           ],
@@ -284,12 +319,18 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260412170217/https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/"
         }
       ],
       "confidence": "medium",
       "notes": "Version 1 carryover. The January 2015 interview reported a $20 million project. UniSea gives spending of over $20 million for the dock area. Orion’s narrower construction contract closed at $14.1 million and records completion in October 2016. The permit history predates the 2015 funding announcement.",
-      "notes_ja": "旧版から継承。2015年1月の取材では事業費を2,000万ドルと報道。ユニシーは岸壁周辺の再建に2,000万ドル超を支出したと記載。工事請負の対象範囲は事業全体より狭く、最終契約額は約1,410万ドル、工事完了は2016年10月。許認可手続きは2015年の事業費公表に先行。"
+      "notes_ja": "旧版から継承。2015年1月の取材では事業費を2,000万ドルと報道。ユニシーは岸壁周辺の再建に2,000万ドル超を支出したと記載。工事請負の対象範囲は事業全体より狭く、最終契約額は約1,410万ドル、工事完了は2016年10月。許認可手続きは2015年の事業費公表に先行。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "ca-mitsui-figueroa-eight-2016",
@@ -327,17 +368,18 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0258_misc_06-13-2019.pdf",
-          "title": "8th & Figueroa economic and fiscal impacts",
+          "url": "https://cityclerk.lacity.org/onlinedocs/2019/19-0397_pc_06-17-19.pdf",
+          "title": "Los Angeles planning docket: Figueroa & 8th economic impact analysis",
           "publisher": "Los Angeles City Clerk project docket",
-          "date": "2019-06-13",
+          "date": "2019-06-17",
           "type": "primary",
           "supports": [
             "value",
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.connectcre.com/stories/mitsui-fudosan-proposes-43-story-dtla-tower/",
@@ -372,7 +414,6 @@
           "date": "2024-05-02",
           "type": "secondary",
           "supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -382,7 +423,13 @@
       ],
       "confidence": "medium",
       "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown.",
-      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。"
+      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The cited city docket link redirects and the Los Angeles Times reports a different, up-to-$350 million amount. The $438 million figure needs a recoverable primary document. Added or replaced a citation with Los Angeles City Clerk project docket evidence. Recovered the economic impact analysis specifying the $438 million budget; the Los Angeles Times gives a different spending estimate. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "ca-takenaka-california-street-2016",
@@ -460,11 +507,29 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.takenaka.co.jp/corp/outline/index.html",
+          "title": "会社概要",
+          "publisher": "竹中工務店",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Closed December 14. The disclosed amount is the joint venture’s total property price. Kennedy Wilson disclosed contributing $13.5 million, and the Japanese voting share was undisclosed.",
-      "notes_ja": "12月14日に取得完了。公表額は合弁会社による不動産取得の総額。ケネディ・ウィルソンは1,350万ドルの拠出を公表したが、日本側の議決権比率は非公表。"
+      "notes_ja": "12月14日に取得完了。公表額は合弁会社による不動産取得の総額。ケネディ・ウィルソンは1,350万ドルの拠出を公表したが、日本側の議決権比率は非公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "1 citation(s) still need a publicly accessible copy: https://www.takenaka.co.jp/news/2016/12/03/index.html. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "wa-takenaka-tilt49-2017",
@@ -542,11 +607,29 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.takenaka.co.jp/corp/outline/index.html",
+          "title": "会社概要",
+          "publisher": "竹中工務店",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
       "confidence": "medium",
       "notes": "The price covers the office tower at 1812 Boren Avenue. The company confirmed the purchase December 25 after the December 20 press report.",
-      "notes_ja": "取得額はボレン通り1812番地のオフィス棟が対象。12月20日の報道後、12月25日に会社が取得を公表。"
+      "notes_ja": "取得額はボレン通り1812番地のオフィス棟が対象。12月20日の報道後、12月25日に会社が取得を公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "2 citation(s) still need a publicly accessible copy: https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower, https://www.takenaka.co.jp/news/2017/12/09/index.html. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "hi-mitsui-halepuna-2019",
@@ -650,7 +733,13 @@
       ],
       "confidence": "medium",
       "notes": "The hotel reopened October 25, 2019. Trade reporting gives $60 million; company releases describe a multimillion-dollar renovation. A 2014 environmental assessment was for an earlier plan reducing the hotel to 126 units. The delivered project opened with 288 rooms and suites. Travel Weekly confirmed the hotel reopened in 2021 after a pandemic closure.",
-      "notes_ja": "2019年10月25日に営業開始。業界紙は改装費を6,000万ドルと報道し、会社資料は数百万ドル規模と記載。2014年の環境評価書は126室に減らす旧計画を対象とし、実際には客室とスイート計288室で開業。 パンデミックに伴う休業後、2021年に営業を再開したことを業界紙で確認。"
+      "notes_ja": "2019年10月25日に営業開始。業界紙は改装費を6,000万ドルと報道し、会社資料は数百万ドル規模と記載。2014年の環境評価書は126室に減らす旧計画を対象とし、実際には客室とスイート計288室で開業。 パンデミックに伴う休業後、2021年に営業を再開したことを業界紙で確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "2 citation(s) still need a publicly accessible copy: https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening, https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
@@ -680,8 +769,8 @@
       "announce_date": "2019",
       "date_precision": "year",
       "status": "operating",
-      "status_date": "2023-09-30",
-      "status_source": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
+      "status_date": "2023-09",
+      "status_source": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -702,17 +791,18 @@
           "archived_url": null
         },
         {
-          "url": "https://www.travelweekly.com/Hawaii-Travel/Sheraton-Waikiki-unveils-200-million-renovation",
-          "title": "Sheraton Waikiki unveils $200 million renovation",
-          "publisher": "Travel Weekly",
-          "date": "2023-09-30",
+          "url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii",
+          "title": "Sheraton Waikiki Completes $200 Million Room Renovation",
+          "publisher": "Meetings & Conventions",
+          "date": "2023-09",
           "type": "secondary",
           "supports": [
             "value",
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://static1.squarespace.com/static/5d289e4caad70300015b6415/t/5fa5b0f3b915971f2f267d8b/1604694303324/WWW2020_Nov2020_DRAFT2.pdf",
@@ -739,11 +829,32 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.kyoyahotelsandresorts.com/history/",
+          "title": "Kyo-ya corporate history",
+          "publisher": "Kyo-ya Hotels & Resorts",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "medium",
       "notes": "Work began in January 2019. The earliest contemporaneous announcement date was not established, so the ledger uses the documented project start year. A 2023 report confirms completed room renovations. A prior renovation was completed in 2010.",
-      "notes_ja": "2019年1月着工。初回公表日は確認できないため、資料で確認した着工年を使用。2023年の報道で客室改装の完了を確認。2010年に完了した改装とは別案件。"
+      "notes_ja": "2019年1月着工。初回公表日は確認できないため、資料で確認した着工年を使用。2023年の報道で客室改装の完了を確認。2010年に完了した改装とは別案件。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Kyo-ya Hotels & Resorts evidence. The date is the documented start year; the first public project announcement could not be established. Added or replaced a citation with Meetings & Conventions evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "or-ntt-sunpower-2019",
@@ -935,7 +1046,13 @@
       ],
       "confidence": "high",
       "notes": "Original estimate at announcement. The later $90 million opening announcement supersedes this record.",
-      "notes_ja": "発表時の当初見込み額。開設時に公表された9,000万ドルの記録で更新。"
+      "notes_ja": "発表時の当初見込み額。開設時に公表された9,000万ドルの記録で更新。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "hi-fpg-queen-kapiolani-2022",
@@ -1089,88 +1206,6 @@
       }
     },
     {
-      "id": "ca-mitsui-bake-freeway-land-2024",
-      "parent_en": "Mitsui Fudosan",
-      "parent_ja": "三井不動産株式会社",
-      "investing_entity": "Tishman Speyer–Mitsui Fudosan America Logistics Venture",
-      "target": null,
-      "partners": "Tishman Speyer",
-      "state_code": "CA",
-      "city": "Irvine",
-      "lat": 33.6846,
-      "lon": -117.8265,
-      "geo_precision": "city",
-      "project_en": "Bake Freeway Business Park land acquisition",
-      "project_ja": "ベイク・フリーウェイ・ビジネスパーク用地取得",
-      "sector_naics2": "53",
-      "record_kind": "real_estate",
-      "value_usd_m": 145.9,
-      "value_basis": "reported_cost",
-      "value_qualifier": "exact",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2024-01-16",
-      "date_precision": "day",
-      "status": "closed_deal",
-      "status_date": "2024-01-16",
-      "status_source": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/",
-          "title": "当社初となる米国物流施設事業に参画",
-          "publisher": "Mitsui Fudosan",
-          "date": "2024-03-04",
-          "type": "primary",
-          "supports": [
-            "parent",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
-          "title": "Tishman Speyer buys industrial project site in SoCal for $146M",
-          "publisher": "Commercial Observer",
-          "date": "2024-01-16",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/",
-          "title": "FivePoint sells 2 Irvine industrial sites: $174M",
-          "publisher": "Orange County Business Journal",
-          "date": "2024-01",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "high",
-      "notes": "The joint venture closed on the Irvine land in December 2023 and publicly announced the purchase in January 2024. The amount is the total site acquisition price. The partners did not disclose site-level voting or ownership shares.",
-      "notes_ja": "合弁事業体は2023年12月にアーバインの用地を取得し、2024年1月に公表。金額は用地取得の総額。本物件に係る議決権・持分比率は非公表。"
-    },
-    {
       "id": "ca-astellas-innovation-center-2024",
       "parent_en": "Astellas Pharma",
       "parent_ja": "アステラス製薬株式会社",
@@ -1232,7 +1267,7 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20240603214016/https://www.commercialsearch.com/news/astellas-pharma-opens-bay-area-innovation-center/"
         },
         {
           "url": "https://jp.newsroom.astellas.com/2024-12-09-2",
@@ -1265,89 +1300,13 @@
       ],
       "confidence": "medium",
       "notes": "The new center at 480 Forbes Boulevard was announced as open in May 2024 at $90 million, revising the original $70 million estimate. This is Astellas’s center within a larger campus.",
-      "notes_ja": "フォーブズ通り480番地の新拠点は2024年5月に開設を発表。公表額は9,000万ドルで、当初見込みの7,000万ドルを改定。対象は大規模キャンパスのうちアステラスの拠点。"
-    },
-    {
-      "id": "wa-shreit-ivey-2024",
-      "parent_en": "Sekisui House REIT",
-      "parent_ja": "積水ハウス・リート投資法人",
-      "investing_entity": "SHR Boren Avenue Partners I, LLC and SHR Boren Avenue Partners II, LLC",
-      "target": null,
-      "partners": null,
-      "state_code": "WA",
-      "city": "Seattle",
-      "lat": 47.6062,
-      "lon": -122.3321,
-      "geo_precision": "city",
-      "project_en": "Ivey on Boren residential property acquisition",
-      "project_ja": "ザ アイビー オン ボーレンの住宅部分取得",
-      "sector_naics2": "53",
-      "record_kind": "real_estate",
-      "value_usd_m": 328,
-      "value_basis": "reported_cost",
-      "value_qualifier": "exact",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2024-05-28",
-      "date_precision": "day",
-      "status": "closed_deal",
-      "status_date": "2024-06-14",
-      "status_source": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf",
-          "title": "Notice concerning investment in an overseas real estate holding corporation (The Ivey on Boren)",
-          "publisher": "Sekisui House REIT",
-          "date": "2024-05-28",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://portal.djc.com/news/re/12164113.html",
-          "title": "Ivey on Boren trades for $328M",
-          "publisher": "Seattle Daily Journal of Commerce",
-          "date": "2024-05-31",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf",
-          "title": "2024年4月期決算短信",
-          "publisher": "Sekisui House REIT",
-          "date": "2024-06-14",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "status",
-            "parent"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "high",
-      "notes": "Closed May 29. The disclosed price covers the residential portion and associated land interest. The buyer acquired the property interest from a Sekisui House-affiliated developer in a related-party transaction.",
-      "notes_ja": "5月29日に取得完了。取得額の対象は住宅部分および関連する土地持分。積水ハウス系の開発事業者を売主とする関連当事者間取引。"
+      "notes_ja": "フォーブズ通り480番地の新拠点は2024年5月に開設を発表。公表額は9,000万ドルで、当初見込みの7,000万ドルを改定。対象は大規模キャンパスのうちアステラスの拠点。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "ca-takeda-la-plasma-2024",
@@ -1434,8 +1393,6 @@
           "date": "2026-06-17",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -1445,7 +1402,13 @@
       ],
       "confidence": "high",
       "notes": "Original $230 million announcement, covering a construction project that began in January 2024. The company announced 125 or more long-term jobs. Later filings revise the budget.",
-      "notes_ja": "2024年1月着工の事業について当初公表された2億3,000万ドル。長期雇用を125人以上創出する計画。後続の提出書類で予算を改定。"
+      "notes_ja": "2024年1月着工の事業について当初公表された2億3,000万ドル。長期雇用を125人以上創出する計画。後続の提出書類で予算を改定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "wa-apa-hilton-seattle-2024",
@@ -1475,8 +1438,8 @@
       "announce_date": "2024-06-13",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2024-06-14",
-      "status_source": "https://www.apa.co.jp/slide_new/177228",
+      "status_date": "2024-06-13",
+      "status_source": "https://www.apa.co.jp/company/history",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1493,7 +1456,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260720003030/https://www.apa.co.jp/slide_new/177228"
         },
         {
           "url": "https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years",
@@ -1507,7 +1470,7 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260117221046/https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years"
         },
         {
           "url": "https://document-tc.galaxy.tf/wdpdf-d70pihwvcachz1omatobmo6et/apa-group-and-apa-hotel-usa-make-landmark-acquisition-of-downtown-seattle-hotel.pdf",
@@ -1534,89 +1497,30 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.apa.co.jp/company/history",
+          "title": "会社沿革",
+          "publisher": "アパグループ",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
       "confidence": "medium",
       "notes": "APA confirmed the acquisition through a wholly owned U.S. subsidiary and reopened the property as Coast Seattle Downtown Hotel by APA. Kidder Mathews gives the exact $68.75 million price, consistent with CoStar’s rounded figure.",
-      "notes_ja": "アパホテルは米国完全子会社を通じて取得し、「コースト・シアトル・ダウンタウン・ホテル by APA」として営業を開始。キダー・マシューズが示した取得額6,875万ドルは、コスターの概算額と整合。"
-    },
-    {
-      "id": "ca-sumitomo-montclair-clara-2024",
-      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu Electric Railway",
-      "parent_ja": "住友林業株式会社／芙蓉総合リース株式会社／小田急電鉄株式会社",
-      "investing_entity": "Special-purpose venture of Trammell Crow Residential, SFA MF Holdings, Fuyo General Lease (USA), and Odakyu USA",
-      "target": null,
-      "partners": "Trammell Crow Residential",
-      "state_code": "CA",
-      "city": "Montclair",
-      "lat": 34.0775,
-      "lon": -117.6898,
-      "geo_precision": "city",
-      "project_en": "The Clara wood-frame apartment development",
-      "project_ja": "モントクレアの木造賃貸集合住宅「ザ・クララ」開発",
-      "sector_naics2": "53",
-      "record_kind": "joint_venture",
-      "value_usd_m": 145.3,
-      "value_basis": "announced_total",
-      "value_qualifier": "about",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2024-07-05",
-      "date_precision": "day",
-      "status": "under_construction",
-      "status_date": "2026-07-20",
-      "status_source": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.sfcus.com/files/20240705_01.pdf",
-          "title": "Development of a wooden multi-family housing near Los Angeles",
-          "publisher": "Sumitomo Forestry / Fuyo General Lease / Odakyu",
-          "date": "2024-07-05",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
-          "title": "Montclair City Council meeting packet: The Clara under construction",
-          "publisher": "City of Montclair",
-          "date": "2026-07-20",
-          "type": "primary",
-          "supports": [
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://heysocal.com/2026/04/29/montclair-officials-say-new-housing-ordinance-complies-with-state-law/",
-          "title": "Montclair officials say new housing ordinance complies with state law",
-          "publisher": "Hey SoCal",
-          "date": "2026-04-29",
-          "type": "secondary",
-          "supports": [
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "medium",
-      "notes": "Total project budget covers 302 units at The Clara, previously called Alexan Marlowe. Japanese participation was announced in July 2024. The city confirmed construction in July 2026. The equity split was undisclosed.",
-      "notes_ja": "総事業費は旧称アレクサン・マーロウの「ザ・クララ」302戸が対象。日本企業の参画は2024年7月に公表。2026年7月に市が工事中であることを確認。持分比率は非公表。"
+      "notes_ja": "アパホテルは米国完全子会社を通じて取得し、「コースト・シアトル・ダウンタウン・ホテル by APA」として営業を開始。キダー・マシューズが示した取得額6,875万ドルは、コスターの概算額と整合。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ca-takeda-la-plasma-2025",
@@ -1660,8 +1564,6 @@
           "date": "2024-06-11",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -1675,7 +1577,6 @@
           "date": "2024-07",
           "type": "primary",
           "supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -1704,8 +1605,6 @@
           "date": "2026-06-17",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -1715,7 +1614,13 @@
       ],
       "confidence": "medium",
       "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026.",
-      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。"
+      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
@@ -1897,8 +1802,8 @@
       "announce_date": "2025-11-07",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2026-03",
-      "status_source": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
+      "status_date": "2026-05",
+      "status_source": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1917,7 +1822,7 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260617190733/https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel"
         },
         {
           "url": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
@@ -1954,11 +1859,47 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.hawaiipublicradio.org/local-news/2025-11-14/kamehameha-schools-sells-waikiki-land-under-the-royal-hawaiian-for-510m",
+          "title": "Kamehameha Schools sells Waikīkī land under the Royal Hawaiian for $510M",
+          "publisher": "Hawai‘i Public Radio",
+          "date": "2025-11-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf",
+          "title": "Hawai‘i–Japan Economic Relationship and Impacts",
+          "publisher": "Hawai‘i Department of Business, Economic Development and Tourism",
+          "date": "2026-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "medium",
       "notes": "The seller confirmed the November 6 closing and $510 million price for the land interest. Kyo-ya retained the hotel under its existing ground lease. The Japanese name is matched to the reported Tokyo-based, family-owned hospitality property investor through its official Tokyo and group profiles.",
-      "notes_ja": "売主によると11月6日に底地を5億1,000万ドルで取得。ホテルは京屋が既存の借地契約に基づき引き続き保有。日本語社名は、東京を拠点とする同族系ホテル不動産投資会社としての報道と、東京およびグループの公式会社概要を照合した。"
+      "notes_ja": "売主によると11月6日に底地を5億1,000万ドルで取得。ホテルは京屋が既存の借地契約に基づき引き続き保有。日本語社名は、東京を拠点とする同族系ホテル不動産投資会社としての報道と、東京およびグループの公式会社概要を照合した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Hawai‘i Public Radio evidence. Added or replaced a citation with Hawai‘i Department of Business, Economic Development and Tourism evidence. Updated the dated status evidence. The official Japanese profile identifies the buyer as Daisho. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "ca-shokken-seasoning-phase-two-2026",
@@ -2026,7 +1967,13 @@
       ],
       "confidence": "medium",
       "notes": "The parent put initial investment at approximately ¥18 billion. Hoodline repeats that figure and reports that local coverage cited $12.9 million, with the scope of the smaller figure unclear. Conversion uses the Federal Reserve H.10 April 14 rate of ¥158.91 per dollar. Construction began March 11.",
-      "notes_ja": "親会社の公表による初期投資額は約180億円。現地報道が伝えた1,290万ドルの対象範囲は不明。米連邦準備制度の4月14日公表値（1ドル＝158.91円）で換算。3月11日着工。"
+      "notes_ja": "親会社の公表による初期投資額は約180億円。現地報道が伝えた1,290万ドルの対象範囲は不明。米連邦準備制度の4月14日公表値（1ドル＝158.91円）で換算。3月11日着工。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "ca-takeda-la-plasma-2026",
@@ -2070,8 +2017,6 @@
           "date": "2024-06-11",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -2085,7 +2030,6 @@
           "date": "2024-07",
           "type": "primary",
           "supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -2099,8 +2043,6 @@
           "date": "2025-06-25",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -2125,7 +2067,13 @@
       ],
       "confidence": "medium",
       "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar.",
-      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。"
+      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     }
   ],
   "exclusions": [
@@ -2500,6 +2448,63 @@
       "urls": [
         "https://www.takeda.com/en-us/newsroom/news-releases/2019/takeda-opens-new-global-research-center-in-san-diego/"
       ]
+    },
+    {
+      "id": "wa-shreit-ivey-2024",
+      "candidate": "Ivey on Boren residential property acquisition",
+      "state_code": "WA",
+      "parent_en": "Sekisui House REIT",
+      "value_usd_m": 328,
+      "reason": "Transfer between Japanese owners. Sekisui House REIT acquired the Seattle residential property interest from a Sekisui House-affiliated owner.",
+      "urls": [
+        "https://sekisuihouse-reit.co.jp/file/en-portfolio_files-9e2ab853df065dc7f306cd933beb1566038f2e38.pdf",
+        "https://portal.djc.com/news/re/12164113.html",
+        "https://sekisuihouse-reit.co.jp/file/term-2960918c50fb0d7c41c27c8dd6a12349a7a056be.pdf"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Transfer between Japanese owners. Sekisui House REIT acquired the Seattle residential property interest from a Sekisui House-affiliated owner."
+      }
+    },
+    {
+      "id": "ca-mitsui-bake-freeway-land-2024",
+      "candidate": "Bake Freeway Business Park land acquisition",
+      "state_code": "CA",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": 145.9,
+      "reason": "The joint purchase and $145.9 million land price are documented. The disclosed umbrella commitment does not establish 10% Japanese voting equity in the entity that acquired the parcel.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/corporate/news/2024/0304/",
+        "https://commercialobserver.com/2024/01/tishman-speyer-industrial-development-california/",
+        "https://www.ocbj.com/real-estate/fivepoint-sells-2-irvine-industrial-sites-174m/"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The joint purchase and $145.9 million land price are documented. The disclosed umbrella commitment does not establish 10% Japanese voting equity in the entity that acquired the parcel."
+      }
+    },
+    {
+      "id": "ca-sumitomo-montclair-clara-2024",
+      "candidate": "The Clara wood-frame apartment development",
+      "state_code": "CA",
+      "parent_en": "Sumitomo Forestry / Fuyo General Lease / Odakyu Electric Railway",
+      "value_usd_m": 145.3,
+      "reason": "Japanese co-investment is documented. The sponsors did not disclose the voting-equity split between the Japanese-owned vehicle and its U.S. partner, so the 10% threshold could not be verified.",
+      "urls": [
+        "https://www.sfcus.com/files/20240705_01.pdf",
+        "https://storage.googleapis.com/proudcity/montclairca/2025/12/ccag-2026-07-20-reg-pkt-6b7ae370.pdf",
+        "https://heysocal.com/2026/04/29/montclair-officials-say-new-housing-ordinance-complies-with-state-law/"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Japanese co-investment is documented. The sponsors did not disclose the voting-equity split between the Japanese-owned vehicle and its U.S. partner, so the 10% threshold could not be verified."
+      }
     }
   ],
   "handoffs": [

@@ -26,8 +26,8 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 26.5,
       "announce_date": "2017-07-11",
       "date_precision": "day",
       "status": "operating",
@@ -88,20 +88,28 @@
           "archived_url": null
         },
         {
-          "url": "https://recruit-holdings.com/en/about/company/",
-          "title": "Company Profile",
-          "publisher": "Recruit Holdings",
-          "date": null,
+          "url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html",
+          "title": "Acquisition of U.S. online HR Job Search Engine Indeed Inc.",
+          "publisher": "Recruit",
+          "date": "2012-09-25",
           "type": "primary",
           "supports": [
-            "parent"
+            "parent",
+            "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
       "notes": "The figure is the company’s announced capital investment. The state’s lending and tax incentives are outside the figure.",
-      "notes_ja": "金額は同社が発表した設備投資額。州の融資・税制優遇は含まない。"
+      "notes_ja": "金額は同社が発表した設備投資額。州の融資・税制優遇は含まない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recruit documented acquisition of 100% ownership of Indeed."
+      }
     },
     {
       "id": "de-fujifilm-inkjet-2022",
@@ -130,9 +138,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2022-03-28",
       "date_precision": "day",
-      "status": "under_construction",
-      "status_date": "2023-05-03",
-      "status_source": "https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+      "status": "operating",
+      "status_date": "2025",
+      "status_source": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -175,7 +183,7 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20250627191731/https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf"
         },
         {
           "url": "https://holdings.fujifilm.com/ja",
@@ -187,11 +195,43 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.tai.inc/project/digital-printing-plant-construction/",
+          "title": "Digital Printing Plant Construction",
+          "publisher": "TAI",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/",
+          "title": "Fujifilm company profile and 2025 commissioning update",
+          "publisher": "Ink World Magazine",
+          "date": "2025",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
-      "notes": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period.",
-      "notes_ja": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。"
+      "notes": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period. Ink World subsequently reported commissioning of the second phase.",
+      "notes_ja": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。その後、Ink Worldが第2期設備の稼働開始を報じた。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with TAI evidence. Added or replaced a citation with Ink World Magazine evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "md-shimadzu-innovation-2015",
@@ -334,14 +374,14 @@
       "id": "me-aqua-ventus-2020",
       "parent_en": "Mitsubishi Corporation",
       "parent_ja": "三菱商事株式会社",
-      "investing_entity": "Diamond Offshore Wind",
+      "investing_entity": "New England Aqua Ventus, LLC",
       "target": null,
       "partners": "RWE Renewables",
       "state_code": "ME",
       "city": "Monhegan",
-      "lat": 43.765,
-      "lon": -69.316,
-      "geo_precision": "city",
+      "lat": 43.708412,
+      "lon": -69.311023,
+      "geo_precision": "site",
       "project_en": "New England Aqua Ventus floating offshore wind demonstration",
       "project_ja": "モンヒーガン島沖浮体式洋上風力実証事業",
       "sector_naics2": "22",
@@ -353,13 +393,13 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 50,
+      "jp_value_usd_m": 50,
       "announce_date": "2020-08-05",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status_date": "2024-12",
+      "status_source": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -403,11 +443,71 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf",
+          "title": "D1 Offshore Wind Symposium: New England Aqua Ventus update",
+          "publisher": "Diamond Offshore Wind",
+          "date": "2022-06",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://americas.rwe.com/press/2023-07-03-rwe-sells-its-shares-in-maine-offshore-wind-projects/",
+          "title": "RWE Sells its Shares in Maine Offshore Wind Projects",
+          "publisher": "RWE",
+          "date": "2023-07-03",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://offshorewindpowerhub.org/project/new-england-aqua-ventus",
+          "title": "New England Aqua Ventus project tracker",
+          "publisher": "Clean Energy States Alliance",
+          "date": null,
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology",
+          "title": "EA-2049: New England Aqua Ventus I environmental assessment",
+          "publisher": "U.S. Department of Energy",
+          "date": "2024-12",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
-      "confidence": "high",
-      "notes": "The $100 million is the announced developer partnership commitment. The separately reported $147 million includes federal funds. Japanese equity share was undisclosed. The mapped point is the nearest island, not the offshore turbine site.",
-      "notes_ja": "1億ドルは開発事業者の拠出予定額。別途報じられた1億4,700万ドルには連邦資金を含む。日本側の持分比率は非公表。地図の座標は最寄りの島を示す。"
+      "confidence": "low",
+      "notes": "The $100 million is the developers’ announced commitment. The June 2022 developer presentation identifies a 50/50 Diamond–RWE joint venture. RWE agreed to sell its share to Diamond in July 2023. The project tracker lists the power contract as terminated without a date. Project cancellation or completion was not established. In December 2024, the U.S. Department of Energy reported that it had ended funding and canceled its environmental assessment. The developer still lists the project. The investment is omitted from totals pending evidence that the project remained active.",
+      "notes_ja": "1億ドルは開発事業者の拠出予定額。2022年6月の事業者資料では、ダイヤモンドとRWEの出資比率は各50％。2023年7月にRWEは持分をダイヤモンドに売却することで合意した。事業データベースは売電契約の終了を記載しているが、終了日は不明。事業の中止・完成は確認できていない。米エネルギー省は2024年12月、資金提供を終了し、環境評価を中止したと発表した。事業者の事業一覧には引き続き掲載されている。事業の継続を示す資料が得られるまで集計対象外とする。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Added or replaced a citation with Diamond Offshore Wind evidence. Added or replaced a citation with RWE evidence. Added or replaced a citation with Clean Energy States Alliance evidence. Developer presentation documents a 50/50 ownership split and the project tracker identifies the offshore site. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "dc-mori-601mass-2022",
@@ -426,7 +526,7 @@
       "sector_naics2": "53",
       "record_kind": "real_estate",
       "value_usd_m": 531,
-      "value_basis": "transaction_equity",
+      "value_basis": "reported_cost",
       "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
@@ -488,7 +588,13 @@
       ],
       "confidence": "high",
       "notes": "Gross price for the entire property. Boston Properties reports an August 30 closing, which preceded the first public report located.",
-      "notes_ja": "物件全体の売買価格。売主の開示によると、初報に先立つ8月30日に取引が完了。"
+      "notes_ja": "物件全体の売買価格。売主の開示によると、初報に先立つ8月30日に取引が完了。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The disclosed price was consideration for the physical property. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "pa-nippon-mon-valley-2024",
@@ -535,7 +641,8 @@
             "value",
             "date",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
@@ -556,7 +663,13 @@
       ],
       "confidence": "medium",
       "notes": "Announced in the U.S. on August 28 and dated August 29 in Japan. The financing and work were conditional on Nippon Steel’s acquisition closing.",
-      "notes_ja": "米国での初報は8月28日、日本の発表資料は8月29日付。実施は日本製鉄によるUSスチール買収の完了が条件。"
+      "notes_ja": "米国での初報は8月28日、日本の発表資料は8月29日付。実施は日本製鉄によるUSスチール買収の完了が条件。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "pa-nippon-mon-valley-2025",
@@ -617,7 +730,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260224072103/https://www.axios.com/local/pittsburgh/2025/05/30/trump-pittsburgh-steel-rally-2025"
         },
         {
           "url": "https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437",
@@ -631,12 +744,18 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20260825102541/https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437"
         }
       ],
       "confidence": "medium",
       "notes": "Regional commitment first publicly reported in May 2025. The reported package covered the proposed hot strip mill and work elsewhere at Mon Valley, including slag handling. The later board authorization replaces the main mill component of this package. The earlier package is removed from totals to avoid overlap.",
-      "notes_ja": "地域全体への投資方針は2025年5月に初報。熱間圧延設備とスラグ処理などの関連工事を含む。後の取締役会決議で主力設備の計画が更新されたため、重複する旧計画は集計対象外。"
+      "notes_ja": "地域全体への投資方針は2025年5月に初報。熱間圧延設備とスラグ処理などの関連工事を含む。後の取締役会決議で主力設備の計画が更新されたため、重複する旧計画は集計対象外。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "pa-nippon-mon-valley-hotstrip-2026",
@@ -681,9 +800,9 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
-            "parent"
+            "parent",
+            "date"
           ],
           "archived_url": null
         },
@@ -717,7 +836,13 @@
       ],
       "confidence": "high",
       "notes": "U.S. announcement was October 22 local time. Approximately $3 billion is the board-approved hot strip mill budget. November reporting documents public permitting proceedings. Related projects are counted separately only when their cost and scope are identifiable.",
-      "notes_ja": "米国での発表日は現地時間10月22日。約30億ドルは取締役会が承認した熱間圧延設備の予算。11月には環境許認可の公聴会が開かれた。関連事業は金額と工事範囲を特定できる場合に別計上。"
+      "notes_ja": "米国での発表日は現地時間10月22日。約30億ドルは取締役会が承認した熱間圧延設備の予算。11月には環境許認可の公聴会が開かれた。関連事業は金額と工事範囲を特定できる場合に別計上。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ny-sumitomo-tonawanda-2016",
@@ -737,7 +862,7 @@
       "record_kind": "expansion",
       "value_usd_m": 87,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "at_least",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -791,11 +916,31 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www4.erie.gov/exec/press/erie-county-announces-establishment-task-force-address-consequences-closure-sumitomo-rubber",
+          "title": "Erie County announces closure task force",
+          "publisher": "Erie County Executive",
+          "date": "2024-11-26",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "medium",
       "notes": "Tonawanda tire production ended November 7, 2024. The incentives case relates to the 2017 project. The schema has no shutdown status and the closure does not establish cancellation of the earlier capital spending.",
-      "notes_ja": "トナワンダ工場は2024年11月7日にタイヤ生産を終了。優遇措置の審査資料は2017年の事業に言及。工場閉鎖は当初の設備投資が中止されたことを示すものではない。"
+      "notes_ja": "トナワンダ工場は2024年11月7日にタイヤ生産を終了。優遇措置の審査資料は2017年の事業に言及。工場閉鎖は当初の設備投資が中止されたことを示すものではない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Erie County Executive evidence. The $87 million plan was announced, but later incentive and closure documents do not verify realization of the full plan. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. The state authority’s minutes describe at least $87 million."
+      }
     },
     {
       "id": "ma-olympus-westborough-2021",
@@ -839,7 +984,6 @@
           "date": "2019",
           "type": "primary",
           "supports": [
-            "value",
             "date",
             "location"
           ],
@@ -871,9 +1015,15 @@
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million.",
-      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。"
+      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "The company’s opening release provides the nearly $45 million figure; the incentive proceedings establish project timing. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "md-hitachi-rail-factory-2022",
@@ -945,8 +1095,6 @@
           "date": "2025-09-08",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -956,7 +1104,13 @@
       ],
       "confidence": "high",
       "notes": "Original facility plan. The opening disclosure reports a cumulative $100 million.",
-      "notes_ja": "工場新設の当初計画。開所時に累計1億ドルの投資額を公表。"
+      "notes_ja": "工場新設の当初計画。開所時に累計1億ドルの投資額を公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "md-hitachi-rail-factory-2025",
@@ -1024,7 +1178,13 @@
       ],
       "confidence": "high",
       "notes": "The completed factory includes more than $30 million in digital enhancements. The $100 million is cumulative and supersedes the $70 million announcement.",
-      "notes_ja": "完成した工場には3,000万ドル超のデジタル設備投資を含む。累計1億ドルは当初発表の7,000万ドルを更新。"
+      "notes_ja": "完成した工場には3,000万ドル超のデジタル設備投資を含む。累計1億ドルは当初発表の7,000万ドルを更新。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "pa-mitsubishi-electric-switchgear-2024",
@@ -1083,7 +1243,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -1105,7 +1264,13 @@
       ],
       "confidence": "high",
       "notes": "State announcement covers the new switchgear factory and expanded power electronics facilities. The announced figure includes both components. The main factory opened in October 2026.",
-      "notes_ja": "州の発表額は開閉装置工場の新設とパワーエレクトロニクス拠点の拡張を含む。主施設は2026年10月に開所。"
+      "notes_ja": "州の発表額は開閉装置工場の新設とパワーエレクトロニクス拠点の拡張を含む。主施設は2026年10月に開所。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+      }
     },
     {
       "id": "ny-mitsui-50-hudson-2017",
@@ -1177,14 +1342,21 @@
           "type": "primary",
           "supports": [
             "status",
-            "location"
+            "location",
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget.",
-      "notes_ja": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。"
+      "confidence": "medium",
+      "notes": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget. The completion release gives a different total exceeding ¥600 billion at a stated ¥145 per dollar. The September 2017 amount represents original capitalization.",
+      "notes_ja": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。竣工発表では総事業費が6,000億円超（1ドル145円換算）とされている。ここでの金額は2017年9月公表の当初資金調達額。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Recorded the evidence qualification in both languages. The company disclosed a higher total at completion; the ledger entry retains its original capital basis. Updated source support, dates, or available archive links."
+      }
     },
     {
       "id": "ma-mori-back-bay-2016",
@@ -1304,7 +1476,7 @@
       "sector_naics2": "53",
       "record_kind": "real_estate",
       "value_usd_m": 350,
-      "value_basis": "transaction_equity",
+      "value_basis": "reported_cost",
       "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
@@ -1315,51 +1487,53 @@
       "announce_date": "2024-08-05",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2025-01-08",
-      "status_source": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
+      "status_date": "2025-05-05",
+      "status_source": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-enters-350-million-transaction-uniqlo",
-          "title": "Vornado’s Retail JV Enters into $350 Million Transaction with UNIQLO",
+          "url": "https://investors.vno.com/static-files/bbeba2ee-e8d6-4802-9a35-b7e6d8c0cba9",
+          "title": "Vornado Retail JV enters $350 million transaction with UNIQLO",
           "publisher": "Vornado Realty Trust",
           "date": "2024-08-05",
           "type": "primary",
           "supports": [
             "value",
             "date",
-            "location",
-            "parent"
+            "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://commercialobserver.com/2024/08/vornado-joint-venture-sells-portion-of-666-fifth-avenue-uniqlo-350m/",
           "title": "Vornado Joint Venture Sells Portion of 666 Fifth Avenue to Uniqlo for $350M",
           "publisher": "Commercial Observer",
-          "date": "2024-08-06",
+          "date": "2024-08-05",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "location",
+            "date"
           ],
           "archived_url": null
         },
         {
-          "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
-          "title": "Vornado’s Retail JV Completes $350 Million Transaction with UNIQLO",
+          "url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de",
+          "title": "Vornado Form 8-K supplement confirming closing",
           "publisher": "Vornado Realty Trust",
-          "date": "2025-01-08",
+          "date": "2025-05-05",
           "type": "primary",
           "supports": [
             "value",
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.fastretailing.com/jp/",
@@ -1375,7 +1549,13 @@
       ],
       "confidence": "high",
       "notes": "Purchase price covers space within the U.S. flagship store. The transaction closed in January 2025.",
-      "notes_ja": "米国旗艦店の一部区画の取得額。取引は2025年1月に完了。"
+      "notes_ja": "米国旗艦店の一部区画の取得額。取引は2025年1月に完了。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Vornado Realty Trust evidence. Condominium acquisition is priced as real property. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "pa-hitachi-energy-switchgear-2024",
@@ -1404,9 +1584,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2024-09-23",
       "date_precision": "day",
-      "status": "announced",
-      "status_date": "2025-04-08",
-      "status_source": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+      "status": "operating",
+      "status_date": "2026-09",
+      "status_source": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
       "jobs_announced": 100,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1433,17 +1613,35 @@
           "date": "2025-04-08",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+          "title": "Westmoreland County economic development updates, fall 2026",
+          "publisher": "Westmoreland County",
+          "date": "2026-09",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
-      "confidence": "high",
-      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program.",
-      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。"
+      "confidence": "medium",
+      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
+      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "The state confirms the expanded program, while the company is the source for the original Pennsylvania amount. Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "pa-hitachi-energy-switchgear-2025",
@@ -1472,9 +1670,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2025-04-08",
       "date_precision": "day",
-      "status": "announced",
-      "status_date": "2025-04-08",
-      "status_source": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+      "status": "operating",
+      "status_date": "2026-09",
+      "status_source": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
       "jobs_announced": 100,
       "supersedes": "pa-hitachi-energy-switchgear-2024",
       "allocation_rule": "site",
@@ -1507,11 +1705,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
+          "title": "Westmoreland County economic development updates, fall 2026",
+          "publisher": "Westmoreland County",
+          "date": "2026-09",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
-      "notes": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable.",
-      "notes_ja": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。"
+      "notes": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
+      "notes_ja": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "ny-mitsui-55-hudson-2015",
@@ -1652,87 +1870,6 @@
       }
     },
     {
-      "id": "ma-shimizu-boylston-2022",
-      "parent_en": "Shimizu Corporation",
-      "parent_ja": "清水建設株式会社",
-      "investing_entity": "Shimizu Realty Development (U.S.A.), Inc.",
-      "target": null,
-      "partners": "Capital Security Advisors, Brickman Associates",
-      "state_code": "MA",
-      "city": "Boston",
-      "lat": 42.36,
-      "lon": -71.059,
-      "geo_precision": "city",
-      "project_en": "535–545 Boylston Street office property purchase",
-      "project_ja": "ボイルストン通り535・545番地のオフィスビル取得",
-      "sector_naics2": "53",
-      "record_kind": "real_estate",
-      "value_usd_m": 148,
-      "value_basis": "transaction_equity",
-      "value_qualifier": "exact",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2022-02-22",
-      "date_precision": "day",
-      "status": "closed_deal",
-      "status_date": "2022-02-22",
-      "status_source": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
-          "title": "Capital Security Advisors, Brickman Associates, and Shimizu Jointly Acquire Two Office Buildings in Boston",
-          "publisher": "Shimizu Corporation",
-          "date": "2022-02-22",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition",
-          "title": "DLA Piper represents Shimizu Realty Development in its US$148 million acquisition of 535–545 Boylston Street",
-          "publisher": "DLA Piper",
-          "date": "2022-02-28",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.shimz.co.jp/company/about/news-release/2022/2021066.html",
-          "title": "米国ボストンの賃貸オフィスビル2棟を共同取得",
-          "publisher": "Shimizu Corporation",
-          "date": "2022-02-22",
-          "type": "primary",
-          "supports": [
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "medium",
-      "notes": "Deal counsel gave the precise $148 million purchase price. Shimizu rounded it to $150 million. The planned $8 million upgrade is outside the transaction price. Japanese equity share was undisclosed.",
-      "notes_ja": "取引を担当した法律事務所が売買価格を1億4,800万ドルと公表。清水建設の発表は約1億5,000万ドル。改修予定額800万ドルは取得額に含まない。日本側持分比率は非公表。"
-    },
-    {
       "id": "ma-mori-15-necco-2023",
       "parent_en": "Mori Trust",
       "parent_ja": "森トラスト株式会社",
@@ -1862,14 +1999,14 @@
       "record_kind": "expansion",
       "value_usd_m": 80,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2017-11-27",
+      "announce_date": "2017-09-20",
       "date_precision": "day",
       "status": "unconfirmed",
       "status_date": null,
@@ -1886,7 +2023,6 @@
           "date": "2017-11-27",
           "type": "primary",
           "supports": [
-            "date",
             "location",
             "parent"
           ],
@@ -1900,7 +2036,6 @@
           "type": "secondary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -1925,13 +2060,11 @@
           "date": "2020-10-21",
           "type": "secondary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "https://web.archive.org/web/20241013064057/https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/"
         },
         {
           "url": "https://www.hgpauction.com/auctions/307215/airm/",
@@ -1940,15 +2073,35 @@
           "date": "2026-11-03",
           "type": "primary",
           "supports": [
-            "status",
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.mass.gov/doc/edip-fy2018-annual-report/download",
+          "title": "Massachusetts FY2018 EDIP annual report",
+          "publisher": "Massachusetts Office of Business Development",
+          "date": "2018",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
-      "confidence": "high",
-      "notes": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff.",
-      "notes_ja": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。"
+      "confidence": "medium",
+      "notes": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff. The state lists the project with a September 20, 2017 award date. The linked successor is the counted record for the same project.",
+      "notes_ja": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。州の報告書では認定日は2017年9月20日。同じ事業の後続レコードが集計対象となる。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Added or replaced a citation with Massachusetts Office of Business Development evidence. Corrected first public disclosure. Corrected the amount to an approximate projection and identified the already superseding record. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+      }
     },
     {
       "id": "ma-astellas-westborough-2020",
@@ -2087,8 +2240,8 @@
       "announce_date": "2023-06-26",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2023-06",
-      "status_source": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
+      "status_date": "2023-08-03",
+      "status_source": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2104,21 +2257,24 @@
             "value",
             "date",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
         {
-          "url": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
-          "title": "SL Green 2024 Annual Report, investments in unconsolidated joint ventures",
+          "url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f",
+          "title": "SL Green Realty Form 10-Q for the quarter ended June 30, 2023",
           "publisher": "SL Green Realty",
-          "date": "2025-02-18",
+          "date": "2023-08-03",
           "type": "primary",
           "supports": [
             "location",
-            "status"
+            "status",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://commercialobserver.com/2023/06/japanese-firm-mori-trust-buys-minority-stake-in-245-park-as-first-nyc-investment/",
@@ -2132,11 +2288,33 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.mori-trust.co.jp/news/2023/20230626/",
+          "title": "森トラスト 米国マンハッタンのオフィスビルへの投資・リノベーション事業参画について",
+          "publisher": "Mori Trust",
+          "date": "2023-06-26",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "ja"
         }
       ],
       "confidence": "medium",
-      "notes": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase.",
-      "notes_ja": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。"
+      "notes": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase. The property venture share was 49.9%. The converted amount represents Mori Trust’s own disclosed commitment, so no further pro-rata deduction is applied.",
+      "notes_ja": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。不動産共同事業での持分は49.9％。換算額は森トラスト自身が公表した投資予定額であり、持分比率による再按分は行わない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with SL Green Realty evidence. Added or replaced a citation with Mori Trust evidence. Updated the dated status evidence. The seller’s filing confirms acquisition of a 49.9% property venture interest. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "pa-nippon-edgar-thomson-slag-2025",
@@ -2217,7 +2395,13 @@
       ],
       "confidence": "high",
       "notes": "This is the independently budgeted slag recycling project. The $3 billion board-approved hot strip mill budget is for a separate capital project. The February 2026 air permit establishes approval to build.",
-      "notes_ja": "独立した予算があるスラグ再資源化事業。取締役会が承認した30億ドルの熱間圧延設備は別事業。2026年2月の大気関連許可で建設承認を確認。"
+      "notes_ja": "独立した予算があるスラグ再資源化事業。取締役会が承認した30億ドルの熱間圧延設備は別事業。2026年2月の大気関連許可で建設承認を確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      }
     },
     {
       "id": "ny-sumitomo-tonawanda-building-2021",
@@ -2235,7 +2419,7 @@
       "project_ja": "トナワンダ工場の建屋・設備増設",
       "sector_naics2": "32",
       "record_kind": "expansion",
-      "value_usd_m": 129,
+      "value_usd_m": 126,
       "value_basis": "announced_total",
       "value_qualifier": "exact",
       "orig_currency": null,
@@ -2244,8 +2428,8 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2021",
-      "date_precision": "year",
+      "announce_date": "2021-10-26",
+      "date_precision": "day",
       "status": "unconfirmed",
       "status_date": null,
       "status_source": null,
@@ -2261,7 +2445,6 @@
           "date": "2025-04-03",
           "type": "primary",
           "supports": [
-            "date",
             "location",
             "status"
           ],
@@ -2274,8 +2457,6 @@
           "date": "2024-11-07",
           "type": "secondary",
           "supports": [
-            "value",
-            "date",
             "location",
             "status",
             "parent"
@@ -2289,16 +2470,51 @@
           "date": "2022-07",
           "type": "secondary",
           "supports": [
-            "value",
             "location",
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.ecidany.com/app/file/1616",
+          "title": "ECIDA October 2021 board packet and Sumitomo public hearing",
+          "publisher": "Erie County Industrial Development Agency",
+          "date": "2021-10-27",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "parent",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en"
+        },
+        {
+          "url": "https://www.ecidany.com/documents/2022%20Polices%20and%20Reports/2021%20Public%20Authorities%20Report.pdf",
+          "title": "2021 Public Authorities Report",
+          "publisher": "Erie County Industrial Development Agency",
+          "date": "2021",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "medium",
-      "notes": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified.",
-      "notes_ja": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。"
+      "notes": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified. The initial incentive proposal was $126 million. Later coverage reported a $129 million plan in 2022. The expansion was publicly discussed by the October 26, 2021 hearing.",
+      "notes_ja": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。当初の優遇措置申請に記載された投資額は1億2,600万ドル。2022年の計画額はその後の報道で1億2,900万ドルとされた。2021年10月26日の公聴会までに計画が公表された。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added or replaced a citation with Erie County Industrial Development Agency evidence. Corrected first public disclosure. The public hearing preceded the board vote; the 2021 agency report identifies a $126 million initial investment. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+      }
     },
     {
       "id": "ny-mori-building-one-vanderbilt-2024",
@@ -2329,26 +2545,26 @@
       "date_precision": "day",
       "status": "closed_deal",
       "status_date": "2024-11-21",
-      "status_source": "https://slgreen.gcs-web.com/node/30196/pdf",
+      "status_source": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://slgreen.gcs-web.com/node/30196/pdf",
+          "url": "https://slgreen.gcs-web.com/news-releases/news-release-details/sl-green-and-mori-building-co-ltd-complete-investment-one",
           "title": "SL Green and Mori Building Complete Investment in One Vanderbilt Avenue",
           "publisher": "SL Green Realty",
           "date": "2024-11-21",
           "type": "primary",
           "supports": [
             "date",
-            "value",
             "location",
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "language": "en"
         },
         {
           "url": "https://www.mori.co.jp/en/press/release/mori_building_acquires_stake_i/",
@@ -2379,8 +2595,14 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property.",
-      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。"
+      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased. Net proceeds already reflect only that interest.",
+      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分。純受取額は当該持分のみの金額。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The buyer documents an 11% interest. Recorded the evidence qualification in both languages. Recovered the cited document through the web reader."
+      }
     }
   ],
   "exclusions": [
@@ -2538,6 +2760,25 @@
         "https://corp.shiseido.com/en/news/detail.html?n=00000000001922",
         "https://www.east-windsor.nj.us/news/post/712/"
       ]
+    },
+    {
+      "id": "ma-shimizu-boylston-2022",
+      "candidate": "535–545 Boylston Street office property purchase",
+      "state_code": "MA",
+      "parent_en": "Shimizu Corporation",
+      "value_usd_m": 148,
+      "reason": "The joint property acquisition is documented, but published disclosures do not establish 10% Japanese voting equity in the acquiring entity.",
+      "urls": [
+        "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+        "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition",
+        "https://www.shimz.co.jp/company/about/news-release/2022/2021066.html"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "The joint property acquisition is documented, but published disclosures do not establish 10% Japanese voting equity in the acquiring entity."
+      }
     }
   ],
   "handoffs": [
