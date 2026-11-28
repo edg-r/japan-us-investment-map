@@ -1,0 +1,3101 @@
+{
+  "shard": "Greenfield, expansion, joint venture and real estate events sited in Texas, Oklahoma, Arizona, New Mexico, Colorado, Utah, Nevada, Idaho, Montana, Wyoming",
+  "researcher_model": "gpt-6.2-sol",
+  "completed": "2026-11-28T08:57:10.242Z",
+  "records": [
+    {
+      "id": "AZ-fujifilm-mesa-2022",
+      "parent_en": "FUJIFILM Holdings Corporation",
+      "parent_ja": "富士フイルムホールディングス株式会社",
+      "investing_entity": "FUJIFILM Electronic Materials, U.S.A., Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "AZ",
+      "city": "Mesa",
+      "lat": 33.399355,
+      "lon": -111.715968,
+      "geo_precision": "city",
+      "project_en": "Mesa semiconductor materials expansion",
+      "project_ja": "メサ半導体材料製造・研究施設の拡張",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 88,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019-03-01",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-10-13",
+      "status_source": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/fujifilm-is-breaking-ground-to-expand-its-electronic-materials-facility-in-mesa-arizona-300804983.html",
+          "title": "Fujifilm Is Breaking Ground To Expand Its Electronic Materials Facility In Mesa, Arizona",
+          "publisher": "FUJIFILM Electronic Materials",
+          "date": "2019-03-01",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/Fujifilm-Completes-88-Million-Expansion-of-its-Facility-in-Mesa-Arizona-to-Supply-the-Semiconductor-Industry.html",
+          "title": "Fujifilm Completes $88 Million Expansion of its Facility in",
+          "publisher": "FUJIFILM Electronic Materials",
+          "date": "2022-03-30",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground",
+          "title": "2 million-square-foot industrial park near Mesa Gateway Airport breaks ground - Axios Phoenix",
+          "publisher": "Axios",
+          "date": "2022-06-29",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
+          "title": "Fujifilm to Expand CMP Slurry Production Capacity in the United States | The News Hub | FUJIFILM Americas",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2026-10-13",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
+          "title": "会社概要 | 富士フイルムホールディングス株式会社",
+          "publisher": "FUJIFILM Holdings Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 2019 release gave $91 million across Arizona and Rhode Island. The $88 million here is the Mesa-specific completion figure.",
+      "notes_ja": "2019年発表の9,100万ドルはアリゾナ州とロードアイランド州の合計。メサ拠点分は完成時に公表された8,800万ドル。"
+    },
+    {
+      "id": "CO-terumo-douglas-2022",
+      "parent_en": "Terumo Corporation",
+      "parent_ja": "テルモ株式会社",
+      "investing_entity": "Terumo Blood and Cell Technologies",
+      "target": null,
+      "partners": null,
+      "state_code": "CO",
+      "city": "Littleton",
+      "lat": 39.590375,
+      "lon": -105.020084,
+      "geo_precision": "city",
+      "project_en": "Douglas County plasma collection kit plant",
+      "project_ja": "ダグラス郡の血漿採取キット製造工場",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 250,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-05-25",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-07-10",
+      "status_source": "https://www.terumo.com/newsrelease/detail/20240710/6226",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.terumo.com/newsrelease/detail/20220525/5271",
+          "title": "Terumo Blood and Cell Technologies Inaugurates Second Manufacturing Facility in Colorado | Terumo",
+          "publisher": "Terumo",
+          "date": "2022-05-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.cleanroomtechnology.com/terumo-builds-facility-for-new-fda-approved-plasma-collection-kit-201477",
+          "title": "Terumo builds facility for new FDA-approved plasma collection kit",
+          "publisher": "Cleanroom Technology",
+          "date": "2022-06-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.terumo.com/newsrelease/detail/20240710/6226",
+          "title": "Terumo Blood and Cell Technologies celebrates 60 years as a community-first Colorado company | Terumo",
+          "publisher": "Terumo",
+          "date": "2024-07-10",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.terumo.co.jp/about/who-we-are",
+          "title": "会社概要 | 企業情報 | テルモ",
+          "publisher": "Terumo Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The opening announcement is the earliest project-specific disclosure located. The site has a Littleton mailing address.",
+      "notes_ja": "確認できた案件固有の最初の公表資料は開所時の発表。工場の郵便住所はリトルトン。"
+    },
+    {
+      "id": "tx-daikin-waller",
+      "parent_en": "Daikin Industries, Ltd.",
+      "parent_ja": "ダイキン工業株式会社",
+      "investing_entity": "Daikin North America, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Waller",
+      "lat": 30.072394,
+      "lon": -95.931551,
+      "geo_precision": "city",
+      "project_en": "Daikin Texas Technology Park",
+      "project_ja": "ダイキン・テキサス・テクノロジー・パーク新設",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 417,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2015-01-06",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026",
+      "status_source": "https://www.northamerica-daikin.com/assets/files/2026-daikin-u-s-business-and-innovation-report.pdf",
+      "jobs_announced": 4000,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.daikintexastechnologypark.com/article/daikin-industries-announces-expansion-and-consolidation-of-goodman-global-operations-in-houston-texas",
+          "title": "Daikin | World's No. 1 air conditioning company",
+          "publisher": "Daikin",
+          "date": "2015-01-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.chron.com/neighborhood/katy/news/article/Daikin-breaks-ground-on-new-plant-off-Grand-6199618.php",
+          "title": "Daikin breaks ground on new plant off Grand Parkway",
+          "publisher": "Houston Chronicle",
+          "date": "2015-04-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.constructiondive.com/news/hvac-manufacturer-daikin-completes-417m-houston-area-campus/444213/",
+          "title": "HVAC manufacturer Daikin completes $417M Houston-area campus | Construction Dive",
+          "publisher": "Construction Dive",
+          "date": "2017-06-05",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.daikin.co.jp/corporate/overview/summary/data",
+          "title": "概要データ | ダイキンについて | ダイキン工業株式会社",
+          "publisher": "Daikin Industries, Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.northamerica-daikin.com/assets/files/2026-daikin-u-s-business-and-innovation-report.pdf",
+          "title": "American Impact: Business and Innovation Report 2026",
+          "publisher": "Daikin",
+          "date": "2026",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The initial commitment was approximately $417 million. Later sources give different figures for the same campus. A distinct restatement is unverified.",
+      "notes_ja": "当初発表は約4億1,700万ドル。後年の資料では同じ施設に異なる金額が示されるが、改定発表の有無は未確認。"
+    },
+    {
+      "id": "MT-pastamontana-line-2017",
+      "parent_en": "NIPPN Corporation",
+      "parent_ja": "株式会社ニップン",
+      "investing_entity": "Pasta Montana, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "MT",
+      "city": "Great Falls",
+      "lat": 47.502518,
+      "lon": -111.29997,
+      "geo_precision": "city",
+      "project_en": "Great Falls pasta processing line",
+      "project_ja": "グレートフォールズのパスタ製造ライン増設",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 6.5,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2017-08-23",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2017-08-23",
+      "status_source": "https://theelectricgf.com/2017/08/23/pasta-montana-opens-6-5-million-processing-line-in-great-falls/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/pasta-montana-celebrates-opening-of-new-65m-processing-line-marking-20th-anniversary-in-great-falls-montana-300508718.html",
+          "title": "Pasta Montana Celebrates Opening of New $6.5M Processing Line, Marking 20th Anniversary in Great Falls, Montana",
+          "publisher": "Pasta Montana",
+          "date": "2017-08-23",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://theelectricgf.com/2017/08/23/pasta-montana-opens-6-5-million-processing-line-in-great-falls/",
+          "title": "Pasta Montana opens $6.5 million processing line in Great Falls | The Electric",
+          "publisher": "The Electric",
+          "date": "2017-08-23",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nippn.co.jp/company/outline/",
+          "title": "会社概要｜企業情報｜株式会社ニップン",
+          "publisher": "NIPPN Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Legacy below-threshold event. The parent was named Nippon Flour Mills at announcement.",
+      "notes_ja": "旧版から引き継いだ基準額未満の案件。発表当時の親会社名は日本製粉株式会社。"
+    },
+    {
+      "id": "tx-toyota-sanantonio-drivetrain",
+      "parent_en": "Toyota Motor Corporation",
+      "parent_ja": "トヨタ自動車株式会社",
+      "investing_entity": "Toyota Motor Manufacturing, Texas, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "San Antonio",
+      "lat": 29.462809,
+      "lon": -98.524635,
+      "geo_precision": "city",
+      "project_en": "San Antonio rear-axle and drivetrain parts plant",
+      "project_ja": "サンアントニオ工場の駆動系部品生産棟増設",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 531,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-06-21",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-10-29",
+      "status_source": "https://www.goodwillsa.org/toyota-texas-celebrates-workforce-and-community-milestones/",
+      "jobs_announced": 411,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/",
+          "title": "Toyota Texas to Expand and Add More Than 400 New Jobs - Toyota USA Newsroom",
+          "publisher": "Toyota",
+          "date": "2024-06-21",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.expressnews.com/business/article/toyota-texas-san-antonio-rear-axle-plant-21938809.php/",
+          "title": "Toyota Texas checking off boxes at its new rear axle plant",
+          "publisher": "San Antonio Express-News",
+          "date": "2026-03-02",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.goodwillsa.org/toyota-texas-celebrates-workforce-and-community-milestones/",
+          "title": "Toyota Texas Celebrates Workforce and Community Milestones",
+          "publisher": "Goodwill San Antonio (Toyota release)",
+          "date": "2026-10-29",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社案内 | 会社概要 | 企業情報 | トヨタ自動車株式会社 公式企業サイト",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Toyota announced more than 400 jobs. Actual production by the cutoff remains unverified.",
+      "notes_ja": "当初の雇用計画は400人超。基準日までの生産開始実績は未確認。"
+    },
+    {
+      "id": "tx-aisin-cibolo-2019",
+      "parent_en": "Aisin Corporation",
+      "parent_ja": "株式会社アイシン",
+      "investing_entity": "AW Texas, Inc. (now AISIN Texas Corporation)",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Cibolo",
+      "lat": 29.564862,
+      "lon": -98.217401,
+      "geo_precision": "city",
+      "project_en": "Cibolo automatic transmission factory",
+      "project_ja": "シボロ自動変速機工場の新設",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 400,
+      "value_basis": "announced_total",
+      "value_qualifier": "up_to",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019-09-17",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2022",
+      "status_source": "https://www.experienceguadalupevalley.com/news/p/item/40630/aw-texas-begins-manufacturing-transmissions-in-cibolo-texas-an-uncommon-story-of-success",
+      "jobs_announced": 900,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.aisin.com/en/news/2019/005180.html",
+          "title": "Decision on New Plant in Cibolo, Texas (This is released by Aisin AW Co., Ltd. ) | AISIN CORPORATION Global Website",
+          "publisher": "Aisin",
+          "date": "2019-09-18",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-welcomes-major-toyota-investment-in-san-antonio",
+          "title": "Governor Abbott Welcomes Major Toyota Investment In San Antonio | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2019-09-17",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.experienceguadalupevalley.com/news/p/item/40630/aw-texas-begins-manufacturing-transmissions-in-cibolo-texas-an-uncommon-story-of-success",
+          "title": "AW Texas Begins Manufacturing Transmissions in Cibolo, Texas An Uncommon Story of Success",
+          "publisher": "Guadalupe Valley Economic Development",
+          "date": "2022",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.aisin.com/jp/profile/outline/",
+          "title": "会社概要 | 株式会社アイシン　公式企業サイト",
+          "publisher": "Aisin Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The April 2019 United States manufacturing announcement did not yet name the site. Cibolo was identified publicly in September.",
+      "notes_ja": "2019年4月の米国生産計画では立地未公表。シボロへの立地は同年9月に公表。"
+    },
+    {
+      "id": "tx-toyota-sanantonio-tundra-2019",
+      "parent_en": "Toyota Motor Corporation",
+      "parent_ja": "トヨタ自動車株式会社",
+      "investing_entity": "Toyota Motor Manufacturing, Texas, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "San Antonio",
+      "lat": 29.462809,
+      "lon": -98.524635,
+      "geo_precision": "city",
+      "project_en": "San Antonio truck assembly retooling",
+      "project_ja": "サンアントニオのトラック組立設備更新",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 391,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019-09-17",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2021-12-03",
+      "status_source": "https://pressroom.toyota.com/?generate_pdf=70831",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://global.toyota/en/newsroom/corporate/29711694.html",
+          "title": "Toyota Injects $391 Million New Investment In Its San Antonio Assembly Plant | Corporate | Global Newsroom | Toyota Motor Corporation Official Global Website",
+          "publisher": "Toyota",
+          "date": "2019-09-17",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-welcomes-major-toyota-investment-in-san-antonio",
+          "title": "Governor Abbott Welcomes Major Toyota Investment In San Antonio | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2019-09-17",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=70831",
+          "title": "Together with its 3,200 employees and special guests, including Texas Governor Greg Abbott and San Antonio Mayor Ron Nirenberg, TMMTX celebrated the official line off of the all-new Tundra and hybrid-powered Tundra (Spring 2022), the truck’s first-ever major model change at the South Side plant since it began assembling trucks in 2006.",
+          "publisher": "Toyota",
+          "date": "2021-12-03",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社案内 | 会社概要 | 企業情報 | トヨタ自動車株式会社 公式企業サイト",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Modernization of the existing truck assembly line.",
+      "notes_ja": "既存トラック組立ラインの近代化。"
+    },
+    {
+      "id": "tx-toyota-sanantonio-line2-2026",
+      "parent_en": "Toyota Motor Corporation",
+      "parent_ja": "トヨタ自動車株式会社",
+      "investing_entity": "Toyota Motor North America, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "San Antonio",
+      "lat": 29.462809,
+      "lon": -98.524635,
+      "geo_precision": "city",
+      "project_en": "San Antonio second vehicle assembly line",
+      "project_ja": "サンアントニオ工場の第2車両組立ライン増設",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 3600,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2026-07-06",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2026-07-06",
+      "status_source": "https://www.tpr.org/economy-and-labor/2026-07-06/toyota-brings-tacoma-production-back-to-san-antonio-accepts-303m-incentive-package-for-expansion?_amp=true",
+      "jobs_announced": 2000,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://global.toyota/en/newsroom/corporate/44599187.html?padid=ag478_from_popular",
+          "title": "Toyota Announces $3.6 Billion Investment in San Antonio Plant in Texas | Corporate | Global Newsroom | Toyota Motor Corporation Official Global Website",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-07-07",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.tpr.org/economy-and-labor/2026-07-06/toyota-brings-tacoma-production-back-to-san-antonio-accepts-303m-incentive-package-for-expansion?_amp=true",
+          "title": "Toyota brings Tacoma production back to San Antonio, accepts $303M incentive package for expansion | TPR",
+          "publisher": "Texas Public Radio",
+          "date": "2026-07-06",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社案内 | 会社概要 | 企業情報 | トヨタ自動車株式会社 公式企業サイト",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Second vehicle assembly line to support Tacoma production.",
+      "notes_ja": "タコマ生産用の第2車両組立ラインを増設する計画。"
+    },
+    {
+      "id": "tx-toyota-plano-hq-2014",
+      "parent_en": "Toyota Motor Corporation",
+      "parent_ja": "トヨタ自動車株式会社",
+      "investing_entity": "Toyota Motor North America, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Plano",
+      "lat": 33.050769,
+      "lon": -96.747944,
+      "geo_precision": "city",
+      "project_en": "Plano North American headquarters campus",
+      "project_ja": "プレイノ北米本社キャンパスの新設",
+      "sector_naics2": "55",
+      "record_kind": "real_estate",
+      "value_usd_m": 350,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2014-04-28",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2017-07-06",
+      "status_source": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://static.nhtsa.gov/odi/tsbs/2014/SB-10072422-2280.pdf",
+          "title": "# TOYOTA — Fast Facts",
+          "publisher": "Toyota (archived by NHTSA)",
+          "date": "2014",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-greg-abbott-toyotas-grand-opening-in-plano-symbolizes-the-success-",
+          "title": "Toyota’s Grand Opening In Plano Symbolizes The Success Of The Texas Growth Engine | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2017-07-06",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.cbsnews.com/texas/news/grand-opening-toyota-headquarters-plano/",
+          "title": "Grand Opening At New Toyota Headquarters In Plano - CBS Texas",
+          "publisher": "CBS Texas",
+          "date": "2017-07-06",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社案内 | 会社概要 | 企業情報 | トヨタ自動車株式会社 公式企業サイト",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Texas identifies $350 million for the facility. Toyota's broader $1 billion figure includes relocations.",
+      "notes_ja": "テキサス州が示す施設投資額は3億5,000万ドル。トヨタの約10億ドルには移転費用も含まれる。"
+    },
+    {
+      "id": "UT-nippn-utahflour-2023",
+      "parent_en": "NIPPN Corporation",
+      "parent_ja": "株式会社ニップン",
+      "investing_entity": "Utah Flour Milling, LLC",
+      "target": null,
+      "partners": "Panhandle Milling (PHM Brands)",
+      "state_code": "UT",
+      "city": "Richmond",
+      "lat": 41.923065,
+      "lon": -111.807823,
+      "geo_precision": "city",
+      "project_en": "Richmond flour mill and mix facility",
+      "project_ja": "リッチモンドの製粉・ミックス粉工場新設",
+      "sector_naics2": "31",
+      "record_kind": "joint_venture",
+      "value_usd_m": 100,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 25,
+      "jp_value_usd_m": 25,
+      "announce_date": "2023-05-15",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2025-09-24",
+      "status_source": "https://gfmilling.com/greenfield-milling-celebrates-two-major-milestones/",
+      "jobs_announced": 31,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.nippn.co.jp/en/news/detail/__icsFiles/afieldfile/2023/05/15/E-20230515.pdf",
+          "title": "May 15, 2023",
+          "publisher": "NIPPN",
+          "date": "2023-05-15",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.feedandgrain.com/grain-handling-processing/grain-facility-renovations-builds/news/15543064/utah-flour-milling-to-build-100m-facility-in-richmond",
+          "title": "Utah Flour Milling to build $100M facility in Richmond | Feed & Grain",
+          "publisher": "Feed & Grain",
+          "date": "2023-07-26",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://business.utah.gov/tax-credits/utah-flour-milling-expands-in-rural-utah/",
+          "title": "Utah Flour Milling Expands in Rural Utah - Governor's Office of Economic Development",
+          "publisher": "Utah Governor’s Office of Economic Opportunity",
+          "date": "2023-11-09",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.bakingbusiness.com/articles/64866-greenfield-millings-new-utah-mill-makes-debut",
+          "title": "Greenfield Milling’s new Utah mill makes debut | Baking Business",
+          "publisher": "Baking Business",
+          "date": "2025-09-24",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gfmilling.com/greenfield-milling-celebrates-two-major-milestones/",
+          "title": "Milling Facility in Richmond, Utah | Greenfield Milling",
+          "publisher": "Greenfield Milling",
+          "date": "2025-09-24",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nippn.co.jp/company/outline/",
+          "title": "会社概要｜企業情報｜株式会社ニップン",
+          "publisher": "NIPPN Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Version 1 recorded NIPPN's $25 million contribution. The $100 million full project was disclosed in July. Utah's $57 million figure covers projected investment under the incentive agreement.",
+      "notes_ja": "旧版の2,500万ドルはニップンの出資額。総事業費1億ドルは7月に公表。州の5,700万ドルは優遇措置契約に基づく投資見込額。"
+    },
+    {
+      "id": "nm-kuraray-calgon-bloomfield-2024",
+      "parent_en": "Kuraray Co., Ltd.",
+      "parent_ja": "株式会社クラレ",
+      "investing_entity": "Calgon Carbon Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "NM",
+      "city": "Bloomfield",
+      "lat": 36.743306,
+      "lon": -107.973937,
+      "geo_precision": "city",
+      "project_en": "Bloomfield activated carbon facility expansion",
+      "project_ja": "ブルームフィールド活性炭拠点の拡張",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 94,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-01-16",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024",
+      "status_source": "https://www.edd.newmexico.gov/wp-content/uploads/2026/03/JTIP-FY24-Awarded-companies.pdf",
+      "jobs_announced": 16,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://edd.newmexico.gov/press-releases/calgon-carbon-corp-picks-new-mexico-for-expansion/",
+          "title": "Calgon Carbon Corp. Picks New Mexico for Expansion - NM Economic Development Department",
+          "publisher": "New Mexico Economic Development Department",
+          "date": "2024-01-16",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.abqjournal.com/business/carbon-technology-company-announces-expansion-into-new-mexico/384996",
+          "title": "Carbon technology company announces expansion into New Mexico | Business | abqjournal.com",
+          "publisher": "Albuquerque Journal",
+          "date": "2024-01-16",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.edd.newmexico.gov/wp-content/uploads/2026/03/JTIP-FY24-Awarded-companies.pdf",
+          "title": "<table id=\"e1\">",
+          "publisher": "New Mexico Economic Development Department",
+          "date": "2024",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kuraray.com/jp-ja/company/overview/",
+          "title": "会社概要 | 株式会社クラレ",
+          "publisher": "Kuraray Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Estimated investment at the Bloomfield site over ten years. The asset purchase price was not disclosed separately.",
+      "notes_ja": "ブルームフィールド拠点での10年間の投資見込額。資産取得価格の個別公表はない。"
+    },
+    {
+      "id": "az-komatsu-mesa-service-2024",
+      "parent_en": "Komatsu Ltd.",
+      "parent_ja": "株式会社小松製作所",
+      "investing_entity": "Komatsu",
+      "target": null,
+      "partners": null,
+      "state_code": "AZ",
+      "city": "Mesa",
+      "lat": 33.399355,
+      "lon": -111.715968,
+      "geo_precision": "city",
+      "project_en": "Mesa mining equipment sales and service facility",
+      "project_ja": "メサ鉱山機械販売・整備拠点の新設",
+      "sector_naics2": "42",
+      "record_kind": "greenfield",
+      "value_usd_m": 80,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-06-28",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-03",
+      "status_source": "https://www.komatsu.com/en-us/newsroom/2026/komatsu-highlights-continued-north-american-manufacturing-and-service-investments",
+      "jobs_announced": 100,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.komatsu.com/en-us/newsroom/2024/komatsu-announces-expansion-plans-in-arizona",
+          "title": "Komatsu announces expansion plans in Arizona | Komatsu",
+          "publisher": "Komatsu",
+          "date": "2024-06-28",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://ktar.com/arizona-business/komatsu-east-valley-facility",
+          "title": "Komatsu breaks ground on significant East Valley expansion",
+          "publisher": "KTAR News",
+          "date": "2025-04",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.komatsu.com/en-us/newsroom/2026/komatsu-highlights-continued-north-american-manufacturing-and-service-investments",
+          "title": "Komatsu highlights continued North American manufacturing and service investments at CONEXPO-CON/AGG 2026 | Komatsu",
+          "publisher": "Komatsu",
+          "date": "2026-03",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/",
+          "title": "Komatsu Breaks Ground On Major New Mining Facility In Mesa",
+          "publisher": "Arizona Commerce Authority",
+          "date": "2025-04-02",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.komatsu.jp/ja/aboutus/profile",
+          "title": "会社概要｜コマツについて｜コマツ 企業サイト",
+          "publisher": "Komatsu Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The greenfield facility replaces a smaller Mesa site.",
+      "notes_ja": "メサの既存小規模拠点を移転・拡張する新施設。"
+    },
+    {
+      "id": "az-ntt-pecos-crismon-2025",
+      "parent_en": "NTT, Inc.",
+      "parent_ja": "NTT株式会社",
+      "investing_entity": "NTT DATA Group Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "AZ",
+      "city": "Mesa",
+      "lat": 33.399355,
+      "lon": -111.715968,
+      "geo_precision": "city",
+      "project_en": "Pecos and Crismon data center land purchase",
+      "project_ja": "メサのデータセンター用地取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 300,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-03",
+      "date_precision": "month",
+      "status": "closed_deal",
+      "status_date": "2025-03-29",
+      "status_source": "https://ktar.com/arizona-technology-news/ntt-data-group-buys-land",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://ktar.com/arizona-technology-news/ntt-data-group-buys-land",
+          "title": "NTT Data Group closes on 173 acres of Mesa land",
+          "publisher": "KTAR News",
+          "date": "2025-03-29",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/",
+          "title": "NTT acquires 173-acre planned data center park in Mesa, Arizona, for $300m - DCD",
+          "publisher": "Data Center Dynamics",
+          "date": "2025-03",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://mesa.legistar.com/LegislationDetail.aspx?GUID=1C637793-42B6-4D6D-B9B3-B34657005237&ID=8008694",
+          "title": "City of Mesa - File #: PZ 26033",
+          "publisher": "City of Mesa",
+          "date": "2026-05-13",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://group.ntt/jp/corporate/overview/index.html",
+          "title": "会社概要 | 会社情報 | NTT",
+          "publisher": "NTT, Inc.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "This is the completed land purchase for the PH10 proposal. Construction cost and data center operating status are separate.",
+      "notes_ja": "PH10計画の用地取得は完了。建設費とデータセンターの稼働状況は別。"
+    },
+    {
+      "id": "nv-panasonic-gigafactory-cells-2014",
+      "parent_en": "Panasonic Holdings Corporation",
+      "parent_ja": "パナソニック ホールディングス株式会社",
+      "investing_entity": "Panasonic Energy Corporation of North America",
+      "target": null,
+      "partners": "Tesla, Inc.",
+      "state_code": "NV",
+      "city": "Sparks",
+      "lat": 39.438385,
+      "lon": -119.524646,
+      "geo_precision": "county",
+      "project_en": "Panasonic Gigafactory Nevada battery cell production equipment",
+      "project_ja": "ネバダ・ギガファクトリーのパナソニック電池セル生産設備",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 1600,
+      "value_basis": "announced_total",
+      "value_qualifier": "up_to",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2014-07-31",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2020-10",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020047486/R16.htm",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000119312514290187/d766490dex991.htm",
+          "title": "www.sec.gov",
+          "publisher": "Tesla and Panasonic (SEC exhibit)",
+          "date": "2014-07-31",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://lasvegassun.com/news/2016/feb/03/tesla-factory-investment-hiring-lags-state-project/",
+          "title": "Tesla factory investment, hiring lag state projections - Las Vegas Sun News",
+          "publisher": "Las Vegas Sun",
+          "date": "2016-02-03",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020047486/R16.htm",
+          "title": "www.sec.gov",
+          "publisher": "Tesla SEC filing",
+          "date": "2020-10",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.greencarreports.com/news/1101903_panasonic-commits-1-6-billion-for-tesla-battery-gigafactory",
+          "title": "Panasonic Commits $1.6 Billion For Tesla Battery Gigafactory",
+          "publisher": "Green Car Reports",
+          "date": "2016-01",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://holdings.panasonic/jp/corporate/phd/profile.html",
+          "title": "会社概要 - パナソニック ホールディングス",
+          "publisher": "Panasonic Holdings Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Panasonic's 2016 commitment was up to $1.6 billion. Tesla later reported $1.76 billion in capitalized costs for Panasonic equipment at the Storey County site.",
+      "notes_ja": "2016年公表の設備投資上限は16億ドル。テスラは後に同社設備に係る資産計上額を17億6,000万ドルと報告。"
+    },
+    {
+      "id": "tx-osakagas-chubu-freeport-train1-2014",
+      "parent_en": "Osaka Gas Co., Ltd. / Chubu Electric Power Co., Inc.",
+      "parent_ja": "大阪ガス株式会社／中部電力株式会社",
+      "investing_entity": "FLNG Liquefaction, LLC",
+      "target": null,
+      "partners": "Freeport LNG",
+      "state_code": "TX",
+      "city": "Quintana",
+      "lat": 28.915077,
+      "lon": -95.331991,
+      "geo_precision": "city",
+      "project_en": "Freeport LNG Train 1 liquefaction project",
+      "project_ja": "フリーポートLNG第1液化系列の新設",
+      "sector_naics2": "32",
+      "record_kind": "joint_venture",
+      "value_usd_m": 5050,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 50,
+      "jp_value_usd_m": 2525,
+      "announce_date": "2014-02-27",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-11-10",
+      "status_source": "https://rbnenergy.com/daily-posts/analyst-insight/us-lng-feedgas-stays-strong",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.chuden.co.jp/english/corporate/releases/pressreleases/3238906_18939.html",
+          "title": "Chubu Electric Power Co., Inc. | Equity Investment in Freeport LNG Project in the US - Press Releases and Other Company News",
+          "publisher": "Chubu Electric Power",
+          "date": "2014-02-27",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://freeportlng.newsrouter.com/FLEX%20Press%20Release%20-%20JBIC-NEXI%20Facility%20Execution%20%282014-10-29%29.pdf",
+          "title": "Press Release",
+          "publisher": "Freeport LNG",
+          "date": "2014-10-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nexi.go.jp/en/topics/newsrelease/005514.html",
+          "title": "U.S.A. / Investment and Loan Insurance for Freeport LNG Project - First Coverage against Risk of Legitimate Policy Changes - ｜Topics｜NEXI Nippon Export and Investment Insurance",
+          "publisher": "Nippon Export and Investment Insurance",
+          "date": "2014-11",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-lng-feedgas-stays-strong",
+          "title": "U.S. LNG Feedgas Stays Strong | RBN Energy",
+          "publisher": "RBN Energy",
+          "date": "2026-11-10",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.osakagas.co.jp/company/profile/index.html",
+          "title": "会社概要/企業情報/大阪ガス",
+          "publisher": "Osaka Gas",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.chuden.co.jp/corporate/company/com_outline/",
+          "title": "会社概要 - 会社情報｜中部電力",
+          "publisher": "Osaka Gas Co., Ltd. / Chubu Electric Power Co., Inc.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Estimated financing includes $3.85 billion in debt and $1.2 billion in Japanese equity. Osaka Gas and Chubu Electric each acquired 25%. Pre-2014 tolling arrangements predate the equity commitment.",
+      "notes_ja": "調達予定額は借入38億5,000万ドルと日本側出資12億ドルの合計。大阪ガスと中部電力が各25％を取得。液化委託契約は出資決定に先行。"
+    },
+    {
+      "id": "tx-kyoei-vinton-2024",
+      "parent_en": "Kyoei Steel Ltd.",
+      "parent_ja": "共英製鋼株式会社",
+      "investing_entity": "Vinton Steel LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Vinton",
+      "lat": 31.959455,
+      "lon": -106.593517,
+      "geo_precision": "city",
+      "project_en": "Vinton steel mill modernization, initial scope",
+      "project_ja": "ビントン製鋼・圧延設備更新の当初計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 230,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 230,
+      "announce_date": "2024-07-19",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2025-08-26",
+      "status_source": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.kyoeisteel.co.jp/en/ir/news/news-1876115492327490775/main/0/link/20240719.pdf",
+          "title": "KYOEI STEEL",
+          "publisher": "Kyoei Steel",
+          "date": "2024-07-19",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-jeti-expansion-project-in-el-paso-county",
+          "title": "Governor Abbott Announces JETI Expansion Project In El Paso County | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2025-02-21",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html",
+          "title": "Groundbreaking Ceremony Held for New Mill at Vinton Steel in the United States | Release | News | KYOEI STEEL LTD.",
+          "publisher": "Kyoei Steel",
+          "date": "2025-08-26",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
+          "title": "KYOEI STEEL",
+          "publisher": "Kyoei Steel Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Initial company estimate of about $230 million. The state later publicized $229 million on its incentive basis. Superseded by the January 2025 revision.",
+      "notes_ja": "当初の会社見積額は約2億3,000万ドル。州の優遇措置発表では2億2,900万ドル。2025年1月に計画改定。"
+    },
+    {
+      "id": "tx-kyoei-vinton-2025",
+      "parent_en": "Kyoei Steel Ltd.",
+      "parent_ja": "共英製鋼株式会社",
+      "investing_entity": "Vinton Steel LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Vinton",
+      "lat": 31.959455,
+      "lon": -106.593517,
+      "geo_precision": "city",
+      "project_en": "Vinton steel mill modernization, 2025 revision",
+      "project_ja": "ビントン製鋼・圧延設備更新の2025年改定計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 255,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 255,
+      "announce_date": "2025-01-31",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2025-08-26",
+      "status_source": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html",
+      "jobs_announced": null,
+      "supersedes": "tx-kyoei-vinton-2024",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20250131559674/main/0/link/20250131-2_2%2520%282%29.pdf",
+          "title": "KYOEI STEEL",
+          "publisher": "Kyoei Steel",
+          "date": "2025-01-31",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-jeti-expansion-project-in-el-paso-county",
+          "title": "Governor Abbott Announces JETI Expansion Project In El Paso County | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2025-02-21",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kyoeisteel.co.jp/en/news/release/release-3847847479471451692.html",
+          "title": "Groundbreaking Ceremony Held for New Mill at Vinton Steel in the United States | Release | News | KYOEI STEEL LTD.",
+          "publisher": "Kyoei Steel",
+          "date": "2025-08-26",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
+          "title": "KYOEI STEEL",
+          "publisher": "Kyoei Steel Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation.",
+      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。"
+    },
+    {
+      "id": "tx-kyoei-vinton-2026",
+      "parent_en": "Kyoei Steel Ltd.",
+      "parent_ja": "共英製鋼株式会社",
+      "investing_entity": "Vinton Steel LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Vinton",
+      "lat": 31.959455,
+      "lon": -106.593517,
+      "geo_precision": "city",
+      "project_en": "Vinton steel mill modernization, 2026 revision",
+      "project_ja": "ビントン製鋼・圧延設備更新の2026年改定計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 327,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 327,
+      "announce_date": "2026-01-16",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-01-16",
+      "status_source": "https://www.kyoeisteel.co.jp/en/ir/news/auto_20260116535200/pdfFile.pdf",
+      "jobs_announced": null,
+      "supersedes": "tx-kyoei-vinton-2025",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.kyoeisteel.co.jp/en/ir/news/auto_20260116535200/pdfFile.pdf",
+          "title": "Note: This document has been translated from the Japanese original for reference purposes only. In the event of any discrepancy",
+          "publisher": "Kyoei Steel",
+          "date": "2026-01-16",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://japanir.jp/en/company/company-5440/ir/5440-20260116-01_wp_business_update/",
+          "title": "Kyoei Steel increases US subsidiary capital expenditure by USD 72 million to enhance production capacity | Japan IR",
+          "publisher": "Japan IR",
+          "date": "2026-01-16",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-jeti-expansion-project-in-el-paso-county",
+          "title": "Governor Abbott Announces JETI Expansion Project In El Paso County | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2025-02-21",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kyoeisteel.co.jp/ja/ir/news/auto_20240719551671/pdfFile.pdf",
+          "title": "KYOEI STEEL",
+          "publisher": "Kyoei Steel Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The company raised its estimate by $72 million after equipment changes and higher costs, with foundation work underway.",
+      "notes_ja": "設備仕様の変更と費用上昇に伴い、会社は投資総額を7,200万ドル増額。基礎工事が進行中。"
+    },
+    {
+      "id": "tx-kubota-grapevine-hq-2015",
+      "parent_en": "Kubota Corporation",
+      "parent_ja": "株式会社クボタ",
+      "investing_entity": "Kubota Tractor Corporation / Kubota Credit Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Grapevine",
+      "lat": 32.934969,
+      "lon": -97.075912,
+      "geo_precision": "city",
+      "project_en": "Grapevine North American headquarters campus",
+      "project_ja": "グレープバイン北米本社キャンパスの新設",
+      "sector_naics2": "55",
+      "record_kind": "real_estate",
+      "value_usd_m": 51,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2015-05-14",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2017-04-10",
+      "status_source": "https://www.kubota.com/news/2017/20170410.html",
+      "jobs_announced": 344,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://gov.texas.gov/news/post/governor_abbott_announces_kubota_tractor_headquarters_relocation_to_texas",
+          "title": "Governor Abbott Announces Kubota Tractor Headquarters Relocation To Texas | Office of the Texas Governor | Greg Abbott",
+          "publisher": "Texas Governor",
+          "date": "2015-05-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kubota.com/news/2017/20170410.html",
+          "title": "US Sales Subsidiary Moves to Texas, Starts Full-scale Operation | News 2017 | Kubota Global Site",
+          "publisher": "Kubota Corporation",
+          "date": "2017-04-10",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.texastribune.org/2015/05/14/abbott-makes-first-use-texas-enterprise-fund/",
+          "title": "Abbott Makes First Use of Texas Enterprise Fund - The Texas Tribune",
+          "publisher": "The Texas Tribune",
+          "date": "2015-05-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.kubota.co.jp/corporate/overview/index.html",
+          "title": "会社概要 | クボタについて | 株式会社クボタ",
+          "publisher": "Kubota Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The state projected $51 million in capital investment and at least 344 new jobs.",
+      "notes_ja": "州の発表では、設備投資5,100万ドル、新規雇用344人以上を見込む。"
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate": "ID-sakae-office-2017",
+      "state_code": "ID",
+      "parent_en": "Sakae Casting",
+      "value_usd_m": null,
+      "reason": "Research and sales office. No disclosed project capital in Idaho Commerce announcement.",
+      "urls": [
+        "https://commerce.idaho.gov/press/japan-based-sakae-casting-open-office-idaho-falls/"
+      ]
+    },
+    {
+      "candidate": "NV-panasonic-reno-2021",
+      "state_code": "NV",
+      "parent_en": "Panasonic Holdings Corporation",
+      "value_usd_m": null,
+      "reason": "Reno facility announced without a disclosed project capital amount.",
+      "urls": [
+        "https://na.panasonic.com/news/panasonic-to-add-campus-in-reno-as-electric-vehicle-market-revs-up",
+        "https://www.nnbw.com/news/2024/apr/17/panasonic-energy-and-truckee-meadows-community-college-unveil-advanced-manufacturing-center-in-reno/"
+      ]
+    },
+    {
+      "candidate": "nm-fujitsu-nmsu-testbed",
+      "state_code": "NM",
+      "parent_en": "Fujitsu Limited",
+      "value_usd_m": null,
+      "reason": "Research cooperation without a disclosed capital commitment.",
+      "urls": [
+        "https://www.governor.nm.gov/newsroom/release-nmsu-and-fujitsu-to-establish-national-testbed-for-high-perfor-100002342"
+      ]
+    },
+    {
+      "candidate": "nm-fujitsu-quantum",
+      "state_code": "NM",
+      "parent_en": "Fujitsu Limited",
+      "value_usd_m": null,
+      "reason": "Proposed research center without a disclosed capital commitment.",
+      "urls": [
+        "https://global.fujitsu/en-global/pr/news/2026/10/09-01",
+        "https://www.governor.state.nm.us/newsroom/fujitsu-to-establish-quantum-computing-research-center-in-nm-2137"
+      ]
+    },
+    {
+      "candidate": "WY-kawasaki-jcoal-demo-2023",
+      "state_code": "WY",
+      "parent_en": "Kawasaki Heavy Industries, Ltd.",
+      "value_usd_m": null,
+      "reason": "Operational demonstration, but published $100 million figure covers multiple host-site projects and no project-specific amount was located.",
+      "urls": [
+        "https://www.jcoal.or.jp/eng/news/2023/1011.html",
+        "https://wyomingitc.org/two-carbon-capture-technology-developers-break-ground-at-wyoming-itc/"
+      ]
+    },
+    {
+      "candidate": "Mesa copper interconnect slurry expansion",
+      "state_code": "AZ",
+      "parent_en": "FUJIFILM Holdings Corporation",
+      "value_usd_m": 18,
+      "reason": "below threshold",
+      "urls": [
+        "https://www.fujifilm.com/pl/en/news/hq/14044"
+      ]
+    },
+    {
+      "candidate": "Tokyo Electron Austin semiconductor training center",
+      "state_code": "TX",
+      "parent_en": "Tokyo Electron Limited",
+      "value_usd_m": 30,
+      "reason": "Below threshold on available disclosed estimate (more than $30 million).",
+      "urls": [
+        "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tokyo-electron-u.s-holdings-inc"
+      ]
+    },
+    {
+      "candidate": "Kuraray La Porte Poval plant",
+      "state_code": "TX",
+      "parent_en": "Kuraray Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "First announced in 2012, outside the window.",
+      "urls": [
+        "https://www.kuraray.com/global-en/news/2012/0605/"
+      ]
+    },
+    {
+      "candidate": "Chandler TOCALO coating facility",
+      "state_code": "AZ",
+      "parent_en": "TOCALO Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Disclosed entity capitalization is not facility cost. No qualifying capital commitment located.",
+      "urls": [
+        "https://www.chandleraz.gov/news-center/tocalo-co-ltd-signs-lease-establish-coating-service-facility-semiconductor-equipment",
+        "https://www2.jpx.co.jp/disc/34330/140120250821545049.pdf"
+      ]
+    },
+    {
+      "candidate": "Oklahoma Hitachi memorandum",
+      "state_code": "OK",
+      "parent_en": "Hitachi, Ltd.",
+      "value_usd_m": null,
+      "reason": "Exploratory cooperation without a disclosed site investment.",
+      "urls": [
+        "https://www.okcommerce.gov/oklahoma-and-hitachi-formalize-strategic-partnership/"
+      ]
+    },
+    {
+      "candidate": "Cape geothermal project",
+      "state_code": "UT",
+      "parent_en": "Mitsubishi Heavy Industries, Ltd.",
+      "value_usd_m": null,
+      "reason": "Japanese investment disclosed in Fervo Energy at company level. Site equity share is unverified.",
+      "urls": [
+        "https://www.mhi.com/news/24022902.html"
+      ]
+    },
+    {
+      "candidate": "Japan–U.S. Strategic Investment Initiative gas generation facilities",
+      "state_code": "TX",
+      "parent_en": "Japan Bank for International Cooperation",
+      "value_usd_m": 16000,
+      "reason": "Japanese project voting equity of at least 10% unverified. Disclosed loan and equity ownership in JI5 alone do not establish site-level voting equity.",
+      "urls": [
+        "https://www.meti.go.jp/press/2025/03/20260320001/20260320001-a.pdf",
+        "https://www.jbic.go.jp/en/information/press/press-2026/press_00105.html"
+      ]
+    },
+    {
+      "candidate": "Japan–U.S. Strategic Investment Initiative offshore crude export terminal",
+      "state_code": "TX",
+      "parent_en": "Japan Bank for International Cooperation",
+      "value_usd_m": 2100,
+      "reason": "Japanese project voting equity of at least 10% unverified. Disclosed loan and equity ownership in JI2 alone do not establish site-level voting equity.",
+      "urls": [
+        "https://www.meti.go.jp/press/2025/03/20260320001/20260320001-a.pdf",
+        "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html"
+      ]
+    },
+    {
+      "candidate": "JX Advanced Metals Mesa factory",
+      "state_code": "AZ",
+      "parent_en": "JX Advanced Metals Corporation",
+      "value_usd_m": null,
+      "reason": "Full site project value unverified. Disclosed $29 million land cost is below threshold and covers a component.",
+      "urls": [
+        "https://nmm-jx-group.com/jx-nippon-mining-metals-completes-29-million-65-acre-land-acquisition-in-mesa-arizona-to-strengthen-its-semiconductor-materials-business/",
+        "https://www.jx-nmm.com/english/newsrelease/fy2024/20241125_02.html"
+      ]
+    },
+    {
+      "candidate": "KPCT Casa Grande sulfuric acid plant",
+      "state_code": "AZ",
+      "parent_en": null,
+      "value_usd_m": 200,
+      "reason": "The identified 51% partner is Taiwan-based; qualifying Japanese voting ownership through that entity is unverified.",
+      "urls": [
+        "https://www.gpec.org/news/press-releases/kpct-facility-casa-grande/",
+        "https://www.chemtradelogistics.com/news/chemtrade-announces-joint-venture-with-kanto-group/"
+      ]
+    },
+    {
+      "candidate": "Fairway Methanol Clear Lake original site",
+      "state_code": "TX",
+      "parent_en": "Mitsui & Co., Ltd.",
+      "value_usd_m": 800,
+      "reason": "First announced in May 2013.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1306830/000130683014000011/ce-20131231x10k.htm",
+        "https://www.ogj.com/refining-processing/petrochemicals/article/17246100/celanese-jv-commissions-texas-methanol-plant"
+      ]
+    },
+    {
+      "candidate": "Fairway Methanol Clear Lake CO2 expansion",
+      "state_code": "TX",
+      "parent_en": "Mitsui & Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Project value unverified.",
+      "urls": [
+        "https://www.meti.go.jp/meti_lib/report/2024FY/1000089.pdf"
+      ]
+    },
+    {
+      "candidate": "Osaka Gas 350 MW Texas solar project",
+      "state_code": "TX",
+      "parent_en": "Osaka Gas Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Purchase cost and qualifying project capital unverified.",
+      "urls": [
+        "https://www.osakagasusa.com/news/power-renewables/utility-scale-solar-project-texas/",
+        "https://eenorthamerica.com/2023/05/16/ee-north-america-sells-350-mw-solar-project-in-texas-to-osaka-gas-usa/"
+      ]
+    },
+    {
+      "candidate": "Maple Terrace Dallas development",
+      "state_code": "TX",
+      "parent_en": "Mitsui Fudosan Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Full project value unverified. Available filings describe individual construction components.",
+      "urls": [
+        "https://www.mitsuifudosan.co.jp/english/corporate/news/2021/0617_02/",
+        "https://www.hines.com/news/hines-breaks-ground-maple-terrace-dallas",
+        "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2021004387"
+      ]
+    },
+    {
+      "candidate": "Baytown low-carbon hydrogen and ammonia project",
+      "state_code": "TX",
+      "parent_en": "Mitsubishi Corporation",
+      "value_usd_m": null,
+      "reason": "Public framework agreement did not establish a qualifying Japanese ownership share or a project cost.",
+      "urls": [
+        "https://www.mitsubishicorp.com/jp/en/news/release/2024/0000054472.html"
+      ]
+    },
+    {
+      "candidate": "Governor Abbott announces CKD U.S. production site in Austin",
+      "state_code": "TX",
+      "parent_en": "CKD Corporation",
+      "value_usd_m": 13,
+      "reason": "below threshold",
+      "urls": [
+        "https://gov.texas.gov/news/post/governor-abbott-announces-new-ckd-corporation-investment-in-austin"
+      ]
+    },
+    {
+      "candidate": "Aktina solar site in Wharton County",
+      "state_code": "TX",
+      "parent_en": "Tokyo Gas Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Project capital and initial site purchase price unverified.",
+      "urls": [
+        "https://www.tokyo-gas.co.jp/en/IR/library/pdf/tekijikaiji/20200729-04e.pdf",
+        "https://www.tokyo-gas.co.jp/news/press/20240124-02.html"
+      ]
+    },
+    {
+      "candidate": "Prairie Switch wind farm",
+      "state_code": "TX",
+      "parent_en": "ITOCHU Corporation",
+      "value_usd_m": null,
+      "reason": "Full project capital unverified.",
+      "urls": [
+        "https://www.itochu.co.jp/en/news/press/2023/230215_2.html",
+        "https://fengate.com/news/fengate-achieves-financial-close-on-the-160mw-prairie-switch-wind-project-near-houston-and-notice-to-proceed-with-construction"
+      ]
+    },
+    {
+      "candidate": "Three W Solar",
+      "state_code": "TX",
+      "parent_en": "Mitsui & Co., Ltd.",
+      "value_usd_m": null,
+      "reason": "Full project capital unverified.",
+      "urls": [
+        "https://www.mitsui.com/jp/en/release/2024/1249152_14372.html",
+        "https://new.bv.com/en-US/news/black-and-veatch-completes-mitsuis-first-u-s-utility-scale-solar-project-in-texas"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "candidate": "AZ-panasonic-blueyonder-2021-unallocated",
+      "state_code": "AZ",
+      "record_kind": "acquisition",
+      "url": "https://news.panasonic.com/global/press/data/2021/09/en210917-3/en210917-3-1.pdf"
+    },
+    {
+      "candidate": "ok-mitsubishi-pci",
+      "state_code": "OK",
+      "record_kind": "acquisition",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0820_ei1.pdf"
+    },
+    {
+      "candidate": "JAPEX acquires interest in JERA Freeport LNG holding entity",
+      "state_code": "TX",
+      "record_kind": "minority_stake",
+      "url": "https://www.japex.co.jp/en/news/detail/20240530_01/"
+    },
+    {
+      "candidate": "Panasonic battery plant in De Soto",
+      "state_code": "KS",
+      "record_kind": "greenfield",
+      "url": "https://energy.na.panasonic.com/news/powering-progress-panasonics-new-ev-battery-facility"
+    }
+  ],
+  "search_log": [
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 16,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2013-12-31 before:2015-01-01",
+      "date_range": "2014-01-01 to 2014-12-31",
+      "result_count": 3,
+      "notes": "WY indexed search. Returned titles: National/International Trade and Investment | <visual_element id=\"e1\"> | Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 16,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2014-12-31 before:2016-01-01",
+      "date_range": "2015-01-01 to 2015-12-31",
+      "result_count": 3,
+      "notes": "WY indexed search. Returned titles: National/International Trade and Investment | <visual_element id=\"e1\"> | Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 16,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2015-12-31 before:2017-01-01",
+      "date_range": "2016-01-01 to 2016-12-31",
+      "result_count": 3,
+      "notes": "WY indexed search. Returned titles: National/International Trade and Investment | <visual_element id=\"e1\"> | Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 16,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2016-12-31 before:2018-01-01",
+      "date_range": "2017-01-01 to 2017-12-31",
+      "result_count": 3,
+      "notes": "WY indexed search. Returned titles: National/International Trade and Investment | <visual_element id=\"e1\"> | Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 16,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2017-12-31 before:2019-01-01",
+      "date_range": "2018-01-01 to 2018-12-31",
+      "result_count": 1,
+      "notes": "WY indexed search. Returned titles: Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 18,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2018-12-31 before:2020-01-01",
+      "date_range": "2019-01-01 to 2019-12-31",
+      "result_count": 1,
+      "notes": "WY indexed search. Returned titles: Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 17,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2019-12-31 before:2021-01-01",
+      "date_range": "2020-01-01 to 2020-12-31",
+      "result_count": 1,
+      "notes": "WY indexed search. Returned titles: Wyoming Beef Industry Report"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 17,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Nevada Governor’s Office of Economic Development | Expanding Interna …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2020-12-31 before:2022-01-01",
+      "date_range": "2021-01-01 to 2021-12-31",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 17,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | GOED — Nevada Governor's Office of Economic Development | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Expanding  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2021-12-31 before:2023-01-01",
+      "date_range": "2022-01-01 to 2022-12-31",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 17,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | GOED — Nevada Governor's Office of Economic Development | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Expanding  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 7,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2022-12-31 before:2024-01-01",
+      "date_range": "2023-01-01 to 2023-12-31",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 16,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | GOED — Nevada Governor's Office of Economic Development | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Expanding  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 6,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2023-12-31 before:2025-01-01",
+      "date_range": "2024-01-01 to 2024-12-31",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 15,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | TEXAS & JAPAN | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 15,
+      "notes": "OK indexed search. Returned titles: OKLAHOMA Commerce | Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Global Report 2024 | Mecad USA Selects Oklahom …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 14,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 8,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 9,
+      "notes": "UT indexed search. Returned titles: Utah and Japan Grow Business Partnerships - Utah GOED | Utah Trade Delegation Travels to Asia  to Expand Trade and Investment | Podcast: World Trade Center Utah Global Business Services - Governor's Office of Economic Development | Strider Expa …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | GOED — Nevada Governor's Office of Economic Development | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Expanding  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 9,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | IDAHO COMMERCE | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 6,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2024-12-31 before:2026-01-01",
+      "date_range": "2025-01-01 to 2025-12-31",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:gov.texas.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 13,
+      "notes": "TX indexed search. Returned titles: Governor Abbott Announces New CKD Corporation Investment In Austin | Office of the Texas Governor | Greg Abbott | State Of Texas, Tokyo Metropolitan Government Sign Statement Of Mutual Cooperation | Office of the Texas Governor | Greg Abbott |  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:okcommerce.gov OR site:oklahoma.gov/governor) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 13,
+      "notes": "OK indexed search. Returned titles: Oklahoma’s Foreign-owned Companies - Oklahoma Department of Commerce | Global Trade Report - Oklahoma Department of Commerce | Oklahoma & Japan to Host Aerospace Trade Mission | Mecad USA Selects Oklahoma’s Port of Catoosa for U.S. Headquarters …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:azcommerce.com OR site:azgovernor.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 13,
+      "notes": "AZ indexed search. Returned titles: Arizona Opens New Trade And Investment Office In Japan | NRS Logios America Inc. Announces Opening of Chemical Logistic Park In Casa Grande | 2025 Year In Review | Asia Delegation Visit | Tocalo Chandler facility | AZ and Japan MOU Signing | JX …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:edd.newmexico.gov OR site:governor.state.nm.us) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 7,
+      "notes": "NM indexed search. Returned titles: Fujitsu to establish quantum computing research center in NM - NM Economic Development Department | EDD in the News - NM Economic Development Department | Governors unveil Rocky Mountain gas road map for U.S. & Asia - NM Economic Development De …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:oedit.colorado.gov OR site:colorado.gov/governor OR site:choosecolorado.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "CO indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:business.utah.gov OR site:governor.utah.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "UT indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:goed.nv.gov OR site:gov.nv.gov OR site:diversifynevada.com) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 5,
+      "notes": "NV indexed search. Returned titles: LETTER FROM EXECUTIVE DIRECTOR TOM BURNS (continued) | GOED — Nevada Governor's Office of Economic Development | possible. Governor Lombardo asked if Board Members might have access to this information as part of their Board roles. | Expanding  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.idaho.gov OR site:gov.idaho.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 8,
+      "notes": "ID indexed search. Returned titles: Gov. Little’s trade mission to Taiwan and Japan strengthens trade opportunities for Idaho - Idaho Commerce | News & Events - Idaho Commerce | # From the Director | Japan-Based Sakae Casting to Open Office in Idaho Falls - Idaho Commerce | Succe …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:commerce.mt.gov OR site:governor.mt.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 5,
+      "notes": "MT indexed search. Returned titles: With Commerce Support, Asia Trade Mission Signals Strength for Montana’s Key Industries | Montana Department of Commerce | Commerce Travels to Asia to Foster Business Relationships | Montana Department of Commerce | Commerce Announces $781,000  …"
+    },
+    {
+      "avenue": "State economic development and governor indexed archives",
+      "query_or_url": "(site:wyomingbusiness.org OR site:governor.wyo.gov) (Japan OR Japanese) (investment OR expands OR factory OR groundbreaking) after:2025-12-31 before:2026-11-28",
+      "date_range": "2026-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "WY indexed search. Returned titles: "
+    },
+    {
+      "avenue": "State Japan offices",
+      "query_or_url": "site:gov.texas.gov OR site:azcommerce.com Japanese Japan trade office Tokyo Texas Arizona Idaho Utah Colorado Nevada Oklahoma New Mexico Wyoming Montana",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Count is actionable candidate leads for these focused searches. Arizona Tokyo office and Texas trade profile; no new qualifying project."
+    },
+    {
+      "avenue": "State Japan offices",
+      "query_or_url": "Montana Department of Commerce Japan Trade Office",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Count is actionable candidate leads for these focused searches. Export promotion office; no site project identified."
+    },
+    {
+      "avenue": "JETRO",
+      "query_or_url": "site:jetro.go.jp 米国 新工場 テキサス アリゾナ ネバダ ユタ コロラド オクラホマ ニューメキシコ アイダホ モンタナ ワイオミング 投資",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Count is actionable candidate leads for these focused searches. Vinton Steel, Komatsu and TOCALO were actionable project leads."
+    },
+    {
+      "avenue": "JETRO",
+      "query_or_url": "Directory of Japanese-affiliated Companies in Texas 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Count is actionable candidate leads for these focused searches. Found AISIN production timing and candidate firms. Company submissions may repeat primary evidence."
+    },
+    {
+      "avenue": "SelectUSA",
+      "query_or_url": "site:trade.gov SelectUSA Japanese investments Texas Arizona Utah Idaho Wyoming Colorado Nevada Montana New Mexico Oklahoma Japanese company",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "Count is actionable candidate leads for these focused searches. Found aggregate fact sheets, which lack individual qualifying announcements."
+    },
+    {
+      "avenue": "SelectUSA",
+      "query_or_url": "Japanese manufacturing investment Oklahoma Yanmar Kubota Mitsubishi Hitachi 50 million plant Oklahoma 2014 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 1,
+      "notes": "Count is actionable candidate leads for these focused searches. Hitachi memorandum announced at the summit, without site capital."
+    },
+    {
+      "avenue": "Japanese-language disclosures",
+      "query_or_url": "Japanese corporate releases 一覧 and TDnet/JPX for 共英製鋼 Vinton and トーカロ Arizona; METI 米国 テキサス プロジェクト 出資 大阪ガス 三井物産 三菱商事 風力 太陽光 ガス",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 5,
+      "notes": "Count is actionable candidate leads for these focused searches. Vinton restatements; TOCALO; Texas solar, shale and generation leads."
+    },
+    {
+      "avenue": "SEC EDGAR",
+      "query_or_url": "site:sec.gov/Archives/edgar Texas Mitsui Fairway 2014 800 million methanol May 2013; Tesla Gigafactory Panasonic Investment Letter; JBIC Japan Invest JI5",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Count is actionable candidate leads for these focused searches. Fairway original date 2013, Tesla Panasonic equipment, and strategic-investment framework financing."
+    },
+    {
+      "avenue": "Trade and site-selection press",
+      "query_or_url": "Terumo Colorado 250 million Douglas County 2018 2019 groundbreaking investment announcement; Utah Flour Milling Richmond $57 million grand opening 2025 Nippn Baking Business; Arizona Komatsu Mesa 80 million opening",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Count is actionable candidate leads for these focused searches. Checked industry coverage for Terumo, the Richmond mill and Komatsu."
+    },
+    {
+      "avenue": "Wire and financial press",
+      "query_or_url": "2026 Japan Texas NextEra gas 16 billion project two sites NextEra JBIC Reuters 10 GW November; Nevada Panasonic Tesla gigafactory Japan investment 2014 2016 1.6 billion",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Count is actionable candidate leads for these focused searches. Reuters NextEra report and Nevada equipment estimates; Texas generation site ownership unresolved."
+    },
+    {
+      "avenue": "Real estate and site development",
+      "query_or_url": "Japanese developer Texas 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 Mitsui Fudosan Sekisui House Daiwa House Houston Dallas $ million development; NTT 173 300 million Mesa Pecos Crismon primary county recorder NTT city 2026 Arizona data center",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Count is actionable candidate leads for these focused searches. Maple Terrace and NTT PH10 land acquisition."
+    },
+    {
+      "avenue": "Legacy ledger",
+      "query_or_url": "data/japan_us_investment_records.csv filtered by AZ CO ID MT NM NV OK TX UT WY",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 13,
+      "notes": "Reviewed 13 regional leads. Ten legacy site rows were classified. The Utah flour mill was moved from acquisition to joint venture. Blue Yonder and PCI go to acquisition shards."
+    },
+    {
+      "avenue": "State incentives and trade press",
+      "query_or_url": "Kubota Grapevine $51 million headquarters grand opening 2017 Kubota Japanese 2015 announcement; Texas CKD Austin 50 million Governor Abbott CKD Austin investment factory",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 2,
+      "notes": "Kubota $51 million verified; CKD $13 million below threshold."
+    },
+    {
+      "avenue": "Power-sector trade press and primary disclosures",
+      "query_or_url": "Aktina solar Texas Tokyo Gas $ million investment 500 2020 2024 Wharton cost; Itochu Texas 2023 wind Longroad 2023 project investment million Itochu FGE Goodnight; Mitsui Texas 150 MW 2024 power solar $ million project name FID",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Found ownership and site-level evidence. Project costs remain unverified."
+    },
+    {
+      "avenue": "Coordinates",
+      "query_or_url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html",
+      "date_range": "2025",
+      "result_count": 13,
+      "notes": "Representative Census place coordinates. The Nevada site uses Storey County coordinates; Sparks is its mailing city."
+    }
+  ],
+  "open_questions": [
+    "Texas Japanese–U.S. strategic investment projects: the public financing structures do not resolve voting-equity ownership at site level. The $16 billion gas and $2.1 billion terminal leads remain excluded pending that evidence.",
+    "Freeport Train 1 combines separately announced debt and equity funding. Panasonic Nevada uses the announced equipment commitment; subsequent Tesla lease accounting gives a larger installed-equipment figure. These are value-basis judgments for the editor.",
+    "Indexed archive searches returned overlapping and out-of-period results. Manual review of full archives, historical local incentives, real estate deeds and Japanese financial press remains incomplete. Some cutoff operating dates remain unverified, including Toyota rear-axle production and Komatsu Mesa opening."
+  ]
+}
