@@ -178,15 +178,22 @@
   function qualifierLabel(q) {
     return q === "at least" ? t("atLeast") : q === "about" ? t("about") : "";
   }
+  // Stage drives chip color: solid green once money is in the ground, pale green while only announced.
+  const LIVE = new Set(["operating", "completed"]);
+  const PENDING = new Set(["announced", "under_construction"]);
+  function stageOf(p) {
+    return LIVE.has(p.status) ? "live" : PENDING.has(p.status) ? "pending" : "other";
+  }
   function chipsFor(p) {
     const chips = [];
+    const tone = stageOf(p);
     const basis = BASIS[p.basis];
-    if (basis) chips.push({ strong: true, text: t(basis) });
     const status = STATUS[p.status] && t(STATUS[p.status]);
     const repeat =
       (p.status === "announced" && p.basis === "announced_project_total") ||
       (p.status === "completed" && p.basis === "completed_project_total");
-    if (status && !repeat) chips.push({ text: status });
+    if (status && !repeat) chips.push({ tone, text: status });
+    if (basis) chips.push({ strong: !repeat, tone: repeat ? tone : "", text: t(basis) });
     if (p.qualifier === "at least") chips.push({ text: t("atLeast") });
     if (p.qualifier === "about") chips.push({ text: t("about") });
     if (p.recordKind === "existing presence") chips.push({ text: t("chipPresence") });
@@ -723,6 +730,12 @@
       ["mixCompleted", s.completed, "var(--mix-comp)"],
       ["mixAcquisition", s.acquisition, "var(--mix-acq)"],
     ].filter((d) => d[1]);
+    const stageSum = { live: 0, pending: 0, other: 0 };
+    rows.forEach((p) => { if (p.amount != null) stageSum[stageOf(p)] += p.amount; });
+    const stageLine = ["live", "pending", "other"].filter((k) => stageSum[k] > 0).map((k) =>
+      '<span class="stage-item"><i class="stage-dot stage-' + k + '" aria-hidden="true"></i>' +
+      esc(t("stage" + k[0].toUpperCase() + k.slice(1), { amount: formatShort(stageSum[k]) })) + "</span>"
+    ).join("");
     let count = tn("records", rows.length);
     if (s.total != null && s.unpriced) count = t("notInTotal", { count, n: s.unpriced });
     const mix = parts.length > 1
@@ -740,11 +753,12 @@
       '<p class="big" id="panel-total">' + esc(formatLong(s.total)) + "</p>" +
       '<p class="quiet">' + esc(count) + "</p>" +
       mix +
+      (stageLine ? '<p class="stage-line">' + stageLine + "</p>" : "") +
       "</div>" +
       '<div class="panel-scroll">' +
       rows.map((p) => {
         const chipHtml = chipsFor(p).map((c) =>
-          '<li class="chip' + (c.strong ? " strong" : "") + '">' + esc(c.text) + "</li>"
+          '<li class="chip' + (c.strong ? " strong" : "") + (c.tone ? " stage-" + c.tone : "") + '">' + esc(c.text) + "</li>"
         ).join("");
         const company = p.firmGroup || p.firm;
         return (
@@ -817,7 +831,7 @@
       rows.map((p) => {
         const state = stateByCode.get(p.state);
         const chipHtml = chipsFor(p).map((c) =>
-          '<li class="chip' + (c.strong ? " strong" : "") + '">' + esc(c.text) + "</li>"
+          '<li class="chip' + (c.strong ? " strong" : "") + (c.tone ? " stage-" + c.tone : "") + '">' + esc(c.text) + "</li>"
         ).join("");
         return (
           '<article class="record" data-preview-state="' + esc(p.state) + '">' +
