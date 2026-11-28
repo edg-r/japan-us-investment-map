@@ -1,0 +1,1223 @@
+{
+ "shard": "Handoff resolution: every entry in the `handoffs` arrays of source/research/*.json",
+ "researcher_model": "claude-opus-5-5 (medium)",
+ "completed": "2026-11-28T14:29:25+00:00",
+ "records": [
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 457,
+   "status_date": "2026-06-29",
+   "status_source": "https://www.hitachienergy.com/content/news/en/press-releases/2026/06/hitachi-energy-breaks-ground-on-the-nation-s-largest-facility-for-the-production-of-large-power-transformers-in-south-boston-virginia",
+   "jobs_announced": 825,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "va-hitachi-south-boston-2025",
+   "parent_en": "Hitachi, Ltd.",
+   "parent_ja": "株式会社日立製作所",
+   "investing_entity": "Hitachi Energy",
+   "state_code": "VA",
+   "city": "South Boston",
+   "lat": 36.6988,
+   "lon": -78.9014,
+   "geo_precision": "city",
+   "project_en": "South Boston large power transformer factory",
+   "project_ja": "サウスボストンにおける大型電力用変圧器工場の建設",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 457,
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "announce_date": "2025-09-04",
+   "date_precision": "day",
+   "status": "under_construction",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.hitachi.com/en/press/articles/2025/09/0905/",
+     "title": "Hitachi announces a historic $1 billion USD U.S. manufacturing investment to expand production of grid infrastructure",
+     "publisher": "Hitachi, Ltd.",
+     "date": "2025-09-04",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.utilitydive.com/news/hitachi-unveils-1b-grid-manufacturing-investment-including-virginia-trans/759219/",
+     "title": "Hitachi unveils $1B grid manufacturing investment, including Virginia transformer factory",
+     "publisher": "Utility Dive",
+     "date": "2025-09-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://cardinalnews.org/2025/09/05/hitachi-energy-to-invest-457-million-add-825-jobs-in-halifax-county/",
+     "title": "Hitachi Energy to invest $457 million, add 825 jobs in Halifax County",
+     "publisher": "Cardinal News",
+     "date": "2025-09-05",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.hitachienergy.com/content/news/en/press-releases/2026/06/hitachi-energy-breaks-ground-on-the-nation-s-largest-facility-for-the-production-of-large-power-transformers-in-south-boston-virginia",
+     "title": "Hitachi Energy breaks ground on the nation's largest facility for the production of large power transformers in South Boston, Virginia",
+     "publisher": "Hitachi Energy",
+     "date": "2026-06-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Part of Hitachi's more than USD 1 billion U.S. grid manufacturing program announced 4 September 2025; only the South Boston factory (about USD 457 million, more than 825 jobs) is recorded here. The new factory is built beside Hitachi Energy's existing South Boston campus. Ground was broken on 29 June 2026; the company said in 2025 it should be operational by 2028. Virginia offered a USD 29.4 million performance grant. A separate 2024 South Boston expansion of about USD 25 million is below threshold.",
+   "notes_ja": "2025年9月4日に発表された10億ドル超の米国送配電機器製造投資の一部。本レコードはサウスボストン工場（約4億5,700万ドル、825人超の雇用）のみを計上。既存のサウスボストン拠点に隣接して新設。2026年6月29日に起工し、2025年時点で2028年の稼働を予定。バージニア州は2,940万ドルの業績連動補助金を提示。2024年の別件の拡張（約2,500万ドル）は基準額未満。"
+  },
+  {
+   "target": "South Mansfield upstream asset (South Mansfield E&P, LLC and GEP Haynesville II interest)",
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 1500,
+   "status_date": "2026-02-13",
+   "status_source": "https://www.offshore-technology.com/news/jera-closes-acquisition-south-mansfield-asset/",
+   "jobs_announced": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "la-jera-south-mansfield-2025",
+   "parent_en": "JERA Co., Inc.",
+   "parent_ja": "株式会社JERA",
+   "investing_entity": "JERA Upstream America, LLC (through JERA Americas Inc.)",
+   "state_code": "LA",
+   "city": "Mansfield",
+   "lat": 32.0377,
+   "lon": -93.7032,
+   "geo_precision": "county",
+   "project_en": "Acquisition of the South Mansfield Haynesville shale gas asset",
+   "project_ja": "ヘインズビル・シェールのサウスマンスフィールド・ガス資産の取得",
+   "sector_naics2": "21",
+   "record_kind": "acquisition",
+   "value_usd_m": 1500,
+   "value_basis": "transaction_enterprise",
+   "value_qualifier": "about",
+   "announce_date": "2025-10-23",
+   "date_precision": "day",
+   "status": "closed_deal",
+   "allocation_rule": "target_hq",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.jera.co.jp/en/news/information/20251023_2298",
+     "title": "JERA to Acquire Interest in Haynesville Shale Gas Asset in Louisiana",
+     "publisher": "JERA Co., Inc.",
+     "date": "2025-10-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20251022640794/en/Williams-Accelerates-Wellhead-to-Water-Strategy-with-Upstream-Asset-Divestiture-and-Strategic-LNG-Partnership",
+     "title": "Williams Accelerates Wellhead to Water Strategy with Upstream Asset Divestiture and Strategic LNG Partnership",
+     "publisher": "The Williams Companies (Business Wire)",
+     "date": "2025-10-22",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://worldoil.com/news/2025/10/23/jera-expands-u-s-upstream-footprint-with-1-5-billion-haynesville-shale-acquisition/",
+     "title": "JERA expands U.S. upstream footprint with $1.5 billion Haynesville shale acquisition",
+     "publisher": "World Oil",
+     "date": "2025-10-23",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.offshore-technology.com/news/jera-closes-acquisition-south-mansfield-asset/",
+     "title": "JERA closes $1.5bn acquisition of South Mansfield upstream asset",
+     "publisher": "Offshore Technology",
+     "date": "2026-02-13",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "status",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "JERA bought 100% of the South Mansfield upstream asset in western Louisiana: shares of South Mansfield E&P, LLC from Williams (Williams' minority interest, USD 398 million plus deferred payments through 2029) and the majority interest of GEP Haynesville II, LLC (GeoSouthern). JERA states an upfront investment of USD 1.5 billion; the basis is recorded as enterprise because the split between equity and assumed obligations is not disclosed. The business unit has no separate headquarters, so the event is credited to Louisiana, where the asset lies; the point is the namesake town of Mansfield (DeSoto Parish), not a verified field centroid. Closing was reported in February 2026 after CFIUS review. JERA also plans further development spending to raise output from about 500 MMscfd to 1 Bscfd; that spending is not included.",
+   "notes_ja": "JERAはルイジアナ州西部のサウスマンスフィールド上流資産の100％を取得。ウィリアムズからSouth Mansfield E&P, LLCの株式（少数持分、3億9,800万ドルに2029年までの繰延支払を加算）を、GEP Haynesville II, LLC（ジオサザン）から多数持分を取得。JERAは当初投資額を15億ドルと公表。株式価値と承継債務の内訳が非開示のため、企業価値ベースとして記録。対象事業に独立した本社がないため資産所在地のルイジアナ州に計上し、座標は名称の由来であるマンスフィールド（デソト郡）を用いた。CFIUS審査を経て2026年2月に完了が報じられた。生産量を日量約5億立方フィートから10億立方フィートへ引き上げる追加開発投資は含まない。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 397,
+   "status_date": "2024-10-23",
+   "status_source": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+   "jobs_announced": 90,
+   "supersedes": "ga-yakult-bartow-2023",
+   "below_threshold": 0,
+   "id": "ga-yakult-bartow-397-2024",
+   "parent_en": "Yakult Honsha Co., Ltd.",
+   "parent_ja": "株式会社ヤクルト本社",
+   "investing_entity": "Yakult U.S.A. Inc.",
+   "state_code": "GA",
+   "city": "Cartersville",
+   "lat": 34.1651,
+   "lon": -84.8,
+   "geo_precision": "city",
+   "project_en": "Bartow County probiotic beverage plant (Plant No. 2), restated investment",
+   "project_ja": "バートウ郡の乳酸菌飲料工場（第2工場）の新設（投資額改定）",
+   "sector_naics2": "31",
+   "record_kind": "greenfield",
+   "value_usd_m": 397,
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "announce_date": "2024-07-30",
+   "date_precision": "day",
+   "status": "under_construction",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.yakult.co.jp/english/news/file.php?id=172231447825.pdf&type=release",
+     "title": "Yakult U.S.A. to Build Plant No. 2 in Bartow County, Georgia",
+     "publisher": "Yakult Honsha Co., Ltd.",
+     "date": "2024-07-30",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": "http://web.archive.org/web/20241127131900/https://www.yakult.co.jp/english/news/file.php?type=release&id=172231447825.pdf"
+    },
+    {
+     "url": "https://news.nissyoku.co.jp/news/ozawa20240730115332787",
+     "title": "ヤクルト本社、米国ジョージア州に第2工場　4億ドル投資",
+     "publisher": "日本食糧新聞",
+     "date": "2024-08-02",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.foodengineeringmag.com/articles/102606-yakult-breaks-ground-on-new-facility",
+     "title": "Yakult Breaks Ground on New Facility",
+     "publisher": "Food Engineering",
+     "date": "2024-10-23",
+     "type": "secondary",
+     "supports": [
+      "status",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Restates ga-yakult-bartow-2023 (Georgia's July 2023 estimate of USD 305 million). Yakult's own July 2024 release gives USD 397 million (subject to change), construction from October 2024 and production from September 2026 (subject to change), at Highland 75 Industrial Park, Bartow County. Ground was broken on 23 October 2024. No source found confirming that production started by the cutoff, so status stays under construction. The company's live release link now returns a maintenance page; an archived copy is recorded.",
+   "notes_ja": "ga-yakult-bartow-2023（2023年7月のジョージア州による推定3億500万ドル）を改定するレコード。ヤクルト本社の2024年7月発表では投資額3億9,700万ドル（変更の可能性あり）、2024年10月着工、2026年9月生産開始予定（変更の可能性あり）、所在地はバートウ郡ハイランド75工業団地。2024年10月23日に起工。基準日までの生産開始を確認できる資料がないため、状況は建設中とした。同社の公開URLは現在メンテナンス画面のため、アーカイブを併記。"
+  },
+  {
+   "target": null,
+   "partners": "Tishman Speyer",
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": null,
+   "jp_value_usd_m": null,
+   "status_date": "2024-06-04",
+   "status_source": "https://bankerandtradesman.com/?p=207249",
+   "jobs_announced": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "ma-mitsuifudosan-peabody-2024",
+   "parent_en": "Mitsui Fudosan Co., Ltd.",
+   "parent_ja": "三井不動産株式会社",
+   "investing_entity": "Tishman Speyer-Mitsui Fudosan America Logistics Venture (Mitsui Fudosan America, Inc.)",
+   "state_code": "MA",
+   "city": "Peabody",
+   "lat": 42.5279,
+   "lon": -70.9287,
+   "geo_precision": "city",
+   "project_en": "8 Centennial Drive industrial development site purchase",
+   "project_ja": "ピーボディの物流施設開発用地（8 Centennial Drive）の取得",
+   "sector_naics2": "53",
+   "record_kind": "real_estate",
+   "value_usd_m": 77,
+   "value_basis": "reported_cost",
+   "value_qualifier": "exact",
+   "announce_date": "2024-06-04",
+   "date_precision": "day",
+   "status": "closed_deal",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.mfamerica.com/projects/8-centennial",
+     "title": "8 Centennial",
+     "publisher": "Mitsui Fudosan America",
+     "date": "2024",
+     "type": "primary",
+     "supports": [
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://bankerandtradesman.com/?p=207249",
+     "title": "Tishman Speyer Buys North Shore Development Site for $77M",
+     "publisher": "Banker & Tradesman",
+     "date": "2024-06-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.mfamerica.com/press/tishman-speyer-eyes-700k-sf-redev-for-healthcare-hq-in-boston-suburb",
+     "title": "Tishman Speyer eyes 700K sf redev for healthcare HQ in Boston suburb (The Real Deal, reposted by Mitsui Fudosan America)",
+     "publisher": "The Real Deal",
+     "date": "2024-06-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://nerej.com/tishman-speyer-acquires-60-acres-plans-to-build-four-warehouses",
+     "title": "Tishman Speyer acquires 60 acres, plans to build four warehouses",
+     "publisher": "New England Real Estate Journal",
+     "date": "2024-06-21",
+     "type": "secondary",
+     "supports": [
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Purchase of the 60-acre former Analogic headquarters site by the Tishman Speyer-Mitsui Fudosan America Logistics Venture, its third acquisition. The USD 77 million price comes from press reports citing the Essex County deed; the developers' announcement did not state a price, so confidence is medium. The Japanese share of the venture is not disclosed (Mitsui Fudosan America seeded it with a USD 500 million commitment, with Tishman Speyer co-investing). The planned four-building, about 700,000 sq ft industrial park has no disclosed budget and is not included.",
+   "notes_ja": "ティシュマン・スパイヤーと三井不動産アメリカの物流施設共同事業による3件目の取得で、旧アナロジック本社の約60エーカーの用地を購入。取得額7,700万ドルはエセックス郡の登記を引用した報道に基づき、開発会社の発表には価格の記載がないため信頼度は中。共同事業における日本側の持分は非開示（三井不動産アメリカが5億ドルを拠出し、ティシュマン・スパイヤーが共同出資）。計画中の4棟・約70万平方フィートの物流施設は事業費が非開示のため含まない。"
+  },
+  {
+   "target": "Ace Group International LLC (Ace Hotel)",
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 90,
+   "status_date": "2026-05-14",
+   "status_source": "https://www2.jpx.co.jp/disc/90240/140120260513531256.pdf",
+   "jobs_announced": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "ny-seibu-ace-group-2025",
+   "parent_en": "Seibu Holdings Inc.",
+   "parent_ja": "株式会社西武ホールディングス",
+   "investing_entity": "Ace Hotels Worldwide Inc. (subsidiary of Seibu Prince Hotels Worldwide Inc.)",
+   "state_code": "NY",
+   "city": "New York",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "geo_precision": "city",
+   "project_en": "Acquisition of Ace Group International (Ace Hotel)",
+   "project_ja": "Ace Group International（エースホテル）の買収",
+   "sector_naics2": "72",
+   "record_kind": "acquisition",
+   "value_usd_m": 90,
+   "value_basis": "transaction_equity",
+   "value_qualifier": "about",
+   "announce_date": "2025-09-16",
+   "date_precision": "day",
+   "status": "closed_deal",
+   "allocation_rule": "target_hq",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.princehotels.com/wp-content/uploads/2025/09/SeibuPrinceHotelsWorldwide_Acquires_AceGroupInternational.pdf",
+     "title": "Seibu Prince Hotels Worldwide Acquires Ace Group International",
+     "publisher": "Seibu Prince Hotels Worldwide",
+     "date": "2025-09-16",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.princehotels.co.jp/press/250916_01/",
+     "title": "【西武・プリンスホテルズワールドワイド】アメリカ発のライフスタイルホテルブランド「エースホテル」を運営するAce Group Internationalの株式を取得",
+     "publisher": "西武・プリンスホテルズワールドワイド",
+     "date": "2025-09-16",
+     "type": "primary",
+     "supports": [
+      "location",
+      "parent",
+      "date"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.hoteldive.com/news/seibu-prince-acquires-ace-hotels/760228/",
+     "title": "Seibu Prince acquires Ace Hotels",
+     "publisher": "Hotel Dive",
+     "date": "2025-09-16",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.nihon-ma.co.jp/news/20250916_9024-16/",
+     "title": "西武・プリンスホテルズ、「エースホテル」運営の米Ace Group Internationalを買収",
+     "publisher": "日本M&Aセンター",
+     "date": "2025-09-16",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www2.jpx.co.jp/disc/90240/140120260513531256.pdf",
+     "title": "「西武グループ中期経営計画（2024～2026年度）」および資本コストや株価を意識した経営の進捗について",
+     "publisher": "株式会社西武ホールディングス",
+     "date": "2026-05-14",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Seibu Prince Hotels Worldwide, a wholly owned Seibu Holdings company, bought all shares of Ace Group International, parent of the Ace Hotel brand, through a new U.S. subsidiary. The price was about USD 90 million (described in Japanese reports as up to about USD 90 million). Seibu's Japanese release places the target in New York; the brand was founded in Seattle in 1999. Seibu Holdings' May 2026 disclosure states the Ace Hotel business was acquired.",
+   "notes_ja": "西武ホールディングスの完全子会社である西武・プリンスホテルズワールドワイドが、米国に新設した子会社を通じ、エースホテルを展開するAce Group Internationalの全株式を取得。取得額は約9,000万ドル（国内報道では最大約9,000万ドル）。同社の日本語発表では対象会社の所在地はニューヨーク。ブランドは1999年にシアトルで創業。2026年5月の西武ホールディングスの開示でエースホテル事業の取得完了を確認。"
+  },
+  {
+   "target": "Atara Biotherapeutics T-Cell Operations and Manufacturing (ATOM) facility business",
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100,
+   "status_date": "2022-04-04",
+   "status_source": "https://www.bioprocessonline.com/doc/fujifilm-completes-acquisition-cell-therapy-manufacturing-atara-biotherapeutics-inc-0001",
+   "jobs_announced": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "ca-fujifilm-atara-atom-2022",
+   "parent_en": "FUJIFILM Holdings Corporation",
+   "parent_ja": "富士フイルムホールディングス株式会社",
+   "investing_entity": "FUJIFILM Diosynth Biotechnologies California, Inc.",
+   "state_code": "CA",
+   "city": "Thousand Oaks",
+   "lat": 34.1706,
+   "lon": -118.8376,
+   "geo_precision": "city",
+   "project_en": "Acquisition of Atara's Thousand Oaks cell therapy manufacturing operation",
+   "project_ja": "アタラ社のサウザンドオークス細胞治療薬製造事業の取得",
+   "sector_naics2": "32",
+   "record_kind": "acquisition",
+   "value_usd_m": 100,
+   "value_basis": "transaction_equity",
+   "value_qualifier": "exact",
+   "announce_date": "2022-01-26",
+   "date_precision": "day",
+   "status": "closed_deal",
+   "allocation_rule": "target_hq",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm",
+     "title": "Atara Biotherapeutics, Inc. Form 8-K (asset purchase agreement with FUJIFILM Diosynth Biotechnologies California)",
+     "publisher": "Atara Biotherapeutics (SEC EDGAR)",
+     "date": "2022-01-26",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.bioprocessonline.com/doc/fujifilm-completes-acquisition-cell-therapy-manufacturing-atara-biotherapeutics-inc-0001",
+     "title": "Fujifilm Completes Acquisition Of A Dedicated Cell Therapy Manufacturing Facility From Atara Biotherapeutics, Inc. (FUJIFILM release)",
+     "publisher": "FUJIFILM Corporation (via Bioprocess Online)",
+     "date": "2022-04-04",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Asset purchase of Atara's ATOM facility at 2430 Conejo Spectrum Street, Thousand Oaks: the business, equipment, assumed site lease and staff (134 employees retained at closing), for USD 100 million in cash, subject to inventory and timing adjustments. The business unit sits in Thousand Oaks, so headquarters and site allocation coincide in California. Closed 4 April 2022. A long-term supply agreement with Atara accompanied the deal.",
+   "notes_ja": "アタラ社のATOM施設（サウザンドオークス、2430 Conejo Spectrum Street）の事業、設備、賃借権および従業員（完了時134人を継続雇用）を現金1億ドルで取得する資産譲受。在庫水準と時期による調整条項あり。対象事業はサウザンドオークスに所在し、本社基準と所在地基準はいずれもカリフォルニア州。2022年4月4日に完了。アタラ社との長期製造受託契約を併せて締結。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 78.5,
+   "status_date": "2018-08-13",
+   "status_source": "https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
+   "jobs_announced": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "id": "hi-donquijote-panam-2016",
+   "parent_en": "Pan Pacific International Holdings Corporation (Don Quijote Holdings at announcement)",
+   "parent_ja": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "investing_entity": "Don Quijote (USA) Co., Ltd.",
+   "state_code": "HI",
+   "city": "Honolulu",
+   "lat": 21.2936,
+   "lon": -157.8417,
+   "geo_precision": "site",
+   "project_en": "Pan Am Building (1600 Kapiolani Boulevard) purchase",
+   "project_ja": "パンナム・ビル（カピオラニ大通り1600番地）の取得",
+   "sector_naics2": "53",
+   "record_kind": "real_estate",
+   "value_usd_m": 78.5,
+   "value_basis": "reported_cost",
+   "value_qualifier": "exact",
+   "announce_date": "2016-08-11",
+   "date_precision": "day",
+   "status": "closed_deal",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000033/ex102panambuildingpsa.htm",
+     "title": "Purchase and Sale Agreement, Pan Am Building (Exhibit 10.2)",
+     "publisher": "Pacific Office Properties Trust (SEC EDGAR)",
+     "date": "2016-08-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074817000017/R16.htm",
+     "title": "Form 10-Q note on Pan Am Building purchase and sale agreement (nine months ended 30 September 2017)",
+     "publisher": "Pacific Office Properties Trust (SEC EDGAR)",
+     "date": "2017-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
+     "title": "Pacific Office turns profit on Pan Am sale",
+     "publisher": "Honolulu Star-Advertiser",
+     "date": "2018-11-10",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "status",
+      "location"
+     ],
+     "archived_url": "http://web.archive.org/web/20250824091207/https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/"
+    }
+   ],
+   "notes": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article.",
+   "notes_ja": "ドン・キホーテ（USA）は2016年8月11日、パシフィック・オフィス・プロパティーズ・トラストからパンナム・ビルを現金7,850万ドルで取得する契約を締結。同社が貸し手の一つとなった2億8,050万ドルの融資契約の一環。税務上の保護条項により売却は2018年まで延期され、2018年8月13日に完了。融資は負債性資金のため計上しない。スター・アドバタイザー紙の記事は有料のため、完了日と価格は検索要約から確認。"
+  }
+ ],
+ "exclusions": [
+  {
+   "candidate": "IL-tokyo-century-ntt-equity-2024 (v1): Tokyo Century (TC Global Investments Americas) purchase of 80% of NTT Global Data Centers Joint Venture CH, LLC, Chicago-area data-center campus, for USD 459 million (closed 22 March 2024)",
+   "state_code": "IL",
+   "parent_en": "Tokyo Century Corporation",
+   "value_usd_m": 459,
+   "reason": "Intra-Japanese ownership transfer: seller NTT Global Data Centers Americas is wholly owned by NTT, so no new Japanese capital entered the U.S. asset, which is already counted as IL-ntt-itasca-2020. v1 facts corrected: an 80% interest (acquisition, not minority stake) for USD 459 million per Tokyo Century's timely disclosure. Kept out of totals to avoid double counting; flagged in open_questions.",
+   "urls": [
+    "https://www2.jpx.co.jp/disc/84390/140120240322557945.pdf",
+    "https://www.nttdata.com/global/ja/news/release/2024/020900",
+    "https://www.nttdata.com/global/en/news/press-release/2024/february/tokyo-century-invests-in-ntt-datas-north-american-data-center-business-chicago-data-center-campus"
+   ]
+  },
+  {
+   "candidate": "JICT purchase of 30% of NTT Global Data Centers JV (Chicago) from Tokyo Century, up to USD 340 million (approved 20 January 2026)",
+   "state_code": "IL",
+   "parent_en": "Fund Corporation for the Overseas Development of Japan's ICT and Postal Services (JICT)",
+   "value_usd_m": 340,
+   "reason": "Intra-Japanese ownership transfer of the same Chicago campus (JICT buys from Tokyo Century); amount is a ceiling. Not additive to IL-ntt-itasca-2020.",
+   "urls": [
+    "https://www.soumu.go.jp/main_sosiki/joho_tsusin/eng/pressrelease/2026/1/20_3.html",
+    "https://www.datacenterdynamics.com/en/news/ntt-data-and-tokyo-century-tc-are-expanding-their-joint-venture-jv-data-center-in-chicago-illinois-alongside-a-340-million-investment-by-the-japanese-governments-fund-corporation-for-the-overseas-development-of-japans-ict-and-postal-service-jict/"
+   ]
+  },
+  {
+   "candidate": "JAPEX (U.S.) purchase of 15% of Gulf Coast LNG Holdings LLC (JERA's Freeport LNG holding entity) from JERA Americas, about USD 380 million (May 2024)",
+   "state_code": "TX",
+   "parent_en": "Japan Petroleum Exploration Co., Ltd. (JAPEX)",
+   "value_usd_m": 380,
+   "reason": "Intra-Japanese ownership transfer (seller JERA Americas); the indirect stake in Freeport LNG is below 10% of the U.S. operating company, and the holding entity is already Japanese-owned. Not additive.",
+   "urls": [
+    "https://www.japex.co.jp/en/news/detail/20240530_01/"
+   ]
+  },
+  {
+   "candidate": "Honda Transmission Plant-Georgia (Tallapoosa) new hybrid transmission line, November 2026 package",
+   "state_code": "GA",
+   "parent_en": "Honda Motor Co., Ltd.",
+   "value_usd_m": null,
+   "reason": "Value undisclosed: Honda's 9 November 2026 release gives a figure only for the new Ohio plant; no Georgia amount found.",
+   "urls": [
+    "https://global.honda/en/newsroom/news/2026/c261110beng.html"
+   ]
+  },
+  {
+   "candidate": "SOMAR Corporation epoxy resin plant, Polymer Alliance Zone Industrial Park, Wood County (June 2024)",
+   "state_code": "WV",
+   "parent_en": "SOMAR Corporation",
+   "value_usd_m": 2.5,
+   "reason": "Below threshold (minimum USD 2.5 million, 25 jobs) and not in version 1.",
+   "urls": [
+    "https://governorjustice.wv.gov/News/press-releases/2024/Pages/Gov.-Justice-and-SOMAR-announce-manufacturing-facility-in-Wood-County.aspx",
+    "https://www.areadevelopment.com/newsItems/6-6-2024/somar-wood-county-west-virginia.shtml"
+   ]
+  },
+  {
+   "candidate": "AM/NS Calvert: 2014 acquisition of ThyssenKrupp Steel USA by the ArcelorMittal-NSSMC 50/50 JV (USD 1.55 billion), and 2025 sale of Nippon Steel's 50% to ArcelorMittal",
+   "state_code": "AL",
+   "parent_en": "Nippon Steel Corporation",
+   "value_usd_m": 1550,
+   "reason": "Acquisition first announced 29 November 2013, before the window (closed 26 February 2014). The 2025 transaction is a Japanese divestment, out of scope.",
+   "urls": [
+    "https://aist.org/arcelormittal-and-nippon-steel-sumitomo-metal-to-acquire-thyssenkrupp-steel-usa",
+    "https://www.clearygottlieb.com/news-and-insights/news-listing/arcelormittal-in-acquisition-of-thyssenkrupp-steel-usa-through-joint-venture-with-nippon-steel-sumitomo-metal-corporation43",
+    "https://www.aist.org/arcelormittal-acquires-nippon-steel’s-interest-in-am-ns-calvert"
+   ]
+  },
+  {
+   "candidate": "J-POWER USA sale of 49% of Jackson Generation to Gulf Energy USA (2022)",
+   "state_code": "IL",
+   "parent_en": "Electric Power Development Co., Ltd. (J-POWER)",
+   "value_usd_m": 409.6,
+   "reason": "Japanese divestment to a non-Japanese buyer; out of scope. The plant itself is logged in g3-great-lakes exclusions (value undisclosed).",
+   "urls": [
+    "https://www2.jpx.co.jp/disc/95130/140120220908529805.pdf"
+   ]
+  }
+ ],
+ "handoffs": [],
+ "handoff_resolution": [
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "fl-softbank-lumu-2021: SoftBank SB Opportunity Fund in Lumu USD 7.5M Series A (2021)",
+   "outcome": "deferred_to_m2",
+   "record_id_or_reason": "Minority stake announced 2021; m2-acquisitions-2018-2021 is covering it (not in its current file)."
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Dai-ichi Life acquisition of Protective Life (2014)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m1-acquisitions-2014-2017: al-daiichi-protective-2014"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Toyota USD 912M hybrid program, Buffalo WV USD 453M (Nov 2025)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: wv-toyota-buffalo-hybrid-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Toyota USD 912M hybrid program, Georgetown KY USD 204.4M",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ky-toyota-hybrid-machining-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Toyota USD 912M hybrid program, Blue Springs MS USD 125M",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ms-toyota-corolla-hybrid-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Toyota USD 912M hybrid program, Tennessee USD 71.4M",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: tn-toyota-jackson-castings-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Toyota USD 912M hybrid program, Troy MO USD 57.1M",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: mo-toyota-troy-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Honda USD 3 billion Ohio hybrid vehicle plant (Nov 2026)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g3-great-lakes: oh-honda-hybrid-auto-plant-2026"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Honda Transmission Mfg. of America USD 49M 10-speed equipment, Ohio (2017)",
+   "outcome": "excluded",
+   "record_id_or_reason": "Already logged in g3-great-lakes exclusions (multi-state 2017 10-speed package, Ohio share USD 49M below threshold); not duplicated here."
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "Hitachi Energy USD 457M large power transformer plant, South Boston VA",
+   "outcome": "added",
+   "record_id_or_reason": "va-hitachi-south-boston-2025"
+  },
+  {
+   "from_shard": "g1-southeast-a",
+   "candidate": "ArcelorMittal acquisition of Nippon Steel's 50% of AM/NS Calvert (2025) / 2014 ThyssenKrupp Steel USA purchase",
+   "outcome": "excluded",
+   "record_id_or_reason": "Divestment out of scope; 2014 purchase announced 29 Nov 2013, before window. See exclusions."
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Toyota Indiana production flexibility investment (USD 200M, 2026)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g3-great-lakes: in-toyota-princeton-grand-highlander-2026"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "JERA purchase of South Mansfield Haynesville assets from Williams and GEP Haynesville II (Oct 2025)",
+   "outcome": "added",
+   "record_id_or_reason": "la-jera-south-mansfield-2025"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Mori Trust 601 Massachusetts Avenue NW purchase (2022)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g7-northeast: dc-mori-601mass-2022"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Nippon Steel acquisition of United States Steel",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: pa-nippon-us-steel-2023"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Toyota Troy casting expansion (USD 57.1M, 2025)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: mo-toyota-troy-2025"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Toyota Troy engine casting expansion (USD 62M, 2019)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: mo-toyota-troy-2019"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Toyota Huntsville engine expansion (USD 288M, 2019)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: al-toyota-huntsville-engine-2019"
+  },
+  {
+   "from_shard": "g2-southeast-b",
+   "candidate": "Toyota Huntsville engine retooling (USD 106M, 2017)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: al-toyota-huntsville-engine-2017"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Tokyo Century equity investment in NTT DATA Chicago data-center campus (v1 IL-tokyo-century-ntt-equity-2024)",
+   "outcome": "excluded",
+   "record_id_or_reason": "Intra-Japanese transfer (80% for USD 459M from NTT); already counted as IL-ntt-itasca-2020. See exclusions and open_questions."
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "NTT Communications acquisition of Secure-24, Southfield MI (v1 MI-ntt-secure24-acquisition-2018)",
+   "outcome": "deferred_to_m2",
+   "record_id_or_reason": "Acquisition announced 2018-04-20; m2-acquisitions-2018-2021 is covering it (not in its current file)."
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Hitachi acquisition of JR Automation (2019)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m2-acquisitions-2018-2021: mi-hitachi-jr-automation-2019"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Nippon Steel acquisition of United States Steel",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: pa-nippon-us-steel-2023"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Toyota USD 800M Georgetown KY investment (March 2026)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ky-toyota-second-bev-2026"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Honda Alabama Auto Plant upgrades in the November 2026 hybrid package",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: al-honda-lincoln-2026 (USD 462M, announced 17 Nov 2026)"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Honda Transmission Plant-Georgia upgrade in the November 2026 hybrid package",
+   "outcome": "excluded",
+   "record_id_or_reason": "Value undisclosed. See exclusions."
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Nippon Steel Mon Valley Works investments (2024 pledge, later restatements)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g7-northeast: pa-nippon-mon-valley-2024, pa-nippon-mon-valley-2025, pa-nippon-mon-valley-hotstrip-2026"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "Nippon Steel Edgar Thomson slag recycler (USD 100M, 2025)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g7-northeast: pa-nippon-edgar-thomson-slag-2025"
+  },
+  {
+   "from_shard": "g3-great-lakes",
+   "candidate": "J-POWER USA sale of 49% of Jackson Generation to Gulf Energy USA (2022)",
+   "outcome": "excluded",
+   "record_id_or_reason": "Japanese divestment; out of scope. See exclusions."
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "FUJIFILM Thousand Oaks component of the USD 200M Madison-California program",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: wi-fujifilm-madison-cell-2023 holds the combined value (g6 logged the component as an exclusion)"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Sekisui House acquisition of M.D.C. Holdings",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: co-sekisui-mdc-2024"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Fujifilm Holly Springs 2024 USD 1.2 billion expansion",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: nc-fujifilm-holly-springs-3200 (supersedes nc-fujifilm-holly-springs-2021)"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2019 manufacturing allocation, AL",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: al-toyota-huntsville-engine-2019"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2019 manufacturing allocation, KY",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ky-toyota-rav4-lexus-hybrid-2019"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2019 manufacturing allocation, TN",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: tn-toyota-bodine-casting-2019"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2019 manufacturing allocation, WV",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: wv-toyota-double-hybrid-2019"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2025 manufacturing allocation, KY",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ky-toyota-hybrid-machining-2025"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2025 manufacturing allocation, TN",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: tn-toyota-jackson-castings-2025"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2025 manufacturing allocation, MS",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: ms-toyota-corolla-hybrid-2025"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Toyota 2025 manufacturing allocation, WV",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: wv-toyota-buffalo-hybrid-2025"
+  },
+  {
+   "from_shard": "g4-plains",
+   "candidate": "Mitsubishi Heavy Industries equity investment in Monolith Materials (2020)",
+   "outcome": "deferred_to_m2",
+   "record_id_or_reason": "Minority stake announced 2020; m2-acquisitions-2018-2021 is covering it (not in its current file)."
+  },
+  {
+   "from_shard": "g5-southwest-mountain",
+   "candidate": "Panasonic acquisition of Blue Yonder (AZ-panasonic-blueyonder-2021-unallocated)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m2-acquisitions-2018-2021: AZ-panasonic-blueyonder-2021-unallocated"
+  },
+  {
+   "from_shard": "g5-southwest-mountain",
+   "candidate": "Mitsubishi Electric acquisition of PCI Energy Solutions (ok-mitsubishi-pci)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: ok-mitsubishi-pci"
+  },
+  {
+   "from_shard": "g5-southwest-mountain",
+   "candidate": "JAPEX acquires interest in JERA Freeport LNG holding entity (2024)",
+   "outcome": "excluded",
+   "record_id_or_reason": "Intra-Japanese transfer of 15% of Gulf Coast LNG Holdings from JERA; not additive. See exclusions."
+  },
+  {
+   "from_shard": "g5-southwest-mountain",
+   "candidate": "Panasonic battery plant in De Soto, KS",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: ks-panasonic-desoto"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Hitachi acquisition of GlobalLogic",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m2-acquisitions-2018-2021: CA-hitachi-globallogic-2021-unallocated"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Sekisui Chemical acquisition of AIM Aerospace",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m2-acquisitions-2018-2021: wa-sekisui-aim-2019"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Yakult Georgia second U.S. factory (USD 397M, July 2024)",
+   "outcome": "added",
+   "record_id_or_reason": "ga-yakult-bartow-397-2024 (supersedes g1-southeast-a ga-yakult-bartow-2023, USD 305M)"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Fujifilm Holly Springs 2024 expansion (USD 1.2 billion)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: nc-fujifilm-holly-springs-3200"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Mitsui Fudosan / Tishman Speyer Peabody industrial site acquisition (USD 77M)",
+   "outcome": "added",
+   "record_id_or_reason": "ma-mitsuifudosan-peabody-2024"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Sumitomo Forestry purchase of Tri Pointe Homes",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: nv-sumitomo-forestry-tri-pointe-2026"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Kikkoman Jefferson third U.S. plant (USD 560M)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g4-plains: WI-kikkoman-jefferson-2024 (superseded by wi-kikkoman-wisconsin-program-2024); the 2026 release is the opening"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Seibu Prince acquisition of Ace Group International",
+   "outcome": "added",
+   "record_id_or_reason": "ny-seibu-ace-group-2025 (target headquarters New York per Seibu Prince's Japanese release)"
+  },
+  {
+   "from_shard": "g6-pacific",
+   "candidate": "Fujifilm acquisition of Atara's ATOM manufacturing operations (USD 100M)",
+   "outcome": "added",
+   "record_id_or_reason": "ca-fujifilm-atara-atom-2022"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Otsuka acquisition of Jnana Therapeutics",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: ma-otsuka-jnana-2024"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Astellas acquisition of Iveric Bio",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: nj-astellas-iveric-2023"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Omron agreement to acquire OnLogic and Interlogic",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: vt-omron-onlogic-2026"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Nippon Steel acquisition of United States Steel",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: pa-nippon-us-steel-2023"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "FUJIFILM purchase of Entegris electronic chemicals business",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m3-acquisitions-2022-2026: tx-fujifilm-entegris-chemicals-2023 (allocated to TX, not CT as the handoff suggested)"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Fujifilm Holly Springs biopharmaceutical manufacturing expansion",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: nc-fujifilm-holly-springs-3200"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Nippon Steel Gary Works blast furnace reline",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g3-great-lakes: in-nipponsteel-gary-bf14-reline-2024"
+  },
+  {
+   "from_shard": "g7-northeast",
+   "candidate": "Nissin Foods Greenville plant",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: sc-nissin-greenville-2023"
+  },
+  {
+   "from_shard": "m1-acquisitions-2014-2017",
+   "candidate": "Resorttrust Kahala Hotel & Resort purchase (2014)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g6-pacific: hi-resorttrust-kahala-2014 (supersedes hi-resorttrust-kahala-initial-2014)"
+  },
+  {
+   "from_shard": "m1-acquisitions-2014-2017",
+   "candidate": "Don Quijote (USA) purchase of the Honolulu Pan Am Building (USD 78.5M, 2016)",
+   "outcome": "added",
+   "record_id_or_reason": "hi-donquijote-panam-2016"
+  },
+  {
+   "from_shard": "m1-acquisitions-2014-2017",
+   "candidate": "Toyota-Mazda USD 1.6 billion Huntsville assembly joint venture",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g1-southeast-a: al-mazda-toyota-huntsville-2018 (superseded by al-mazda-toyota-huntsville-2311)"
+  },
+  {
+   "from_shard": "m1-acquisitions-2014-2017",
+   "candidate": "Recruit Holdings acquisition of Glassdoor (2018)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "m2-acquisitions-2018-2021: ca-recruit-glassdoor-2018"
+  },
+  {
+   "from_shard": "m3-acquisitions-2022-2026",
+   "candidate": "601 Massachusetts Avenue office purchase (v1 dc-mori-601mass-2022)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g7-northeast: dc-mori-601mass-2022"
+  },
+  {
+   "from_shard": "m3-acquisitions-2022-2026",
+   "candidate": "The Ivey on Boren residential-interest purchase (v1 wa-shreit-ivey-2024)",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g6-pacific: wa-shreit-ivey-2024"
+  },
+  {
+   "from_shard": "m3-acquisitions-2022-2026",
+   "candidate": "UBE specialty chemical plant in Waggaman, LA",
+   "outcome": "already_covered",
+   "record_id_or_reason": "g2-southeast-b: la-ube-waggaman-2024"
+  },
+  {
+   "from_shard": "m3-acquisitions-2022-2026",
+   "candidate": "SOMAR manufacturing facility in Wood County, WV",
+   "outcome": "excluded",
+   "record_id_or_reason": "Below threshold (USD 2.5M minimum). See exclusions."
+  },
+  {
+   "from_shard": "m3-acquisitions-2022-2026",
+   "candidate": "NTT Chicago data-center campus equity investment (v1 IL-tokyo-century-ntt-equity-2024)",
+   "outcome": "excluded",
+   "record_id_or_reason": "Same event as the g3 handoff: intra-Japanese transfer, see exclusions."
+  }
+ ],
+ "search_log": [
+  {
+   "avenue": "Cross-shard record match",
+   "query_or_url": "All source/research/*.json records and exclusions, matched by parent, target or project, state and year",
+   "date_range": "2014-2026",
+   "result_count": 71,
+   "notes": "65 handoff entries across 10 shard files, resolved as 71 lines (multi-state Toyota, Honda and Nippon Steel entries split per state or component). 53 matched existing records."
+  },
+  {
+   "avenue": "Company releases and SEC EDGAR",
+   "query_or_url": "hitachi.com 2025/09/0905; hitachienergy.com 2026/06 groundbreaking; Utility Dive; Cardinal News",
+   "date_range": "2025-2026",
+   "result_count": 4,
+   "notes": "Hitachi South Boston VA. The Virginia governor page returned 404 and VEDP returned 403. Williams Business Wire release blocks automated clients; its content was confirmed through search results."
+  },
+  {
+   "avenue": "Company releases and wire press",
+   "query_or_url": "jera.co.jp 20251023_2298; Williams Business Wire 2025-10-22; World Oil; Offshore Technology",
+   "date_range": "2025-2026",
+   "result_count": 4,
+   "notes": "JERA South Mansfield. The JERA closing release was not found; closing taken from trade press dated 2026-02-13."
+  },
+  {
+   "avenue": "Japanese timely disclosure (TDnet)",
+   "query_or_url": "https://www2.jpx.co.jp/disc/84390/140120240322557945.pdf; soumu.go.jp JICT approval 2026-01-20",
+   "date_range": "2024-2026",
+   "result_count": 3,
+   "notes": "Tokyo Century 80% of NTT GDC JV CH for USD 459M; JICT up to USD 340M for 30%."
+  },
+  {
+   "avenue": "Company releases",
+   "query_or_url": "japex.co.jp 20240530_01",
+   "date_range": "2024",
+   "result_count": 1,
+   "notes": "JAPEX 15% of Gulf Coast LNG Holdings for about USD 380M from JERA Americas."
+  },
+  {
+   "avenue": "Company releases",
+   "query_or_url": "global.honda c261110beng; web search Honda Tallapoosa hybrid 2026",
+   "date_range": "2026",
+   "result_count": 2,
+   "notes": "No Georgia amount disclosed."
+  },
+  {
+   "avenue": "Company releases and Japanese trade press",
+   "query_or_url": "Yakult English release PDF (Wayback 20241127); nissyoku; Food Engineering; ヤクルト ジョージア工場 生産開始",
+   "date_range": "2024-2026",
+   "result_count": 4,
+   "notes": "USD 397M restatement. No production start report found."
+  },
+  {
+   "avenue": "Trade and local business press",
+   "query_or_url": "mfamerica.com project and press pages; Banker & Tradesman; NEREJ; CommercialSearch; The Real Deal (403)",
+   "date_range": "2024",
+   "result_count": 5,
+   "notes": "Peabody price from deed-based press only."
+  },
+  {
+   "avenue": "Company releases and Japanese disclosure",
+   "query_or_url": "princehotels.com PDF; princehotels.co.jp/press/250916_01; nihon-ma; Hotel Dive; jpx 90240 2026-05-14",
+   "date_range": "2025-2026",
+   "result_count": 5,
+   "notes": "Seibu Prince Ace Group; target HQ New York."
+  },
+  {
+   "avenue": "SEC EDGAR",
+   "query_or_url": "Atara 8-K 0001193125-22-018422; Fujifilm completion release via Bioprocess Online",
+   "date_range": "2022",
+   "result_count": 3,
+   "notes": "Fujifilm ATOM USD 100M."
+  },
+  {
+   "avenue": "SEC EDGAR",
+   "query_or_url": "Pacific Office Properties CIK 830748 ex10.2 PSA and 2017 10-Q R16; Star-Advertiser 2018",
+   "date_range": "2016-2018",
+   "result_count": 3,
+   "notes": "Don Quijote Pan Am Building."
+  },
+  {
+   "avenue": "State releases",
+   "query_or_url": "governorjustice.wv.gov SOMAR 2024; Area Development",
+   "date_range": "2024",
+   "result_count": 2,
+   "notes": "USD 2.5M minimum; below threshold."
+  },
+  {
+   "avenue": "Trade press",
+   "query_or_url": "AIST, Cleary Gottlieb on ThyssenKrupp Steel USA purchase",
+   "date_range": "2013-2014",
+   "result_count": 3,
+   "notes": "Announced 2013-11-29, before window."
+  }
+ ],
+ "open_questions": [
+  "Intra-Japanese ownership transfers (Tokyo Century 80% of NTT's Chicago campus for USD 459M; JICT 30% of it; JAPEX 15% of JERA's Freeport holding entity for about USD 380M) are excluded here as non-additive. METHODOLOGY.md has no explicit rule; the lead should confirm and apply it consistently across the acquisition shards.",
+  "IL-tokyo-century-ntt-equity-2024 (v1) was recorded as an undisclosed minority stake; the timely disclosure shows an 80% interest for USD 459M. If the lead decides intra-Japanese transfers count, it should become an acquisition record with that value.",
+  "la-jera-south-mansfield-2025 is an asset-level business-unit purchase credited to Louisiana, where the asset lies; under a strict target_hq rule the sellers' headquarters (Williams, Tulsa OK; GeoSouthern, The Woodlands TX) would not be appropriate, but the lead may want a stated rule for asset purchases.",
+  "ga-yakult-bartow-397-2024 supersedes the g1 record ga-yakult-bartow-2023; g1's record should show superseded_by when the ledger is built.",
+  "Tishman Speyer-Mitsui Fudosan America Logistics Venture made earlier purchases (for example Irvine, CA, reported at about USD 146-150M) that were not in any handoff; the g6 and other regional shards may have missed them.",
+  "Lumu (2021), Secure-24 (2018) and MHI-Monolith (2020) are deferred to m2-acquisitions-2018-2021, whose current file has no record or exclusion for them."
+ ]
+}
