@@ -5,18 +5,46 @@
   "threshold_usd_m": 50,
   "shards": [
     {
+      "file": "source/research/c1-coverage-gaps.json",
+      "status": "ok",
+      "records": 23,
+      "valid_records": 23,
+      "exclusions": 11,
+      "handoffs": 0,
+      "search_log": 10,
+      "open_questions": 5,
+      "messages": [],
+      "completed": "2026-11-28T22:57:48+00:00",
+      "shard": "Coverage gaps flagged by the shard researchers (greenfield, expansion, joint venture, real estate; any state)",
+      "records_with_errors": 0
+    },
+    {
+      "file": "source/research/c2-coverage-gaps.json",
+      "status": "ok",
+      "records": 21,
+      "valid_records": 21,
+      "exclusions": 19,
+      "handoffs": 0,
+      "search_log": 17,
+      "open_questions": 11,
+      "messages": [],
+      "completed": "2026-11-28T23:48:32+00:00",
+      "shard": "Coverage gaps, pass 2 (greenfield, expansion, joint venture, real estate; any state)",
+      "records_with_errors": 0
+    },
+    {
       "file": "source/research/g1-southeast-a.json",
       "status": "ok",
-      "records": 56,
-      "valid_records": 54,
-      "exclusions": 27,
+      "records": 55,
+      "valid_records": 55,
+      "exclusions": 28,
       "handoffs": 7,
       "search_log": 13,
       "open_questions": 8,
       "messages": [],
       "completed": "2026-11-28T13:54:05+00:00",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in Alabama, Georgia, Florida, South Carolina, North Carolina",
-      "records_with_errors": 2
+      "records_with_errors": 0
     },
     {
       "file": "source/research/g2-southeast-b.json",
@@ -35,23 +63,23 @@
     {
       "file": "source/research/g3-great-lakes.json",
       "status": "ok",
-      "records": 39,
+      "records": 38,
       "valid_records": 38,
-      "exclusions": 20,
+      "exclusions": 21,
       "handoffs": 8,
       "search_log": 18,
       "open_questions": 7,
       "messages": [],
       "completed": "2026-11-28T13:51:43+00:00",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in Ohio, Indiana, Michigan, Illinois",
-      "records_with_errors": 1
+      "records_with_errors": 0
     },
     {
       "file": "source/research/g4-plains.json",
       "status": "ok",
-      "records": 19,
-      "valid_records": 19,
-      "exclusions": 13,
+      "records": 18,
+      "valid_records": 18,
+      "exclusions": 14,
       "handoffs": 12,
       "search_log": 267,
       "open_questions": 4,
@@ -63,9 +91,9 @@
     {
       "file": "source/research/g5-southwest-mountain.json",
       "status": "ok",
-      "records": 19,
-      "valid_records": 19,
-      "exclusions": 24,
+      "records": 18,
+      "valid_records": 18,
+      "exclusions": 25,
       "handoffs": 4,
       "search_log": 145,
       "open_questions": 3,
@@ -77,988 +105,214 @@
     {
       "file": "source/research/g6-pacific.json",
       "status": "ok",
-      "records": 12,
-      "valid_records": 12,
-      "exclusions": 2,
-      "handoffs": 2,
-      "search_log": 5,
-      "open_questions": 0,
+      "records": 19,
+      "valid_records": 19,
+      "exclusions": 37,
+      "handoffs": 9,
+      "search_log": 104,
+      "open_questions": 7,
       "messages": [],
-      "completed": null,
+      "completed": "2026-11-28T14:07:00+00:00",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in California, Oregon, Washington, Alaska, Hawaii",
       "records_with_errors": 0
     },
     {
       "file": "source/research/g7-northeast.json",
       "status": "ok",
-      "records": 5,
-      "valid_records": 5,
-      "exclusions": 2,
-      "handoffs": 3,
-      "search_log": 11,
-      "open_questions": 0,
+      "records": 26,
+      "valid_records": 26,
+      "exclusions": 16,
+      "handoffs": 8,
+      "search_log": 137,
+      "open_questions": 5,
       "messages": [],
-      "completed": null,
+      "completed": "2026-11-28T14:04:35Z",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in New York, New Jersey, Pennsylvania, Massachusetts, Connecticut, Rhode Island, Vermont, New Hampshire, Maine, Delaware, Maryland, District of Columbia",
+      "records_with_errors": 0
+    },
+    {
+      "file": "source/research/h1-handoffs.json",
+      "status": "ok",
+      "records": 8,
+      "valid_records": 8,
+      "exclusions": 7,
+      "handoffs": 0,
+      "search_log": 13,
+      "open_questions": 6,
+      "messages": [],
+      "completed": "2026-11-28T14:29:25+00:00",
+      "shard": "Handoff resolution: every entry in the `handoffs` arrays of source/research/*.json",
       "records_with_errors": 0
     },
     {
       "file": "source/research/m1-acquisitions-2014-2017.json",
       "status": "ok",
-      "records": 17,
-      "valid_records": 17,
-      "exclusions": 1,
-      "handoffs": 1,
-      "search_log": 10,
-      "open_questions": 1,
+      "records": 49,
+      "valid_records": 49,
+      "exclusions": 29,
+      "handoffs": 4,
+      "search_log": 33,
+      "open_questions": 3,
       "messages": [],
-      "completed": null,
+      "completed": "2026-11-28T18:00:00+00:00",
       "shard": "Acquisitions and minority stakes (record_kind acquisition or minority_stake) of U.S. companies or U.S. business units by Japanese-parented acquirers, first announced 2014-01-01 to 2017-12-31, all states; allocate by target headquarters state",
+      "records_with_errors": 0
+    },
+    {
+      "file": "source/research/m2-acquisitions-2018-2021.json",
+      "status": "ok",
+      "records": 40,
+      "valid_records": 40,
+      "exclusions": 34,
+      "handoffs": 3,
+      "search_log": 17,
+      "open_questions": 8,
+      "messages": [],
+      "completed": "2026-11-28T18:00:00+00:00",
+      "shard": "Acquisitions and minority stakes (record_kind acquisition or minority_stake) of U.S. companies or U.S. business units by Japanese-parented acquirers, first announced 2018-01-01 to 2021-12-31, all states; allocate by target headquarters state",
       "records_with_errors": 0
     },
     {
       "file": "source/research/m3-acquisitions-2022-2026.json",
       "status": "ok",
-      "records": 32,
-      "valid_records": 31,
-      "exclusions": 15,
-      "handoffs": 5,
-      "search_log": 78,
-      "open_questions": 4,
+      "records": 33,
+      "valid_records": 33,
+      "exclusions": 18,
+      "handoffs": 4,
+      "search_log": 81,
+      "open_questions": 5,
       "messages": [],
-      "completed": null,
+      "completed": "2026-11-28T18:00:00+00:00",
       "shard": "Acquisitions and minority stakes (record_kind acquisition or minority_stake) of U.S. companies or U.S. business units by Japanese-parented acquirers, first announced 2022-01-01 to 2026-11-27, all states; allocate by target headquarters state",
-      "records_with_errors": 1
+      "records_with_errors": 0
     }
   ],
-  "errors": [
-    {
-      "shard": "g1-southeast-a",
-      "index": 5,
-      "id": "al-vuteq-huntsville-2019",
-      "messages": [
-        "record.parent_ja: expected string, got NoneType"
-      ]
-    },
-    {
-      "shard": "g1-southeast-a",
-      "index": 26,
-      "id": "ga-furukawa-ofs-carrollton-2019",
-      "messages": [
-        "record.sources: needs at least 2 items"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "index": 33,
-      "id": "oh-softbank-lordstown-plant-purchase-2025",
-      "messages": [
-        "sources: no primary source"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "index": 5,
-      "id": "UT-nippn-utahflour-2023",
-      "messages": [
-        "duplicate id; first defined in g5-southwest-mountain"
-      ]
-    }
-  ],
+  "errors": [],
   "warnings": [
     {
-      "shard": "g1-southeast-a",
-      "id": "al-mazda-toyota-huntsville-2311",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g1-southeast-a",
-      "id": "nc-toyota-liberty-13900",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g1-southeast-a",
-      "id": "nc-fujifilm-holly-springs-3200",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "ar-yamato-qst-2015",
+      "shard": "c2-coverage-gaps",
+      "id": "in-toa-mooresville-2014",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "ky-toyota-reborn-2017",
+      "shard": "c2-coverage-gaps",
+      "id": "in-nsk-franklin-2023",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "ky-kobe-steel-forging-2017",
+      "shard": "c2-coverage-gaps",
+      "id": "ky-housefoods-louisville-2021",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "ky-toyota-modernization-2021",
+      "shard": "c2-coverage-gaps",
+      "id": "ky-bridgestone-firestone-williamsburg-2021",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "ky-toyota-hybrid-machining-2025",
+      "shard": "c2-coverage-gaps",
+      "id": "ky-artience-liochem-franklin-2023",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "ky-toyota-second-bev-2026",
+      "shard": "c2-coverage-gaps",
+      "id": "oh-topre-springfield-expansion-2018",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "la-shinetsu-pvc-2018",
+      "shard": "c2-coverage-gaps",
+      "id": "ga-hitachi-monroe-2019",
       "messages": [
         "status_source is blank"
       ]
     },
     {
-      "shard": "g2-southeast-b",
-      "id": "la-shinetsu-pvc-2021",
+      "shard": "c2-coverage-gaps",
+      "id": "mi-denso-battle-creek-2015",
       "messages": [
         "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "la-bluepoint-ammonia",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "ms-toyota-apmm-guntown-2018",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "ms-toyota-corolla-hybrid-2025",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "ms-toyota-apmm-guntown-2026",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "ms-hitachi-gallman-2026",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-denso-athens-injection-2015",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-nissan-smyrna-supplier-2015",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-denso-maryville-logistics-2015",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-denso-athens-2018",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-toyota-bodine-casting-2019",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-nttdata-nashville-2021",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-denso-athens-2024",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "tn-toyota-jackson-castings-2025",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "va-canon-newport-news-2015",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "va-mori-trust-herndon-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "va-ntt-gainesville-land-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "wv-toyota-first-hybrid-2017",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "wv-toyota-double-hybrid-2019",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "wv-toyota-engines-2021",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g2-southeast-b",
-      "id": "wv-toyota-buffalo-hybrid-2025",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "OH-honda-ev-hub-retooling-2025",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "IN-toyota-princeton-bev-2024",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "in-fukai-toyotetsu-jamestown-plant-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "IL-ntt-itasca-2020",
-      "messages": [
-        "sources: value is supported by only one source",
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "MI-toyota-battery-lab-2023",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g3-great-lakes",
-      "id": "oh-toagosei-west-jefferson-polymer-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "IA-spiber-clinton-2020",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "ks-panasonic-desoto",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "MN-daikin-plymouth-rd-2025",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "MN-daikin-technical-institute-2026",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "MO-ajinomoto-joplin-2017",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "mo-toyota-troy-2019",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "mo-toyota-troy-2022",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "mo-toyoda-perryville-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "ne-kawasaki-lincoln",
-      "messages": [
-        "status_source is blank",
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g4-plains",
-      "id": "WI-kikkoman-jefferson-2024",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "AZ-fujifilm-mesa-2022",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "CO-terumo-douglas-2022",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "tx-daikin-waller",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "MT-pastamontana-line-2017",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "tx-toyota-sanantonio-drivetrain",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "UT-nippn-utahflour-2023",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "tx-osakagas-chubu-freeport-train1-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g5-southwest-mountain",
-      "id": "tx-kyoei-vinton-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g6-pacific",
-      "id": "hi-mitsui-halepuna-2019",
-      "messages": [
-        "sources: value is supported by only one source",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "g6-pacific",
-      "id": "ak-unisea-dock-2015",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g6-pacific",
-      "id": "wa-takenaka-tilt49-2017",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g6-pacific",
-      "id": "hi-fpg-queen-kapiolani-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g6-pacific",
-      "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g7-northeast",
-      "id": "md-shimadzu-innovation-2015",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "g7-northeast",
-      "id": "me-aqua-ventus-2020",
-      "messages": [
-        "status_source is blank"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "tx-murata-resonant-2022",
-      "messages": [
-        "sources: value is supported by only one source",
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "UT-nippn-utahflour-2023",
-      "messages": [
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct",
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id does not start with the state code"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "pa-denso-mitsubishi-silicon-carbide-2023",
-      "messages": [
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "ga-miura-cleaver-brooks-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "tx-nippon-life-corebridge-2024",
-      "messages": [
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "il-tadano-manitex-2024",
-      "messages": [
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "ca-mitsubishi-nozomi-2025",
-      "messages": [
-        "jp_value_usd_m does not equal value_usd_m times jp_share_pct"
-      ]
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "id": "ok-mitsubishi-pci",
-      "messages": [
-        "id does not follow <state>-<parent>-<short>-<year> in lowercase",
-        "id year differs from announce_date year"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "al-mazda-toyota-huntsville-2311",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ak-unisea-dock-2015",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "AZ-fujifilm-mesa-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ar-nucoryamato-sheetpiling",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "CA-honda-firstelement-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "CO-terumo-douglas-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ct-indeed-stamford-2017",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "de-fujifilm-inkjet-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "dc-mori-601mass-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "fl-noven-miami-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ga-kubota-gainesville-2022",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ga-mhi-pooler-2026",
-      "messages": [
-        "sources: 1 independent publisher(s); two are required",
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "hi-mitsui-halepuna-2019",
-      "messages": [
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "hi-resorttrust-kahala-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ID-sakae-office-2017",
-      "messages": [
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "IL-ntt-itasca-2020",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "IN-toyota-princeton-bev-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "IA-spiber-clinton-2020",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ks-panasonic-desoto",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ky-astemo-berea-2023",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ky-toyota-paint-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "la-bluepoint-ammonia",
-      "messages": [
-        "sources: 1 independent publisher(s); two are required",
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "me-aqua-ventus-2020",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "md-shimadzu-innovation-2015",
-      "messages": [
-        "sources: 1 independent publisher(s); two are required",
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ma-olympus-westborough-2021",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ma-otsuka-jnana-2024",
-      "messages": [
-        "sources: 1 independent publisher(s); two are required",
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "MI-toyota-battery-lab-2023",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "MN-daikin-plymouth-rd-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "MN-daikin-technical-institute-2026",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ms-yokohama-west-point-2015",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "MO-ajinomoto-joplin-2017",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "MT-pastamontana-line-2017",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ne-kawasaki-lincoln",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ny-sumitomo-tonawanda-2016",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "nc-fujifilm-holly-springs-3200",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "nc-toyota-liberty-13900",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "OH-honda-ev-hub-retooling-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "or-ntt-sunpower-2019",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "pa-nippon-mon-valley-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "ri-toray-cogeneration-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "sc-toray-moore-2014",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "tn-denso-maryville-2017",
-      "messages": [
-        "sources: 1 independent publisher(s); two are required",
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "tn-nttdata-nashville-2021",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "tx-daikin-waller",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "tx-toyota-sanantonio-drivetrain",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "UT-nippn-utahflour-2023",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "va-ntt-va3-2016",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "wa-sekisui-aim-2019",
-      "messages": [
-        "sources: nothing supports parent"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "wa-shreit-ivey-2024",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "wv-toyota-hybrid-2025",
-      "messages": [
-        "sources: value is supported by only one source"
-      ]
-    },
-    {
-      "shard": "v1",
-      "id": "WI-kikkoman-jefferson-2024",
-      "messages": [
-        "sources: value is supported by only one source"
       ]
     }
   ],
-  "duplicate_ids": [
-    {
-      "id": "UT-nippn-utahflour-2023",
-      "shards": [
-        "g5-southwest-mountain",
-        "m3-acquisitions-2022-2026"
-      ]
-    }
-  ],
+  "duplicate_ids": [],
   "likely_duplicate_events": [],
   "open_questions": [
+    {
+      "shard": "c1-coverage-gaps",
+      "question": "parent_ja for OTICS (株式会社オティックス), FTS (株式会社FTS), Sakamoto Industry (坂本工業株式会社), FCC (株式会社エフ・シー・シー), Ryobi, Mizkan Holdings and Shimizu were written from standard corporate names; they were not each re-opened on the Japanese corporate site in this pass."
+    },
+    {
+      "shard": "c1-coverage-gaps",
+      "question": "Indiana 2019-2025: the events.in.gov calendar carries few IEDC releases after 2019; the iedc.in.gov news archive (iedc.in.gov/events/news/details/YYYY/MM/DD/...) should be paged by date to finish Indiana."
+    },
+    {
+      "shard": "c1-coverage-gaps",
+      "question": "Kentucky, Ohio, South Carolina, Georgia, Michigan and Texas archives still lack a pageable route. Kentucky's annual New and Expanded Industry reports and Alabama-style annual Japan summaries would be the next source for USD 50-150 million supplier projects."
+    },
+    {
+      "shard": "c1-coverage-gaps",
+      "question": "Topre USD 140 million (2023): sources disagree on Ohio versus Tennessee/Alabama; a Topre timely disclosure would settle the site split."
+    },
+    {
+      "shard": "c1-coverage-gaps",
+      "question": "Energy: Japanese stakes in U.S. gas plants usually disclose no value; JERA, Diamond Generating (Mitsubishi Corporation), Marubeni, Mitsui and Kansai assets were not systematically checked."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Indiana: Heibar Manufacturing, Inc. (Morristown, IEDC 2022, USD 66.5 million, 514 jobs) and Buffers USA, Inc. (Mooresville, IEDC 2025, USD 82.6 million) could not be tied to any parent; check the Indiana Secretary of State filings."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "g3 exclusion 'TOA (USA) LLC Mooresville plant expansion (2014)' (single source) is resolved by in-toa-mooresville-2014 here; g3 should drop or annotate its exclusion so the build does not show both."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Kentucky g2 record ky-toyota-bev-2024 is dated 2023-05-31 at USD 1,300 million, but the state database and releases show USD 591.5 million on 31 May 2023, raised by USD 709 million to USD 1.3 billion on 6 February 2024 (release 20240206_ToyotaBEV). g2 should split it into a 2023 record superseded by a 2024 record."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Kentucky c1 record ky-astemo-berea-2026 (USD 112 million first phase) is correct as announced; the release adds a potential total of USD 379 million and 282 jobs, which the state database records. Keep 112 unless the later phases are confirmed."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Beam Suntory 2018 Kentucky entries (USD 1.21 billion in total) exist only in the state database; KEDFA meeting minutes for 2018 would confirm or rule them out."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Ohio is the largest remaining gap: no data feed gives investment amounts (TCA minutes list jobs and payroll only). The Ohio Department of Development's monthly TCA press releases (which do give investment) and JobsOhio's news archive should be paged by month next."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Georgia 2014-2018 (Deal administration, nathandeal.georgia.gov/press-releases) and the Texas governor's news archive (gov.texas.gov/news) were not crawled; both are pageable HTML."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Indiana: the iedc.in.gov news listing exposes only 432 releases (just 14 for 2025); the IEDC Transparency Portal API is the better route and was fully screened at USD 45 million and above, but small Japanese-owned firms with unfamiliar names may have been missed."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "Kentucky state database values (Hitachi Berea 2021 USD 94.8 million) and IEDC contract values (Chiyoda 2015 USD 56.1 million) are single-source on value and carry medium confidence."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "The Texas Enterprise Fund lists Toyota Motor Manufacturing Texas at USD 2 billion capital investment (announced 2026); g5 records the July 2026 second assembly line at USD 3.6 billion. g5 should confirm the TEF figure refers to the same event."
+    },
+    {
+      "shard": "c2-coverage-gaps",
+      "question": "parent_ja checks: confirmed on the company's own Japanese site for TOA (toaweb.co.jp), Chiyoda (cydnet.com), SMC, Teijin, NSK, Toyota Industries (toyota-shokki.co.jp), Subaru, House Foods Group, Bridgestone, Chuo Seiki (chuoseiki.co.jp), artience, Inabata, Topre, Fujifilm and Hitachi. Toyota Motor, Toyota Tsusho, DENSO and Astemo names were taken from existing shard records (the Astemo and DENSO Japanese pages did not return a title to curl)."
+    },
     {
       "shard": "g1-southeast-a",
       "question": "Envision AESC (Florence, SC, $810M+): is Nissan's current equity stake in AESC at least 10%? If yes, it belongs in this shard as a large record."
@@ -1160,8 +414,120 @@
       "question": "Indexed archive searches returned overlapping and out-of-period results. Manual review of full archives, historical local incentives, real estate deeds and Japanese financial press remains incomplete. Some cutoff operating dates remain unverified, including Toyota rear-axle production and Komatsu Mesa opening."
     },
     {
+      "shard": "g6-pacific",
+      "question": "Coverage remains incomplete. Year-filtered search indexes often returned common or out-of-year results, especially for Alaska and Hawaii. A manual pass through historical state and governor archives, predecessor sites, Japan offices and paywalled Japanese and trade press is outstanding."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "Pacific data center, technology and renewable energy projects often disclose capacity or debt rather than site capital costs. The largest unresolved items include NTT Hillsboro and Santa Clara, SoftBank Athos and Pelican’s Jaw, the Fujifilm two-site expansion split, and the full Press Blocks and Mission Rock budgets."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "The $2 billion JERA Hawaii proposal and Alaska LNG letters lack evidence of firm Japanese investment commitments by the cutoff. The $67 million Shoei purchase needs a buyer legal-name and ownership crosswalk."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "Some construction projects and property transfers use the earliest dated public filing or report found. Check for earlier dated investment releases where dates remain approximate, and obtain exact JV voting shares where public sources name Japanese investors without disclosing shares."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "Sheraton Waikiki trade reporting gives an earlier $110 million budget and later $200 million renovation cost; the original investor announcement and exact date of a budget revision remain unverified."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "UniSea’s 2015 funding announcement follows earlier permits. The documented project had a $14.1 million construction contract within the more-than-$20-million dock-area spend."
+    },
+    {
+      "shard": "g6-pacific",
+      "question": "Sourcing gaps remain for some exclusion leads. A 403 prevented opening the Area Development LAVLE item; this candidate is uncounted."
+    },
+    {
+      "shard": "g7-northeast",
+      "question": "Archive completeness. Year-bounded search queries often returned the same results across date ranges. Manual traversal of historical governor, economic-development and Japan office archives is still needed. New Jersey commercial property and private investment near the threshold are particularly likely coverage gaps."
+    },
+    {
+      "shard": "g7-northeast",
+      "question": "Mon Valley allocation. The 2024 $1 billion pledge, 2025 $2.4 billion regional commitment, 2026 modeling range of $2–$2.5 billion and latest near-$3 billion hot strip mill approval overlap. The separately budgeted $100 million slag project is counted alongside the latest hot strip mill. Spend and any other components of the broad commitment remain unverified."
+    },
+    {
+      "shard": "g7-northeast",
+      "question": "Cutoff status and spend. Maine Aqua Ventus’s current implementation and Delaware FUJIFILM’s second plant commissioning lack conclusive dated evidence. Tonawanda and Astellas equipment investments have later shutdown or auction evidence and remain in historical totals. Do not infer amount spent from announced budgets."
+    },
+    {
+      "shard": "g7-northeast",
+      "question": "Real estate. Some sources provide gross property valuation and debt or net proceeds without gross equity consideration. The 245 Park amount is the Japanese investor’s disclosed purchase-and-renovation program. One Vanderbilt uses net transaction proceeds as a proxy. Additional records could emerge from reviewing local deeds and securities filings."
+    },
+    {
+      "shard": "g7-northeast",
+      "question": "Sources. Some state pages redirect to generic press rooms; official archive and alternative reports are used where available. The original Portland Press Herald Aqua Ventus report returned HTTP 403, and The Japan Times October 2026 report returned HTTP 402. Pennsylvania permitting and first disclosure of several private transactions could be verified more deeply."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "Intra-Japanese ownership transfers (Tokyo Century 80% of NTT's Chicago campus for USD 459M; JICT 30% of it; JAPEX 15% of JERA's Freeport holding entity for about USD 380M) are excluded here as non-additive. METHODOLOGY.md has no explicit rule; the lead should confirm and apply it consistently across the acquisition shards."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "IL-tokyo-century-ntt-equity-2024 (v1) was recorded as an undisclosed minority stake; the timely disclosure shows an 80% interest for USD 459M. If the lead decides intra-Japanese transfers count, it should become an acquisition record with that value."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "la-jera-south-mansfield-2025 is an asset-level business-unit purchase credited to Louisiana, where the asset lies; under a strict target_hq rule the sellers' headquarters (Williams, Tulsa OK; GeoSouthern, The Woodlands TX) would not be appropriate, but the lead may want a stated rule for asset purchases."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "ga-yakult-bartow-397-2024 supersedes the g1 record ga-yakult-bartow-2023; g1's record should show superseded_by when the ledger is built."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "Tishman Speyer-Mitsui Fudosan America Logistics Venture made earlier purchases (for example Irvine, CA, reported at about USD 146-150M) that were not in any handoff; the g6 and other regional shards may have missed them."
+    },
+    {
+      "shard": "h1-handoffs",
+      "question": "Lumu (2021), Secure-24 (2018) and MHI-Monolith (2020) are deferred to m2-acquisitions-2018-2021, whose current file has no record or exclusion for them."
+    },
+    {
       "shard": "m1-acquisitions-2014-2017",
-      "question": "Research in progress."
+      "question": "Coverage remains incomplete at the individual state and year level. National Japanese disclosures, federal securities filings, sector coverage and indexed governor and development searches were screened. Direct archival review of every state economic development agency, governor's office and Tokyo office remains outstanding, and no complete historical deal feed was available."
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "question": "Private and venture transactions can omit the Japanese investor's specific consideration or voting rights. The largest unresolved leads include the 2017 WeWork and 2015 SoFi deals. Several closed acquisitions had verifiable prices only after their first announcement and are excluded under the announcement-disclosure rule."
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "question": "Combined asset purchases sometimes lack a distinct target headquarters or a price split. For Sunoco, Mizkan and Terumo the record explains the seller or lead business headquarters used. Nisshin's four-mill deal remains excluded pending an allocation rule for a package with multiple sellers and no single headquarters."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Coverage is strongest for public-target and large private deals. Systematic deal databases (Refinitiv/LSEG, Dealogic, MARR/RECOF) were not available, so private acquisitions between $50 million and about $300 million are likely under-covered, especially in software, industrial distribution and healthcare services."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "SoftBank Vision Fund venture stakes in U.S. companies, 2018-2021 (DoorDash, Compass, Opendoor, View, Katerra, Nuro, Lemonade and others), were not verified for round-level voting stakes of at least 10%. Some could qualify as minority_stake records and would add several billion dollars."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Resolved 2026-11-28 under the METHODOLOGY 6 buyout rule: AVX ($1,031M), Aircastle ($1,707.2M), GSN ($380M) and Inpria ($421M) now record only the price for the shares acquired; Urovant is excluded as foreign-domiciled (London principal office)."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Resolved 2026-11-28 under the contingent-consideration rule: Veran now $300M upfront; Universal Cells, Maverick and Tetra have no disclosed upfront and are value_basis undisclosed with ceilings in notes. Xyphos, Potenza and iota record the upfront payment."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Resolved 2026-11-28: Veloxis and the Roivant alliance stay excluded (no separately priced U.S. unit); Aircastle stays in (Stamford principal office); Urovant moved to exclusions (London principal office)."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "The SoftBank-Cruise record counts only the $900 million paid in 2018, not the $2.25 billion commitment; the WeWork tender offer ($3 billion) is recorded as withdrawn."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Protective Life's acquisition of Great-West's individual life and annuity business is a reinsurance transaction valued as a capital investment ($1.2 billion, basis announced_total) and credited to Colorado, the seller's home state; it could alternatively be classed as a non-company asset purchase."
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "question": "Several headquarters cities rest on general knowledge rather than an opened source (GSN Santa Monica, Xyphos South San Francisco); Lyft Level 5, Zensho-AFC and Kurita-U.S. Water are placed at state level."
     },
     {
       "shard": "m3-acquisitions-2022-2026",
@@ -1178,6 +544,10 @@
     {
       "shard": "m3-acquisitions-2022-2026",
       "question": "The regional Southwest shard reused the legacy NIPPN ID for the Utah mill project. This shard retains it for the $25 million target-headquarters minority stake. Resolve the cross-shard duplicate before building and decide whether the plant project value already incorporates the stake proceeds."
+    },
+    {
+      "shard": "m3-acquisitions-2022-2026",
+      "question": "SoftBank Vision Fund 2 private portfolio stakes in U.S. companies (for example Mapbox, Gatik, Alto) do not disclose voting percentages; only SEC-filing holders were tested. Stargate LLC (SoftBank with OpenAI, Oracle and MGX) is a joint venture for the regional shards, not checked here."
     }
   ],
   "handoffs": [
@@ -1551,6 +921,69 @@
       }
     },
     {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Yakult Georgia second U.S. factory ($397 million)",
+        "state_code": "GA",
+        "record_kind": "greenfield",
+        "url": "https://www.yakult.co.jp/english/news/file.php?id=172231447825.pdf&type=release"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Fujifilm Holly Springs 2024 expansion ($1.2 billion)",
+        "state_code": "NC",
+        "record_kind": "expansion",
+        "url": "https://apnews.com/article/39d1c875a158dae9c45688eb2b6c4e22"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Mitsui Fudosan / Tishman Speyer Peabody industrial site acquisition ($77 million)",
+        "state_code": "MA",
+        "record_kind": "real_estate",
+        "url": "https://www.mfamerica.com/press/tishman-speyer-eyes-700k-sf-redev-for-healthcare-hq-in-boston-suburb"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Sumitomo Forestry purchase of Tri Pointe Homes, headquartered in Incline Village",
+        "state_code": "NV",
+        "record_kind": "acquisition",
+        "url": "https://www.sec.gov/Archives/edgar/data/1561680/000119312526222960/d317054d8k.htm"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Kikkoman Jefferson third U.S. plant ($560 million ten-year planned spend)",
+        "state_code": "WI",
+        "record_kind": "greenfield",
+        "url": "https://www.kikkoman.com/en/news/2026/20260918_1591.html"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Seibu Prince acquisition of Ace Group International (target headquarters to verify)",
+        "state_code": "WA",
+        "record_kind": "acquisition",
+        "url": "https://www.princehotels.com/wp-content/uploads/2025/09/SeibuPrinceHotelsWorldwide_Acquires_AceGroupInternational.pdf"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Fujifilm acquisition of Atara’s ATOM manufacturing operations ($100 million), including an assigned site lease, equipment and staff",
+        "state_code": "CA",
+        "record_kind": "acquisition",
+        "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312522018422/d607690d8k.htm"
+      }
+    },
+    {
       "shard": "g7-northeast",
       "handoff": {
         "candidate": "Otsuka acquisition of Jnana Therapeutics",
@@ -1578,12 +1011,111 @@
       }
     },
     {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Nippon Steel acquisition of United States Steel",
+        "state_code": "PA",
+        "record_kind": "acquisition",
+        "url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "FUJIFILM purchase of Entegris electronic chemicals business",
+        "state_code": "CT",
+        "record_kind": "acquisition",
+        "url": "https://www.everycrsreport.com/files/2023-04-19_R47508_75f471ca8669816886ef7f732a2db33480aa487c.html"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Fujifilm Holly Springs biopharmaceutical manufacturing expansion",
+        "state_code": "NC",
+        "record_kind": "expansion",
+        "url": "https://apnews.com/article/39d1c875a158dae9c45688eb2b6c4e22"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Nippon Steel Gary Works blast furnace reline",
+        "state_code": "IN",
+        "record_kind": "expansion",
+        "url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Nissin Foods Greenville plant",
+        "state_code": "SC",
+        "record_kind": "greenfield",
+        "url": "https://www.nissin.com/en_jp/news/12026/"
+      }
+    },
+    {
       "shard": "m1-acquisitions-2014-2017",
       "handoff": {
         "candidate": "hi-resorttrust-kahala-2014 — Resorttrust purchases The Kahala Hotel & Resort real property, announced July 31, 2014 for $300 million",
         "state_code": "HI",
         "record_kind": "real_estate",
         "url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=30&NCODE=59"
+      }
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "handoff": {
+        "candidate": "Don Quijote (USA) purchases the Honolulu Pan Am Building, $78.5 million announced August 2016",
+        "state_code": "HI",
+        "record_kind": "real_estate",
+        "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074817000017/R16.htm"
+      }
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "handoff": {
+        "candidate": "Toyota and Mazda $1.6 billion vehicle assembly joint venture, first announced in 2017 and allocated to Huntsville in 2018",
+        "state_code": "AL",
+        "record_kind": "joint_venture",
+        "url": "https://pressroom.toyota.com/mazda-toyota-announce-alabama-us-auto-manufacturing-plant/"
+      }
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "handoff": {
+        "candidate": "Recruit Holdings acquisition of Glassdoor, $1.2 billion announced May 2018",
+        "state_code": "CA",
+        "record_kind": "acquisition",
+        "url": "https://recruit-holdings.com/en/newsroom/20180509_8170/"
+      }
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "handoff": {
+        "candidate": "NTT/RagingWire purchase of SunPower buildings and land in Hillsboro, Oregon, $63.5 million, 2019 (v1 or-ntt-sunpower-2019)",
+        "state_code": "OR",
+        "record_kind": "real_estate",
+        "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000010/spwr-20191229.htm"
+      }
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "handoff": {
+        "candidate": "NTT Communications acquisition of Secure-24 (announced November 13, 2017, value undisclosed); belongs to the 2014-2017 acquisitions shard",
+        "state_code": "MI",
+        "record_kind": "acquisition",
+        "url": "https://www.ntt.com/en/about-us/press-releases/news/article/2017/1113.html"
+      }
+    },
+    {
+      "shard": "m2-acquisitions-2018-2021",
+      "handoff": {
+        "candidate": "Sekisui House acquisition of Chesmar Homes, about $514 million, announced June 2022",
+        "state_code": "TX",
+        "record_kind": "acquisition",
+        "url": "https://www.housingwire.com/articles/sekisui-house-pays-514-million-for-texas-based-chesmar-homes/"
       }
     },
     {
@@ -1621,42 +1153,42 @@
         "record_kind": "greenfield",
         "url": "https://governorjustice.wv.gov/News/press-releases/2024/Pages/Gov.-Justice-and-SOMAR-announce-manufacturing-facility-in-Wood-County.aspx"
       }
-    },
-    {
-      "shard": "m3-acquisitions-2022-2026",
-      "handoff": {
-        "candidate": "NTT Chicago data-center campus equity investment (v1 IL-tokyo-century-ntt-equity-2024)",
-        "state_code": "IL",
-        "record_kind": "joint_venture",
-        "url": "https://www.nttdata.com/global/en/news/press-release/2024/february/tokyo-century-invests-in-ntt-datas-north-american-data-center-business-chicago-data-center-campus"
-      }
     }
   ],
+  "mode_reason": "399 valid research record(s)",
   "inputs": {
-    "source/v1/records_v1.csv": "2653bdd45ca711b7161da6777c9d1cb8599eda3707a9f425670b2d360ab782db",
-    "js/i18n.js": "41fd05cb40083c65b21e0ac69b6da313a52f3f78ac55dfb14697c3d48b6eb732",
-    "source/v1/map_extras_v1.json": "30d6349b4903b7c96eae6285c002c98d3532177d14f13d4a98f9502b8605170a"
+    "source/research/c1-coverage-gaps.json": "e46ea247c27e3ed4f614d837c01db16bc796dc6ede8beab1e13d3db25a7896cb",
+    "source/research/c2-coverage-gaps.json": "39f587647d03abe571e898e548a738f0777c70f31513407dfd35e819f4587750",
+    "source/research/g1-southeast-a.json": "d8d73124f60dab3650b6931fc0b9848f674bb1c0daeef535fba468d99e3c25d4",
+    "source/research/g2-southeast-b.json": "fed9e0c5926b41c028396b9131a656626350c4ab2c07901b554642a700d3a735",
+    "source/research/g3-great-lakes.json": "fd0843b6827bb5f5ac3c9e4eb209cc31256466feb4a6b891ae3d67457938b617",
+    "source/research/g4-plains.json": "4e681e41776f2ce57725b1cfb0ef946dea5fabd8834c18404db2b93f1ba53269",
+    "source/research/g5-southwest-mountain.json": "feec84b7bfc7682512caebd68c9889624138c0110531078cc390f3114a67652d",
+    "source/research/g6-pacific.json": "c467d3ef0988e948fcf1ce65c46dfc047183c2ee5395d3965ad3d54ea52631b4",
+    "source/research/g7-northeast.json": "8d4504b30a2407bda4f17cf6b42a9222a6576db705dd224bf6821d111f2cd20c",
+    "source/research/h1-handoffs.json": "8ab11bb28566def9e2f6f7b31cf28e85b8e81a4a06feed9eadd14ff6d1c50772",
+    "source/research/m1-acquisitions-2014-2017.json": "7d4037753f4e5d5fee19c1f193c7a903eefabe8c94608a40a87e192a23921454",
+    "source/research/m2-acquisitions-2018-2021.json": "944d4ff75cefeaacd138d3d793c13708f7be313c02d1d95dbcabbbf35179231e",
+    "source/research/m3-acquisitions-2022-2026.json": "d38e425975a2bf0fce787d53f31cff17e8b519a87f95d280dc3955ee2e449f77"
   },
-  "v1_text_cleanups": [],
-  "mode_reason": "--v1 flag",
-  "mode": "v1",
+  "mode": "research",
   "summary": {
-    "records": 67,
-    "counted_records": 47,
-    "total_usd_m": 41036.0,
-    "states_with_records": 51,
-    "states_with_total": 41,
-    "below_threshold_records": 13,
-    "exclusions": 117,
-    "research_candidates": 250,
-    "research_valid": 246,
-    "error_records": 4,
-    "warning_records": 121
+    "records": 399,
+    "counted_records": 361,
+    "total_usd_m": 339513.671994,
+    "states_with_records": 45,
+    "states_with_total": 43,
+    "below_threshold_records": 11,
+    "exclusions": 272,
+    "research_candidates": 399,
+    "research_valid": 399,
+    "error_records": 0,
+    "warning_records": 8
   },
   "outputs": {
-    "source/ledger.csv": "324de9d1192a1aba85f7f3e427aaeb306cce1957db792591c48522f2e2da2c71",
-    "source/sources.csv": "f121e535d6c1769d4b5c6b3095e738e3c2bfd6ce99b031c86524386a2fb0d700",
-    "source/exclusions.csv": "e5acb420355733ccd0c75affdb57df26d3deec9f7f71d46a3a365ad48b921c3a",
-    "js/data.js": "e79df05b9bacc66661854ff551aede698211734c999806614903a0c17d57cbb5"
+    "source/ledger.csv": "ccbfc69d26975f107b7c530f3871829e54f98153fa8b908b03acafe24ff286db",
+    "source/sources.csv": "7b08a4eb3a0aa1e4c7d5a3fc5b81dca7e63fb2be49ed5019c7c3bfd9089c6332",
+    "source/exclusions.csv": "fc27935d7c7af2b9ce62343cc7e54e0542a14cf9da37adca1726f39c6feb36f1",
+    "js/data.js": "ddc7f8b7aec9626a42ce8f291c3825f639ee6489cfca4c2962a75f4ee3b946b2"
   }
 }

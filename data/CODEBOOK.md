@@ -2,19 +2,19 @@
 
 ## Title
 
-Japanese investment in U.S. states, 2014 to October 2026
+Japanese investment in U.S. states, 2014 to November 2026
 
 ## Release
 
-Version 1 records converted to the version 2 format (confidence v1_unverified). They predate the two-source rule, include events below USD 50 million and are not a census.
+Version 2 research ledger: a census of events of USD 50 million or more, each with two independent sources.
 
 ## Coverage
 
-67 records, 47 counted in totals, 41 states with a total. Cutoff 2026-10-29.
+399 records, 361 counted in totals, 43 states with a total. Cutoff 2026-11-27.
 
 ## Documented subtotal
 
-41,036.000 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
+339,513.672 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
 
 ## Method
 
@@ -42,7 +42,7 @@ Data compilation: CC BY 4.0. Source material and trademarks keep their own right
 
 ## Citation
 
-Agunias, E. (2026). Japanese investment in U.S. states, 2014 to October 2026 [Data set]. https://edg-r.github.io/japan-us-investment-map/
+Agunias, E. (2026). Japanese investment in U.S. states, 2014 to November 2026 [Data set]. https://edg-r.github.io/japan-us-investment-map/
 
 ## Reproduce
 
@@ -70,14 +70,14 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | city | string | none | text; blank = missing | City of the site, or of the target headquarters for target_hq records. |
 | lat | numeric | degrees (EPSG:4326) | number or blank | Latitude, EPSG:4326, at geo_precision; not necessarily a facility. |
 | lon | numeric | degrees (EPSG:4326) | number or blank | Longitude, EPSG:4326, at geo_precision. |
-| geo_precision | string | none | city; state | Precision of the coordinates: site, city, county or state. |
+| geo_precision | string | none | city; county; site | Precision of the coordinates: site, city, county or state. |
 | project_en | string | none | text; blank = missing | Short description in English. |
 | project_ja | string | none | text; blank = missing | Short description in Japanese. |
-| sector_naics2 | string | none | 22; 31-33; 44-45; 51; 53; 54; 61; 72 | Two-digit NAICS sector (31-33, 44-45 and 48-49 as official ranges). |
+| sector_naics2 | string | none | 21; 22; 23; 31-33; 42; 44-45; 48-49; 51; 52; 53; 54; 55; 56; 61; 62; 72 | Two-digit NAICS sector (31-33, 44-45 and 48-49 as official ranges). |
 | record_kind | string | none | acquisition; expansion; greenfield; joint_venture; minority_stake; real_estate | greenfield, expansion, joint_venture, acquisition, minority_stake or real_estate. |
 | value_usd_m | numeric | USD millions (nominal) | number or blank | Event value, USD millions, nominal. Blank = undisclosed, not zero. |
-| value_basis | string | none | announced_total; reported_cost; transaction_equity; undisclosed | announced_total, reported_cost, transaction_equity, transaction_enterprise or undisclosed. |
-| value_qualifier | string | none | about; at_least; exact | exact, at_least, about or up_to. |
+| value_basis | string | none | announced_total; reported_cost; transaction_enterprise; transaction_equity | announced_total, reported_cost, transaction_equity, transaction_enterprise or undisclosed. |
+| value_qualifier | string | none | about; at_least; exact; up_to | exact, at_least, about or up_to. |
 | orig_currency | string | none | text; blank = missing | Currency of the reported value when not U.S. dollars. |
 | orig_value_m | numeric | none | number or blank | Reported value in orig_currency, millions. |
 | fx_rate | numeric | none | number or blank | orig_currency per U.S. dollar, Federal Reserve H.10, at fx_date. |
@@ -85,9 +85,9 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | jp_share_pct | numeric | percent | number or blank | Japanese ownership share of the event, percent, when disclosed. |
 | jp_value_usd_m | numeric | USD millions (nominal) | number or blank | Implied Japanese value, USD millions, when disclosed. |
 | announce_date | string | none | text; blank = missing | First public announcement: YYYY-MM-DD, YYYY-MM or YYYY (see date_precision). |
-| date_precision | string | none | day; year | day, month or year. |
+| date_precision | string | none | day; month; year | day, month or year. |
 | year | integer | none | number or blank | Announcement year; the map's year filter uses it. |
-| status | string | none | announced; closed_deal; operating; unconfirmed; under_construction | Status as of the cutoff: announced, under_construction, operating, closed_deal, canceled, withdrawn or unconfirmed. |
+| status | string | none | announced; canceled; closed_deal; operating; unconfirmed; under_construction; withdrawn | Status as of the cutoff: announced, under_construction, operating, closed_deal, canceled, withdrawn or unconfirmed. |
 | status_date | string | none | text; blank = missing | Date of the latest evidence for status. |
 | status_source | string | none | text; blank = missing | URL of the latest evidence for status. |
 | jobs_announced | integer | none | number or blank | Jobs announced, when given. |
@@ -95,7 +95,7 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | superseded_by | string | none | text; blank = missing | id of the later record that restates this one; superseded records are not counted. |
 | allocation_rule | string | none | site; target_hq | site (physical location) or target_hq (credited to the target's headquarters state). |
 | below_threshold | integer | none | 0 = no; 1 = yes | 1 if value_usd_m is under USD 50 million. |
-| confidence | string | none | v1_unverified | high, medium, low, or v1_unverified (version 1 record not yet re-verified). |
+| confidence | string | none | high; low; medium | high, medium, low, or v1_unverified (version 1 record not yet re-verified). |
 | counted_in_total | integer | none | 0 = no; 1 = yes | 1 if the record counts in totals (METHODOLOGY section 6). |
 | not_counted_reason | string | none | text; blank = missing | Why a record is not counted, when it is not. |
 | source_count | integer | none | number or blank | Number of sources in Sources for this record. |
@@ -105,8 +105,8 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | origin_lon | numeric | degrees (EPSG:4326) | number or blank | Longitude of the Japanese head office used for map arcs (not a financing source). |
 | origin_lat | numeric | degrees (EPSG:4326) | number or blank | Latitude of the Japanese head office used for map arcs. |
 | origin_label | string | none | text; blank = missing | Name of the Japanese head-office location used for map arcs. |
-| shard | string | none | v1 | Research shard the record came from (v1 for converted version 1 records). |
-| as_of | string | none | 2026-10-29 | Research cutoff of this release. |
+| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026 | Research shard the record came from (v1 for converted version 1 records). |
+| as_of | string | none | 2026-11-27 | Research cutoff of this release. |
 
 ### States
 
@@ -131,7 +131,7 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | unconfirmed_count | integer | none | number or blank | Records with status unconfirmed. |
 | canceled_withdrawn_count | integer | none | number or blank | Records with status canceled or withdrawn. |
 | no_state_total | integer | none | 0 = no; 1 = yes | 1 if the state has no counted value. Missing does not mean zero investment. |
-| as_of | string | none | 2026-10-29 | Research cutoff of this release. |
+| as_of | string | none | 2026-11-27 | Research cutoff of this release. |
 
 ### Sources
 
@@ -152,7 +152,8 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 
 | Variable | Type | Units | Allowed values | Definition |
 |---|---|---|---|---|
-| shard | string | none | g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; m1-acquisitions-2014-2017; m3-acquisitions-2022-2026 | Research shard the record came from (v1 for converted version 1 records). |
+| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026 | Research shard the record came from (v1 for converted version 1 records). |
+| audit | string | none | text; blank = missing | Exclusion field written by the research shard. |
 | candidate | string | none | text; blank = missing | Exclusion field written by the research shard. |
 | id | string | none | text; blank = missing | Stable record identifier; join key between Records and Sources. |
 | parent_en | string | none | text; blank = missing | Ultimate Japanese parent, English name. |

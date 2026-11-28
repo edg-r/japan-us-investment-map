@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-10-29",
-  "mode": "v1",
-  "record_count": 67,
-  "counted_records": 47,
-  "source_rows": 153,
-  "exclusion_rows": 117,
+  "as_of": "2026-11-27",
+  "mode": "research",
+  "record_count": 399,
+  "counted_records": 361,
+  "source_rows": 1668,
+  "exclusion_rows": 272,
   "state_count": 51,
-  "total_usd_million": 41036.0,
-  "states_with_total": 41,
-  "points_with_coordinates": 63,
+  "total_usd_million": 339513.671994,
+  "states_with_total": 43,
+  "points_with_coordinates": 398,
   "geometry_repairs": [
     {
       "state_code": "DE",
@@ -32,11 +32,11 @@
     "GeoPackage"
   ],
   "input_sha256": {
-    "source/ledger.csv": "324de9d1192a1aba85f7f3e427aaeb306cce1957db792591c48522f2e2da2c71",
-    "source/sources.csv": "f121e535d6c1769d4b5c6b3095e738e3c2bfd6ce99b031c86524386a2fb0d700",
-    "source/exclusions.csv": "e5acb420355733ccd0c75affdb57df26d3deec9f7f71d46a3a365ad48b921c3a",
-    "source/schema.json": "a0c994937574d0c6478ee4ef2ad6ca3055f85b25af0540594f25a1caa1e8e08c",
-    "js/data.js": "e79df05b9bacc66661854ff551aede698211734c999806614903a0c17d57cbb5",
+    "source/ledger.csv": "ccbfc69d26975f107b7c530f3871829e54f98153fa8b908b03acafe24ff286db",
+    "source/sources.csv": "7b08a4eb3a0aa1e4c7d5a3fc5b81dca7e63fb2be49ed5019c7c3bfd9089c6332",
+    "source/exclusions.csv": "fc27935d7c7af2b9ce62343cc7e54e0542a14cf9da37adca1726f39c6feb36f1",
+    "source/schema.json": "5d50f587b51bdb28033c57241f1fe88a7845544865dbabaaea6ed30db3c26de7",
+    "js/data.js": "ddc7f8b7aec9626a42ce8f291c3825f639ee6489cfca4c2962a75f4ee3b946b2",
     "js/atlas.js": "8ccc97dd430b06e03aa00ab1c25cba20f232ea30b5f9c12bda7858bf054e84de"
   }
 }
