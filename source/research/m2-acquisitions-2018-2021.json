@@ -1,7 +1,7 @@
 {
  "shard": "Acquisitions and minority stakes (record_kind acquisition or minority_stake) of U.S. companies or U.S. business units by Japanese-parented acquirers, first announced 2018-01-01 to 2021-12-31, all states; allocate by target headquarters state",
  "researcher_model": "claude-opus-5-5",
- "completed": "2026-11-28T14:26:01+00:00",
+ "completed": "2026-11-28T18:00:00+00:00",
  "records": [
   {
    "id": "oh-seven-i-speedway-2020",
@@ -948,15 +948,15 @@
    "project_ja": "AVXコーポレーションの残存株式の取得（完全子会社化）",
    "sector_naics2": "33",
    "record_kind": "acquisition",
-   "value_usd_m": 1000,
+   "value_usd_m": 1031,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 28,
-   "jp_value_usd_m": 1000,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 1031,
    "announce_date": "2020-02-21",
    "date_precision": "day",
    "status": "closed_deal",
@@ -987,8 +987,9 @@
      "date": "2020-03-30",
      "type": "primary",
      "supports": [
+      "location",
       "status",
-      "location"
+      "value"
      ],
      "archived_url": null
     },
@@ -1018,8 +1019,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Kyocera already owned about 72% of AVX and bought the remaining roughly 28% at $21.75 per share, about $1.0 billion ($1.03 billion per Kyocera's counsel). AVX was headquartered in Fountain Inn, South Carolina.",
-   "notes_ja": "京セラは既にAVXの約72%を保有しており、残る約28%を1株当たり21.75ドル、約10億ドル（京セラの法律顧問によれば10億3,000万ドル）で取得。AVXの本社はサウスカロライナ州ファウンテンイン。"
+   "notes": "Kyocera already owned about 72% of AVX and bought the shares it did not own at $21.75 per share in cash (tender offer, then second-step merger). The recorded value is the price for those shares only: AVX's completion notice says the 31,763,490.559 tendered shares were about 67.0% of the shares not owned by Kyocera, implying about 47.41 million shares; 47.41 million x $21.75 = about $1,031 million, matching the $1.03 billion stated by Kyocera's counsel. AVX was headquartered in Fountain Inn, South Carolina.",
+   "notes_ja": "京セラは既にAVXの約72%を保有しており、未保有株式を1株21.75ドルの現金で取得（公開買付けと二段階目の合併）。計上額は今回取得した株式の対価のみ。AVXの完了通知によれば応募株式31,763,490.559株は京セラ未保有株式の約67.0%に当たり、未保有株式は約4,741万株と算出される。4,741万株×21.75ドル＝約10億3,100万ドルで、京セラの法律顧問が示した10億3,000万ドルと一致。AVXの本社はサウスカロライナ州ファウンテンイン。"
   },
   {
    "id": "il-fuji-oil-blommer-2018",
@@ -1455,7 +1456,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 42,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 380,
    "announce_date": "2019-11-18",
    "date_precision": "day",
@@ -1507,96 +1508,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Sony already held 58% and bought AT&T's 42%, taking full ownership. Sony gave the purchase price as about $380 million; press reports of about $500 million add roughly $130 million of dividends paid to AT&T. The Santa Monica headquarters location is not stated in the opened sources and should be confirmed. Sony sold GSN to Scripps in 2021.",
-   "notes_ja": "既に58%を保有していたソニーがAT&Tの42%を取得し完全子会社化。ソニーは取得価格を約3億8,000万ドルと公表。約5億ドルとする報道はAT&Tへの配当約1億3,000万ドルを含む。サンタモニカの本社所在地は確認した資料に記載がなく要確認。ソニーは2021年にGSNをスクリップスへ売却。"
-  },
-  {
-   "id": "ca-fujifilm-irvine-scientific-2018",
-   "parent_en": "FUJIFILM Holdings Corporation",
-   "parent_ja": "富士フイルムホールディングス株式会社",
-   "investing_entity": "FUJIFILM Corporation",
-   "target": "Irvine Scientific Sales Company, Inc. and IS Japan Co., Ltd.",
-   "partners": null,
-   "state_code": "CA",
-   "city": "Santa Ana",
-   "lat": 33.7455,
-   "lon": -117.8677,
-   "geo_precision": "city",
-   "project_en": "Acquisition of Irvine Scientific (cell culture media)",
-   "project_ja": "細胞培養培地メーカー、アーバイン・サイエンティフィックの買収",
-   "sector_naics2": "32",
-   "record_kind": "acquisition",
-   "value_usd_m": 800,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
-   "jp_share_pct": 100,
-   "jp_value_usd_m": 800,
-   "announce_date": "2018-03-29",
-   "date_precision": "day",
-   "status": "closed_deal",
-   "status_date": "2018-06-01",
-   "status_source": "https://prnewswire.com/news-releases/fujifilm-completes-acquisition-of-irvine-scientific-sales-company-and-is-japan-leading-companies-of-cell-culture-media-300659285.html",
-   "jobs_announced": null,
-   "supersedes": null,
-   "allocation_rule": "target_hq",
-   "below_threshold": 0,
-   "sources": [
-    {
-     "url": "https://ir.fujifilm.com/en/investors/ir-news/ir-news4217583808780936023/main/0/link/ff_announcement_20180329_001.pdf",
-     "title": "Notice of Acquisition of Irvine Scientific Sales Company, Inc. and IS JAPAN CO., LTD.",
-     "publisher": "FUJIFILM Holdings",
-     "date": "2018-03-29",
-     "type": "primary",
-     "supports": [
-      "value",
-      "date",
-      "location",
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.mpo-mag.com/contents/view_breaking-news/2018-05-03/jxtge-announces-sale-of-irvine-scientific-to-fujifilm/",
-     "title": "JXTGE Announces Sale of Irvine Scientific to FUJIFILM",
-     "publisher": "MPO Magazine (Business Wire)",
-     "date": "2018-05-03",
-     "type": "secondary",
-     "supports": [
-      "parent",
-      "date"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://biopharminternational.com/view/fujifilm-expands-bioprocessing-scope-0",
-     "title": "Fujifilm Expands Bioprocessing Scope",
-     "publisher": "BioPharm International",
-     "date": "2018-03",
-     "type": "secondary",
-     "supports": [
-      "value"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://prnewswire.com/news-releases/fujifilm-completes-acquisition-of-irvine-scientific-sales-company-and-is-japan-leading-companies-of-cell-culture-media-300659285.html",
-     "title": "Fujifilm completes acquisition of Irvine Scientific Sales Company and IS Japan",
-     "publisher": "FUJIFILM (PR Newswire)",
-     "date": "2018-06-04",
-     "type": "primary",
-     "supports": [
-      "status"
-     ],
-     "archived_url": null
-    }
-   ],
-   "confidence": "high",
-   "notes": "About $800 million for all shares of Irvine Scientific Sales Company (Santa Ana, California) and its Japanese affiliate IS Japan (Toda, Saitama); no split was disclosed, so the whole value is credited to California. The seller, JXTG Nippon Oil & Energy, was itself Japanese, so this moved an already Japanese-owned U.S. company between Japanese groups. Completed June 1, 2018.",
-   "notes_ja": "アーバイン・サイエンティフィック・セールス（カリフォルニア州サンタアナ）と日本の関連会社アイエスジャパン（埼玉県戸田市）の全株式を約8億ドルで取得。内訳非開示のため全額をカリフォルニア州に計上。売り手のJXTGエネルギーも日本企業であり、既に日本資本傘下にあった米国企業の日本企業間での移転である。2018年6月1日に完了。"
+   "notes": "Sony already held 58% and bought AT&T's 42%, taking full ownership. The recorded value is the price for the 42% acquired in this event (buyout rule). Sony gave the purchase price as about $380 million; press reports of about $500 million add roughly $130 million of dividends paid to AT&T. The Santa Monica headquarters location is not stated in the opened sources and should be confirmed. Sony sold GSN to Scripps in 2021.",
+   "notes_ja": "既に58%を保有していたソニーがAT&Tの42%を取得し完全子会社化。計上額は今回取得した42%の対価（残余株式取得の規則）。ソニーは取得価格を約3億8,000万ドルと公表。約5億ドルとする報道はAT&Tへの配当約1億3,000万ドルを含む。サンタモニカの本社所在地は確認した資料に記載がなく要確認。ソニーは2021年にGSNをスクリップスへ売却。"
   },
   {
    "id": "ma-otsuka-visterra-2018",
@@ -1948,7 +1861,7 @@
    "project_ja": "航空機リース会社エアキャッスルの非公開化買収",
    "sector_naics2": "53",
    "record_kind": "acquisition",
-   "value_usd_m": 2400,
+   "value_usd_m": 1707.2,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -1956,7 +1869,7 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 2400,
+   "jp_value_usd_m": 1707.2,
    "announce_date": "2019-11-06",
    "date_precision": "day",
    "status": "closed_deal",
@@ -1976,6 +1889,19 @@
      "supports": [
       "value",
       "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1362988/000114036120001358/nt10006646x4_defm14a.htm",
+     "title": "Aircastle Limited definitive merger proxy statement (DEFM14A)",
+     "publisher": "Aircastle Limited (SEC filing)",
+     "date": "2020-01-23",
+     "type": "primary",
+     "supports": [
+      "value",
       "location",
       "parent"
      ],
@@ -2007,8 +1933,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "$32.00 per share in cash, a total equity valuation of about $2.4 billion (about $7.4 billion including assumed or refinanced debt) for Aircastle, a Bermuda company headquartered in Stamford, Connecticut. Marubeni already held a large minority stake, so the cash paid to other shareholders was less than $2.4 billion; the split between Marubeni and Mizuho Leasing in the buyer is not stated in the opened sources. Completed March 27, 2020.",
-   "notes_ja": "バミューダ籍でコネチカット州スタンフォードに本社を置くエアキャッスルを1株32.00ドルの現金で買収。株式価値総額は約24億ドル（承継・借換債務を含め約74億ドル）。丸紅は既に大口の少数株式を保有しており、他の株主への支払額は24億ドルを下回る。買収主体における丸紅とみずほリースの出資比率は確認した資料に記載がない。2020年3月27日に完了。"
+   "notes": "$32.00 per share in cash for Aircastle, a Bermuda company headquartered at 201 Tresser Boulevard, Stamford, Connecticut. Marubeni already held 21,605,347 of the 74,956,134 common shares outstanding (about 28.8%), so the recorded value is the price for the other 53,350,787 shares: 53,350,787 x $32.00 = about $1,707 million (per the proxy fee table; about $28 million more for performance share units is excluded). The whole-company equity value was about $2.4 billion, about $7.4 billion including assumed or refinanced debt. The buyer, MM Air, was controlled by Marubeni and Mizuho Leasing; the proxy puts total funds needed, including fees, at about $1.8 billion. Completed March 27, 2020.",
+   "notes_ja": "バミューダ籍で、コネチカット州スタンフォード（201 Tresser Boulevard）に本社を置くエアキャッスルを1株32.00ドルの現金で買収。丸紅は既に発行済普通株式74,956,134株のうち21,605,347株（約28.8%）を保有していたため、計上額は残る53,350,787株の対価とした。53,350,787株×32.00ドル＝約17億700万ドル（委任状説明書の手数料計算表による。業績連動型株式ユニット分の約2,800万ドルは除外）。会社全体の株式価値は約24億ドル、承継・借換債務を含めると約74億ドル。買収主体MMエアは丸紅とみずほリースが支配し、手数料を含む必要資金は約18億ドル。2020年3月27日に完了。"
   },
   {
    "id": "ca-mitsubishi-hc-cai-2021",
@@ -2088,83 +2014,6 @@
    "notes_ja": "普通株1株56.00ドル（優先株は25.00ドルに経過配当を加算）の現金買収で、株式価値総額は約11億ドル（普通株部分を約9億8,000万ドルとするデータもある）。CAIの本社はサンフランシスコ。2021年11月22日に完了。"
   },
   {
-   "id": "ca-sumitomo-pharma-urovant-2020",
-   "parent_en": "Sumitomo Pharma Co., Ltd. (then Sumitomo Dainippon Pharma)",
-   "parent_ja": "住友ファーマ株式会社",
-   "investing_entity": "Sumitovant Biopharma Ltd.",
-   "target": "Urovant Sciences Ltd. (shares not already owned)",
-   "partners": null,
-   "state_code": "CA",
-   "city": "Irvine",
-   "lat": 33.6846,
-   "lon": -117.8265,
-   "geo_precision": "city",
-   "project_en": "Buyout of Urovant Sciences minority shareholders",
-   "project_ja": "ユーロバント・サイエンシズの少数株主持分の取得（完全子会社化）",
-   "sector_naics2": "32",
-   "record_kind": "acquisition",
-   "value_usd_m": 584,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
-   "jp_share_pct": 28,
-   "jp_value_usd_m": 584,
-   "announce_date": "2020-11-12",
-   "date_precision": "day",
-   "status": "closed_deal",
-   "status_date": "2021-03-29",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/1740547/000119312521097522/d147326dex991.htm",
-   "jobs_announced": null,
-   "supersedes": null,
-   "allocation_rule": "target_hq",
-   "below_threshold": 0,
-   "sources": [
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1740547/000119312520291944/d40620dex991.htm",
-     "title": "Sumitovant Biopharma and Urovant Sciences enter definitive merger agreement (8-K Exhibit 99.1)",
-     "publisher": "Urovant Sciences (SEC filing)",
-     "date": "2020-11-12",
-     "type": "primary",
-     "supports": [
-      "value",
-      "date",
-      "location",
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.jonesday.com/en/practices/experience/2021/03/sumitovant-biopharma-acquires-remaining-stake-in-urovant-sciences",
-     "title": "Sumitovant Biopharma acquires remaining stake in Urovant Sciences",
-     "publisher": "Jones Day",
-     "date": "2021-03",
-     "type": "secondary",
-     "supports": [
-      "value",
-      "status"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1740547/000119312521097522/d147326dex991.htm",
-     "title": "Sumitovant Biopharma Completes Acquisition of Urovant Sciences (8-K Exhibit 99.1)",
-     "publisher": "Urovant Sciences (SEC filing)",
-     "date": "2021-03-29",
-     "type": "primary",
-     "supports": [
-      "status"
-     ],
-     "archived_url": null
-    }
-   ],
-   "confidence": "medium",
-   "notes": "Sumitovant, wholly owned by Sumitomo Dainippon Pharma, already held 72% of Urovant (Bermuda-incorporated, operating from Irvine, California) and bought the rest at $16.25 per share. The $584 million is the stated whole-company equity value (enterprise value $681 million); the cash for the roughly 28% not already owned was not stated and is smaller. Completed March 29, 2021.",
-   "notes_ja": "大日本住友製薬の完全子会社スミトバントは、ユーロバント（バミューダ籍、カリフォルニア州アーバインで事業）の72%を既に保有しており、残りを1株16.25ドルで取得。5億8,400万ドルは公表された会社全体の株式価値（企業価値6億8,100万ドル）であり、未保有の約28%に対する支払額は明示されておらずこれより小さい。2021年3月29日に完了。二次資料のURLは未確認。"
-  },
-  {
    "id": "ca-toyota-woven-lyft-level5-2021",
    "parent_en": "Toyota Motor Corporation",
    "parent_ja": "トヨタ自動車株式会社",
@@ -2238,8 +2087,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "About $550 million in cash: $200 million upfront and $350 million paid over five years, plus commercial agreements. Level 5 had about 300 staff in Silicon Valley and London; the opened sources do not name the city, so the record is placed at state level in California. Closed July 20, 2021 after CFIUS review.",
-   "notes_ja": "現金約5億5,000万ドル（前払い2億ドル、5年間で3億5,000万ドル）と商業契約。レベル5はシリコンバレーとロンドンに約300人の人員を擁していたが、確認した資料に市名の記載がないため、カリフォルニア州の州レベルで位置付けた。CFIUSの審査を経て2021年7月20日に完了。"
+   "notes": "About $550 million in cash: $200 million upfront and $350 million paid over five years (a fixed deferred payment, so it is included), plus commercial agreements. Level 5 had about 300 staff in Silicon Valley and London; the opened sources do not name the city, so the record is placed at state level in California. Closed July 20, 2021 after CFIUS review.",
+   "notes_ja": "現金約5億5,000万ドル（前払い2億ドル、5年間で3億5,000万ドル。確定した後払いのため計上額に含む）と商業契約。レベル5はシリコンバレーとロンドンに約300人の人員を擁していたが、確認した資料に市名の記載がないため、カリフォルニア州の州レベルで位置付けた。CFIUSの審査を経て2021年7月20日に完了。"
   },
   {
    "id": "mo-olympus-veran-2020",
@@ -2257,20 +2106,20 @@
    "project_ja": "呼吸器インターベンション機器メーカー、ベラン・メディカル・テクノロジーズの買収",
    "sector_naics2": "33",
    "record_kind": "acquisition",
-   "value_usd_m": 340,
+   "value_usd_m": 300,
    "value_basis": "transaction_equity",
-   "value_qualifier": "up_to",
+   "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 340,
+   "jp_value_usd_m": 300,
    "announce_date": "2020-12-04",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2021-01-04",
-   "status_source": "https://www.fdanews.com/articles/200682-olympus-finalizes-acquisition-of-veran-medical",
+   "status_date": "2020-12-30",
+   "status_source": "https://www.olympus.co.jp/news/2020/contents/nr02008/nr02008_00000.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2286,6 +2135,32 @@
       "value",
       "date",
       "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.medtechdive.com/news/Olympus-buys-Veran-for-300M/591708/",
+     "title": "Olympus buys Veran for $300M",
+     "publisher": "MedTech Dive",
+     "date": "2020-12-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.nihon-ma.co.jp/news/20201204_7733-6/",
+     "title": "オリンパス、米Veran Medical Technologies社を買収（適時開示の要約）",
+     "publisher": "Nihon M&A Center (relaying the Olympus timely disclosure)",
+     "date": "2020-12-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
       "parent"
      ],
      "archived_url": null
@@ -2312,11 +2187,24 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.olympus.co.jp/news/2020/contents/nr02008/nr02008_00000.pdf",
+     "title": "オリンパス、呼吸器インターベンションの医療機器メーカー米Veran Medical Technologies社の買収を完了",
+     "publisher": "Olympus Corporation",
+     "date": "2020-12-30",
+     "type": "primary",
+     "supports": [
+      "status",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Up to $340 million for privately held Veran Medical Technologies, headquartered in St. Louis, Missouri; the opened sources do not split upfront and contingent payments. Completion reported around January 2021.",
-   "notes_ja": "ミズーリ州セントルイスに本社を置く非上場のベラン・メディカル・テクノロジーズを最大3億4,000万ドルで取得。確認した資料では一時金と条件付き支払いの内訳は不明。2021年1月頃に完了と報道。"
+   "notes": "Olympus agreed to pay $300 million upfront for privately held Veran Medical Technologies, headquartered in St. Louis, Missouri, with a further $40 million tied to an undisclosed milestone: up to USD 340 million including milestones. The recorded value is the upfront payment. Olympus's December 4, 2020 timely disclosure gave the acquisition price as about ¥31.2 billion, consistent with $300 million (the disclosure PDF on the exchange site could not be opened; the figure is taken from a summary of it). Olympus announced completion on December 30, 2020.",
+   "notes_ja": "オリンパスはミズーリ州セントルイスに本社を置く非上場のベラン・メディカル・テクノロジーズを一時金3億ドルで取得し、非開示のマイルストン達成時にさらに4,000万ドルを支払う（マイルストンを含め最大3億4,000万ドル）。計上額は一時金。2020年12月4日の適時開示では取得価額を約312億円としており、3億ドルと整合する（取引所サイトの開示PDFは開けず、その要約記事から確認）。2020年12月30日に買収完了を公表。"
   },
   {
    "id": "or-jsr-inpria-2021",
@@ -2341,7 +2229,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 79,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 421,
    "announce_date": "2021-09-17",
    "date_precision": "day",
@@ -2406,8 +2294,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "JSR held 21% from 2017 and 2020 venture rounds and agreed to buy the remaining 79%, valuing Inpria (Corvallis, Oregon) at a business value of $514 million. JSR's completion notice gives the acquisition price as about $421 million, which is recorded. Completed October 29, 2021.",
-   "notes_ja": "JSRは2017年・2020年の出資で21%を保有しており、残る79%を取得することで合意。インプリア（オレゴン州コーバリス）の事業価値は5億1,400万ドル。JSRの完了通知に記載の取得価額約4億2,100万ドルを計上。2021年10月29日に完了。"
+   "notes": "JSR held 21% from 2017 and 2020 venture rounds and agreed to buy the remaining 79%, valuing Inpria (Corvallis, Oregon) at a business value of $514 million. JSR's completion notice gives the acquisition price as about $421 million, which is recorded as the price for the 79% acquired in this event (buyout rule). Completed October 29, 2021.",
+   "notes_ja": "JSRは2017年・2020年の出資で21%を保有しており、残る79%を取得することで合意。インプリア（オレゴン州コーバリス）の事業価値は5億1,400万ドル。JSRの完了通知に記載の取得価額約4億2,100万ドルを、今回取得した79%の対価として計上（残余株式取得の規則）。2021年10月29日に完了。"
   },
   {
    "id": "tx-santen-eyevance-2020",
@@ -2639,8 +2527,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "$120 million paid at closing, with up to $545 million more in development milestones (total up to $665 million); only the closing payment is recorded. Xyphos was based in South San Francisco, California; the city is not stated in the opened passages and should be confirmed. Announced and closed December 26, 2019.",
-   "notes_ja": "クロージング時に1億2,000万ドルを支払い、開発マイルストンとして最大5億4,500万ドルを追加（総額最大6億6,500万ドル）。クロージング時支払額のみを計上。ザイフォスの所在地はカリフォルニア州サウスサンフランシスコだが、確認した箇所に市名の記載はなく要確認。2019年12月26日に発表・完了。"
+   "notes": "$120 million paid at closing, with up to $545 million more in development milestones ; only the closing payment is recorded. The deal is worth up to USD 665 million including milestones. Xyphos was based in South San Francisco, California; the city is not stated in the opened passages and should be confirmed. Announced and closed December 26, 2019.",
+   "notes_ja": "クロージング時に1億2,000万ドルを支払い、開発マイルストンとして最大5億4,500万ドルを追加。クロージング時支払額のみを計上。マイルストンを含めた総額は最大6億6,500万ドル。ザイフォスの所在地はカリフォルニア州サウスサンフランシスコだが、確認した箇所に市名の記載はなく要確認。2019年12月26日に発表・完了。"
   },
   {
    "id": "ma-astellas-potenza-2018",
@@ -2716,8 +2604,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Astellas exercised its 2015 option and closed the purchase on December 13, 2018 (U.S. Eastern time), paying $164.6 million upfront; further payments of up to $240.1 million depend on clinical progress (total up to $404.7 million). Only the upfront payment is recorded. Potenza was based in Cambridge, Massachusetts.",
-   "notes_ja": "2015年に取得したオプションを行使し、2018年12月13日（米国東部時間）に買収を完了。一時金1億6,460万ドルを支払い、臨床開発の進捗に応じて最大2億4,010万ドルを追加（総額最大4億470万ドル）。一時金のみを計上。ポテンザの所在地はマサチューセッツ州ケンブリッジ。"
+   "notes": "Astellas exercised its 2015 option and closed the purchase on December 13, 2018 (U.S. Eastern time), paying $164.6 million upfront; further payments of up to $240.1 million depend on clinical progress . Only the upfront payment is recorded. The deal is worth up to USD 404.7 million including milestones. Potenza was based in Cambridge, Massachusetts.",
+   "notes_ja": "2015年に取得したオプションを行使し、2018年12月13日（米国東部時間）に買収を完了。一時金1億6,460万ドルを支払い、臨床開発の進捗に応じて最大2億4,010万ドルを追加。一時金のみを計上。マイルストンを含めた総額は最大4億470万ドル。ポテンザの所在地はマサチューセッツ州ケンブリッジ。"
   },
   {
    "id": "wa-astellas-universal-cells-2018",
@@ -2735,15 +2623,15 @@
    "project_ja": "ユニバーサルドナー細胞技術を持つユニバーサル・セルズの買収",
    "sector_naics2": "54",
    "record_kind": "acquisition",
-   "value_usd_m": 102.5,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "up_to",
+   "value_usd_m": null,
+   "value_basis": "undisclosed",
+   "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 102.5,
+   "jp_value_usd_m": null,
    "announce_date": "2018-02-13",
    "date_precision": "day",
    "status": "closed_deal",
@@ -2761,7 +2649,6 @@
      "date": "2018-02-13",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "parent",
       "location"
@@ -2775,7 +2662,7 @@
      "date": "2018-02",
      "type": "secondary",
      "supports": [
-      "value"
+      "parent"
      ],
      "archived_url": null
     },
@@ -2786,15 +2673,14 @@
      "date": "2018-02",
      "type": "secondary",
      "supports": [
-      "value",
       "location"
      ],
      "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Up to $102.5 million in upfront and clinical milestone payments for 100% of Seattle-based Universal Cells; the upfront portion was not disclosed, so the recorded value is a ceiling and the event may be under the $50 million threshold in cash actually paid. Closing date not confirmed in the opened sources.",
-   "notes_ja": "シアトルのユニバーサル・セルズの全株式を、一時金と臨床マイルストンを合わせ最大1億250万ドルで取得。一時金は非開示のため計上額は上限値であり、実際の支払額は5,000万ドル基準を下回る可能性がある。確認した資料で完了日は未確認。"
+   "notes": "Astellas acquired 100% of Seattle-based Universal Cells for an undisclosed upfront payment plus clinical milestones. The upfront amount is not disclosed in the announcement or in the trade coverage opened, so value_basis is undisclosed and the event may fall under the $50 million threshold in cash actually paid. Astellas said the effect on its fiscal 2017 results would be immaterial. The deal is worth up to USD 102.5 million including milestones.",
+   "notes_ja": "アステラスはシアトルのユニバーサル・セルズの全株式を、非開示の一時金と臨床マイルストンで取得。一時金は発表資料・確認した業界報道のいずれにも記載がないため価額は非開示扱いとし、実際の支払額は5,000万ドル基準を下回る可能性がある。アステラスは2017年度業績への影響は軽微としている。取引総額は一時金とマイルストンを含め最大1億250万ドル。"
   },
   {
    "id": "ca-astellas-iota-2020",
@@ -2870,8 +2756,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "About $127.5 million at closing for the equity Astellas did not already hold in Berkeley, California-based iota, plus up to $176.5 million in milestones and a separate $125 million five-year operating commitment (both excluded). Astellas's prior stake size is not stated in the opened sources. Completed October 29, 2020 (U.S. Pacific time).",
-   "notes_ja": "カリフォルニア州バークレーのイオタについて、アステラスが未保有の持分をクロージング時に約1億2,750万ドルで取得。最大1億7,650万ドルのマイルストンと5年間で1億2,500万ドルの事業資金拠出は除外。既存の持分比率は確認した資料に記載がない。2020年10月29日（米国太平洋時間）に完了。"
+   "notes": "About $127.5 million at closing for the equity Astellas did not already hold in Berkeley, California-based iota, plus up to $176.5 million in milestones and a separate $125 million five-year operating commitment (both excluded). The deal is worth up to USD 304 million including milestones. Astellas's prior stake size is not stated in the opened sources. Completed October 29, 2020 (U.S. Pacific time).",
+   "notes_ja": "カリフォルニア州バークレーのイオタについて、アステラスが未保有の持分をクロージング時に約1億2,750万ドルで取得。最大1億7,650万ドルのマイルストンと5年間で1億2,500万ドルの事業資金拠出は除外。マイルストンを含めた総額は最大3億400万ドル。既存の持分比率は確認した資料に記載がない。2020年10月29日（米国太平洋時間）に完了。"
   },
   {
    "id": "wa-sekisui-aim-2019",
@@ -3310,20 +3196,20 @@
    "project_ja": "オプション行使によるT細胞エンゲージャー開発企業マーベリック・セラピューティクスの買収",
    "sector_naics2": "54",
    "record_kind": "acquisition",
-   "value_usd_m": 525,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "up_to",
+   "value_usd_m": null,
+   "value_basis": "undisclosed",
+   "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 525,
+   "jp_value_usd_m": null,
    "announce_date": "2021-03-09",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2021-05",
-   "status_source": "https://www.takeda.com/newsroom/newsreleases/2021/takeda-to-acquire-maverick-therapeutics-to-advance-t-cell-engager-therapies-for-solid-tumors-and-expand-novel-immuno-oncology-portfolio/",
+   "status_date": "2021-04",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000107/tak-20220331.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3336,7 +3222,6 @@
      "date": "2021-03-09",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "location",
       "parent"
@@ -3350,7 +3235,6 @@
      "date": "2021-03-09",
      "type": "secondary",
      "supports": [
-      "value",
       "date"
      ],
      "archived_url": null
@@ -3362,14 +3246,26 @@
      "date": "2021-03",
      "type": "secondary",
      "supports": [
-      "value"
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000107/tak-20220331.htm",
+     "title": "Takeda Pharmaceutical Form 20-F for the fiscal year ended March 31, 2022",
+     "publisher": "Takeda Pharmaceutical Company Limited (SEC filing)",
+     "date": "2022-06-29",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Takeda, which held an equity stake from a 2017 collaboration, exercised its option to buy Brisbane, California-based Maverick for up to $525 million in upfront and milestone payments, subject to adjustment for Takeda's existing stake and Maverick's debt. The upfront amount was not disclosed, so the value is a ceiling. Closing was expected in Takeda's first fiscal quarter of 2021 (April to June); a closing notice was not opened, so status_date is approximate.",
-   "notes_ja": "2017年の提携で株式を保有していた武田薬品が、カリフォルニア州ブリスベンのマーベリックを一時金とマイルストン合計最大5億2,500万ドルで取得するオプションを行使（武田の既存持分とマーベリックの債務で調整）。一時金は非開示のため計上額は上限値。完了は2021年度第1四半期（4〜6月）の見込みで、完了通知は未確認のためstatus_dateは概算。"
+   "notes": "Takeda, which held an equity stake from a 2017 collaboration, exercised its option to buy Brisbane, California-based Maverick for a pre-negotiated upfront payment plus development and regulatory milestones, subject to adjustment for Takeda's existing stake and Maverick's debt. Neither the announcement, the trade coverage nor Takeda's fiscal 2021 Form 20-F discloses the upfront amount, so value_basis is undisclosed. The 20-F dates the acquisition to April 2021. The deal is worth up to USD 525 million including milestones.",
+   "notes_ja": "2017年の提携で株式を保有していた武田薬品が、カリフォルニア州ブリスベンのマーベリックを事前合意の一時金と開発・承認マイルストンで取得するオプションを行使（武田の既存持分とマーベリックの債務で調整）。発表資料、業界報道、武田の2021年度Form 20-Fのいずれにも一時金の記載がないため価額は非開示扱い。20-Fでは取得を2021年4月としている。取引総額はマイルストンを含め最大5億2,500万ドル。"
   },
   {
    "id": "ny-uzabase-quartz-2018",
@@ -3389,7 +3285,7 @@
    "record_kind": "acquisition",
    "value_usd_m": 75,
    "value_basis": "transaction_equity",
-   "value_qualifier": "at_least",
+   "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
@@ -3445,8 +3341,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Uzabase valued the New York-based outlet at $75 million to $110 million in cash and stock, depending on Quartz's 2018 performance; the minimum is recorded. The completion date is not confirmed in the opened sources. Uzabase sold Quartz to its management in 2020.",
-   "notes_ja": "ユーザベースはニューヨークを拠点とするクオーツの評価額を、2018年の業績に応じて現金と株式で7,500万〜1億1,000万ドルとした。最低額を計上。確認した資料で完了日は未確認。ユーザベースは2020年にクオーツを経営陣に売却。"
+   "notes": "Uzabase valued the New York-based outlet at $75 million to $110 million in cash and stock, depending on Quartz's 2018 performance; the guaranteed minimum is recorded: up to USD 110 million including the performance-based payment. The completion date is not confirmed in the opened sources. Uzabase sold Quartz to its management in 2020.",
+   "notes_ja": "ユーザベースはニューヨークを拠点とするクオーツの評価額を、2018年の業績に応じて現金と株式で7,500万〜1億1,000万ドルとした。保証された最低額を計上（業績連動分を含め最大1億1,000万ドル）。確認した資料で完了日は未確認。ユーザベースは2020年にクオーツを経営陣に売却。"
   },
   {
    "id": "tx-daiwa-house-castlerock-2021",
@@ -3631,15 +3527,15 @@
    "project_ja": "認知機能障害治療薬を開発するテトラ・セラピューティクスの完全子会社化",
    "sector_naics2": "54",
    "record_kind": "acquisition",
-   "value_usd_m": 500,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "up_to",
+   "value_usd_m": null,
+   "value_basis": "undisclosed",
+   "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 500,
+   "jp_value_usd_m": null,
    "announce_date": "2020-05-26",
    "date_precision": "day",
    "status": "closed_deal",
@@ -3671,7 +3567,6 @@
      "date": "2020-05",
      "type": "secondary",
      "supports": [
-      "value",
       "date"
      ],
      "archived_url": null
@@ -3690,8 +3585,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Shionogi, which had invested $35 million in Tetra's equity under a December 2018 collaboration, acquired all remaining shares of Grand Rapids, Michigan-based Tetra. The total transaction value is up to $500 million, mostly contingent milestones; the upfront amount and Shionogi's prior stake were not disclosed, so the value is a ceiling.",
-   "notes_ja": "2018年12月の提携でテトラ株式に3,500万ドルを出資していた塩野義製薬が、ミシガン州グランドラピッズのテトラの残り全株式を取得。取引総額は最大5億ドルで大半は条件付きマイルストン。一時金と既存持分比率は非開示のため、計上額は上限値。"
+   "notes": "Shionogi, which had invested $35 million in Tetra's equity under a December 2018 collaboration, acquired all remaining shares of Grand Rapids, Michigan-based Tetra. The total transaction value depends on regulatory and commercial milestones; the upfront amount and Shionogi's prior stake were not disclosed in the sources opened (English and Japanese searches), so value_basis is undisclosed. The deal is worth up to USD 500 million including milestones.",
+   "notes_ja": "2018年12月の提携でテトラ株式に3,500万ドルを出資していた塩野義製薬が、ミシガン州グランドラピッズのテトラの残り全株式を取得。取引総額は承認・販売マイルストンの達成に左右される。一時金と既存持分比率は確認した資料（英語・日本語）に記載がないため価額は非開示扱い。取引総額はマイルストンを含め最大5億ドル。"
   }
  ],
  "exclusions": [
@@ -3722,11 +3617,12 @@
    "state_code": "CA",
    "parent_en": "Sumitomo Pharma Co., Ltd.",
    "value_usd_m": 3000,
-   "reason": "Multi-target package without a per-target price split; seller Roivant Sciences Ltd. is Swiss-domiciled and several targets are Bermuda- or UK-incorporated, so no single U.S. target headquarters can be credited. Needs an allocation decision; the later Urovant buyout is recorded separately.",
+   "reason": "Foreign-domiciled package without per-company prices (METHODOLOGY 6). The October 31, 2019 transaction agreement (filed as an exhibit to Myovant's Schedule 13D/A) sells the Roivant stakes through Vant Alliance Ltd.; Section 2.03 allocates the closing payment only between the Roivant equity and the company equity as a block, in a disclosure schedule that is not public. No source gives a price for any single Vant. Myovant and Urovant gave London principal executive offices and Bermuda incorporation; Enzyvant, Altavant and Spirovant were transferred as Bermuda 'Ltd.' entities. With no separately priced U.S.-headquartered target, no record is added. The later Urovant buyout is also excluded as foreign-domiciled.",
    "urls": [
-    "https://www.biospace.com/sumitomo-dainippon-pharma-and-roivant-sciences-sign-definitive-agreement-for-strategic-alliance",
     "https://www.biopharmadive.com/news/roivant-deal-sumitomo-dainippon-3-billion-ramaswamy/562401/",
-    "https://www.biospace.com/sumitovant-biopharma-created-and-launched-as-sumitomo-dainippon-pharma-and-roivant-sciences-close-transaction-for-strategic-alliance"
+    "https://www.biospace.com/sumitomo-dainippon-pharma-and-roivant-sciences-sign-definitive-agreement-for-strategic-alliance",
+    "https://www.biospace.com/sumitovant-biopharma-created-and-launched-as-sumitomo-dainippon-pharma-and-roivant-sciences-close-transaction-for-strategic-alliance",
+    "https://www.sec.gov/Archives/edgar/data/1679082/000110465919059171/a19-21684_1ex7d04.htm"
    ]
   },
   {
@@ -3855,10 +3751,11 @@
    "state_code": "NE",
    "parent_en": "Mitsubishi Heavy Industries, Ltd.",
    "value_usd_m": null,
-   "reason": "Amount and stake undisclosed (handoff from Plains shard).",
+   "reason": "Amount and stake undisclosed. MHI's November 30, 2020 release says Mitsubishi Heavy Industries America completed a capital investment in Monolith Materials (Lincoln, Nebraska) but gives no amount or ownership share; trade coverage (ICIS, H2 View) repeats the release without terms. The USD 50 million threshold and 10% voting test cannot be verified.",
    "urls": [
     "https://www.mhi.com/news/201130.html",
-    "https://www.nsenergybusiness.com/news/mhi-monolith-clean-hydrogen/"
+    "https://www.icis.com/explore/resources/news/2020/11/30/10581144/monolith-materials-wins-investment-from-mitsubishi-heavy-industries-to-support-clean-hydrogen-production",
+    "https://www.h2-view.com/story/mitsubishi-heavy-industries-america-invests-in-monolith-materials/2027576.article/"
    ]
   },
   {
@@ -3959,8 +3856,11 @@
    "state_code": "CA",
    "parent_en": "SoftBank Group Corp.",
    "value_usd_m": null,
-   "reason": "Round-level voting stakes of at least 10% attributable to each investment were not established; not individually verified in this pass. See open questions.",
-   "urls": []
+   "reason": "Round-level voting stakes of at least 10% attributable to each investment were not established; not individually verified in this pass. See open questions. Update 2026-11-28: SEC full-text search for Vision Fund 2 (SVF II) holders found Pear Therapeutics (SVF II 8.8% of Class A, 13G filed 2022-02-14) and Seer (9.0% of Class A, 13G filed 2022-02-14), both under 10%. Vision Fund 1 is treated as in scope only where a source shows a stake of at least 10% voting equity (SoftBank Group committed about $28 billion of the fund's first $93 billion close, about 30%, so the fund itself clears the 10% Japanese-ownership test).",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1726445/000119312522039978/d307165dsc13ga.htm",
+    "https://www.sec.gov/Archives/edgar/data/1835567/000119312522039984/d303025dsc13ga.htm"
+   ]
   },
   {
    "candidate": "NTT Security acquisition of WhiteHat Security, San Jose, California (March 2019)",
@@ -3990,6 +3890,43 @@
    "value_usd_m": 250,
    "reason": "Stakes well below 10% (about 1.4% for the 2020 investment). No source opened in this pass.",
    "urls": []
+  },
+  {
+   "candidate": "Urovant Sciences Ltd. (shares not already owned) (Sumitomo Pharma Co., Ltd. (then Sumitomo Dainippon Pharma), announced 2020-11-12; former record ca-sumitomo-pharma-urovant-2020)",
+   "state_code": "CA",
+   "parent_en": "Sumitomo Pharma Co., Ltd. (then Sumitomo Dainippon Pharma)",
+   "value_usd_m": 584,
+   "reason": "Foreign-domiciled target (METHODOLOGY 6): Urovant Sciences Ltd. was incorporated in Bermuda and its SEC filings (merger proxy, Form 10-Q) give its principal executive offices as 11-12 St. James's Square, London; Irvine, California was an operating location. Same treatment as the 2022 Myovant buyout. For reference, the price for the shares not already owned by Sumitovant was about $186.1 million (11,452,949 shares x $16.25, per the proxy fee table; up to about $216.7 million including equity awards), versus the $584 million whole-company equity value.",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1740547/000119312520291944/d40620dex991.htm",
+    "https://www.jonesday.com/en/practices/experience/2021/03/sumitovant-biopharma-acquires-remaining-stake-in-urovant-sciences",
+    "https://www.sec.gov/Archives/edgar/data/1740547/000119312521097522/d147326dex991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1740547/000119312520328234/d15357dprem14a.htm",
+    "https://www.sec.gov/Archives/edgar/data/1740547/000156459021005814/urov-10q_20201231.htm"
+   ]
+  },
+  {
+   "candidate": "Irvine Scientific Sales Company, Inc. and IS Japan Co., Ltd. (FUJIFILM Holdings Corporation, announced 2018-03-29; former record ca-fujifilm-irvine-scientific-2018)",
+   "state_code": "CA",
+   "parent_en": "FUJIFILM Holdings Corporation",
+   "value_usd_m": 800,
+   "reason": "Transfer between Japanese owners (METHODOLOGY 6): the seller, JXTG Nippon Oil & Energy, was Japanese-parented, so the about $800 million purchase moved an already Japanese-owned U.S. company between Japanese groups.",
+   "urls": [
+    "https://ir.fujifilm.com/en/investors/ir-news/ir-news4217583808780936023/main/0/link/ff_announcement_20180329_001.pdf",
+    "https://www.mpo-mag.com/contents/view_breaking-news/2018-05-03/jxtge-announces-sale-of-irvine-scientific-to-fujifilm/",
+    "https://biopharminternational.com/view/fujifilm-expands-bioprocessing-scope-0",
+    "https://prnewswire.com/news-releases/fujifilm-completes-acquisition-of-irvine-scientific-sales-company-and-is-japan-leading-companies-of-cell-culture-media-300659285.html"
+   ]
+  },
+  {
+   "candidate": "SoftBank-led 2019 investment in Berkshire Grey, Bedford, Massachusetts ($263 million Series B)",
+   "state_code": "MA",
+   "parent_en": "SoftBank Group Corp.",
+   "value_usd_m": null,
+   "reason": "SoftBank's own amount and voting share at the 2019 round are not established; SoftBank-managed funds held about 27.0% of the voting power by April 2023. The 2023 take-private is recorded in the 2022-2026 shard.",
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1824734/000119312523079276/d427246dex991.htm"
+   ]
   }
  ],
  "handoffs": [
@@ -4089,14 +4026,56 @@
    "date_range": "2018-2021",
    "result_count": 0,
    "notes": "SelectUSA publishes greenfield-oriented material; not searched."
+  },
+  {
+   "avenue": "SEC EDGAR filings by U.S. targets",
+   "query_or_url": "AVX completion notice; Aircastle DEFM14A fee table and voting section; Urovant PREM14A fee table and 10-Q cover",
+   "date_range": "2019-2021",
+   "result_count": 3,
+   "notes": "Buyout rule pass. AVX shares not owned ~47.41M (31,763,490.559 tendered = 67.0%) x $21.75 = $1,031M. Aircastle 53,350,787 shares not owned by Marubeni x $32 = $1,707.2M. Urovant: 11,452,949 shares not owned x $16.25 = $186.1M, but principal executive offices London, so excluded as foreign-domiciled. GSN ($380M for 42%) and Inpria ($421M for 79%) already used the price of the shares acquired."
+  },
+  {
+   "avenue": "Company disclosures and trade press (contingent consideration)",
+   "query_or_url": "Olympus Veran 適時開示 and MedTech Dive; Astellas Universal Cells release; Takeda Maverick release and FY2021 20-F (EDGAR full text 'Maverick'); Shionogi Tetra English and Japanese searches",
+   "date_range": "2018-2021",
+   "result_count": 6,
+   "notes": "Veran upfront $300M (¥31.2B) plus $40M milestone. Upfront not disclosed for Universal Cells, Maverick or Tetra; set to value_basis undisclosed with ceilings in notes."
+  },
+  {
+   "avenue": "Foreign-domiciled targets",
+   "query_or_url": "Roivant-Sumitomo Dainippon transaction agreement (Myovant SC 13D/A exhibit 7.04, Section 2.03); Aircastle proxy cover",
+   "date_range": "2019",
+   "result_count": 2,
+   "notes": "No per-Vant price; allocation schedule not public. Aircastle principal office 201 Tresser Blvd, Stamford CT, so it stays in scope."
+  },
+  {
+   "avenue": "SoftBank Vision Fund 2 holdings (SEC EDGAR full-text search)",
+   "query_or_url": "efts.sec.gov q='SVF II' and 'SoftBank Vision Fund II' in SC 13D/13G, S-1, 424B4, DEF 14A, 8-K",
+   "date_range": "2019-2026",
+   "result_count": 84,
+   "notes": "U.S. issuers with SVF II holdings: Pear Therapeutics 8.8%, Seer 9.0% (both 13G, Feb 2022), Symbotic, Berkshire Grey, Neumora, Metsera, Ethos, Agility Robotics, WeWork, Better Home & Finance, SB Energy. None in 2018-2021 reached 10% voting with a disclosed SVF2 amount. Vision Fund 1 scope reasoning recorded in the 2014-2017 shard's search log."
+  },
+  {
+   "avenue": "Transfers between Japanese owners",
+   "query_or_url": "Review of seller identity for all 2018-2021 records",
+   "date_range": "2018-2021",
+   "result_count": 1,
+   "notes": "Fujifilm-Irvine Scientific (seller JXTG Nippon Oil & Energy) moved to exclusions. Sompo-Diversified Crop (seller CGB, Zen-Noh and Itochu owned) was already excluded."
+  },
+  {
+   "avenue": "Company disclosures and trade press",
+   "query_or_url": "MHI Monolith Materials investment (mhi.com/news/201130.html; ICIS; H2 View)",
+   "date_range": "2020",
+   "result_count": 3,
+   "notes": "Amount and stake not disclosed; kept in exclusions."
   }
  ],
  "open_questions": [
   "Coverage is strongest for public-target and large private deals. Systematic deal databases (Refinitiv/LSEG, Dealogic, MARR/RECOF) were not available, so private acquisitions between $50 million and about $300 million are likely under-covered, especially in software, industrial distribution and healthcare services.",
   "SoftBank Vision Fund venture stakes in U.S. companies, 2018-2021 (DoorDash, Compass, Opendoor, View, Katerra, Nuro, Lemonade and others), were not verified for round-level voting stakes of at least 10%. Some could qualify as minority_stake records and would add several billion dollars.",
-  "Buyouts of minority shareholders are recorded inconsistently because sources differ: AVX ($1.0 billion), GSN ($380 million) and Inpria ($421 million) use the price paid for the remaining shares, while Aircastle ($2.4 billion) and Urovant ($584 million) use the stated whole-company equity value because the remaining-share price was not stated. A project decision is needed.",
-  "Deals with only upfront-plus-milestone ceilings (Universal Cells up to $102.5 million, Takeda-Maverick up to $525 million, Olympus-Veran up to $340 million) are recorded at the ceiling with value_qualifier up_to; others (Xyphos, Potenza, iota) at the disclosed upfront. Confirm the preferred convention.",
-  "Foreign-domiciled targets with U.S. operating headquarters (Veloxis, Danish; Roivant alliance, Swiss/Bermuda) were excluded; Aircastle (Bermuda-incorporated, Stamford headquarters) and Urovant (Bermuda-incorporated, Irvine operations) were included because their principal offices were in the United States. Confirm the rule.",
+  "Resolved 2026-11-28 under the METHODOLOGY 6 buyout rule: AVX ($1,031M), Aircastle ($1,707.2M), GSN ($380M) and Inpria ($421M) now record only the price for the shares acquired; Urovant is excluded as foreign-domiciled (London principal office).",
+  "Resolved 2026-11-28 under the contingent-consideration rule: Veran now $300M upfront; Universal Cells, Maverick and Tetra have no disclosed upfront and are value_basis undisclosed with ceilings in notes. Xyphos, Potenza and iota record the upfront payment.",
+  "Resolved 2026-11-28: Veloxis and the Roivant alliance stay excluded (no separately priced U.S. unit); Aircastle stays in (Stamford principal office); Urovant moved to exclusions (London principal office).",
   "The SoftBank-Cruise record counts only the $900 million paid in 2018, not the $2.25 billion commitment; the WeWork tender offer ($3 billion) is recorded as withdrawn.",
   "Protective Life's acquisition of Great-West's individual life and annuity business is a reinsurance transaction valued as a capital investment ($1.2 billion, basis announced_total) and credited to Colorado, the seller's home state; it could alternatively be classed as a non-company asset purchase.",
   "Several headquarters cities rest on general knowledge rather than an opened source (GSN Santa Monica, Xyphos South San Francisco); Lyft Level 5, Zensho-AFC and Kurita-U.S. Water are placed at state level."
