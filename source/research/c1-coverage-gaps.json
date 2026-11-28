@@ -1,0 +1,1970 @@
+{
+ "shard": "Coverage gaps flagged by the shard researchers (greenfield, expansion, joint venture, real estate; any state)",
+ "researcher_model": "claude-opus-5-5 (medium)",
+ "completed": "2026-11-28T22:57:48+00:00",
+ "records": [
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 69.5,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 117,
+   "status_date": null,
+   "status_source": null,
+   "id": "tn-otics-sevierville-2014",
+   "parent_en": "OTICS Corporation",
+   "parent_ja": "株式会社オティックス",
+   "investing_entity": "OTICS USA, Inc.",
+   "state_code": "TN",
+   "city": "Sevierville (Kodak area), Sevier County",
+   "lat": 35.8681,
+   "lon": -83.5618,
+   "project_en": "Second Tennessee automotive parts plant in Sevier County",
+   "project_ja": "セビア郡における第2自動車部品工場の新設",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 69.5,
+   "announce_date": "2014-11-13",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://tn.gov/former-governor-haslam/news/2014/11/13/governor-haslam-commissioner-hagerty-announce-otics-usa-inc.-to-expand-tenn.html",
+     "title": "Governor Haslam, Commissioner Hagerty Announce OTICS USA, Inc. to Expand Tennessee Operations",
+     "publisher": "Office of the Governor of Tennessee",
+     "date": "2014-11-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": "http://web.archive.org/web/20250915192046/https://www.tn.gov/former-governor-haslam/news/2014/11/13/governor-haslam-commissioner-hagerty-announce-otics-usa-inc.-to-expand-tenn.html"
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/11-13-2014/otics-usa-automotive-parts-manuifacturing-facility-sevierville-tennessee89892.shtml",
+     "title": "OTICS USA Will Invest $69.5 Million On Automotive Parts Manufacturing Plant In Sevierville, Tennessee",
+     "publisher": "Area Development",
+     "date": "2014-11-13",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "OTICS USA, a subsidiary of Japan-based OTICS Corporation, announced a USD 69.5 million second Tennessee plant in Sevier County with 117 jobs. The 2023 state release refers to the company's Kodak location, which is taken to be this plant. No dated opening source was found.",
+   "notes_ja": "日本のオティックスの子会社OTICS USAが、セビア郡に6,950万ドルを投じる州内第2工場（117人雇用）を発表。2023年の州発表にあるコダック拠点が本工場と考えられる。稼働時期を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 147,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 70,
+   "status_date": null,
+   "status_source": null,
+   "id": "tn-otics-morristown-2023",
+   "parent_en": "OTICS Corporation",
+   "parent_ja": "株式会社オティックス",
+   "investing_entity": "OTICS USA, Inc.",
+   "state_code": "TN",
+   "city": "Morristown",
+   "lat": 36.214,
+   "lon": -83.2949,
+   "project_en": "Morristown fuel pipe plant expansion (about 55,000 square feet)",
+   "project_ja": "モリスタウン工場の燃料配管生産拡張（約5万5,000平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 147,
+   "announce_date": "2023-03-02",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/ecd/news/2023/3/2/-governor-lee--commissioner-mcwhorter-announce-otics-usa--inc--to-expand-manufacturing-operations-in-hamblen-county.html",
+     "title": "Governor Lee, Commissioner McWhorter Announce OTICS USA, Inc. to Expand Manufacturing Operations in Hamblen County",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2023-03-02",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.manufacturingdive.com/news/otics-usa-147m-expansion-tennessee/645364/",
+     "title": "OTICS USA to invest $147M in Tennessee expansion",
+     "publisher": "Manufacturing Dive",
+     "date": "2023-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": "http://web.archive.org/web/20260520103402/https://www.manufacturingdive.com/news/otics-usa-147m-expansion-tennessee/645364/"
+    }
+   ],
+   "notes": "Fourth expansion of the Morristown plant, adding about 55,000 square feet to raise fuel pipe output. Listed by JETRO among 2023 Japanese parts-maker investments. A Citizen Tribune item reports completion, but it could not be dated, so status is left unconfirmed.",
+   "notes_ja": "モリスタウン工場の4回目の拡張で、約5万5,000平方フィートを増設し燃料配管の生産を拡大。JETROの2023年日系部品メーカー投資一覧にも記載。完成を伝える地元紙記事は日付を確認できず、状況は未確認とした。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 53.3,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": "2017-04-26",
+   "status_source": "https://tnecd.com/news/topre-america-corp-to-expand-manufacturing-operations-in-smyrna/",
+   "id": "tn-topre-smyrna-2015",
+   "parent_en": "Topre Corporation",
+   "parent_ja": "東プレ株式会社",
+   "investing_entity": "Topre America Corporation",
+   "state_code": "TN",
+   "city": "Smyrna",
+   "lat": 35.9828,
+   "lon": -86.5186,
+   "project_en": "New Smyrna stamping plant beside the Nissan Smyrna plant",
+   "project_ja": "スマーナにおけるプレス部品工場の新設（日産スマーナ工場隣接）",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 53.3,
+   "announce_date": "2015-04-29",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/ecd/news/2015/4/29/governor-haslam-commissioner-boyd-announce-topre-america-to-expand-build-ne.html",
+     "title": "Governor Haslam, Commissioner Boyd Announce Topre America to Expand, Build New Manufacturing Facility in Smyrna",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2015-04-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/4-29-2015/topre-america-manufacturing-facility-smyrna-tennessee654345.shtml",
+     "title": "Japan-Based Topre America Plans $53.3 Million Auto Parts Manufacturing Plant In Smyrna, Tennessee",
+     "publisher": "Area Development",
+     "date": "2015-04-29",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://tnecd.com/news/topre-america-corp-to-expand-manufacturing-operations-in-smyrna/",
+     "title": "Topre America Corp. To Expand Manufacturing Operations In Smyrna",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2017-04-26",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "A separate USD 38.2 million Smyrna expansion announced in April 2017 is below threshold and is logged as an exclusion. The 2017 state release describes the 2015 facility as built.",
+   "notes_ja": "2017年4月に発表された別件のスマーナ拡張（3,820万ドル）は基準額未満のため除外。2017年の州発表は2015年計画の工場を建設済みとしている。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 60.9,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 150,
+   "status_date": null,
+   "status_source": null,
+   "id": "tn-fts-mount-pleasant-2018",
+   "parent_en": "FTS Co., Ltd.",
+   "parent_ja": "株式会社FTS",
+   "investing_entity": "Fuel Total Systems (FTS)",
+   "state_code": "TN",
+   "city": "Mount Pleasant",
+   "lat": 35.5342,
+   "lon": -87.2069,
+   "project_en": "Mount Pleasant plastic fuel tank system plant (Cherry Glen Industrial Park)",
+   "project_ja": "マウントプレザントにおける樹脂製燃料タンクシステム工場の新設",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 60.9,
+   "announce_date": "2018-10-31",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/ecd/news/2018/10/31/governor-haslam--commissioner-rolfe-announce-fuel-total-systems-to-locate-new-operations-in-mount-pleasant.html",
+     "title": "Governor Haslam, Commissioner Rolfe Announce Fuel Total Systems to Locate New Operations in Mount Pleasant",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2018-10-31",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/11-1-2018/fuel-total-systems-manufacturing-mount-pleasant-tennessee.shtml",
+     "title": "Fuel Total Systems Chooses Mount Pleasant, Tennessee, for Manufacturing Plant",
+     "publisher": "Area Development",
+     "date": "2018-11-01",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "The state calls FTS a Japanese-based company; it supplies fuel tanks to Toyota and the plant was to serve Mazda Toyota Manufacturing in Huntsville. A May 2019 local report described construction, but it no longer loads, so status is unconfirmed.",
+   "notes_ja": "州発表はFTSを日本企業と記載。トヨタ向け燃料タンクを供給し、本工場はハンツビルのマツダ・トヨタ工場向け。2019年5月の建設中との地元報道は現在閲覧できず、状況は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 60,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 150,
+   "status_date": null,
+   "status_source": null,
+   "id": "tn-nippon-paint-chattanooga-2019",
+   "parent_en": "Nippon Paint Holdings Co., Ltd.",
+   "parent_ja": "日本ペイントホールディングス株式会社",
+   "investing_entity": "Nippon Paint (USA) Inc. / Nippon Paint Automotive Americas, Inc.",
+   "state_code": "TN",
+   "city": "Chattanooga",
+   "lat": 35.0456,
+   "lon": -85.3097,
+   "project_en": "Chattanooga automotive electrocoat and topcoat plant (270,000 square feet)",
+   "project_ja": "チャタヌーガにおける自動車用電着塗料・上塗り塗料工場の新設",
+   "sector_naics2": "32",
+   "record_kind": "greenfield",
+   "value_usd_m": 60,
+   "announce_date": "2019-09-23",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/ecd/news/2019/9/23/governor-lee--commissioner-rolfe-announce-nippon-paint-to-establish-facility-in-chattanooga.html",
+     "title": "Governor Lee, Commissioner Rolfe Announce Nippon Paint to Establish Facility in Chattanooga",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2019-09-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.chattanoogan.com/2019/9/23/396712/Nippon-Paint-To-Open-New-Facility-In.aspx",
+     "title": "Nippon Paint To Open New Facility At Tubman Site In East Chattanooga, Creating 150 Jobs",
+     "publisher": "Chattanoogan.com",
+     "date": "2019-09-23",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/9-24-2019/nippon-paint-chattanooga-tennessee.shtml",
+     "title": "Nippon Paint (Chattanooga, Tennessee)",
+     "publisher": "Area Development",
+     "date": "2019-09-24",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "About USD 60 million per the state; the Times Free Press reported USD 61 million. Site is the former Harriet Tubman housing site; production was expected by 2021, but no dated opening source was found.",
+   "notes_ja": "州発表では約6,000万ドル、地元紙は6,100万ドルと報道。旧ハリエット・タブマン住宅跡地。2021年の生産開始予定とされたが、稼働を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 54.4,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 80,
+   "status_date": null,
+   "status_source": null,
+   "id": "tn-toyota-boshoku-jackson-2023",
+   "parent_en": "Toyota Boshoku Corporation",
+   "parent_ja": "トヨタ紡織株式会社",
+   "investing_entity": "Toyota Boshoku Tennessee, LLC",
+   "state_code": "TN",
+   "city": "Jackson",
+   "lat": 35.6145,
+   "lon": -88.8139,
+   "project_en": "Jackson metal stamping plant expansion (87,000 square feet)",
+   "project_ja": "ジャクソンのプレス部品工場の拡張（8万7,000平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 54.4,
+   "announce_date": "2023-03-23",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://www.tn.gov/ecd/news/2023/3/23/-governor-lee--commissioner-mcwhorter-announce-toyota-boshoku-tennessee--llc-to-expand-manufacturing-operations-in-madison-county.html",
+     "title": "Governor Lee, Commissioner McWhorter Announce Toyota Boshoku Tennessee, LLC to Expand Manufacturing Operations in Madison County",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2023-03-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/3-27-2023/toyota-boshoku-jackson-tennessee.shtml",
+     "title": "Toyota Boshoku Tennessee Expands Jackson, Tennessee, Metal Stamping Facility",
+     "publisher": "Area Development",
+     "date": "2023-03-27",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Consolidates stamping to make Toyota Boshoku Tennessee a lower-arm seat supplier. A 2017 Jackson expansion (USD 31 million) is below threshold. No dated completion source was found.",
+   "notes_ja": "プレス工程を集約し、シート下部アーム部品の供給拠点とする計画。2017年のジャクソン拡張（3,100万ドル）は基準額未満。完成を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 106,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": "2025-08-20",
+   "status_source": "https://www.tn.gov/ecd/news/2025/8/20/hitachi-energy-to-expand-manufacturing-operations-in-crockett-county.html",
+   "id": "tn-hitachi-energy-alamo-2025",
+   "parent_en": "Hitachi, Ltd.",
+   "parent_ja": "株式会社日立製作所",
+   "investing_entity": "Hitachi Energy",
+   "state_code": "TN",
+   "city": "Alamo",
+   "lat": 35.7848,
+   "lon": -89.1173,
+   "project_en": "Alamo transformer bushing plant expansion",
+   "project_ja": "アラモ工場の変圧器用ブッシング生産能力拡張",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 106,
+   "announce_date": "2025-08-20",
+   "status": "announced",
+   "sources": [
+    {
+     "url": "https://www.hitachienergy.com/news-and-events/press-releases/2025/08/hitachi-energy-invests-106-million-usd-to-expand-transformer-component-manufacturing-capacity-at-facility-in-alamo-tennessee",
+     "title": "Hitachi Energy invests $106 million USD to expand transformer component manufacturing capacity at facility in Alamo, Tennessee",
+     "publisher": "Hitachi Energy",
+     "date": "2025-08-20",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.tn.gov/ecd/news/2025/8/20/hitachi-energy-to-expand-manufacturing-operations-in-crockett-county.html",
+     "title": "Hitachi Energy to Expand Manufacturing Operations in Crockett County",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2025-08-20",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://tdworld.com/utility-business/news/55311696/hitachi-energy-pumping-100m-into-tennessee-plant-expansion",
+     "title": "Hitachi Energy Pumping $100M+ Into Tennessee Plant Expansion",
+     "publisher": "T&D World",
+     "date": "2025-08",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Hitachi Energy states USD 106 million; the Tennessee release states an initial USD 97 million. The company figure is used. Hitachi Energy is wholly owned by Hitachi, Ltd.",
+   "notes_ja": "日立エナジーは1億600万ドル、テネシー州は初期投資9,700万ドルと発表。本レコードは会社発表値を採用。日立エナジーは日立製作所の完全子会社。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 52.4,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 200,
+   "status_date": "2025-10-09",
+   "status_source": "https://tnecd.com/news/nidec-to-expand-manufacturing-presence-in-henderson-county/",
+   "id": "tn-nidec-lexington-2025",
+   "parent_en": "Nidec Corporation",
+   "parent_ja": "ニデック株式会社",
+   "investing_entity": "Nidec Power (Nidec Motor Corporation)",
+   "state_code": "TN",
+   "city": "Lexington",
+   "lat": 35.6509,
+   "lon": -88.3934,
+   "project_en": "Lexington alternator plant expansion",
+   "project_ja": "レキシントン発電機（オルタネーター）工場の拡張",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 52.4,
+   "announce_date": "2025-10-09",
+   "status": "announced",
+   "sources": [
+    {
+     "url": "https://tnecd.com/news/nidec-to-expand-manufacturing-presence-in-henderson-county/",
+     "title": "Nidec to Expand Manufacturing Presence in Henderson County",
+     "publisher": "Tennessee Department of Economic and Community Development",
+     "date": "2025-10-09",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://plantservices.com/industry-news/news/55322542/alternator-company-adding-524-million-and-200-jobs-to-tennessee-plant",
+     "title": "Alternator company adding $52.4 million and 200 jobs to Tennessee plant",
+     "publisher": "Plant Services",
+     "date": "2025-10",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Nidec Power makes alternators for data centers, hospitals and defense. A 2018 Lexington expansion (USD 18.7 million) is below threshold.",
+   "notes_ja": "ニデックパワーはデータセンター・病院・防衛向けの発電機を製造。2018年のレキシントン拡張（1,870万ドル）は基準額未満。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 400,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 50,
+   "status_date": null,
+   "status_source": null,
+   "id": "ky-beam-booker-noe-2022",
+   "parent_en": "Suntory Holdings Limited",
+   "parent_ja": "サントリーホールディングス株式会社",
+   "investing_entity": "Beam Suntory (Jim Beam Brands Co.; now Suntory Global Spirits)",
+   "state_code": "KY",
+   "city": "Boston, Nelson County",
+   "lat": 37.7826,
+   "lon": -85.6719,
+   "project_en": "Booker Noe Distillery capacity expansion",
+   "project_ja": "ブッカー・ノー蒸溜所の生産能力拡張",
+   "sector_naics2": "31",
+   "record_kind": "expansion",
+   "value_usd_m": 400,
+   "announce_date": "2022-07-28",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20220728_JimBeam",
+     "title": "Beam Suntory to Invest $400 Million, Create 50-Plus Jobs with Booker Noe Distillery Expansion in Nelson County",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2022-07-28",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.foxbusiness.com/economy/kentucky-bourbon-distillery-investing-400-million-expansion-adding-50-jobs",
+     "title": "Kentucky bourbon distillery investing $400 million in expansion, adding 50 jobs",
+     "publisher": "Fox Business (AP)",
+     "date": "2022-07-28",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/8-3-2022/beam-suntory-boston-kentucky.shtml",
+     "title": "Beam Suntory (Boston, Kentucky)",
+     "publisher": "Area Development",
+     "date": "2022-08-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Beam Suntory is wholly owned by Suntory Holdings (Beam acquired in 2014, counted separately as an acquisition). Later trade reporting says the project raises capacity by about 50 percent and pairs with a renewable natural gas plant. No dated completion source was found.",
+   "notes_ja": "ビーム サントリーはサントリーホールディングスの完全子会社（2014年のビーム買収は別途買収として計上）。業界報道によれば生産能力を約5割増強し、再生可能天然ガス設備と併設。完成を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 60,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": null,
+   "status_date": "2019-07-25",
+   "status_source": "https://www.suntoryglobalspirits.com/news/beam-suntory-investing-60-million-clermont-reintroducing-james-b-beam-distilling-co",
+   "id": "ky-beam-clermont-2019",
+   "parent_en": "Suntory Holdings Limited",
+   "parent_ja": "サントリーホールディングス株式会社",
+   "investing_entity": "Beam Suntory (James B. Beam Distilling Co.)",
+   "state_code": "KY",
+   "city": "Clermont",
+   "lat": 37.9298,
+   "lon": -85.6519,
+   "project_en": "Clermont Fred B. Noe craft distillery and visitor upgrades",
+   "project_ja": "クレアモントにおけるフレッド・B・ノー・クラフト蒸溜所の新設と見学施設の改修",
+   "sector_naics2": "31",
+   "record_kind": "expansion",
+   "value_usd_m": 60,
+   "announce_date": "2019-07-25",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://www.suntoryglobalspirits.com/news/beam-suntory-investing-60-million-clermont-reintroducing-james-b-beam-distilling-co",
+     "title": "Beam Suntory Investing $60 Million in Clermont, Reintroducing James B. Beam Distilling Co.",
+     "publisher": "Beam Suntory (Suntory Global Spirits)",
+     "date": "2019-07-25",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/Print/newsitems/7-26-2019/beam-suntory-clermont-kentucky.shtml",
+     "title": "Beam Suntory (Clermont, Kentucky)",
+     "publisher": "Area Development",
+     "date": "2019-07-26",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Announced at the groundbreaking on 25 July 2019, with the distillery expected to run by 2021. No dated opening source was opened, so the latest evidence is construction.",
+   "notes_ja": "2019年7月25日の起工時に発表され、2021年の稼働を予定。稼働を示す日付入り資料は確認していないため、最新の根拠は建設中。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 156,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 44,
+   "status_date": "2025-03-17",
+   "status_source": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20250317_MizkanGB",
+   "id": "ky-mizkan-owensboro-2024",
+   "parent_en": "Mizkan Holdings Co., Ltd.",
+   "parent_ja": "株式会社Mizkan Holdings",
+   "investing_entity": "Mizkan America, Inc.",
+   "state_code": "KY",
+   "city": "Owensboro",
+   "lat": 37.7719,
+   "lon": -87.1112,
+   "project_en": "Owensboro pasta sauce plant expansion (about 320,000 square feet)",
+   "project_ja": "オーエンズボロのパスタソース工場の拡張（約32万平方フィート）",
+   "sector_naics2": "31",
+   "record_kind": "expansion",
+   "value_usd_m": 156,
+   "announce_date": "2024-07-25",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20240725_Mizkan",
+     "title": "Gov. Beshear: Mizkan America To Expand Manufacturing Facility in Owensboro With $156 Million Investment Creating 44 Quality Jobs",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2024-07-25",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsItems/7-31-2024/mizkan-america-owensboro-kentucky.shtml",
+     "title": "Mizkan America Expands Owensboro, Kentucky, Operations",
+     "publisher": "Area Development",
+     "date": "2024-07-31",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20250317_MizkanGB",
+     "title": "Mizkan America breaks ground on $156 million Owensboro expansion",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2025-03-17",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Mizkan America makes Ragu and Bertolli sauces at Owensboro; the parent is privately held Mizkan of Handa, Japan. Ground was broken on 17 March 2025.",
+   "notes_ja": "ミツカンアメリカはオーエンズボロでラグー、ベルトーリのソースを製造。親会社は愛知県半田市の非上場企業ミツカン。2025年3月17日に起工。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 112,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 114,
+   "status_date": "2026-09-01",
+   "status_source": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20260901_AstemoAmericas",
+   "id": "ky-astemo-berea-2026",
+   "parent_en": "Astemo, Ltd.",
+   "parent_ja": "Astemo株式会社",
+   "investing_entity": "Astemo Americas, Inc.",
+   "state_code": "KY",
+   "city": "Berea",
+   "lat": 37.5687,
+   "lon": -84.2963,
+   "project_en": "Berea hybrid electric-vehicle motor production expansion, first phase",
+   "project_ja": "ベレア工場のハイブリッド車用モーター生産拡張（第1期）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 112,
+   "announce_date": "2026-09-01",
+   "status": "announced",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20260901_AstemoAmericas",
+     "title": "Astemo Americas announces $112 million expansion in Madison County",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2026-09-01",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/9-2-2026/astemo-americas-berea-kentucky.shtml",
+     "title": "Japan-Based Astemo Americas Expands Berea, Kentucky, Production Operations",
+     "publisher": "Area Development",
+     "date": "2026-09-02",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.weku.org/the-commonwealth/2026-09-02/auto-manufacturer-expand-hybrid-ev-plant-in-madison-county-hire-114-workers",
+     "title": "Auto manufacturer to expand hybrid EV plant in Madison County, hire 114 workers",
+     "publisher": "WEKU",
+     "date": "2026-09-02",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "First phase of more than USD 112 million; the state says the full multi-phase project could reach USD 379 million and 282 jobs. Separate from the 2023 Berea expansion (USD 153 million, ky-astemo-berea-2023).",
+   "notes_ja": "第1期は1億1,200万ドル超。州によれば多段階計画全体で最大3億7,900万ドル、282人の雇用となる可能性。2023年のベレア拡張（1億5,300万ドル）とは別件。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 65,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 150,
+   "status_date": "2016-04-19",
+   "status_source": "https://events.in.gov/event/governor-pence-first-lady-to-join-japanese-manufacturer-for-ribbon-cutting-in-porter-county-tomorrow",
+   "id": "in-kuraray-monosol-portage-2014",
+   "parent_en": "Kuraray Co., Ltd.",
+   "parent_ja": "株式会社クラレ",
+   "investing_entity": "MonoSol, LLC",
+   "state_code": "IN",
+   "city": "Portage",
+   "lat": 41.5759,
+   "lon": -87.1761,
+   "project_en": "Portage water-soluble film plant (phases one and two)",
+   "project_ja": "ポーテージにおける水溶性フィルム工場の新設（第1・2期）",
+   "sector_naics2": "32",
+   "record_kind": "greenfield",
+   "value_usd_m": 65,
+   "announce_date": "2014-06-27",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-film-manufacturer-selects-porter-county-for-new-facility",
+     "title": "Japan-Based Film Manufacturer Selects Porter County for New Facility",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2014-06-27",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/6-30-2014/monosol-manufacturing-facility-portage-indiana289032.shtml",
+     "title": "MonoSol To Establish $65 Million Manufacturing Plant In Portage, Indiana",
+     "publisher": "Area Development",
+     "date": "2014-06-30",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.kuraray.com/global-en/news/2014/0627/",
+     "title": "Kuraray to expand MonoSol production in Indiana",
+     "publisher": "Kuraray Co., Ltd.",
+     "date": "2014-06-27",
+     "type": "primary",
+     "supports": [
+      "parent",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://events.in.gov/event/governor-pence-first-lady-to-join-japanese-manufacturer-for-ribbon-cutting-in-porter-county-tomorrow",
+     "title": "Governor Pence, First Lady to Join Japanese Manufacturer for Ribbon Cutting in Porter County Tomorrow",
+     "publisher": "Office of the Governor of Indiana",
+     "date": "2016-04-18",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "USD 65 million covers the first two phases; the state added a planned USD 30 million third phase (USD 95 million in all, the figure cited at the April 2016 ribbon cutting). Kuraray's own release gives about USD 25 million for phase one. MonoSol has been wholly owned by Kuraray since 2012.",
+   "notes_ja": "6,500万ドルは第1・2期分。州は第3期3,000万ドルを別途計画と発表（合計9,500万ドル、2016年4月の開所式でもこの額）。クラレ発表では第1期は約2,500万ドル。モノソルは2012年からクラレの完全子会社。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 128.59,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 73,
+   "status_date": "2018-12-12",
+   "status_source": "https://events.in.gov/event/iedc-global-automotive-clutch-manufacturer-expanding-adams-county-operations",
+   "id": "in-fcc-berne-2015",
+   "parent_en": "FCC Co., Ltd.",
+   "parent_ja": "株式会社エフ・シー・シー",
+   "investing_entity": "FCC (Adams), LLC",
+   "state_code": "IN",
+   "city": "Berne",
+   "lat": 40.6578,
+   "lon": -84.9519,
+   "project_en": "Berne automatic-transmission clutch plant expansion (140,000 square feet)",
+   "project_ja": "バーン工場の自動変速機用クラッチ生産拡張（14万平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 128.59,
+   "announce_date": "2015-05-11",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-automotive-clutch-manufacturer-expanding-operations-in-adams-county",
+     "title": "Automotive Clutch Manufacturer Expanding Operations in Adams County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2015-05-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/5-12-2015/fcc-expansion-bernie-indiana634342.shtml",
+     "title": "FCC (Adams) Expands Its Berne, Indiana, Manufacturing Facility",
+     "publisher": "Area Development",
+     "date": "2015-05-12",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.insideindianabusiness.com/articles/manufacturer-investing-big-in-berne",
+     "title": "Manufacturer Investing Big in Berne",
+     "publisher": "Inside INdiana Business",
+     "date": "2015-05-11",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://events.in.gov/event/iedc-global-automotive-clutch-manufacturer-expanding-adams-county-operations",
+     "title": "Global Automotive Clutch Manufacturer Expanding Adams County Operations",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2018-12-12",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "USD 128.59 million, of which about USD 116.7 million is equipment. The December 2018 release describes the enlarged 436,700-square-foot plant in operation and announces a further USD 24 million expansion (below threshold).",
+   "notes_ja": "1億2,859万ドルのうち約1億1,670万ドルが設備。2018年12月の州発表は拡張後の43万6,700平方フィート工場の稼働を示し、さらに2,400万ドルの追加拡張（基準額未満）を発表。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 52,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": "2017-02-16",
+   "status_source": "https://global.honda/en/newsroom/worldnews/2017/4170216First-Production-SUV-CR-V.html",
+   "id": "in-honda-greensburg-crv-2016",
+   "parent_en": "Honda Motor Co., Ltd.",
+   "parent_ja": "本田技研工業株式会社",
+   "investing_entity": "Honda Manufacturing of Indiana, LLC",
+   "state_code": "IN",
+   "city": "Greensburg",
+   "lat": 39.3373,
+   "lon": -85.4836,
+   "project_en": "Greensburg CR-V production line and career development center",
+   "project_ja": "グリーンズバーグ工場へのCR-V生産追加と人材育成センター新設",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 52,
+   "announce_date": "2016-03-22",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-honda-investing-52-million-to-expand-production-career-training-in-indiana",
+     "title": "Honda Investing $52 Million to Expand Production, Career Training in Indiana",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2016-03-22",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://hondanews.com/en-US/honda-corporate/releases/release-9bf04a3727ea4024806197c1cfd8ae94/photos/1",
+     "title": "Honda Investing $52 Million and Boosting Employment at Indiana Plant",
+     "publisher": "American Honda Motor Co.",
+     "date": "2016-03-22",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://wishtv.com/news/honda-to-add-100-jobs-invest-52m-in-greensburg-plant",
+     "title": "Honda to add 100 jobs, invest $52M in Greensburg plant",
+     "publisher": "WISH-TV",
+     "date": "2016-03-22",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://global.honda/en/newsroom/worldnews/2017/4170216First-Production-SUV-CR-V.html",
+     "title": "Honda Begins First Production of SUVs in Indiana with 2017 CR-V",
+     "publisher": "Honda Motor Co., Ltd.",
+     "date": "2017-02-16",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "About USD 40 million for CR-V production flexibility and about USD 12 million for a career development center. CR-V production began in February 2017.",
+   "notes_ja": "約4,000万ドルがCR-V生産対応、約1,200万ドルが人材育成センター。CR-Vの生産は2017年2月に開始。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 50,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 70,
+   "status_date": "2019-10-11",
+   "status_source": "https://www.ipm.org/2019-10-11/japans-largest-steel-company-open-shelbyville-plant-101018",
+   "id": "in-nipponsteel-shelbyville-wire-2016",
+   "parent_en": "Nippon Steel Corporation (then Nippon Steel & Sumitomo Metal Corporation)",
+   "parent_ja": "日本製鉄株式会社（当時 新日鐵住金株式会社）",
+   "investing_entity": "Nippon Steel & Sumikin Cold Heading Wire Indiana Inc. (NSCI)",
+   "state_code": "IN",
+   "city": "Shelbyville",
+   "lat": 39.5214,
+   "lon": -85.7769,
+   "project_en": "Shelbyville cold-heading steel wire plant",
+   "project_ja": "シェルビービルにおける冷間圧造用鋼線工場の新設",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 50,
+   "announce_date": "2016-01-27",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.nipponsteel.com/en/news/20160127_100.html",
+     "title": "Joint Venture Manufacturing Steel Wires for Cold Heading and Forging to be established in USA",
+     "publisher": "Nippon Steel & Sumitomo Metal Corporation",
+     "date": "2016-01-27",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://events.in.gov/event/iedc-japans-largest-steel-producer-adding-operations-in-shelby-county",
+     "title": "Japan's Largest Steel Producer Adding Operations in Shelby County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2016-06-21",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/59095-japanese-manufacturer-plans-50m-plant-70-jobs-in-indiana",
+     "title": "Japanese manufacturer plans $50M plant, 70 jobs in Indiana",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2016-06-21",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ipm.org/2019-10-11/japans-largest-steel-company-open-shelbyville-plant-101018",
+     "title": "Japan's largest steel company to open Shelbyville plant",
+     "publisher": "Indiana Public Media",
+     "date": "2019-10-11",
+     "type": "secondary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Nippon Steel announced the company on 27 January 2016 without an amount; the USD 50 million value was first disclosed at the Indiana announcement on 21 June 2016. Co-investors are all Japanese (Matsubishi Metal, Nippon Steel & Sumikin Steel Processing, Miyazaki Seiko, Sanyu, Toyota Tsusho, Nippon Steel & Sumikin Bussan, Metal One, Sumitomo Corporation), so the Japanese share is 100 percent. Exactly at the USD 50 million threshold.",
+   "notes_ja": "2016年1月27日に新日鐵住金が金額非開示で設立を発表し、5,000万ドルの投資額は同年6月21日のインディアナ州発表で初めて開示。共同出資者（松菱金属工業、日鉄住金スチール加工、宮崎精鋼、三友、豊田通商、日鉄住金物産、メタルワン、住友商事）はすべて日本企業で、日本側比率は100%。基準額ちょうど。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 97.5,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 150,
+   "status_date": null,
+   "status_source": null,
+   "id": "in-ryobi-shelbyville-2016",
+   "parent_en": "Ryobi Limited",
+   "parent_ja": "リョービ株式会社",
+   "investing_entity": "Ryobi Die Casting (USA), Inc.",
+   "state_code": "IN",
+   "city": "Shelbyville",
+   "lat": 39.5214,
+   "lon": -85.7769,
+   "project_en": "Shelbyville die-casting plant purchase and fit-out (350,000 square feet)",
+   "project_ja": "シェルビービルにおけるダイカスト工場の取得・設備導入（35万平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 97.5,
+   "announce_date": "2016-07-13",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-auto-supplier-expands-manufacturing-in-shelby-county",
+     "title": "Japan-Based Auto Supplier Expands Manufacturing in Shelby County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2016-07-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/59454-manufacturer-plans-97m-expansion-150-jobs-in-shelbyville",
+     "title": "Manufacturer plans $97M expansion, 150 jobs in Shelbyville",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2016-07-13",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.tradeandindustrydev.com/industry/manufacturing/news/ryobi-limited-invest-975m-expand-shelbyville-11843",
+     "title": "IN: Ryobi Limited to Invest $97.5M, Expand in Shelbyville, Create 150 Jobs",
+     "publisher": "Trade and Industry Development",
+     "date": "2016-07",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Purchase and equipping of a building next to the existing campus, to raise structural and engine-block die casting; the new plant was expected to open by late 2017. No dated opening source was found.",
+   "notes_ja": "既存拠点に隣接する建屋を取得・設備導入し、構造部品とエンジンブロックのダイカストを増産。2017年末の稼働予定だったが、稼働を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 99.9,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": null,
+   "status_source": null,
+   "id": "in-aisin-seymour-2016",
+   "parent_en": "Aisin Corporation (then Aisin Seiki Co., Ltd.)",
+   "parent_ja": "株式会社アイシン（当時 アイシン精機株式会社）",
+   "investing_entity": "Aisin USA Manufacturing, Inc.",
+   "state_code": "IN",
+   "city": "Seymour",
+   "lat": 38.9592,
+   "lon": -85.8903,
+   "project_en": "Seymour body and seating components plant expansion",
+   "project_ja": "セイモア工場の車体・シート部品生産拡張",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 99.9,
+   "announce_date": "2016-08-23",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japanese-automotive-manufacturer-growing-in-indiana-creating-100-new-jobs",
+     "title": "Japanese Automotive Manufacturer Growing in Indiana, Creating 100 New Jobs",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2016-08-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/60067-manufacturer-plans-100m-indiana-expansion-100-jobs",
+     "title": "Manufacturer plans $100M Indiana expansion, 100 jobs",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2016-08-23",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "More than USD 99.9 million phased over four years, to accommodate customer design changes. No dated completion source was found.",
+   "notes_ja": "4年間で段階的に9,990万ドル超を投資し、顧客の設計変更に対応。完成を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 111,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 114,
+   "status_date": null,
+   "status_source": null,
+   "id": "in-sakamoto-elsa-elwood-2016",
+   "parent_en": "Sakamoto Industry Co., Ltd.",
+   "parent_ja": "坂本工業株式会社",
+   "investing_entity": "ELSA Corporation (ELSA, LLC)",
+   "state_code": "IN",
+   "city": "Elwood",
+   "lat": 40.2767,
+   "lon": -85.8419,
+   "project_en": "Elwood fuel tank and exhaust parts multi-phase expansion for Subaru",
+   "project_ja": "エルウッド工場の燃料タンク・排気部品生産の段階的拡張（スバル向け）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 111,
+   "announce_date": "2016-11-07",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-auto-supplier-growing-production-in-madison-county",
+     "title": "Japan-Based Auto Supplier Growing Production in Madison County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2016-11-07",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/61150-subaru-supplier-investing-111m-adding-114-jobs-in-madison-county",
+     "title": "Subaru supplier investing $111M, adding 114 jobs in Madison County",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2016-11-07",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "ELSA is a subsidiary of Japan-based Sakamoto Industries; the expansion supports Subaru of Indiana Automotive. Incentives were tied to 83 jobs while the company announced 114. An earlier USD 42 million expansion (2014) is below threshold.",
+   "notes_ja": "ELSAは坂本工業の子会社で、スバル・オブ・インディアナ向けの拡張。州の優遇措置は83人分、会社発表は114人。2014年の別件拡張（4,200万ドル）は基準額未満。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 200,
+   "status_date": "2017-06",
+   "status_source": "https://www.areadevelopment.com/newsitems/3-3-2017/ntk-precision-axle-corporation-manufacturing-facility-anderson-indiana.shtml",
+   "id": "in-ntn-ntk-anderson-2017",
+   "parent_en": "NTN Corporation",
+   "parent_ja": "NTN株式会社",
+   "investing_entity": "NTK Precision Axle Corporation",
+   "state_code": "IN",
+   "city": "Anderson",
+   "lat": 40.1053,
+   "lon": -85.6803,
+   "project_en": "New Anderson axle and hub bearing plant (300,000 square feet)",
+   "project_ja": "アンダーソンにおけるアクスル・ハブベアリング工場の新設（30万平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 100,
+   "announce_date": "2017-03-03",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-automotive-supplier-chooses-madison-county-for-growth",
+     "title": "Japan-Based Automotive Supplier Chooses Madison County for Growth",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2017-03-03",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/3-3-2017/ntk-precision-axle-corporation-manufacturing-facility-anderson-indiana.shtml",
+     "title": "Japan-Based NTK Precision Axle Corporation Plans Manufacturing Plant In Anderson, Indiana",
+     "publisher": "Area Development",
+     "date": "2017-03-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "NTK Precision Axle is an NTN subsidiary; the release names it Japan-based (NTN's exact equity share in NTK was not opened). Separate from NTN Driveshaft's 2015 Anderson plant (in-ntn-anderson-plant-2015). Production was planned for October 2018; the latest evidence found is the June 2017 groundbreaking.",
+   "notes_ja": "NTKプレシジョンアクスルはNTNの子会社（NTNの正確な出資比率は未確認）。2015年のNTNドライブシャフト・アンダーソン工場とは別件。2018年10月の生産開始予定で、確認できた最新の根拠は2017年6月の起工。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 72,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 89,
+   "status_date": "2020-07-16",
+   "status_source": "https://events.in.gov/event/iedc-governor-holcomb-mayor-gentry-to-join-monosol-for-ribbon-cutting-in-lebanon",
+   "id": "in-kuraray-monosol-lebanon-2018",
+   "parent_en": "Kuraray Co., Ltd.",
+   "parent_ja": "株式会社クラレ",
+   "investing_entity": "MonoSol, LLC",
+   "state_code": "IN",
+   "city": "Lebanon",
+   "lat": 40.0484,
+   "lon": -86.4692,
+   "project_en": "Lebanon water-soluble film plant (150,000 square feet)",
+   "project_ja": "レバノンにおける水溶性フィルム工場の新設（15万平方フィート）",
+   "sector_naics2": "32",
+   "record_kind": "greenfield",
+   "value_usd_m": 72,
+   "announce_date": "2018-03-06",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-global-manufacturer-adding-fifth-facility-in-indiana-creating-high-wage-jobs",
+     "title": "Global Manufacturer Adding Fifth Facility in Indiana, Creating High-Wage Jobs",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2018-03-06",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/3-7-2018/monosol-production-facility-lebanon-indiana.shtml",
+     "title": "MonoSol (Lebanon, Indiana)",
+     "publisher": "Area Development",
+     "date": "2018-03-07",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://packagingstrategies.com/articles/100951-monosol-to-build-water-soluble-film-manufacturing-plant",
+     "title": "MonoSol to build water soluble film manufacturing plant",
+     "publisher": "Packaging Strategies",
+     "date": "2018-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://events.in.gov/event/iedc-governor-holcomb-mayor-gentry-to-join-monosol-for-ribbon-cutting-in-lebanon",
+     "title": "Governor Holcomb, Mayor Gentry to Join MonoSol for Ribbon Cutting in Lebanon",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2020-07-15",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Ribbon cutting on 16 July 2020. MonoSol is a wholly owned Kuraray subsidiary.",
+   "notes_ja": "2020年7月16日に開所式。モノソルはクラレの完全子会社。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 85,
+   "status_date": "2026-08-05",
+   "status_source": "https://events.in.gov/event/governor-braun-celebrates-new-100m-factory-at-toyota-material-handling-north-america",
+   "id": "in-toyota-industries-tmhna-columbus-2024",
+   "parent_en": "Toyota Industries Corporation",
+   "parent_ja": "株式会社豊田自動織機",
+   "investing_entity": "Toyota Material Handling North America (Toyota Industrial Equipment Mfg.)",
+   "state_code": "IN",
+   "city": "Columbus",
+   "lat": 39.2014,
+   "lon": -85.9214,
+   "project_en": "Columbus electric forklift factory (295,000 square feet)",
+   "project_ja": "コロンバスにおける電動フォークリフト工場の新設（29万5,000平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 100,
+   "announce_date": "2024-05-29",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.iedc.in.gov/events/news/details/2024/05/29/governor-holcomb-breaks-ground-on-new-toyota-material-handling-manufacturing-facility-in-columbus",
+     "title": "Governor Holcomb Breaks Ground on New Toyota Material Handling Manufacturing Facility in Columbus",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2024-05-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.toyotaforklift.com/news/toyota-material-handling-expands-indiana-footprint-with-nearly-100-million-dollar-expansion-project",
+     "title": "Toyota Material Handling Expands Indiana Footprint with Nearly $100 Million Dollar Expansion Project",
+     "publisher": "Toyota Material Handling North America",
+     "date": "2024-05-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.columbus.in.gov/new-100m-tmhna-plant-positions-columbus-as-electric-forklift-hub/",
+     "title": "New $100M TMHNA plant positions Columbus as electric forklift hub",
+     "publisher": "City of Columbus, Indiana",
+     "date": "2026-08",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://events.in.gov/event/governor-braun-celebrates-new-100m-factory-at-toyota-material-handling-north-america",
+     "title": "Governor Braun Celebrates New $100M Factory at Toyota Material Handling North America",
+     "publisher": "Office of the Governor of Indiana",
+     "date": "2026-08-06",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Announced at the 29 May 2024 groundbreaking as a nearly USD 100 million plant on the Columbus campus; it opened on 5 August 2026. Jobs were 85 in 2024 and more than 140 at the opening. Toyota Material Handling North America belongs to Toyota Industries.",
+   "notes_ja": "2024年5月29日の起工時に約1億ドルの工場として発表され、2026年8月5日に開所。雇用は2024年時点で85人、開所時に140人超。トヨタ・マテリアル・ハンドリング・ノースアメリカは豊田自動織機グループ。"
+  },
+  {
+   "target": null,
+   "partners": "Kennedy Wilson",
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": null,
+   "jp_value_usd_m": null,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "jobs_announced": null,
+   "status_date": "2026-08-31",
+   "status_source": "https://www.kennedywilson.com/node/1085",
+   "id": "ga-shimizu-caldwell-sandy-springs-2026",
+   "parent_en": "Shimizu Corporation",
+   "parent_ja": "清水建設株式会社",
+   "investing_entity": "Shimizu Corporation (U.S. affiliate) with Kennedy Wilson",
+   "state_code": "GA",
+   "city": "Sandy Springs",
+   "lat": 33.9304,
+   "lon": -84.3733,
+   "project_en": "Caldwell 382-unit multifamily development, 35 Glenlake Parkway NE",
+   "project_ja": "サンディスプリングスにおける382戸の賃貸集合住宅「Caldwell」の開発",
+   "sector_naics2": "53",
+   "record_kind": "real_estate",
+   "value_usd_m": 139,
+   "announce_date": "2026-08-31",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://www.kennedywilson.com/node/1085",
+     "title": "Kennedy Wilson and Shimizu Corporation partner on 382-unit multifamily development in Sandy Springs, Georgia",
+     "publisher": "Kennedy Wilson",
+     "date": "2026-08-31",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.multifamilydive.com/news/kennedy-wilson-shimizu-corp-multifamily-georgia/829087/",
+     "title": "Kennedy Wilson, Shimizu Corp. partner on $139M multifamily build in Georgia",
+     "publisher": "Multifamily Dive",
+     "date": "2026-09",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.wsbtv.com/news/local/fulton-county/new-139-million-residential-community-planned-sandy-springs/ZLZZB7O42JE3TB6EDKBLKUTXF4/",
+     "title": "New $139 million residential community planned in Sandy Springs",
+     "publisher": "WSB-TV",
+     "date": "2026-09",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Joint venture of Kennedy Wilson and Shimizu Corporation; the equity split is not disclosed, although the release calls Kennedy Wilson the \"steward\" of Shimizu's investment, implying Shimizu is a major equity holder. The USD 139 million project value comes from trade and local press (a USD 90 million construction loan from Santander is part of it). Medium confidence because the Japanese share is not disclosed. Opening expected 2028.",
+   "notes_ja": "ケネディ・ウィルソンと清水建設の共同事業。出資比率は非開示だが、発表文はケネディ・ウィルソンを清水建設の投資の「管理者」と記載しており、清水建設が主要出資者とみられる。総事業費1億3,900万ドルは業界・地元報道による（サンタンデール銀行の建設融資9,000万ドルを含む）。日本側比率が非開示のため信頼度は中。2028年開業予定。"
+  }
+ ],
+ "exclusions": [
+  {
+   "candidate": "Topre America Smyrna expansion, April 2017 (USD 38.2 million, 35 jobs)",
+   "state_code": "TN",
+   "parent_en": "Topre Corporation",
+   "value_usd_m": 38.2,
+   "reason": "Below USD 50 million threshold (not in version 1).",
+   "urls": [
+    "https://tnecd.com/news/topre-america-corp-to-expand-manufacturing-operations-in-smyrna/"
+   ]
+  },
+  {
+   "candidate": "HIROTEC America Fayetteville plant, December 2018 (about USD 40 million)",
+   "state_code": "TN",
+   "parent_en": "HIROTEC Corporation",
+   "value_usd_m": 40,
+   "reason": "Below USD 50 million threshold.",
+   "urls": [
+    "https://www.tn.gov/ecd/news/2018/12/17/governor-haslam--commissioner-rolfe-announce--hirotec-america--inc--to-expand-facility-in-fayetteville.html"
+   ]
+  },
+  {
+   "candidate": "Hitachi Zosen Inova USA Knoxville headquarters expansion, November 2022 (USD 6.6 million)",
+   "state_code": "TN",
+   "parent_en": "Kanadevia Corporation (formerly Hitachi Zosen)",
+   "value_usd_m": 6.6,
+   "reason": "Below USD 50 million threshold; the USD 142 million in the release is a county total, not the project.",
+   "urls": [
+    "https://tnecd.com/news/governor-lee-commissioner-mcwhorter-announce-hitachi-zosen-inova-usa-llc-to-expand-headquarters-operations-in-knox-county/"
+   ]
+  },
+  {
+   "candidate": "Arvin Sango Henderson expansion, December 2019 (amount not stated; USD 830 million is a regional total)",
+   "state_code": "TN",
+   "parent_en": "Sango Co., Ltd.",
+   "value_usd_m": null,
+   "reason": "No disclosed project capital amount.",
+   "urls": [
+    "https://tnecd.com/news/governor-lee-commissioner-rolfe-announce-arvin-sango-inc-to-expand-operations-in-chester-county/"
+   ]
+  },
+  {
+   "candidate": "Togo North America Portland plant, February 2019 (USD 11.4 million)",
+   "state_code": "TN",
+   "parent_en": "Togo Seisakusyo Corporation",
+   "value_usd_m": 11.4,
+   "reason": "Below USD 50 million threshold.",
+   "urls": [
+    "https://www.tn.gov/ecd/news/2019/2/21/togo-north-america-inc--to-establish-new-facility-in-portland.html"
+   ]
+  },
+  {
+   "candidate": "FCC (Adams) Berne expansion, December 2018 (over USD 24 million)",
+   "state_code": "IN",
+   "parent_en": "FCC Co., Ltd.",
+   "value_usd_m": 24,
+   "reason": "Below USD 50 million threshold.",
+   "urls": [
+    "https://events.in.gov/event/iedc-global-automotive-clutch-manufacturer-expanding-adams-county-operations"
+   ]
+  },
+  {
+   "candidate": "Sumitomo Corporation 10% indirect stake in Lordstown Energy Center (940 MW combined cycle, Ohio), March 2019",
+   "state_code": "OH",
+   "parent_en": "Sumitomo Corporation",
+   "value_usd_m": null,
+   "reason": "Stake reaches 10% (with DBJ 5%) but no transaction or project value was disclosed in the release. Value undisclosed; acquisition-shard item if a value emerges.",
+   "urls": [
+    "https://www.sumitomocorp.com/en/easia/news/release/2019/group/11590"
+   ]
+  },
+  {
+   "candidate": "Tokyo Gas America 33.33% equity interest in Birdsboro Power (488 MW, Pennsylvania); sale to SVP fund agreed 8 May 2026",
+   "state_code": "PA",
+   "parent_en": "Tokyo Gas Co., Ltd.",
+   "value_usd_m": null,
+   "reason": "No purchase price or project value found for the original stake; divestment in 2026. Value undisclosed.",
+   "urls": [
+    "https://www.tokyo-gas.co.jp/en/IR/support/pdf/20260508-02e.pdf"
+   ]
+  },
+  {
+   "candidate": "Osaka Gas 15% stake in Three Rivers Energy Center (1,250 MW, Illinois), 2020",
+   "state_code": "IL",
+   "parent_en": "Osaka Gas Co., Ltd.",
+   "value_usd_m": null,
+   "reason": "Transaction amount not disclosed (Japanese press estimated several billion yen). Value undisclosed; single secondary source opened via search.",
+   "urls": [
+    "https://www.jepic-usa.org/digests/2020/9/21/japan-osaka-gas-participates-in-the-three-rivers-natural-gas-fired-power-plant-project-in-illinois-us"
+   ]
+  },
+  {
+   "candidate": "Mitsubishi Estate and Taisei Corporation participation in an Atlanta rental-housing-centred mixed-use development (total project cost about JPY 52.5 billion), July 2023, per JETRO",
+   "state_code": "GA",
+   "parent_en": "Mitsubishi Estate Co., Ltd.; Taisei Corporation",
+   "value_usd_m": null,
+   "reason": "Single source (JETRO summary); the project and company releases could not be identified. Follow up with Mitsubishi Estate and Taisei July 2023 releases.",
+   "urls": [
+    "https://www.jetro.go.jp/ext_images/usa/2025/Japan-US-Investment-Report/japan-us-investment-2023-analysis.pdf"
+   ]
+  },
+  {
+   "candidate": "Topre America USD 140 million expansion (reported variously as Ohio, or Tennessee and Alabama), reported 2023",
+   "state_code": "OH",
+   "parent_en": "Topre Corporation",
+   "value_usd_m": 140,
+   "reason": "Sources conflict on location (JETRO says Ohio and Tennessee; just-auto says Smyrna, TN and Cullman, AL; MarkLines says Ohio). No per-state split or primary release opened. Unresolved; follow up with Topre IR release.",
+   "urls": [
+    "https://www.jetro.go.jp/ext_images/usa/2025/Japan-US-Investment-Report/japan-us-investment-2023-analysis.pdf",
+    "https://www.just-auto.com/newsletters/topre-corp-to-invest-140m-to-expand-us-parts-production",
+    "https://www.marklines.com/en/news/300039"
+   ]
+  }
+ ],
+ "handoffs": [],
+ "search_log": [
+  {
+   "avenue": "Cross-shard duplicate check",
+   "query_or_url": "All 11 source/research/*.json files (records, exclusions, handoffs) indexed by parent, state, value, project",
+   "date_range": "2014-2026",
+   "result_count": 659,
+   "notes": "Each candidate below was checked against this index before inclusion. Existing Irvine Bake Freeway (ca-mitsui-bake-freeway-land-2024) and Peabody (ma-mitsuifudosan-peabody-2024) Tishman Speyer-Mitsui Fudosan purchases are already records, so priority 2 example was already covered."
+  },
+  {
+   "avenue": "JETRO annual U.S. investment reports",
+   "query_or_url": "https://www.jetro.go.jp/ext_images/usa/2025/Japan-US-Investment-Report/japan-us-investment-2023-analysis.pdf ; japans_us_investment_dynamics_2026.pdf (2025 and 2023 editions returned 111-byte error files)",
+   "date_range": "2023-2025",
+   "result_count": 12,
+   "notes": "2023 analysis lists Japanese parts-maker projects: Toyota Boshoku KY 225, Astemo KY 153, OTICS TN 147, Topre OH/TN 140, Toyota Industries GA 69, DENSO MI 63; plus Mitsubishi Estate/Taisei Atlanta (JPY 52.5 bn). OTICS added; Topre and Atlanta logged as exclusions pending. 2026 edition has only aggregates."
+  },
+  {
+   "avenue": "Tennessee TNECD archive via WordPress REST API",
+   "query_or_url": "https://tnecd.com/wp-json/wp/v2/news?search={Japan,Japanese,Tokyo,Osaka,Nagoya,Aichi,Nissan,Toyota,Honda,Bridgestone}&per_page=100",
+   "date_range": "2014-2026",
+   "result_count": 103,
+   "notes": "Fully pageable (tn.gov listing returns 403, but individual tn.gov/ecd pages and the tnecd.com API work with a browser user agent). Screened every post for Japan plus an amount of at least USD 50 million. Added Topre 2015, FTS 2018, Nippon Paint 2019, OTICS 2023, Hitachi Energy 2025, Nidec 2025; OTICS 2014 from the older tn.gov governor archive via Wayback. tnecd.com lacks some pre-2017 releases."
+  },
+  {
+   "avenue": "Indiana IEDC releases via events.in.gov Localist API",
+   "query_or_url": "https://events.in.gov/api/2/events/search?search={japan,japanese}&start=YYYY-01-01&end=YYYY-12-31&pp=100 for each year 2014-2026",
+   "date_range": "2014-2026",
+   "result_count": 270,
+   "notes": "This route bypasses the IEDC ASP.NET archive that other shards could not page. Screened all hits for Japan plus at least USD 45 million. Added MonoSol Portage 2014, FCC Berne 2015, Honda Greensburg 2016, NSCI Shelbyville 2016, Ryobi 2016, Aisin Seymour 2016, ELSA 2016, NTK 2017, MonoSol Lebanon 2018, TMHNA Columbus 2024. Coverage of 2022-2025 releases in the Localist calendar is thin (IEDC moved news to iedc.in.gov), so recent Indiana years remain partly unchecked."
+  },
+  {
+   "avenue": "Alabama Department of Commerce (madeinalabama.com) WordPress REST API",
+   "query_or_url": "https://madeinalabama.com/wp-json/wp/v2/posts?search={Japan,Japanese}&per_page=100",
+   "date_range": "2013-2026",
+   "result_count": 136,
+   "notes": "All Japanese project posts of at least USD 50 million (Yorozu, Toyota Boshoku, DaikyoNishikawa, YKTA, Vuteq, Daikin, JST, Toyota, Honda) are already records. Annual summaries confirm most Japanese Alabama projects are below threshold (2013: 16 projects, USD 337 million; 2015: 19 projects, USD 365 million; 2022 six expansions USD 158 million; 2023 about USD 290 million; 2024 five projects USD 306 million). No additions."
+  },
+  {
+   "avenue": "Kentucky Cabinet for Economic Development newsroom (web search, site-restricted)",
+   "query_or_url": "site:ced.ky.gov / newkentuckyhome.ky.gov / kentucky.gov \"Japan-based\" invest million; Beam Suntory; Mizkan; Astemo",
+   "date_range": "2014-2026",
+   "result_count": 14,
+   "notes": "Newsroom listing not pageable (404 on index). Added Beam Suntory Booker Noe 2022 (USD 400 million), Beam Clermont 2019 (USD 60 million), Mizkan Owensboro 2024 (USD 156 million), Astemo Berea 2026 (USD 112 million). Other Kentucky Japanese hits (NASCO, Asahi Forge, Murakami, Yokohama Industries) are below threshold."
+  },
+  {
+   "avenue": "Ohio, South Carolina, Georgia state and Area Development \"Japan-based\" searches",
+   "query_or_url": "site:jobsohio.com/areadevelopment.com/governor.ohio.gov; site:sccommerce.com/governor.sc.gov; site:georgia.org/gov.georgia.gov \"Japan-based\" invest million",
+   "date_range": "2014-2026",
+   "result_count": 30,
+   "notes": "All Ohio hits at or above threshold are already records or exclusions (Toagosei, Newman, Honda); the rest are below threshold. South Carolina hits below threshold (Kobelco 41, Honda 42, Kimura, Suminoe, Koyo). Georgia hits already records (MHI Pooler, Toyota Industries, NLM). No additions; JobsOhio, SC Commerce and Georgia archives were not fully paged (no API)."
+  },
+  {
+   "avenue": "Japanese-language search for real estate",
+   "query_or_url": "三菱地所 大成建設 アトランタ 賃貸住宅 525億円; 三菱地所 大成建設 アトランタ 開発 参画 2023年7月",
+   "date_range": "2023",
+   "result_count": 18,
+   "notes": "Did not locate the Mitsubishi Estate/Taisei Atlanta project; surfaced Kennedy Wilson-Shimizu Caldwell (added), Mitsubishi Estate-Shimizu Novel Arlington VA (JPY 40 bn, not checked), Sumitomo Forestry/Chuo-Nittochi NOVEL Blandtown Atlanta (no amount), Rockefeller Group 1072 West Peachtree Atlanta (no amount), Mitsubishi Estate/Taisei PORT460 Virginia (no amount)."
+  },
+  {
+   "avenue": "Tishman Speyer-Mitsui Fudosan America logistics venture",
+   "query_or_url": "web search: Mitsui Fudosan America Tishman Speyer logistics venture acquires site million",
+   "date_range": "2022-2026",
+   "result_count": 17,
+   "notes": "Three acquisitions: San Francisco India Basin warehouse (no price), Irvine 32-acre site (USD 146-150 million, already ca-mitsui-bake-freeway-land-2024), Peabody (already ma-mitsuifudosan-peabody-2024). No additions."
+  },
+  {
+   "avenue": "Japanese power and energy stakes",
+   "query_or_url": "web search on Kansai Electric, Osaka Gas, JERA, Kyushu, Tokyo Gas stakes in U.S. gas plants; Sumitomo Lordstown release; Tokyo Gas Birdsboro sale disclosure",
+   "date_range": "2014-2026",
+   "result_count": 9,
+   "notes": "Japanese stakes found (Sumitomo Lordstown 10%, Tokyo Gas Birdsboro 33.33%, Osaka Gas Three Rivers 15%, Tokyo Gas/Kansai TTK 25% of Empire NY) disclose no values; logged as exclusions where opened. Did not reach JERA, Diamond Generating, Marubeni or Mitsui power assets."
+  }
+ ],
+ "open_questions": [
+  "parent_ja for OTICS (株式会社オティックス), FTS (株式会社FTS), Sakamoto Industry (坂本工業株式会社), FCC (株式会社エフ・シー・シー), Ryobi, Mizkan Holdings and Shimizu were written from standard corporate names; they were not each re-opened on the Japanese corporate site in this pass.",
+  "Indiana 2019-2025: the events.in.gov calendar carries few IEDC releases after 2019; the iedc.in.gov news archive (iedc.in.gov/events/news/details/YYYY/MM/DD/...) should be paged by date to finish Indiana.",
+  "Kentucky, Ohio, South Carolina, Georgia, Michigan and Texas archives still lack a pageable route. Kentucky's annual New and Expanded Industry reports and Alabama-style annual Japan summaries would be the next source for USD 50-150 million supplier projects.",
+  "Topre USD 140 million (2023): sources disagree on Ohio versus Tennessee/Alabama; a Topre timely disclosure would settle the site split.",
+  "Energy: Japanese stakes in U.S. gas plants usually disclose no value; JERA, Diamond Generating (Mitsubishi Corporation), Marubeni, Mitsui and Kansai assets were not systematically checked."
+ ]
+}
