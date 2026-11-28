@@ -221,8 +221,8 @@
       "announce_date": "2015-06-05",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2024-04-18",
-      "status_source": "https://www.ssi.shimadzu.com/news/2024-04-18-shimadzu-scientific-instruments-opens-randd-center.html",
+      "status_date": "2025-07-11",
+      "status_source": "https://www.shimadzu.com/today/20250711-1.html",
       "jobs_announced": 25,
       "supersedes": null,
       "allocation_rule": "site",
@@ -277,11 +277,58 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://commerce.maryland.gov/media/Pages/PressReleases/Governor-Larry-Hogan-Announces-Shimadzu-Corp--To-Open-Innovation-Center-In-Maryland.aspx",
+          "title": "Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland",
+          "publisher": "Maryland Department of Commerce",
+          "date": "2015-06-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/journal/shimadzu_journal/11302/shimadzu_journal4-1.pdf",
+          "title": "Shimadzu Journal vol. 4 no. 1",
+          "publisher": "Shimadzu Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimadzu.com/today/20250711-1.html",
+          "title": "Path to the 50th Anniversary of Shimadzu Scientific Instruments",
+          "publisher": "Shimadzu Corporation",
+          "date": "2025-07-11",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "The 2024 release confirms that the Innovation Center was established in 2015. It also describes a separate, later research center.",
-      "notes_ja": "2024年の発表で、イノベーションセンターの2015年開設を確認。2024年に開設した研究開発施設は別事業。"
+      "notes": "Maryland announced $20 million for the Columbia expansion and Innovation Center in June 2015. Shimadzu’s journal describes the amount as planned research and development investment over five years. The company confirms the center opened in 2015. A separate later research center is outside this record.",
+      "notes_ja": "メリーランド州は2015年6月、コロンビア拠点の拡張とイノベーションセンターの開設に2,000万ドルを投じると発表した。島津製作所の機関誌では、5年間の研究開発投資予定額としている。同社によるとセンターは2015年に開所した。後年に開設した別の研究施設は本記録の対象外。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Corroborated the $20 million research investment with the independent company journal and used the latest corporate retrospective for operating evidence."
+      }
     },
     {
       "id": "me-aqua-ventus-2020",
@@ -1200,11 +1247,45 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.bisnow.com/news/boston/office/mori-trust-enters-us-market-with-673m-splash-in-boston-69641",
+          "title": "Mori Trust Enters U.S. Market With $673M Splash In Boston",
+          "publisher": "Bisnow",
+          "date": "2017-01-10",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mori-trust.co.jp/english/assets/media/20170525e.pdf",
+          "title": "Real estate acquisition – Advance 2027",
+          "publisher": "Mori Trust",
+          "date": "2017-05-25",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The two linked office buildings were purchased in one transaction. The first public release preceded the January 2017 closing.",
-      "notes_ja": "連結する2棟のオフィスビルを一括取得。初回の公表は2017年1月の取引完了に先立つ。"
+      "notes_ja": "連結する2棟のオフィスビルを一括取得。初回の公表は2017年1月の取引完了に先立つ。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added independent support for the price and a direct corporate confirmation of transaction timing."
+      }
     },
     {
       "id": "ny-fast-retailing-666-fifth-2024",
@@ -1457,7 +1538,7 @@
       "fx_date": null,
       "jp_share_pct": 92.09,
       "jp_value_usd_m": 1289.26,
-      "announce_date": "2015-01-21",
+      "announce_date": "2014-12-30",
       "date_precision": "day",
       "status": "operating",
       "status_date": "2018-10-19",
@@ -1520,11 +1601,55 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://rew-online.com/japanese-real-estate-giant-pays-259m-for-stake-in-55-hudson-yards/",
+          "title": "Japanese real estate giant pays $259M for stake in 55 Hudson Yards",
+          "publisher": "Real Estate Weekly",
+          "date": "2014-12-31",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2015/0126/",
+          "title": "Construction of 55 Hudson Yards commences",
+          "publisher": "Mitsui Fudosan",
+          "date": "2015-01-26",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hudsonyardsnewyork.com/press-media/press-releases/construction-commences-fifty-five-hudson-yards/",
+          "title": "Construction Commences on Fifty Five Hudson Yards",
+          "publisher": "Hudson Yards New York",
+          "date": "2015-01-21",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Budget at the public construction launch. The December 2014 purchase of the Japanese interest is part of the same project and is omitted from totals as an overlapping item. The bond disclosure identifies a 92.09% Japanese interest.",
-      "notes_ja": "着工発表時の開発予算。2014年12月の日本側持分取得は同一事業に含まれるため別計上していない。債券開示資料に記載された日本側持分は92.09％。"
+      "notes": "December 2014 city filings disclosed the Japanese stake before the January 2015 construction launch. The $1.4 billion value covers the development budget. The approximately $259 million stake purchase forms part of the same project and is excluded as an overlapping item. The bond disclosure identifies a 92.09% Japanese interest.",
+      "notes_ja": "2014年12月に市の登記で日本側の持分取得が明らかになり、2015年1月に着工した。14億ドルは開発事業費。持分の取得額約2億5,900万ドルは同じ事業に含まれるため、重複計上しない。債券開示資料上の日本側持分は92.09％。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The first dated public evidence of the Japanese commitment is the December deed record reported in trade press. January was construction start."
+      }
     },
     {
       "id": "ma-shimizu-boylston-2022",
@@ -1680,11 +1805,44 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544323000198/are-20230331.htm",
+          "title": "Alexandria Form 10-Q for March 2023",
+          "publisher": "Alexandria Real Estate Equities",
+          "date": "2023-04",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-closes-strategic-partial-interest-transaction-for-15-necco-street-in-the-seaport-innovation-district-of-greater-boston-301794981.html",
+          "title": "Alexandria closes partial interest transaction at 15 Necco Street",
+          "publisher": "Alexandria Real Estate Equities",
+          "date": "2023-04-11",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions.",
-      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。"
+      "confidence": "medium",
+      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions. Alexandria’s filing separately reports $66.1 million for the 18% interest it sold. The other seller’s 2% interest has no disclosed price in the filing.",
+      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。 アレクサンドリアの開示では、同社が売却した18％の持分の対価は6,610万ドル。別の売り手が売却した2％の対価は同資料では明らかにされていない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Distinguished the documented purchase price of Alexandria’s portion from the full project budget. The project budget has only one independently verified publisher."
+      }
     },
     {
       "id": "ma-astellas-westborough-2017",
@@ -1808,16 +1966,16 @@
       "project_ja": "ウェストボロー再生医療研究拠点の完成時投資額",
       "sector_naics2": "54",
       "record_kind": "expansion",
-      "value_usd_m": 120,
-      "value_basis": "reported_cost",
-      "value_qualifier": "exact",
+      "value_usd_m": 80,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2020-10-21",
+      "announce_date": "2017-12-04",
       "date_precision": "day",
       "status": "unconfirmed",
       "status_date": null,
@@ -1834,8 +1992,6 @@
           "date": "2020-10-21",
           "type": "secondary",
           "supports": [
-            "value",
-            "date",
             "location",
             "parent",
             "status"
@@ -1865,11 +2021,43 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://town.westborough.ma.us/DocumentCenter/View/1576/2017-27-9-Technology-Drive-Astellas-Institute-PDF-PDF",
+          "title": "Astellas Institute site plan and special permit decision",
+          "publisher": "Town of Westborough",
+          "date": "2017-12-04",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mass.gov/info-details/edip-funds-awarded-in-2017",
+          "title": "EDIP Funds Awarded in 2017",
+          "publisher": "Massachusetts Office of Business Development",
+          "date": "2017",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "The $120 million cost reported at opening replaces the town’s $80 million planning estimate. Site equipment was offered for auction in November 2026. The auction does not establish when production stopped or whether other operations continued.",
-      "notes_ja": "開設時に報じられた1億2,000万ドルは、町の当初計画額8,000万ドルを更新。2026年11月に現地の機器が競売に出されたが、生産停止時期や他業務の継続有無は不明。"
+      "notes": "The town held a public hearing on December 4, 2017. Massachusetts reported a planned investment of about $80 million. Trade reporting put the cost at opening in October 2020 at $120 million. Equipment offered at auction in November 2026 does not establish ongoing site status.",
+      "notes_ja": "町は2017年12月4日に公聴会を開いた。マサチューセッツ州が発表した投資予定額は約8,000万ドル。業界報道によると、2020年10月の開所時の費用は1億2,000万ドルだった。2026年11月の設備競売情報からは、施設の稼働状況は確定できない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Dated the development to its 2017 public hearing and distinguished announced investment from cost at opening."
+      }
     },
     {
       "id": "ny-mori-245-park-2023",

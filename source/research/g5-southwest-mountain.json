@@ -489,7 +489,7 @@
       "record_kind": "greenfield",
       "value_usd_m": 400,
       "value_basis": "announced_total",
-      "value_qualifier": "up_to",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -556,11 +556,30 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.houston.us.emb-japan.go.jp/itpr_ja/11_000001_00260.html",
+          "title": "Consul-General attends AW Texas plant opening",
+          "publisher": "Consulate-General of Japan in Houston",
+          "date": "2021-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "The April 2019 United States manufacturing announcement did not yet name the site. Cibolo was identified publicly in September.",
-      "notes_ja": "2019年4月の米国生産計画では立地未公表。シボロへの立地は同年9月に公表。"
+      "notes": "The April 2019 U.S. manufacturing announcement did not yet name the site. Cibolo was identified in September. Aisin’s estimate was up to $400 million. The Japanese consulate identified the opened plant as a $400 million investment, and the local development agency subsequently reported spending above that figure.",
+      "notes_ja": "2019年4月の米国生産計画発表では立地は未公表で、同年9月にシボロと公表された。当初の投資上限は4億ドル。在ヒューストン日本国総領事館は開所時に4億ドル規模とし、地元の経済開発機関はその後、投資額が4億ドルを超えたと報告した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Corroborated the rounded $400 million budget with opening-period sources."
+      }
     },
     {
       "id": "tx-toyota-sanantonio-tundra-2019",
@@ -932,11 +951,42 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.idahowheat.org/news/greenfield-milling-debuts-flour-mill-in-utah",
+          "title": "Greenfield Milling Debuts Flour Mill in Utah",
+          "publisher": "Idaho Wheat Commission",
+          "date": "2026-08-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nippn.co.jp/en/ir/announcement/consolidated_financial_statements/__icsFiles/afieldfile/2023/09/28/nippn2022.pdf",
+          "title": "Consolidated Financial Statements",
+          "publisher": "NIPPN",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "Version 1 recorded NIPPN's $25 million contribution. The $100 million full project was disclosed in July. Utah's $57 million figure covers projected investment under the incentive agreement.",
-      "notes_ja": "旧版の2,500万ドルはニップンの出資額。総事業費1億ドルは7月に公表。州の5,700万ドルは優遇措置契約に基づく投資見込額。"
+      "notes": "NIPPN disclosed a $25 million subscription for 25% in May 2023. The $100 million full mill budget was disclosed in July and corroborated by the Idaho Wheat Commission. Utah’s $57 million is the incentive agreement’s projected investment. The Japanese subscription is embedded in this site project and does not add to its total.",
+      "notes_ja": "ニップンは2023年5月、2,500万ドルを出資して25％の持分を取得すると公表した。製粉工場の事業総額1億ドルは同年7月に公表され、アイダホ州小麦委員会も確認している。ユタ州の5,700万ドルは優遇措置契約上の投資見込額。出資額は工場事業費と重複するため合計には加えない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Retained canonical physical investment with its stable identifier. The acquisitions shard repeats the identifier for the overlapping equity contribution. Added a public commission source for the full project value."
+      }
     },
     {
       "id": "nm-kuraray-calgon-bloomfield-2024",
@@ -1237,9 +1287,9 @@
       "project_ja": "ネバダ・ギガファクトリーのパナソニック電池セル生産設備",
       "sector_naics2": "33",
       "record_kind": "greenfield",
-      "value_usd_m": 1600,
-      "value_basis": "announced_total",
-      "value_qualifier": "up_to",
+      "value_usd_m": 1760,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -1275,7 +1325,6 @@
           "date": "2016-02-03",
           "type": "secondary",
           "supports": [
-            "value",
             "location"
           ],
           "archived_url": null
@@ -1287,6 +1336,7 @@
           "date": "2020-10",
           "type": "primary",
           "supports": [
+            "value",
             "location",
             "parent",
             "status"
@@ -1300,7 +1350,6 @@
           "date": "2016-01",
           "type": "secondary",
           "supports": [
-            "value",
             "location"
           ],
           "archived_url": null
@@ -1315,65 +1364,12 @@
             "parent"
           ],
           "archived_url": null
-        }
-      ],
-      "confidence": "medium",
-      "notes": "Panasonic's 2016 commitment was up to $1.6 billion. Tesla later reported $1.76 billion in capitalized costs for Panasonic equipment at the Storey County site.",
-      "notes_ja": "2016年公表の設備投資上限は16億ドル。テスラは後に同社設備に係る資産計上額を17億6,000万ドルと報告。"
-    },
-    {
-      "id": "tx-osakagas-chubu-freeport-train1-2014",
-      "parent_en": "Osaka Gas Co., Ltd. / Chubu Electric Power Co., Inc.",
-      "parent_ja": "大阪ガス株式会社／中部電力株式会社",
-      "investing_entity": "FLNG Liquefaction, LLC",
-      "target": null,
-      "partners": "Freeport LNG",
-      "state_code": "TX",
-      "city": "Quintana",
-      "lat": 28.915077,
-      "lon": -95.331991,
-      "geo_precision": "city",
-      "project_en": "Freeport LNG Train 1 liquefaction project",
-      "project_ja": "フリーポートLNG第1液化系列の新設",
-      "sector_naics2": "32",
-      "record_kind": "joint_venture",
-      "value_usd_m": 5050,
-      "value_basis": "announced_total",
-      "value_qualifier": "about",
-      "orig_currency": null,
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": 50,
-      "jp_value_usd_m": 2525,
-      "announce_date": "2014-02-27",
-      "date_precision": "day",
-      "status": "operating",
-      "status_date": "2026-11-10",
-      "status_source": "https://rbnenergy.com/daily-posts/analyst-insight/us-lng-feedgas-stays-strong",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.chuden.co.jp/english/corporate/releases/pressreleases/3238906_18939.html",
-          "title": "Chubu Electric Power Co., Inc. | Equity Investment in Freeport LNG Project in the US - Press Releases and Other Company News",
-          "publisher": "Chubu Electric Power",
-          "date": "2014-02-27",
-          "type": "primary",
-          "supports": [
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
         },
         {
-          "url": "https://freeportlng.newsrouter.com/FLEX%20Press%20Release%20-%20JBIC-NEXI%20Facility%20Execution%20%282014-10-29%29.pdf",
-          "title": "Press Release",
-          "publisher": "Freeport LNG",
-          "date": "2014-10-29",
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020047486/tsla-10q_20200930-gen.pdf",
+          "title": "Tesla Form 10-Q for September 2020",
+          "publisher": "Tesla",
+          "date": "2020-10-26",
           "type": "primary",
           "supports": [
             "value",
@@ -1381,57 +1377,17 @@
             "parent"
           ],
           "archived_url": null
-        },
-        {
-          "url": "https://www.nexi.go.jp/en/topics/newsrelease/005514.html",
-          "title": "U.S.A. / Investment and Loan Insurance for Freeport LNG Project - First Coverage against Risk of Legitimate Policy Changes - ｜Topics｜NEXI Nippon Export and Investment Insurance",
-          "publisher": "Nippon Export and Investment Insurance",
-          "date": "2014-11",
-          "type": "primary",
-          "supports": [
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-lng-feedgas-stays-strong",
-          "title": "U.S. LNG Feedgas Stays Strong | RBN Energy",
-          "publisher": "RBN Energy",
-          "date": "2026-11-10",
-          "type": "secondary",
-          "supports": [
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.osakagas.co.jp/company/profile/index.html",
-          "title": "会社概要/企業情報/大阪ガス",
-          "publisher": "Osaka Gas",
-          "date": null,
-          "type": "primary",
-          "supports": [
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.chuden.co.jp/corporate/company/com_outline/",
-          "title": "会社概要 - 会社情報｜中部電力",
-          "publisher": "Osaka Gas Co., Ltd. / Chubu Electric Power Co., Inc.",
-          "date": null,
-          "type": "primary",
-          "supports": [
-            "parent"
-          ],
-          "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "Estimated financing includes $3.85 billion in debt and $1.2 billion in Japanese equity. Osaka Gas and Chubu Electric each acquired 25%. Pre-2014 tolling arrangements predate the equity commitment.",
-      "notes_ja": "調達予定額は借入38億5,000万ドルと日本側出資12億ドルの合計。大阪ガスと中部電力が各25％を取得。液化委託契約は出資決定に先行。"
+      "notes": "Panasonic’s 2016 commitment was up to $1.6 billion. Tesla subsequently disclosed $1.76 billion of cumulative capitalized costs for Panasonic production equipment under the Nevada supply arrangement at September 30, 2020. The figure covers equipment under the arrangement and excludes Tesla’s broader campus investment.",
+      "notes_ja": "パナソニックの2016年の投資上限は16億ドル。テスラの開示によると、ネバダ州での供給契約に基づくパナソニックの生産設備の資産計上額は2020年9月末時点で累計17億6,000万ドル。この金額は契約対象の設備に限られ、テスラによる敷地全体への投資は含まない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Used the buyer-side disclosed cumulative equipment cost in place of the earlier ceiling. Matched value support to the revised equipment-cost measure. The earlier press coverage corroborates the original ceiling only."
+      }
     },
     {
       "id": "tx-kyoei-vinton-2024",
@@ -2048,6 +2004,24 @@
         "https://www.mitsui.com/jp/en/release/2024/1249152_14372.html",
         "https://new.bv.com/en-US/news/black-and-veatch-completes-mitsuis-first-u-s-utility-scale-solar-project-in-texas"
       ]
+    },
+    {
+      "id": "tx-osakagas-chubu-freeport-train1-2014",
+      "candidate": "Freeport LNG Train 1 liquefaction project",
+      "state_code": "TX",
+      "parent_en": "Osaka Gas Co., Ltd. / Chubu Electric Power Co., Inc.",
+      "value_usd_m": null,
+      "reason": "Full project budget not verified. The former $5.05 billion value added a $3.85 billion loan commitment to about $1.2 billion in committed Japanese equity. The financing package does not establish qualifying full site spending. Osaka Gas and Chubu Electric each committed to acquire 25%.",
+      "urls": [
+        "https://web.archive.org/web/20240519074928/https://freeportlng.newsrouter.com/FLEX%20Press%20Release%20-%20JBIC-NEXI%20Facility%20Execution%20(2014-10-29).pdf",
+        "https://www.chuden.co.jp/english/corporate/releases/pressreleases/3241688_18939.html"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Full project budget not verified. The former $5.05 billion value added a $3.85 billion loan commitment to about $1.2 billion in committed Japanese equity. The financing package does not establish qualifying full site spending. Osaka Gas and Chubu Electric each committed to acquire 25%."
+      }
     }
   ],
   "handoffs": [

@@ -831,11 +831,30 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000010/spwr-20191229.htm",
+          "title": "SunPower annual report on Form 10-K",
+          "publisher": "SunPower",
+          "date": "2020-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "The county recording dated September 6 is the earliest dated public sale record located. The price covers buildings and land with a partial leaseback to SunPower. Later data center construction is separate.",
-      "notes_ja": "確認した最初の公的な売買記録は9月6日付の郡登記。取得額は建物と土地の対価で、サンパワーへの一部賃貸を伴う。後年のデータセンター建設は別案件。"
+      "notes_ja": "確認した最初の公的な売買記録は9月6日付の郡登記。取得額は建物と土地の対価で、サンパワーへの一部賃貸を伴う。後年のデータセンター建設は別案件。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "SunPower confirmed a September closing and a $63.5 million purchase price. The status evidentiary date remains October 31 for the earlier filing."
+      }
     },
     {
       "id": "ca-astellas-innovation-center-2022",
@@ -921,7 +940,7 @@
     {
       "id": "hi-fpg-queen-kapiolani-2022",
       "parent_en": "Financial Partners Group",
-      "parent_ja": "株式会社FPG",
+      "parent_ja": "株式会社ＦＰＧ",
       "investing_entity": "US Property Investment Fund (HI 1) LP",
       "target": null,
       "partners": null,
@@ -941,8 +960,8 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 134,
       "announce_date": "2022-12-14",
       "date_precision": "day",
       "status": "operating",
@@ -1007,11 +1026,67 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1967945/000153949723000480/n3489-x10_ts.htm",
+          "title": "Queen Kapiolani Mortgage Loan term sheet",
+          "publisher": "Wells Fargo Commercial Mortgage Securities",
+          "date": "2023",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://hbe.ehawaii.gov/documents/business.pdf?fileNumber=25776L5",
+          "title": "US Property Investment Fund (HI 1) LP business registration",
+          "publisher": "Hawaiʻi Department of Commerce and Consumer Affairs",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://fs2.magicalir.net/tdnet/2022/7148/20221209577053.pdf",
+          "title": "海外不動産を対象とした集団投資事業案件の組成用不動産の取得完了のお知らせ",
+          "publisher": "FPG",
+          "date": "2022-12",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100PQ7W.pdf",
+          "title": "臨時報告書",
+          "publisher": "FPG",
+          "date": "2022-12-01",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "The mortgage prospectus reports $134 million for the leasehold purchase in December 2022 and identifies FPG as the Tokyo-based sponsor and owner. Japanese voting shares of the individual fund participants were undisclosed.",
-      "notes_ja": "商業用不動産ローン担保証券の目論見書によると、2022年12月の借地権付き施設の取得額は1億3,400万ドル。東京に本社を置くFPGをスポンサー兼所有者と記載。個別出資者の議決権比率は非公表。"
+      "notes": "The mortgage term sheet reports a $134 million all-cash leasehold purchase closed on December 14, 2022. FPG’s December 1 Japanese securities filing reports 100% initial indirect equity ownership of the acquiring Hawaiʻi limited partnership, with later investor syndication planned. The share applies to the acquisition stage.",
+      "notes_ja": "証券化資料によると、借地権の取得は2022年12月14日に完了し、取得額は現金で1億3,400万ドル。ＦＰＧの12月1日付臨時報告書では、取得主体であるハワイ州のリミテッド・パートナーシップへの当初の間接出資比率は100％。その後に投資家への販売を予定しており、記載の持分比率は取得時のもの。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The term sheet explicitly states purchase price. The registry identifies the Japanese sponsor’s vehicle as general partner. No voting percentage was invented. The Japanese securities filing confirms 100% indirect ownership of the Hawaii partnership at the initial capitalization, before investor syndication."
+      }
     },
     {
       "id": "ca-mitsui-bake-freeway-land-2024",
@@ -1755,11 +1830,44 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.parpacific.com/press-releases/par-pacific-announces-closing-hawaii-renewables-joint-venture",
+          "title": "Par Pacific announces closing of Hawaii Renewables joint venture",
+          "publisher": "Par Pacific",
+          "date": "2025-10-21",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/821483/000162828026020028/parpacific2025annualreport.pdf",
+          "title": "Par Pacific 2025 annual report",
+          "publisher": "Par Pacific",
+          "date": "2026",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Par Pacific estimates the full facility construction cost at approximately $120 million. Alohi separately contributed $100 million for 36.5% of the joint venture. The $43.8 million implied pro rata construction value is a calculation on the facility cost. Commercial operations began in April 2026.",
-      "notes_ja": "パー・パシフィックが推計した施設建設費の総額は約1億2,000万ドル。アロヒはこれと別に持分36.5%の対価として1億ドルを出資。建設費に持分比率を乗じた参考値は4,380万ドル。2026年4月に商業運転開始。"
+      "notes_ja": "パー・パシフィックが推計した施設建設費の総額は約1億2,000万ドル。アロヒはこれと別に持分36.5%の対価として1億ドルを出資。建設費に持分比率を乗じた参考値は4,380万ドル。2026年4月に商業運転開始。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added the signed equity transaction confirmation and a filing copy of the construction-cost estimate. These belong to the same corporate publisher."
+      }
     },
     {
       "id": "hi-daisho-royal-hawaiian-land-2025",

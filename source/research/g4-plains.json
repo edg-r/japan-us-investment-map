@@ -233,7 +233,7 @@
       "record_kind": "greenfield",
       "value_usd_m": 4000,
       "value_basis": "announced_total",
-      "value_qualifier": "up_to",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -302,11 +302,30 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://content.govdelivery.com/attachments/KSOG/2025/07/14/file_attachments/3322939/Panasonic%20Day.pdf",
+          "title": "Panasonic Day proclamation",
+          "publisher": "Kansas Office of the Governor",
+          "date": "2025-07-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "The initial state release announced up to $4 billion and up to 4,000 jobs. The facility opened in July 2025.",
-      "notes_ja": "州の当初発表では投資額は最大40億ドル、雇用は最大4,000人。工場は2025年7月に開所。"
+      "notes": "Kansas first announced an investment of up to $4 billion. At the opening the governor identified it as a $4 billion project. The rounded figure is an announced project budget.",
+      "notes_ja": "州の当初発表では投資額は上限40億ドル。開所時の知事布告は40億ドル規模の事業と記載した。本記録は公表された事業予算の概数を示す。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "The opening proclamation states $4 billion. Kept the amount as an approximate project budget."
+      }
     },
     {
       "id": "mn-sumitomo-sps-tower-2019",
@@ -684,11 +703,43 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.northamerica-daikin.com/assets/files/2026-daikin-u-s-business-and-innovation-report.pdf",
+          "title": "Daikin U.S. Business and Innovation Report 2026",
+          "publisher": "Daikin North America",
+          "date": "2026-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.tradelineinc.com/news/2026-1/daikin-applied-constructs-advanced-rd-test-laboratory",
+          "title": "Daikin Applied Constructs Advanced R&D Test Laboratory",
+          "publisher": "Tradeline",
+          "date": "2026-01-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Phased commissioning began in 2025. Full opening was planned for 2027. The $30 million training institute is a separate project.",
-      "notes_ja": "2025年に段階的な試運転を開始し、全面開所は2027年の予定。3,000万ドルの研修施設は別事業。"
+      "notes_ja": "2025年に段階的な試運転を開始し、全面開所は2027年の予定。3,000万ドルの研修施設は別事業。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Added independent value and construction reporting and later corporate confirmation of the project budget."
+      }
     },
     {
       "id": "MN-daikin-technical-institute-2026",
