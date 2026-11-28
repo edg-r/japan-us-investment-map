@@ -182,11 +182,44 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1579910/000110465922027804/tm227702-2_sc14d9.htm",
+     "title": "Resonant Schedule 14D-9 recommendation statement",
+     "publisher": "Resonant",
+     "date": "2022-02-28",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-50",
+     "title": "Nasdaq corporate actions alert, merger effective",
+     "publisher": "Nasdaq",
+     "date": "2022-03-21",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Murata and its subsidiaries already owned 2,766,798 of the 67,153,580 Resonant shares outstanding (about 4.1%) and offered $4.50 per share for the rest. The recorded value is the price for the 64,386,782 shares acquired: 64,386,782 x $4.50 = about $289.7 million, matching the $289,740,519 the offer to purchase says was required. The announced figure of about $300 million was the whole-company equity value.",
-   "notes_ja": "村田製作所グループは既にレゾナントの発行済株式67,153,580株のうち2,766,798株（約4.1%）を保有し、残りを1株4.50ドルで取得。計上額は今回取得した64,386,782株の対価で、64,386,782株×4.50ドル＝約2億8,970万ドル。公開買付説明書に記載の必要資金289,740,519ドルと一致。公表された約3億ドルは会社全体の株式価値。"
+   "notes_ja": "村田製作所グループは既にレゾナントの発行済株式67,153,580株のうち2,766,798株（約4.1%）を保有し、残りを1株4.50ドルで取得。計上額は今回取得した64,386,782株の対価で、64,386,782株×4.50ドル＝約2億8,970万ドル。公開買付説明書に記載の必要資金289,740,519ドルと一致。公表された約3億ドルは会社全体の株式価値。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added contemporaneous principal-executive-office evidence and a separate exchange confirmation of merger completion. The issuer’s merger filings support Austin and March 28, despite a differing description in a later enforcement complaint."
+   }
   },
   {
    "id": "ma-takeda-nimbus-lakshmi-2022",
@@ -347,7 +380,13 @@
    ],
    "confidence": "high",
    "notes": "The U.S. announcement and Japanese release are one event. The target filing confirms approximately $5.9 billion for all equity securities.",
-   "notes_ja": "米国での4月30日付発表と日本での5月1日付発表は同一案件。対象会社の開示による全株式等の取得対価は約59億ドル。"
+   "notes_ja": "米国での4月30日付発表と日本での5月1日付発表は同一案件。対象会社の開示による全株式等の取得対価は約59億ドル。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened deal announcement and target closing filing. Confirmed Parsippany, entire-equity $5.9 billion, April 30 announcement and July 11 close."
+   }
   },
   {
    "id": "tx-fujifilm-entegris-chemicals-2023",
@@ -443,7 +482,7 @@
    "notes_ja": "事業部門の公表時の現金取得額。売り手が後日開示した完了時の価格は6億7,530万ドル。対象会社の本社はフォートワース、工場は複数の州と国に所在。"
   },
   {
-   "id": "UT-nippn-utahflour-2023",
+   "id": "co-nippn-utahflour-stake-2023",
    "parent_en": "NIPPN Corporation",
    "parent_ja": "株式会社ニップン",
    "investing_entity": "NIPPN Corporation",
@@ -471,7 +510,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2023-05-18",
-   "status_source": "https://www.nippn.co.jp/en/ir/announcement/consolidated_financial_statements/__icsFiles/afieldfile/2023/09/28/nippn2022.pdf",
+   "status_source": "https://www.nippn.co.jp/en/ir/announcement/securities_report/__icsFiles/afieldfile/2023/09/28/nippn2022.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -514,7 +553,7 @@
      "archived_url": null
     },
     {
-     "url": "https://www.nippn.co.jp/en/ir/announcement/consolidated_financial_statements/__icsFiles/afieldfile/2023/09/28/nippn2022.pdf",
+     "url": "https://www.nippn.co.jp/en/ir/announcement/securities_report/__icsFiles/afieldfile/2023/09/28/nippn2022.pdf",
      "title": "Consolidated financial statements for year ended March 2023",
      "publisher": "NIPPN",
      "date": null,
@@ -526,11 +565,28 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.waterrights.utah.gov/asp_apps/viewEditIND/indView.asp?SYSTEM_ID=12086",
+     "title": "Utah Flour Milling, LLC water system inventory",
+     "publisher": "Utah Division of Water Rights",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "The legacy ID is retained. Denver is the target headquarters and Richmond, Utah, is the mill site. $25 million is the actual price of the 25% interest and is retained under the version 1 exception.",
-   "notes_ja": "旧版のIDを維持。対象会社の本社はコロラド州デンバー、工場はユタ州リッチモンド。2,500万ドルは25％持分の取得額で、旧版掲載案件として収録。"
+   "notes": "Denver is the target headquarters. The $25 million is the consideration NIPPN paid for 25% of the target and is wholly attributable to NIPPN. Version 1 included this stake, so it is retained below the $50 million threshold. The Richmond, Utah, mill is a separate project.",
+   "notes_ja": "対象会社の本社はコロラド州デンバーにある。2,500万ドルはニップンが25％の持分取得のために全額を負担した金額である。初版に掲載した案件のため、5,000万ドルの基準を下回るが収録する。ユタ州リッチモンドの製粉工場は別案件として扱う。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Assigned a Colorado stake-specific ID. Confirmed the below-threshold event is in version 1 and distinguished it from the Utah mill project. Updated the status citation to the working financial statements address."
+   }
   },
   {
    "id": "ny-mizuho-greenhill-2023",
@@ -701,8 +757,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "One coordinated transaction. DENSO and Mitsubishi Electric each paid $500 million for 12.5% of the common units. Coherent retained 75% and operational control.",
-   "notes_ja": "共同出資につき1案件として計上。デンソーと三菱電機は各5億ドルを出資し、普通持分を各12.5％取得。Coherentは75％の持分と事業支配権を維持。"
+   "notes": "One coordinated transaction. DENSO and Mitsubishi Electric each paid $500 million for 12.5% of the common units. Coherent retained 75% and operational control. The 25% is the combined target stake. Both investors are Japanese, and together they funded the full recorded amount.",
+   "notes_ja": "共同出資につき1案件として計上。デンソーと三菱電機は各5億ドルを出資し、普通持分を各12.5％取得。Coherentは75％の持分と事業支配権を維持。 25％は両社を合わせた対象会社の持分であり、計上した金額は全額日本側が負担した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "oh-ajinomoto-forge-2023",
@@ -1033,11 +1095,28 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://rockcliffenergy.s3.amazonaws.com/media/Pages/Rockcliff-Energy-Report-VF.pdf?focal=none&mtime=20220620131154",
+     "title": "Rockcliff Energy sustainability report",
+     "publisher": "Rockcliff Energy",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "The Houston-headquartered acquirer was 79% owned by Tokyo Gas, with Castleton Commodities International holding the remainder. Whole-deal equity price. The seller confirmed closing on December 29.",
-   "notes_ja": "取得主体は東京ガスが79％、Castleton Commodities Internationalが残りを保有。取引全体の株式取得額を計上。12月29日の取引完了を売り手が公表。"
+   "notes_ja": "取得主体は東京ガスが79％、Castleton Commodities Internationalが残りを保有。取引全体の株式取得額を計上。12月29日の取引完了を売り手が公表。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added the contemporaneous target report that places corporate headquarters in Houston and the regional office in Longview."
+   }
   },
   {
    "id": "pa-nippon-us-steel-2023",
@@ -1116,7 +1195,13 @@
    ],
    "confidence": "high",
    "notes": "Announced equity value is $14.1 billion. Enterprise value with assumed debt was $14.9 billion. Separate site capital commitments are outside this acquisition record.",
-   "notes_ja": "公表時の株式取得価値は約141億ドル、引受債務込みの企業価値は149億ドル。各拠点の設備投資計画は別案件。"
+   "notes_ja": "公表時の株式取得価値は約141億ドル、引受債務込みの企業価値は149億ドル。各拠点の設備投資計画は別案件。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened original announcement and target closing filing. Confirmed Pittsburgh, December 18 announcement, $14.1 billion equity versus $14.9 billion enterprise value and June 18 close."
+   }
   },
   {
    "id": "ca-renesas-transphorm-2024",
@@ -1307,15 +1392,15 @@
    "project_ja": "CBE Enterprises, Inc. (The Cleaver-Brooks Company, Inc.)の買収",
    "sector_naics2": "33",
    "record_kind": "acquisition",
-   "value_usd_m": 774,
+   "value_usd_m": 836.271657,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
+   "orig_currency": "JPY",
+   "orig_value_m": 126461,
+   "fx_rate": 151.22,
+   "fx_date": "2024-03-29",
    "jp_share_pct": 100,
-   "jp_value_usd_m": 774,
+   "jp_value_usd_m": 836.271657,
    "announce_date": "2024-03-29",
    "date_precision": "day",
    "status": "closed_deal",
@@ -1346,7 +1431,6 @@
      "date": "2024-05",
      "type": "secondary",
      "supports": [
-      "value",
       "location",
       "parent",
       "status"
@@ -1365,11 +1449,56 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www2.jpx.co.jp/disc/60050/140120240208529314.pdf",
+     "title": "当社によるCleaver-Brooks社の買収に関するお知らせ",
+     "publisher": "Miura (Japan Exchange Group disclosure)",
+     "date": "2024-03-29",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://hl.com/about-us/transactions/miura-cleaver-brooks/",
+     "title": "Houlihan Lokey Advises Miura",
+     "publisher": "Houlihan Lokey",
+     "date": null,
+     "type": "secondary",
+     "supports": [
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.miuraz.co.jp/en/investors/pdf/financial_result/20241231_en.pdf",
+     "title": "Consolidated financial results for the nine months ended December 31, 2024",
+     "publisher": "Miura",
+     "date": "2025-02-07",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "Acquisition of Cleaver-Brooks through its parent CBE Enterprises. The seller’s financial adviser reports the U.S. dollar cash purchase price.",
-   "notes_ja": "親会社CBE Enterprisesの株式を通じてCleaver-Brooksを取得。売り手の財務アドバイザーが報告した米ドル建ての現金取得額を計上。"
+   "confidence": "medium",
+   "notes": "Miura announced enterprise value of $774 million, which its adviser Houlihan Lokey corroborated. Its subsequent financial statements report ¥126.461 billion in cash equity consideration, equivalent to about $836.3 million at the March 29 announcement-date rate. The equity figure comes from Miura’s financial statements.",
+   "notes_ja": "三浦工業は企業価値を7億7,400万ドルと公表し、買い手側の財務アドバイザーであるフーリハン・ローキーも同額を示した。その後、三浦工業が決算資料で開示した株式の現金取得対価は1,264億6,100万円で、発表日である3月29日の為替レートでは約8億3,630万ドルに相当する。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Distinguished announced enterprise value from subsequently disclosed equity consideration. Recorded equity using the announcement-date H.10 rate. Baird describes the enterprise figure as cash and does not independently corroborate the reported equity consideration. Only the buyer financial statement supports the recorded equity amount. Enterprise-value and exchange-rate references are cited without a value support tag."
+   }
   },
   {
    "id": "ma-ono-deciphera-2024",
@@ -1556,8 +1685,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "Announced amount for approximately 20% of common shares outstanding at signing. The parties reported a 21.6% ownership stake at closing and rounded the price to $3.8 billion.",
-   "notes_ja": "契約締結時の発行済普通株式の約20％に対する公表額。完了時の取得比率は21.6％、両社が公表した概算額は38億ドル。"
+   "notes": "Announced amount for approximately 20% of common shares outstanding at signing. The parties reported a 21.6% ownership stake at closing and rounded the price to $3.8 billion. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "契約締結時の発行済普通株式の約20％に対する公表額。完了時の取得比率は21.6％、両社が公表した概算額は38億ドル。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ma-otsuka-jnana-2024",
@@ -1814,8 +1949,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "Cash consideration at closing for the approximately 85.5% Tadano did not own. The whole-company valuation including outstanding debt was $223 million.",
-   "notes_ja": "タダノが未保有だった約85.5％に対して完了時に支払った現金対価。未返済債務を含めた全社の取引総額は2億2,300万ドル。"
+   "notes": "Cash consideration at closing for the approximately 85.5% Tadano did not own. The whole-company valuation including outstanding debt was $223 million. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "タダノが未保有だった約85.5％に対して完了時に支払った現金対価。未返済債務を含めた全社の取引総額は2億2,300万ドル。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "or-toyota-tsusho-radius-2025",
@@ -2066,11 +2207,42 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/business/20250903Presentation.pdf?sc_lang=ja",
+     "title": "Air Lease共同買収について",
+     "publisher": "Sumitomo Corporation",
+     "date": "2025-09-03",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.smfl.co.jp/corporate/assets/half2611.pdf",
+     "title": "令和8年度中間期連結財務諸表",
+     "publisher": "Sumitomo Mitsui Finance and Leasing",
+     "date": "2026-11",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Four-party acquisition. The target reported Sumitomo’s 47.505% voting interest and Irish-headquartered SMBC Aviation Capital’s separate 4.99%. About $28.2 billion including assumed or refinanced debt net of cash. The Japanese equity contribution was not separately established.",
-   "notes_ja": "4社による共同買収。対象会社開示の議決権比率は住友商事47.505％、アイルランドに本社を置くSMBC Aviation Capitalが別途4.99％。現金控除後の引受・借換債務込みでは約282億ドル。日本側の個別出資額は未確認。"
+   "notes": "The four-party consortium announced $7.4 billion in equity consideration and $28.2 billion including debt net of cash. Sumitomo Corporation holds 47.505% of voting rights and 37.505% of the economic interest. Ireland-based SMBC Aviation Capital, consolidated by Japan’s Sumitomo Mitsui Finance and Leasing, paid $1.35 billion and holds 4.99% of votes and 24.99% of the economic interest. The combined Japanese-attributable amount has not been established.",
+   "notes_ja": "4社の企業連合は株式取得対価74億ドル、現金控除後の債務を含む取引総額282億ドルと公表した。住友商事の議決権比率は47.505％、経済持分は37.505％。三井住友ファイナンス＆リースの連結子会社でアイルランドに本社を置くSMBC Aviation Capitalは13億5,000万ドルを支払い、議決権4.99％、経済持分24.99％を取得した。日本側に帰属する出資額の合計は確認できていない。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Documented voting/economic distinction, Japanese control of the Irish co-investor and its separately reported payment without inferring combined Japanese consideration."
+   }
   },
   {
    "id": "ca-mitsubishi-nozomi-2025",
@@ -2151,8 +2323,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "The $883 million announced purchase price is for the remaining 93% on a diluted basis. Mitsubishi Electric already held 7%.",
-   "notes_ja": "公表取得額8億8,300万ドルは希薄化後の残り93％に対するもの。三菱電機は取引前に7％を保有。"
+   "notes": "The $883 million announced purchase price is for the remaining 93% on a diluted basis. Mitsubishi Electric already held 7%. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "公表取得額8億8,300万ドルは希薄化後の残り93％に対するもの。三菱電機は取引前に7％を保有。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "fl-softbank-digitalbridge-2025",
@@ -2246,7 +2424,13 @@
    ],
    "confidence": "high",
    "notes": "Announced enterprise value was about $4 billion, which establishes threshold eligibility. The recorded amount is the approximately $3.1 billion common-equity price reported at closing.",
-   "notes_ja": "公表時の企業価値は約40億ドルで、収録基準を満たす。計上額は買収完了時に公表された普通株式の取得対価約31億ドル。"
+   "notes_ja": "公表時の企業価値は約40億ドルで、収録基準を満たす。計上額は買収完了時に公表された普通株式の取得対価約31億ドル。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened company and target filings. Confirmed Boca Raton, the $16 per share agreement on December 29, 2025, and September 30, 2026 close at approximately $3.1 billion for common equity."
+   }
   },
   {
    "id": "tx-mitsubishi-aethon-2026",
@@ -2328,7 +2512,13 @@
    ],
    "confidence": "high",
    "notes": "Equity investment in the acquired business. The asset and operating entities span Texas and Louisiana. Dallas is the operating headquarters for the acquired business.",
-   "notes_ja": "買収対象事業の持分取得額。事業資産はテキサス州とルイジアナ州にまたがる。対象事業の運営本部所在地であるダラスに計上。"
+   "notes_ja": "買収対象事業の持分取得額。事業資産はテキサス州とルイジアナ州にまたがる。対象事業の運営本部所在地であるダラスに計上。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added the issuer’s Dallas and July 14 closing disclosure. Checked that Aethon and JERA’s South Mansfield acquisition involve different selling parties and acquired interests."
+   }
   },
   {
    "id": "nv-sumitomo-forestry-tri-pointe-2026",
@@ -2346,7 +2536,7 @@
    "project_ja": "Tri Pointe Homes, Inc.の買収",
    "sector_naics2": "23",
    "record_kind": "acquisition",
-   "value_usd_m": 4500,
+   "value_usd_m": 4100,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -2354,7 +2544,7 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 4500,
+   "jp_value_usd_m": 4100,
    "announce_date": "2026-02-13",
    "date_precision": "day",
    "status": "closed_deal",
@@ -2404,11 +2594,43 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://sfc.jp/english/news/pdf/20260213_Acquisition_of_Shares_Script.pdf",
+     "title": "Sumitomo Forestry and Tri Pointe Homes transaction presentation",
+     "publisher": "Sumitomo Forestry",
+     "date": "2026-02-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001561680/bfcb6496-5405-45e8-a89a-47e0c1d02903.pdf",
+     "title": "Tri Pointe Homes merger announcement filed with the SEC",
+     "publisher": "Tri Pointe Homes",
+     "date": "2026-02-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "The proxy identifies Incline Village as the principal executive office and Irvine, California, as a separate corporate office. The transaction was announced at $47 per share.",
-   "notes_ja": "委任状説明書に記載の主たる本社はネバダ州インクラインビレッジ。カリフォルニア州アーバインは別の事業所。公表取得価格は1株47ドル。"
+   "notes": "Sumitomo Forestry announced approximately $4.1 billion in equity value at $47 per share and $4.5 billion in enterprise value. It estimated the closing consideration at $4.003 billion. The merger proxy lists the principal executive office in Incline Village, Nevada, and a separate corporate office in Irvine, California.",
+   "notes_ja": "住友林業は1株47ドル、株式価値約41億ドル、企業価値約45億ドルと発表した。買収完了時点の株式取得対価は約40億300万ドルと見積もった。委任状説明書によると、本社はネバダ州インクラインビレッジにあり、カリフォルニア州アーバインにも別の事務所がある。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Corrected enterprise value recorded as equity and distinguished the closing price."
+   }
   },
   {
    "id": "ny-otsuka-transcend-2026",
@@ -2489,7 +2711,13 @@
    ],
    "confidence": "high",
    "notes": "Upfront equity price excludes up to $525 million in conditional payments. June 15 is the date of the closing confirmation. The deal is worth up to USD 1,225 million including contingent payments.",
-   "notes_ja": "株式取得時の支払額を計上し、最大5億2,500万ドルの条件付き対価は含まない。6月15日は完了公表日。条件付き対価を含めた総額は最大12億2,500万ドル。"
+   "notes_ja": "株式取得時の支払額を計上し、最大5億2,500万ドルの条件付き対価は含まない。6月15日は完了公表日。条件付き対価を含めた総額は最大12億2,500万ドル。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened the public disclosure and June closing release. Confirmed 100% of the New York target for $700 million upfront and up to $525 million contingent."
+   }
   },
   {
    "id": "ok-mitsubishi-pci",
@@ -2569,7 +2797,13 @@
    ],
    "confidence": "high",
    "notes": "Announced base purchase price for the entire equity interest, subject to closing adjustments.",
-   "notes_ja": "全持分の取得に係る公表時の基準価格。取引完了時の価格調整の対象。"
+   "notes_ja": "全持分の取得に係る公表時の基準価格。取引完了時の価格調整の対象。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened target, buyer and independent reporting. Confirmed Norman, August 20 announcement, $1.4 billion base price for all shares and November 2 completion notice."
+   }
   },
   {
    "id": "tx-shionogi-intrabio-2026",
@@ -2645,11 +2879,44 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.shionogi.com/global/en/news/2026/10/20261005_02.html",
+     "title": "Shionogi Continues Rare Disease Expansion With Planned Acquisition of IntraBio Inc.",
+     "publisher": "Shionogi",
+     "date": "2026-10-05",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.shionogi.com/content/dam/shionogi/global/news/pdf/2026/11%E6%9C%88/E_20261118.pdf",
+     "title": "Shionogi Completes Acquisition of IntraBio Inc.",
+     "publisher": "Shionogi",
+     "date": "2026-11-18",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Upfront equity price for all outstanding shares. Contingent sales milestones are excluded. The maximum contingent amount is not stated in the sources opened, so no \"up to\" total can be given.",
-   "notes_ja": "全発行済株式の取得時の支払額。売上連動型の条件付き対価は含まない。条件付き対価の上限額は確認した資料に記載がなく、総額の上限は示せない。"
+   "notes_ja": "全発行済株式の取得時の支払額。売上連動型の条件付き対価は含まない。条件付き対価の上限額は確認した資料に記載がなく、総額の上限は示せない。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added primary copies confirming Austin address, acquisition of all voting equity, $2 billion lump-sum equity payment and November 18 closing."
+   }
   },
   {
    "id": "vt-omron-onlogic-2026",

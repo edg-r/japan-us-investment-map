@@ -1,0 +1,313 @@
+id,selection,source_url,direct_request_result,resolved_url,archive_url,audit_result
+AZ-panasonic-blueyonder-2021-unallocated,mandatory,https://news.panasonic.com/jp/press/data/2021/04/jn210423-2/jn210423-2-1.pdf,200,https://news.panasonic.com/jp/press/data/2021/04/jn210423-2/jn210423-2-1.pdf,,corrected
+AZ-panasonic-blueyonder-2021-unallocated,mandatory,https://supplychaindive.com/news/panasonic-blue-yonder-71b-supply-chain-planning-software/598938,200,https://www.supplychaindive.com/news/panasonic-blue-yonder-71b-supply-chain-planning-software/598938/,,corrected
+AZ-panasonic-blueyonder-2021-unallocated,mandatory,https://www.businesswire.com/news/home/20210917005125/en/Panasonic-Completes-Acquisition-of-Blue-Yonder,The read operation timed out,,,corrected
+CA-hitachi-globallogic-2021-unallocated,mandatory,https://www.nasdaq.com/press-release/hitachi-to-acquire-globallogic-a-leading-u.s.-based-digital-engineering-services,200,https://www.nasdaq.com/press-release/hitachi-to-acquire-globallogic-a-leading-u.s.-based-digital-engineering-services,,
+CA-hitachi-globallogic-2021-unallocated,mandatory,https://www.nippon.com/en/news/reu20210331KBN2BN0EC/,HTTP Error 404: Not Found,,http://web.archive.org/web/20260313135137/https://www.nippon.com/en/news/reu20210331KBN2BN0EC/,
+CA-hitachi-globallogic-2021-unallocated,mandatory,https://www.hitachi.com/en/press/articles/2021/07/0714/,200,https://www.hitachi.com/en/press/articles/2021/07/0714/,,
+al-daiichi-protective-2014,mandatory,https://www.sec.gov/Archives/edgar/data/355429/000104746914005372/a2220401zex-99_7.htm,HTTP Error 403: Forbidden,,,
+al-daiichi-protective-2014,mandatory,https://www.daiichilife-group.com/en/investor/library/presentation/pdf/protective_phone_point.pdf,200,https://www.daiichilife-group.com/en/investor/library/presentation/pdf/protective_phone_point.pdf,,
+al-daiichi-protective-2014,mandatory,https://www.sec.gov/Archives/edgar/data/355429/000110465915006221/a15-3517_1ex99d1.htm,HTTP Error 403: Forbidden,,,
+al-daiichi-protective-2014,mandatory,https://www.dai-ichi-life-hd.com/en/investor/library/press/2014/pdf/index_018.pdf,200,https://www.daiichilife-group.com/en/investor/library/earning/pdf/2014/index_018.pdf,,
+al-daiichi-protective-2014,mandatory,https://www.daiichilife-group.com/investor/library/security/pdf/2014/2014.pdf,200,https://www.daiichilife-group.com/investor/library/security/pdf/2014/2014.pdf,,
+ca-astellas-audentes-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1628738/000119312519304554/d841784dex991.htm,HTTP Error 403: Forbidden,,,confirmed
+ca-astellas-audentes-2019,mandatory,https://www.biopharmadive.com/news/astellas-buy-audentes-gene-therapy-xlmtm-duchenne/568306/,200,https://www.biopharmadive.com/news/astellas-buy-audentes-gene-therapy-xlmtm-duchenne/568306/,,confirmed
+ca-astellas-audentes-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1628738/000119312520007673/d801894dex991.htm,HTTP Error 403: Forbidden,,,confirmed
+ca-mitsubishi-hc-cai-2021,mandatory,https://www.sec.gov/Archives/edgar/data/1388430/000114036121021566/brhc10026007_ex99-1.htm,HTTP Error 403: Forbidden,,,
+ca-mitsubishi-hc-cai-2021,mandatory,https://gcaptain.com/mitsubishi-hc-capital-pays-premium-to-acquire-container-leasing-giant-cai-international,200,https://gcaptain.com/mitsubishi-hc-capital-pays-premium-to-acquire-container-leasing-giant-cai-international/,,
+ca-mitsubishi-hc-cai-2021,mandatory,https://www.marketscreener.com/quote/stock/CAI-INTERNATIONAL-INC-50469/news/Mitsubishi-HC-Capital-Inc-completed-the-acquisition-of-CAI-International-Inc--37114436/,HTTP Error 403: Forbidden,,,
+ca-otsuka-avanir-2014,mandatory,https://www.sec.gov/Archives/edgar/data/858803/000119312514430241/d829607dex991.htm,HTTP Error 403: Forbidden,,,
+ca-otsuka-avanir-2014,mandatory,https://www.sec.gov/Archives/edgar/data/858803/000138713114003941/ex99a5c.htm,HTTP Error 403: Forbidden,,,
+ca-otsuka-avanir-2014,mandatory,https://www.latimes.com/business/la-fi-avanir-merger-20141202-story.html,200,https://www.latimes.com/business/la-fi-avanir-merger-20141202-story.html,,
+ca-otsuka-avanir-2014,mandatory,https://www.otsuka.com/jp/group_news/filedownload.php?name=4da0efa4adc67c2bed99bc1189b7e4c5.pdf,200,https://www.otsuka.com/jp/group_news/filedownload.php?name=4da0efa4adc67c2bed99bc1189b7e4c5.pdf,,
+ca-rakuten-ebates-2014,mandatory,https://global.rakuten.com/corp/news/press/2014/0909_02.html,200,https://global.rakuten.com/corp/news/press/2014/0909_02.html,,confirmed
+ca-rakuten-ebates-2014,mandatory,https://techcrunch.com/2014/09/09/rakuten-buys-ebates-for-1-billion/,200,https://techcrunch.com/2014/09/09/rakuten-buys-ebates-for-1-billion/,,confirmed
+ca-rakuten-ebates-2014,mandatory,https://corp.rakuten.co.jp/news/press/2014/1010_01.html,200,https://corp.rakuten.co.jp/news/press/2014/1010_01.html,,confirmed
+ca-recruit-glassdoor-2018,mandatory,https://www.glassdoor.com/about/press-release/new-chapter/,HTTP Error 403: Forbidden,,,corrected
+ca-recruit-glassdoor-2018,mandatory,https://recruit-holdings.com/en/newsroom/20180509_8170/,200,https://recruit-holdings.com/en/newsroom/20180509_8170/,,corrected
+ca-recruit-glassdoor-2018,mandatory,https://www.cnbc.com/2018/05/08/job-site-operator-glassdoor-to-be-acquired-by-japans-recruit.html,200,https://www.cnbc.com/2018/05/08/job-site-operator-glassdoor-to-be-acquired-by-japans-recruit.html,,corrected
+ca-recruit-glassdoor-2018,mandatory,https://recruit-holdings.com/en/ir/library/upload/report_201902_fs_en.pdf,200,https://recruit-holdings.com/en/ir/library/upload/report_201902_fs_en.pdf,,corrected
+ca-renesas-idt-2018,mandatory,https://www.renesas.com/en/about/press-room/renesas-acquire-integrated-device-technology-enhance-global-leadership-embedded-solutions-0,200,https://www.renesas.com/en/about/press-room/renesas-acquire-integrated-device-technology-enhance-global-leadership-embedded-solutions-0,,corrected
+ca-renesas-idt-2018,mandatory,https://www.cnbc.com/2018/09/11/japans-renesas-in-6point7-billion-deal-for-us-chipmaker-idt-in-its-push-into-self-driving-cars.html,200,https://www.cnbc.com/2018/09/11/japans-renesas-in-6point7-billion-deal-for-us-chipmaker-idt-in-its-push-into-self-driving-cars.html,,corrected
+ca-renesas-idt-2018,mandatory,https://www.renesas.com/en/about/press-room/renesas-completes-acquisition-integrated-device-technology-0,200,https://www.renesas.com/en/about/press-room/renesas-completes-acquisition-integrated-device-technology-0,,corrected
+ca-renesas-idt-2018,mandatory,https://www.sec.gov/Archives/edgar/data/703361/000119312519093186/d929249d8k.htm,HTTP Error 403: Forbidden,,,corrected
+ca-renesas-intersil-2016,mandatory,https://www.sec.gov/Archives/edgar/data/1096325/000119312516707887/d255657dex997.htm,HTTP Error 403: Forbidden,,,
+ca-renesas-intersil-2016,mandatory,https://www.renesas.com/en/document/rep/earnings-report-year-ended-december-31-2016,200,https://www.renesas.com/en/document/rep/earnings-report-year-ended-december-31-2016,,
+ca-renesas-intersil-2016,mandatory,https://www.renesas.com/ja/about/press-room/renesas-electronics-completes-acquisition-intersil,200,https://www.renesas.com/ja/about/press-room/renesas-electronics-completes-acquisition-intersil,,
+ca-renesas-intersil-2016,mandatory,https://www.meti.go.jp/policy/external_economy/toshi/kaigaima/image/20180327003-4.pdf,HTTP Error 403: Forbidden,,,
+ca-softbank-ampere-2025,mandatory,https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q3fy2025_01_en.pdf,200,https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q3fy2025_01_en.pdf,,
+ca-softbank-ampere-2025,mandatory,https://apnews.com/article/softbank-ai-technology-japan-112f963825bb5409c937a4ac861f9811,HTTP Error 403: Forbidden,,,
+ca-softbank-ampere-2025,mandatory,https://group.softbank/en/news/press/20251126,200,https://group.softbank/en/news/press/20251126,,
+ca-softbank-uber-2017,mandatory,https://www.investing.com/news/technology-news/softbank-says-benchmark-ready-to-sell-some-uber-stock-925158,HTTP Error 403: Forbidden,,,corrected
+ca-softbank-uber-2017,mandatory,https://www.axios.com/2018/01/05/softbank-agrees-to-buy-large-stake-in-uber-1515110887,HTTP Error 403: Forbidden,,,corrected
+ca-softbank-uber-2017,mandatory,https://group.softbank/system/files/pdf/ir/presentations/2017/earnings-presentation_q3fy2017_01_en.pdf,200,https://group.softbank/system/files/pdf/ir/presentations/2017/earnings-presentation_q3fy2017_01_en.pdf,,corrected
+ca-softbank-uber-2017,mandatory,https://links.sgx.com/FileOpen/SoftBank%20Group%20Corp.%20-%20Offer%20Memorandum%20%28w%20E-Disclaimer%29.ashx?App=Prospectus&FileID=34857,200,https://links.sgx.com/FileOpen/SoftBank%20Group%20Corp.%20-%20Offer%20Memorandum%20%28w%20E-Disclaimer%29.ashx?App=Prospectus&FileID=34857,,corrected
+ca-softbank-uber-2017,mandatory,https://group.softbank/news/press/20171114,200,https://group.softbank/news/press/20171114,,corrected
+ca-softbank-uber-2017,mandatory,https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm,HTTP Error 403: Forbidden,,,corrected
+ca-sony-crunchyroll-2020,mandatory,https://www.sec.gov/Archives/edgar/data/313838/000115752320001581/a52345693.htm,HTTP Error 403: Forbidden,,,
+ca-sony-crunchyroll-2020,mandatory,https://variety.com/2020/digital/news/att-selling-crunchyroll-sony-funimation-1234850028/,200,https://variety.com/2020/digital/news/att-selling-crunchyroll-sony-funimation-1234850028/,,
+ca-sony-crunchyroll-2020,mandatory,https://about.att.com/story/2021/sony_funimation_global_group_completes_acquisition_crunchyroll_att.html,HTTP Error 403: Forbidden,,,
+ca-sumitomo-air-lease-2025,mandatory,https://www.sec.gov/Archives/edgar/data/1487712/000119312525193499/d13045ddefa14a.htm,HTTP Error 403: Forbidden,,,corrected
+ca-sumitomo-air-lease-2025,mandatory,https://www.smbc.aero/news/2025/sumitomo-corporation-smbc-aviation-capital-apollo-and-brookfield-acquire-air-lease,200,https://www.smbc.aero/news/2025/sumitomo-corporation-smbc-aviation-capital-apollo-and-brookfield-acquire-air-lease,,corrected
+ca-sumitomo-air-lease-2025,mandatory,https://www.sec.gov/Archives/edgar/data/1487712/000162828026071017/al-20260930.htm,HTTP Error 403: Forbidden,,,corrected
+ca-sumitomo-air-lease-2025,mandatory,https://www.sumitomocorp.com/ja/jp/news/release/2026/group/20970,200,https://www.sumitomocorp.com/ja/jp/news/release/2026/group/20970,,corrected
+ca-sumitomo-air-lease-2025,mandatory,https://www.sumitomocorp.com/-/media/Files/hq/ir/explain/business/20250903Presentation.pdf?sc_lang=ja,Not in direct-request batch,,,corrected
+ca-sumitomo-air-lease-2025,mandatory,https://www.smfl.co.jp/corporate/assets/half2611.pdf,Not in direct-request batch,,,corrected
+ca-tdk-invensense-2016,mandatory,https://www.sec.gov/Archives/edgar/data/1294924/000119312516800612/d275930ddfan14a.htm,HTTP Error 403: Forbidden,,,
+ca-tdk-invensense-2016,mandatory,https://www.sec.gov/Archives/edgar/data/1294924/000119312517174890/d383895dex991.htm,HTTP Error 403: Forbidden,,,
+ca-tdk-invensense-2016,mandatory,https://www.meti.go.jp/policy/external_economy/toshi/kaigaima/image/20180327003-4.pdf,HTTP Error 403: Forbidden,,,
+ca-tdk-invensense-2016,mandatory,https://www.tdk.com/en/news_center/press/201705184432.html,HTTP Error 403: Forbidden,,,
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.sec.gov/Archives/edgar/data/355429/000110465919003419/a19-3406_1ex99d1.htm,HTTP Error 403: Forbidden,,,corrected
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.wealthmanagement.com/insurance/great-west-sells-u-s-insurance-annuities-unit-to-protective-in-a-1-2-billion-deal,200,https://www.wealthmanagement.com/insurance/great-west-sells-u-s-insurance-annuities-unit-to-protective-in-a-1-2-billion-deal,,corrected
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.thinkadvisor.com/2019/01/24/dai-ichi-to-acquire-great-west-u-s-individual-life-and-annuity-lines/,HTTP Error 403: Forbidden,,,corrected
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.sec.gov/Archives/edgar/data/355429/000110465919033957/a19-10976_1ex99d1.htm,HTTP Error 403: Forbidden,,,corrected
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1639105/000168386320003334/f3381d1.htm,HTTP Error 403: Forbidden,,,corrected
+co-dai-ichi-protective-great-west-2019,mandatory,https://www.sec.gov/Archives/edgar/data/355429/000110465919033957/a19-10976_18k.htm,HTTP Error 403: Forbidden,,,corrected
+co-sekisui-mdc-2024,mandatory,https://www.sec.gov/Archives/edgar/data/773141/000095014224000148/eh240439657_ex9901.htm,HTTP Error 403: Forbidden,,,
+co-sekisui-mdc-2024,mandatory,https://apnews.com/article/sekisui-house-mdc-homebuilding-acquisition-home-construction-c0a210cb3327b963eb2350ca92f602a3,HTTP Error 403: Forbidden,,,
+co-sekisui-mdc-2024,mandatory,https://www.sec.gov/Archives/edgar/data/773141/000095014224001115/eh240470925_8k.htm,HTTP Error 403: Forbidden,,,
+co-sekisui-mdc-2024,mandatory,https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2024/2024_kaiji/20240422.pdf,200,https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2024/2024_kaiji/20240422.pdf,,
+ct-marubeni-mizuho-aircastle-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1362988/000110465919061158/tm1922181d1_ex99-1.htm,HTTP Error 403: Forbidden,,,
+ct-marubeni-mizuho-aircastle-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1362988/000114036120001358/nt10006646x4_defm14a.htm,HTTP Error 403: Forbidden,,,
+ct-marubeni-mizuho-aircastle-2019,mandatory,https://aviationweek.com/air-transport/aircastle-8,"HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found",,,
+ct-marubeni-mizuho-aircastle-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1362988/000114036120007240/ex99_1.htm,HTTP Error 403: Forbidden,,,
+fl-jt-vector-2024,mandatory,https://www.sec.gov/Archives/edgar/data/2032607/000110465924091626/tm2422218d1_ex99-1.htm,HTTP Error 403: Forbidden,,,
+fl-jt-vector-2024,mandatory,https://www.sec.gov/Archives/edgar/data/59440/000119312524204521/d868123dex992.htm,HTTP Error 403: Forbidden,,,
+fl-jt-vector-2024,mandatory,https://www.jti.co.jp/investors/library/press_releases/pdf/2024/20241007_J01.pdf,HTTP Error 403: Forbidden,,,
+fl-softbank-digitalbridge-2025,mandatory,https://group.softbank/news/press/20251229,200,https://group.softbank/news/press/20251229,,confirmed
+fl-softbank-digitalbridge-2025,mandatory,https://www.sec.gov/Archives/edgar/data/1679688/000167968826000021/dbrg-20251231.htm,HTTP Error 403: Forbidden,,,confirmed
+fl-softbank-digitalbridge-2025,mandatory,https://ir.digitalbridge.com/node/15466/html,HTTP Error 403: Forbidden,,,confirmed
+fl-softbank-digitalbridge-2025,mandatory,https://group.softbank/en/news/press/20260930,200,https://group.softbank/en/news/press/20260930,,confirmed
+ga-miura-cleaver-brooks-2024,mandatory,https://www.miuraz.co.jp/en/investors/pdf/press_release/20240329_en.pdf,200,https://www.miuraz.co.jp/en/investors/pdf/press_release/20240329_en.pdf,,downgraded
+ga-miura-cleaver-brooks-2024,mandatory,https://www.rwbaird.com/transactions/investment-banking/dealcard/6344,200,https://www.rwbaird.com/transactions/investment-banking/dealcard/6344,,downgraded
+ga-miura-cleaver-brooks-2024,mandatory,https://www.miuraz.co.jp/news/2024/05/06a75a45876e5a3aad1f0ee17398861d3d863251.pdf,200,https://www.miuraz.co.jp/news/2024/05/06a75a45876e5a3aad1f0ee17398861d3d863251.pdf,,downgraded
+ga-miura-cleaver-brooks-2024,mandatory,https://www2.jpx.co.jp/disc/60050/140120240208529314.pdf,200,https://www2.jpx.co.jp/disc/60050/140120240208529314.pdf,,downgraded
+ga-miura-cleaver-brooks-2024,mandatory,https://hl.com/about-us/transactions/miura-cleaver-brooks/,200,https://hl.com/about-us/transactions/miura-cleaver-brooks/,,downgraded
+ga-miura-cleaver-brooks-2024,mandatory,https://www.miuraz.co.jp/en/investors/pdf/financial_result/20241231_en.pdf,200,https://www.miuraz.co.jp/en/investors/pdf/financial_result/20241231_en.pdf,,downgraded
+il-suntory-beam-2014,mandatory,https://www.sec.gov/Archives/edgar/data/789073/000119312514008766/d659855dex991.htm,HTTP Error 403: Forbidden,,,
+il-suntory-beam-2014,mandatory,https://www.suntory.com/about/financial/pdf/securities_201312.pdf,HTTP Error 403: Forbidden,,,
+il-suntory-beam-2014,mandatory,https://www.latimes.com/business/la-fi-mo-suntory-buying-beam-20140113-story.html,200,https://www.latimes.com/business/la-fi-mo-suntory-buying-beam-20140113-story.html,,
+il-suntory-beam-2014,mandatory,https://www.sec.gov/files/divisions/corpfin/cf-noaction/2014/beam-051614-12h3-incoming.pdf,HTTP Error 403: Forbidden,,,
+il-suntory-beam-2014,mandatory,https://www.suntory.co.jp/company/financial/pdf/securities_201406.pdf,HTTP Error 403: Forbidden,,,
+ma-ono-deciphera-2024,mandatory,https://www.ono-pharma.com/ja/news/20240430.html,200,https://www.ono-pharma.com/ja/news/20240430.html,,
+ma-ono-deciphera-2024,mandatory,https://www.sec.gov/Archives/edgar/data/1654151/000119312524136665/d813161dsc14d9.htm,HTTP Error 403: Forbidden,,,
+ma-ono-deciphera-2024,mandatory,https://in.marketscreener.com/quote/stock/ONO-PHARMACEUTICAL-CO-LTD-6492021/news/Japan-s-Ono-Pharmaceutical-to-buy-Deciphera-for-2-4-billion-46563125/,HTTP Error 403: Forbidden,,,
+ma-ono-deciphera-2024,mandatory,https://www.sec.gov/Archives/edgar/data/1654151/000119312524158772/d824393d8k.htm,HTTP Error 403: Forbidden,,,
+ma-takeda-ariad-2017,mandatory,https://www.sec.gov/Archives/edgar/data/884731/000119312517005862/d298624dex991.htm,HTTP Error 403: Forbidden,,,
+ma-takeda-ariad-2017,mandatory,https://www.takeda.com/jp/newsroom/newsreleases/2017/20170109_7657/,200,https://www.takeda.com/jp/newsroom/newsreleases/2017/20170109_7657/,,
+ma-takeda-ariad-2017,mandatory,https://assets-dam.takeda.com/raw/upload/v1662727455/legacy-dotcom/siteassets/system/investors/quarterly-announcements/fy2016/qr2016_q3_f_en.pdf,200,https://assets-dam.takeda.com/raw/upload/v1662727455/legacy-dotcom/siteassets/system/investors/quarterly-announcements/fy2016/qr2016_q3_f_en.pdf,,
+ma-takeda-ariad-2017,mandatory,https://www.sec.gov/Archives/edgar/data/884731/000119312517046700/d540691d8k.htm,HTTP Error 403: Forbidden,,,
+ma-takeda-nimbus-lakshmi-2022,mandatory,https://assets-dam.takeda.com/image/upload/v1688109670/Global/Investor/ASR/J_FY22_ASR2.pdf,200,https://assets-dam.takeda.com/image/upload/v1688109670/Global/Investor/ASR/J_FY22_ASR2.pdf,,
+ma-takeda-nimbus-lakshmi-2022,mandatory,https://www.bostonglobe.com/2022/12/13/business/takeda-acquires-boston-biotechs-experimental-autoimmune-disease-pill-4-billion/,200,https://www.bostonglobe.com/2022/12/13/business/takeda-acquires-boston-biotechs-experimental-autoimmune-disease-pill-4-billion/,,
+ma-takeda-nimbus-lakshmi-2022,mandatory,https://www.nimbustx.com/wp-content/uploads/Nimbus-PR-Takeda-closing-020823.pdf,200,https://www.nimbustx.com/wp-content/uploads/Nimbus-PR-Takeda-closing-020823.pdf,,
+mi-hitachi-jr-automation-2019,mandatory,https://www.hitachi.com/New/cnews/month/2019/04/190424.pdf,200,https://www.hitachi.com/content/dam/hitachi/global/en/press/articles/2019/04/0424/190424.pdf,http://web.archive.org/web/20240620193316/https://www.hitachi.com/New/cnews/month/2019/04/190424.pdf,confirmed
+mi-hitachi-jr-automation-2019,mandatory,https://prnewswire.com/news-releases/crestview-partners-completes-sale-of-jr-automation-to-hitachi-for-1-425-billion-300979680.html,200,https://www.prnewswire.com/news-releases/crestview-partners-completes-sale-of-jr-automation-to-hitachi-for-1-425-billion-300979680.html,,confirmed
+mi-hitachi-jr-automation-2019,mandatory,https://www.robotics247.com/article/hitachi_acquires_jr_automation_a_robotic_system_integrator_in_the_u.s,200,https://www.robotics247.com/article/hitachi_acquires_jr_automation_a_robotic_system_integrator_in_the_u.s,,confirmed
+mi-hitachi-jr-automation-2019,mandatory,https://www.hitachi.com/en/press/articles/2019/12/1227/,200,https://www.hitachi.com/en/press/articles/2019/12/1227/,,confirmed
+mn-terumo-vascularclosure-2016,mandatory,https://abbott.mediaroom.com/2016-10-18-St-Jude-Medical-and-Abbott-to-Sell-Portion-of-Vascular-Closure-and-Electrophysiology-Businesses-to-Terumo-Corporation,200,https://abbott.mediaroom.com/2016-10-18-St-Jude-Medical-and-Abbott-to-Sell-Portion-of-Vascular-Closure-and-Electrophysiology-Businesses-to-Terumo-Corporation,,
+mn-terumo-vascularclosure-2016,mandatory,https://www.terumo.com/sites/g/files/qlpvch391/files/migrate_data/pressrelease/data/2016/1207/20161207.pdf,200,https://www.terumo.com/sites/g/files/qlpvch391/files/migrate_data/pressrelease/data/2016/1207/20161207.pdf,,
+mn-terumo-vascularclosure-2016,mandatory,https://www.terumo.com/newsrelease/detail/20170121/297,HTTP Error 403: Forbidden,,,
+mn-terumo-vascularclosure-2016,mandatory,https://www.sec.gov/Archives/edgar/data/1800/000110465917029430/a17-8899_110q.htm,HTTP Error 403: Forbidden,,,
+mn-terumo-vascularclosure-2016,mandatory,https://www.terumo.co.jp/system/files/document/2022-03/FinancialResults_17Q3_J.pdf,200,https://www.terumo.co.jp/system/files/document/2022-03/FinancialResults_17Q3_J.pdf,,
+mo-nomura-americancentury-2015,mandatory,https://www.nomuraholdings.com/en/news/nr_archive/news20151221102968/main/0/link/File22053540.pdf,200,https://www.nomuraholdings.com/en/news/nr_archive/news20151221102968/main/0/link/File22053540.pdf,,corrected
+mo-nomura-americancentury-2015,mandatory,https://www.cibc.com/content/dam/about_cibc/investor_relations/pdfs/quarterly_results/2016/q216report.pdf,200,https://www.cibc.com/content/dam/about_cibc/investor_relations/pdfs/quarterly_results/2016/q216report.pdf,,corrected
+mo-nomura-americancentury-2015,mandatory,https://uk.investing.com/news/stock-market-news/japan%27s-nomura-to-buy-stake-in-american-century-for-%241-billion-82103,HTTP Error 403: Forbidden,,,corrected
+mo-panasonic-hussmann-2015,mandatory,https://www.sec.gov/Archives/edgar/data/63271/000119312515413289/d108087d6k.htm,HTTP Error 403: Forbidden,,,corrected
+mo-panasonic-hussmann-2015,mandatory,https://news.panasonic.com/jp/press/jn151221-7,HTTP Error 404: Not Found,,,corrected
+mo-panasonic-hussmann-2015,mandatory,https://www.investing.com/news/stock-market-news/panasonic-buys-u.s.-refrigeration-firm-hussmann-for-%241.5-billion-376993,HTTP Error 403: Forbidden,,,corrected
+mo-panasonic-hussmann-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1466258/000146625816000492/ir-10qx06302016xq2.htm,HTTP Error 403: Forbidden,,,corrected
+mo-panasonic-hussmann-2015,mandatory,https://news.panasonic.com/global/press/data/2015/12/en151221-8/en151221-8-1.pdf,HTTP Error 404: Not Found,,https://web.archive.org/web/20250914075904/https://news.panasonic.com/global/press/data/2015/12/en151221-8/en151221-8-1.pdf,corrected
+nc-asahikasei-polypore-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1292556/000119312515058695/d878944dex991.htm,HTTP Error 403: Forbidden,,,
+nc-asahikasei-polypore-2015,mandatory,https://www.asahi-kasei.com/ir/library/presentation/pdf/150223eng.pdf,200,https://www.asahi-kasei.com/content/dam/asahi-kasei/us/en/ir/library/presentation/pdf/150223eng.pdf,,
+nc-asahikasei-polypore-2015,mandatory,https://www.asahi-kasei.com/jp/news/2015-2021/2015/ze150827,200,https://www.asahi-kasei.com/jp/news/2015-2021/2015/ze150827,,
+nc-asahikasei-polypore-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1292556/000119312515303257/d66421dex991.htm,HTTP Error 403: Forbidden,,,
+nj-astellas-iveric-2023,mandatory,https://jp.newsroom.astellas.com/2023-05-01-Iveric-Bio,200,https://jp.newsroom.astellas.com/2023-05-01-Iveric-Bio,,confirmed
+nj-astellas-iveric-2023,mandatory,https://www.sec.gov/Archives/edgar/data/1410939/000110465923067886/tm2316342-3_defm14a.htm,HTTP Error 403: Forbidden,,,confirmed
+nj-astellas-iveric-2023,mandatory,https://www.sec.gov/Archives/edgar/data/1410939/000110465923079843/tm2320976d1_8k.htm,HTTP Error 403: Forbidden,,,confirmed
+nj-mizkan-raguberto-2014,mandatory,https://www.sec.gov/Archives/edgar/data/217410/000119163814000812/ulvr201405226k.htm,HTTP Error 403: Forbidden,,,
+nj-mizkan-raguberto-2014,mandatory,https://time.com/108853/ragu-bertolli-sale/,200,https://time.com/108853/ragu-bertolli-sale/,,
+nj-mizkan-raguberto-2014,mandatory,https://www.unilever.com/files/92ui5egz/production/bff0a3b0727b0222fe5226f1b052639708cab2c3.pdf,HTTP Error 403: Forbidden,,,
+nj-mizkan-raguberto-2014,mandatory,https://www.mizkanholdings.com/ja/group/about/,200,https://www.mizkanholdings.com/ja/group/about/,,
+nv-sumitomo-forestry-tri-pointe-2026,mandatory,https://sfc.jp/information/news/pdf/2026-02-13_02.pdf,200,https://sfc.jp/information/news/pdf/2026-02-13_02.pdf,,corrected
+nv-sumitomo-forestry-tri-pointe-2026,mandatory,https://www.sec.gov/Archives/edgar/data/1561680/000119312526110678/d114079ddefm14a.htm,HTTP Error 403: Forbidden,,,corrected
+nv-sumitomo-forestry-tri-pointe-2026,mandatory,https://sfc.jp/english/news/pdf/20260514_Notice_of_Completion_of_TriPointe_Homes_Acquisition.pdf,200,https://sfc.jp/english/news/pdf/20260514_Notice_of_Completion_of_TriPointe_Homes_Acquisition.pdf,,corrected
+nv-sumitomo-forestry-tri-pointe-2026,mandatory,https://sfc.jp/english/news/pdf/20260213_Acquisition_of_Shares_Script.pdf,200,https://sfc.jp/english/news/pdf/20260213_Acquisition_of_Shares_Script.pdf,,corrected
+nv-sumitomo-forestry-tri-pointe-2026,mandatory,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001561680/bfcb6496-5405-45e8-a89a-47e0c1d02903.pdf,200,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001561680/bfcb6496-5405-45e8-a89a-47e0c1d02903.pdf,,corrected
+ny-softbank-fortress-2017,mandatory,https://group.softbank/en/news/press/20170215,200,https://group.softbank/en/news/press/20170215,,
+ny-softbank-fortress-2017,mandatory,https://www.axios.com/2017/12/15/the-bfd-softbank-adds-a-fortress-1513300478,HTTP Error 403: Forbidden,,,
+ny-softbank-fortress-2017,mandatory,https://www.sec.gov/Archives/edgar/data/1380393/000119312517380394/d515283dex991.htm,HTTP Error 403: Forbidden,,,
+ny-softbank-fortress-2017,mandatory,https://group.softbank/news/press/20171228,200,https://group.softbank/news/press/20171228,,
+ny-tokio-marine-pure-2019,mandatory,https://www.stonepoint.com/news/tokio-marine-agrees-to-acquire-pure-affiliated-group-of-specialty-companies/,200,https://www.stonepoint.com/news/tokio-marine-agrees-to-acquire-pure-affiliated-group-of-specialty-companies/,,corrected
+ny-tokio-marine-pure-2019,mandatory,https://www.insurancejournal.com/news/national/2019/10/03/544328.htm,200,https://www.insurancejournal.com/news/national/2019/10/03/544328.htm,,corrected
+ny-tokio-marine-pure-2019,mandatory,https://www.intelligentinsurer.com/news/tokio-marine-holdings-to-buy-us-hnw-insurer-pure-group-for-3-1bn-19568,200,https://www.intelligentinsurer.com/insurance/tokio-marine-holdings-to-buy-us-hnw-insurer-pure-group-for-3-1bn-19568,,corrected
+ny-tokio-marine-pure-2019,mandatory,https://www.insurancejournal.com/news/national/2020/02/10/557953.htm,200,https://www.insurancejournal.com/news/national/2020/02/10/557953.htm,,corrected
+ny-tokio-marine-pure-2019,mandatory,https://www.tokiomarinehd.com/en/release_topics/release/pdf/20191003_e_release_final.pdf,200,https://www.tokiomarinehd.com/en/release_topics/release/pdf/20191003_e_release_final.pdf,,corrected
+ny-tokio-marine-pure-2019,mandatory,https://www.tokiomarinehd.com/en/newsroom/release/k82ffv0000001e57-att/20200210_e.pdf,200,https://www.tokiomarinehd.com/en/newsroom/release/k82ffv0000001e57-att/20200210_e.pdf,,corrected
+oh-seven-i-speedway-2020,mandatory,https://www.sec.gov/Archives/edgar/data/1510295/000151029520000080/pressrlse.htm,HTTP Error 403: Forbidden,,,
+oh-seven-i-speedway-2020,mandatory,https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-transforms-its-u-s-store-network-through-acquisition-of-speedway,200,https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-transforms-its-u-s-store-network-through-acquisition-of-speedway,,
+oh-seven-i-speedway-2020,mandatory,https://www.csnews.com/marathon-petroleum-7-eleven-close-speedway-acquisition,HTTP Error 403: Forbidden,,,
+oh-seven-i-speedway-2020,mandatory,https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-completes-acquisition-of-3-800-speedway-stores,200,https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-completes-acquisition-of-3-800-speedway-stores,,
+ok-mitsubishi-pci,mandatory,https://www.mitsubishielectric.com/en/pr/2026/pdf/0820_ei1.pdf,200,https://www.mitsubishielectric.com/en/pr/2026/pdf/0820_ei1.pdf,,confirmed
+ok-mitsubishi-pci,mandatory,https://www.axios.com/newsletters/axios-pro-rata-91c00586-7280-42cf-8209-9de1ceb922ad,HTTP Error 403: Forbidden,,,confirmed
+ok-mitsubishi-pci,mandatory,https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1102_ei2.pdf,200,https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1102_ei2.pdf,,confirmed
+or-meijiyasuda-stancorp-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1079577/000119312515261871/d86099dex991.htm,HTTP Error 403: Forbidden,,,
+or-meijiyasuda-stancorp-2015,mandatory,https://www.meijiyasuda.co.jp/profile/news/release/2015/pdf/20150724_01.pdf,200,https://www.meijiyasuda.co.jp/profile/news/release/2015/pdf/20150724_01.pdf,,
+or-meijiyasuda-stancorp-2015,mandatory,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,200,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,,
+or-meijiyasuda-stancorp-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1079577/000119312516495246/d149553d8k.htm,HTTP Error 403: Forbidden,,,
+or-meijiyasuda-stancorp-2015,mandatory,https://www.meijiyasuda.co.jp/profile/news/release/2015/pdf/20160308_01.pdf,200,https://www.meijiyasuda.co.jp/profile/news/release/2015/pdf/20160308_01.pdf,,
+pa-denso-mitsubishi-silicon-carbide-2023,mandatory,https://www.denso.com/jp/ja/newsroom/news/2023/20231010-01/,HTTP Error 403: Forbidden,,,corrected
+pa-denso-mitsubishi-silicon-carbide-2023,mandatory,https://us.mitsubishielectric.com/global/common/pdf/global-news/pr/2023/231010-a_3634_en_g.pdf,200,https://us.mitsubishielectric.com/global/common/pdf/global-news/pr/2023/231010-a_3634_en_g.pdf,,corrected
+pa-denso-mitsubishi-silicon-carbide-2023,mandatory,https://www.coherent.com/company/legal/list-of-the-subsidiaries,200,https://www.coherent.com/company/legal/list-of-the-subsidiaries,,corrected
+pa-denso-mitsubishi-silicon-carbide-2023,mandatory,https://www.sec.gov/Archives/edgar/data/820318/000119312523288416/d613403dex991.htm,HTTP Error 403: Forbidden,,,corrected
+pa-kuraray-calgon-2017,mandatory,https://www.sec.gov/Archives/edgar/data/812701/000119312517289961/d453127dex991.htm,HTTP Error 403: Forbidden,,,
+pa-kuraray-calgon-2017,mandatory,https://www2.jpx.co.jp/disc/34050/140120170921476261.pdf,200,https://www2.jpx.co.jp/disc/34050/140120170921476261.pdf,,
+pa-kuraray-calgon-2017,mandatory,https://cen.acs.org/articles/95/i38/Kuraray-snags-Calgon-Carbon-11.html,200,https://cen.acs.org/articles/95/i38/Kuraray-snags-Calgon-Carbon-11.html,,
+pa-kuraray-calgon-2017,mandatory,https://www.kuraray.com/global-en/news/2018/0614/,200,https://www.kuraray.com/global-en/news/2018/0614/,,
+pa-nippon-us-steel-2023,mandatory,https://www.sec.gov/Archives/edgar/data/1163302/000110465923126583/tm2333110d2_ex99-2.htm,HTTP Error 403: Forbidden,,,confirmed
+pa-nippon-us-steel-2023,mandatory,https://apnews.com/article/financial-markets-stocks-wall-street-9a2bfdea49fa10205c348a78a439c9d6,HTTP Error 403: Forbidden,,,confirmed
+pa-nippon-us-steel-2023,mandatory,https://www.nipponsteel.com/newsroom/news/2025/20250618_100.html,200,https://www.nipponsteel.com/newsroom/news/2025/20250618_100.html,,confirmed
+pa-toyota-denso-softbank-uber-atg-2019,mandatory,https://pressroom.toyota.com/toyota-denso-and-softbank-vision-fund-to-invest-1-billion-dollars-ubers-advanced-technologies-group/,HTTP Error 403: Forbidden,,,downgraded
+pa-toyota-denso-softbank-uber-atg-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1543151/000119312519188316/d767435d8k.htm,HTTP Error 403: Forbidden,,,downgraded
+pa-toyota-denso-softbank-uber-atg-2019,mandatory,https://techcrunch.com/2019/04/18/uber-atg-1-billion-toyota-denso-vision-fund-spin-out,200,https://techcrunch.com/2019/04/18/uber-atg-1-billion-toyota-denso-vision-fund-spin-out/,,downgraded
+pa-toyota-denso-softbank-uber-atg-2019,mandatory,https://www.sec.gov/Archives/edgar/data/1543151/000154315119000009/fy2019q2financialstate.htm,HTTP Error 403: Forbidden,,,downgraded
+pa-toyota-denso-softbank-uber-atg-2019,mandatory,https://group.softbank/en/news/press/20170522,200,https://group.softbank/en/news/press/20170522,,downgraded
+sc-kyocera-avx-2020,mandatory,https://global.kyocera.com/ir/news/pdf/20200330_e.pdf,200,https://global.kyocera.com/ir/news/pdf/20200330_e.pdf,,corrected
+sc-kyocera-avx-2020,mandatory,https://www.kyocera-avx.com/news/completion-of-merger-with-kyocera-corporation/,200,https://www.kyocera-avx.com/news/completion-of-merger-with-kyocera-corporation/,,corrected
+sc-kyocera-avx-2020,mandatory,https://www.davispolk.com/index%2Ephp/experience/kyocera-1-03-billion-acquisition-remaining-avx-shares,200,https://www.davispolk.com/experience/kyocera-1-03-billion-acquisition-remaining-avx-shares,,corrected
+sc-kyocera-avx-2020,mandatory,https://www.marketscreener.com/quote/stock/AVX-CORPORATION-11726/news/Kyocera-Corporation-completed-the-acquisition-of-the-remaining-28-stake-in-AVX-Corporation-33933606/,HTTP Error 403: Forbidden,,,corrected
+sc-kyocera-avx-2020,mandatory,https://global.kyocera.com/ir/news/pdf/200221_agreement_e.pdf,200,https://global.kyocera.com/ir/news/pdf/200221_agreement_e.pdf,,corrected
+sc-kyocera-avx-2020,mandatory,https://www.sec.gov/Archives/edgar/data/859163/000095010320005270/dp123898_sctota.htm,HTTP Error 403: Forbidden,,,corrected
+tx-mitsubishi-aethon-2026,mandatory,https://www.mitsubishicorp.com/jp/ja/news/release/2026/20260116002.html,HTTP Error 403: Forbidden,,,corrected
+tx-mitsubishi-aethon-2026,mandatory,https://www.jetro.go.jp/biznews/2026/07/4fb4002a06779d42.html,200,https://www.jetro.go.jp/biznews/2026/07/4fb4002a06779d42.html,,corrected
+tx-mitsubishi-aethon-2026,mandatory,https://www.mitsubishicorp.com/jp/en/news/release/2026/20260715001.html,HTTP Error 403: Forbidden,,,corrected
+tx-nippon-life-corebridge-2024,mandatory,https://www.sec.gov/Archives/edgar/data/1889539/000114036124026338/ef20029146_8k.htm,HTTP Error 403: Forbidden,,,corrected
+tx-nippon-life-corebridge-2024,mandatory,https://www.aig.com/content/dam/aig/america-canada/us/documents/investor-relations/10-q/aig-form-10-q-2q24.pdf,200,https://www.aig.com/content/dam/aig/america-canada/us/documents/investor-relations/10-q/aig-form-10-q-2q24.pdf,,corrected
+tx-nippon-life-corebridge-2024,mandatory,https://www.nissay.co.jp/global/news/pdf/20241210.pdf,200,https://www.nissay.co.jp/global/news/pdf/20241210.pdf,,corrected
+tx-nippon-life-corebridge-2024,mandatory,https://aig.gcs-web.com/news-releases/news-release-details/aig-closes-sale-216-ownership-stake-corebridge-nippon-life/,HTTP Error 403: Forbidden,,,corrected
+tx-ntt-dellservices-2016,mandatory,https://www.sec.gov/Archives/edgar/data/769594/000119312516637290/R31.htm,HTTP Error 403: Forbidden,,,
+tx-ntt-dellservices-2016,mandatory,https://www.nttdata.com/global/en/news/press-release/2016/march/2016/ntt-data-to-acquire-dell-services-accelerating-the-companys-position-as-a-leading-global-it,200,https://www.nttdata.com/global/en/news/press-release/2016/march/2016/ntt-data-to-acquire-dell-services-accelerating-the-companys-position-as-a-leading-global-it,,
+tx-ntt-dellservices-2016,mandatory,https://www.sec.gov/Archives/edgar/data/769594/000119312516757907/d285254d6k.htm,HTTP Error 403: Forbidden,,,
+tx-ntt-dellservices-2016,mandatory,https://www.beckershospitalreview.com/healthcare-information-technology/ntt-data-acquires-dell-services-for-3-1b/,HTTP Error 403: Forbidden,,,
+tx-sevenandi-sunocoretail-2017,mandatory,https://www.sec.gov/Archives/edgar/data/1552275/000119312517113934/d371595dex991.htm,HTTP Error 403: Forbidden,,,
+tx-sevenandi-sunocoretail-2017,mandatory,https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/20170406_01.pdf,200,https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/20170406_01.pdf,,
+tx-sevenandi-sunocoretail-2017,mandatory,https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/20180124_01_en.pdf,200,https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/20180124_01_en.pdf,,
+tx-sevenandi-sunocoretail-2017,mandatory,https://www.7andi.com/library/dbps_data/_template_/_res/ir/library/kt/pdf/2018_0405kt.pdf,200,https://www.7andi.com/library/dbps_data/_template_/_res/ir/library/kt/pdf/2018_0405kt.pdf,,
+tx-shionogi-intrabio-2026,mandatory,https://www.shionogi.com/jp/ja/news/2026/10/20261005_02.html,200,https://www.shionogi.com/jp/ja/news/2026/10/20261005_02.html,,corrected
+tx-shionogi-intrabio-2026,mandatory,https://www.dlapiper.com/en/news/2026/10/dla-piper-advises-intrabio-on-us2-billion-acquisition-by-shionogi,HTTP Error 429: Too Many Requests,,,corrected
+tx-shionogi-intrabio-2026,mandatory,https://www.shionogi.com/jp/ja/news/2026/11/20261118_1.html,200,https://www.shionogi.com/jp/ja/news/2026/11/20261118_1.html,,corrected
+tx-shionogi-intrabio-2026,mandatory,https://www.shionogi.com/global/en/news/2026/10/20261005_02.html,200,https://www.shionogi.com/global/en/news/2026/10/20261005_02.html,,corrected
+tx-shionogi-intrabio-2026,mandatory,https://www.shionogi.com/content/dam/shionogi/global/news/pdf/2026/11%E6%9C%88/E_20261118.pdf,200,https://www.shionogi.com/content/dam/shionogi/global/news/pdf/2026/11%E6%9C%88/E_20261118.pdf,,corrected
+tx-tokiomarine-hcc-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1169486/000110465915044445/a15-13620_1dfan14a.htm,HTTP Error 403: Forbidden,,,
+tx-tokiomarine-hcc-2015,mandatory,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,200,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,,
+tx-tokiomarine-hcc-2015,mandatory,https://www.sec.gov/Archives/edgar/data/888919/000110465915073120/a15-21593_1ex99d1.htm,HTTP Error 403: Forbidden,,,
+tx-tokiomarine-hcc-2015,mandatory,https://www.tokiomarinehd.com/newsroom/release/20151028.html,200,https://www.tokiomarinehd.com/newsroom/release/20151028.html,,
+tx-tokyo-gas-rockcliff-2023,mandatory,https://rockcliffenergy.s3.amazonaws.com/media/News/2023-12-15-Steamboat-Joint-Press-Release-vFinal.pdf?focal=none&mtime=20231219121255,200,https://rockcliffenergy.s3.amazonaws.com/media/News/2023-12-15-Steamboat-Joint-Press-Release-vFinal.pdf?focal=none&mtime=20231219121255,,corrected
+tx-tokyo-gas-rockcliff-2023,mandatory,https://www.tokyo-gas.co.jp/en/IR/support/pdf/20231216-01e.pdf,200,https://www.tokyo-gas.co.jp/en/IR/support/pdf/20231216-01e.pdf,,corrected
+tx-tokyo-gas-rockcliff-2023,mandatory,https://www.globenewswire.com/news-release/2023/12/29/2802113/0/en/Quantum-Energy-Partners-Completes-2-7-Billion-Sale-of-Rockcliff-Energy-to-TG-Natural-Resources.html,HTTP Error 403: Forbidden,,,corrected
+tx-tokyo-gas-rockcliff-2023,mandatory,https://rockcliffenergy.s3.amazonaws.com/media/Pages/Rockcliff-Energy-Report-VF.pdf?focal=none&mtime=20220620131154,200,https://rockcliffenergy.s3.amazonaws.com/media/Pages/Rockcliff-Energy-Report-VF.pdf?focal=none&mtime=20220620131154,,corrected
+wa-sony-bungie-2022,mandatory,https://sonyinteractive.com/en/press-releases/2022/sony-interactive-entertainment-to-acquire-leading-independent-videogame-developer-bungie/,200,https://sonyinteractive.com/en/press-releases/2022/sony-interactive-entertainment-to-acquire-leading-independent-videogame-developer-bungie/,,
+wa-sony-bungie-2022,mandatory,https://www.axios.com/2022/01/31/sony-buys-bungie,HTTP Error 403: Forbidden,,,
+wa-sony-bungie-2022,mandatory,https://www.sony.com/ja/SonyInfo/IR/news/20220719_J.pdf,HTTP Error 403: Forbidden,,,
+wa-sony-bungie-2022,mandatory,https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2022Q2.pdf,HTTP Error 403: Forbidden,,,
+wa-sumitomolife-symetra-2015,mandatory,https://www.sumitomolife.co.jp/english/newsrelease/pdf/nr20150811.pdf,200,https://www.sumitomolife.co.jp/english/newsrelease/pdf/nr20150811.pdf,,
+wa-sumitomolife-symetra-2015,mandatory,https://www.sec.gov/Archives/edgar/data/1403385/000095015715000925/defa14a.htm,HTTP Error 403: Forbidden,,,
+wa-sumitomolife-symetra-2015,mandatory,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,200,https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf,,
+wa-sumitomolife-symetra-2015,mandatory,https://www.sumitomolife.co.jp/about/newsrelease/pdf/2015/160201.pdf,200,https://www.sumitomolife.co.jp/news/news_file/file/160201.pdf,,
+wi-komatsu-joyglobal-2016,mandatory,https://www.komatsu.jp/ja/newsroom/2016/20160721,200,https://www.komatsu.jp/ja/newsroom/2016/20160721,,
+wi-komatsu-joyglobal-2016,mandatory,https://www.sec.gov/Archives/edgar/data/801898/000089882216000398/pressrelease.htm,HTTP Error 403: Forbidden,,,
+wi-komatsu-joyglobal-2016,mandatory,https://www.komatsu.jp/ja/newsroom/2017/20170406,200,https://www.komatsu.jp/ja/newsroom/2017/20170406,,
+tx-shiseido-drunk-elephant-2019,sample,https://corp.shiseido.com/jp/newsimg/2773_s3h70_jp.pdf,200,https://corp.shiseido.com/jp/newsimg/2773_s3h70_jp.pdf,,corrected
+tx-shiseido-drunk-elephant-2019,sample,https://www.foxbusiness.com/retail/japanese-cosmetic-giant-shiseido-inks-845m-deal-to-buy-this-american-made-skincare-brand,200,https://www.foxbusiness.com/retail/japanese-cosmetic-giant-shiseido-inks-845m-deal-to-buy-this-american-made-skincare-brand,,corrected
+tx-shiseido-drunk-elephant-2019,sample,https://www.adweek.com/commerce/shiseido-acquires-clean-beauty-brand-drunk-elephant/,200,https://www.adweek.com/commerce/shiseido-acquires-clean-beauty-brand-drunk-elephant/,,corrected
+tx-shiseido-drunk-elephant-2019,sample,https://corp.shiseido.com/jp/news/detail.html?n=00000000002792,200,https://corp.shiseido.com/jp/news/detail.html?n=00000000002792,,corrected
+tx-shiseido-drunk-elephant-2019,sample,https://corp.shiseido.com/en/ir/pdf/ir20191107_652.pdf,200,https://corp.shiseido.com/en/ir/pdf/ir20191107_652.pdf,,corrected
+ca-sony-insomniac-2019,sample,https://www.sec.gov/Archives/edgar/data/313838/000115752319001884/a52080982.htm,HTTP Error 403: Forbidden,,,
+ca-sony-insomniac-2019,sample,https://gamedeveloper.com/console/sony-s-2019-acquisition-of-insomniac-games-priced-at-229-million,200,https://www.gamedeveloper.com/game-platforms/sony-s-2019-acquisition-of-insomniac-games-priced-at-229-million,,
+ca-sony-insomniac-2019,sample,https://uploadvr.com/sony-paid-229-million-insomniac-games/,200,https://www.uploadvr.com/sony-paid-229-million-insomniac-games/,,
+ny-sony-sonyatv-2016,sample,https://www.sony.com/en/SonyInfo/IR/news/20160315E.pdf,HTTP Error 403: Forbidden,,,corrected
+ny-sony-sonyatv-2016,sample,https://www.sec.gov/Archives/edgar/data/313838/000090342317000392/fina.htm,HTTP Error 403: Forbidden,,,corrected
+ny-sony-sonyatv-2016,sample,https://www.sony.com/en/SonyInfo/IR/news/2016.html,HTTP Error 403: Forbidden,,,corrected
+ny-sony-sonyatv-2016,sample,https://www.sec.gov/Archives/edgar/data/313838/000115752316006805/a51430836.htm,HTTP Error 403: Forbidden,,,corrected
+tx-murata-resonant-2022,sample,https://www.sec.gov/Archives/edgar/data/1446591/000110465922023271/tm226509d2_ex99-2.htm,HTTP Error 403: Forbidden,,,corrected
+tx-murata-resonant-2022,sample,https://www.sec.gov/Archives/edgar/data/1579910/000110465922027800/tm226509d4_ex99-a1a.htm,HTTP Error 403: Forbidden,,,corrected
+tx-murata-resonant-2022,sample,https://www.sec.gov/Archives/edgar/data/1579910/000110465922038839/tm2210290d2_8k.htm,HTTP Error 403: Forbidden,,,corrected
+tx-murata-resonant-2022,sample,https://corporate.murata.com/en-us/newsroom/news/company/general/2022/0329,200,https://corporate.murata.com/en-us/newsroom/news/company/general/2022/0329,,corrected
+tx-murata-resonant-2022,sample,https://www.sec.gov/Archives/edgar/data/1579910/000110465922027804/tm227702-2_sc14d9.htm,Not in direct-request batch,,,corrected
+tx-murata-resonant-2022,sample,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-50,Not in direct-request batch,,,corrected
+oh-rakuten-overdrive-2015,sample,https://corp.rakuten.co.jp/news/press/2015/0319_01.html,200,https://corp.rakuten.co.jp/news/press/2015/0319_01.html,,corrected
+oh-rakuten-overdrive-2015,sample,https://www.goodwinlaw.com/en/news-and-events/news/2015/03/03_20_15-goodwin-advises-overdrive-on-$410-million-sale-to-rakuten,200,https://www.goodwinlaw.com/en/news-and-events/news/2015/03/03_20_15-goodwin-advises-overdrive-on-$410-million-sale-to-rakuten,,corrected
+oh-rakuten-overdrive-2015,sample,https://global.rakuten.com/corp/investors/assets/doc/documents/ar_2015_all.pdf,200,https://global.rakuten.com/corp/investors/assets/doc/documents/ar_2015_all.pdf,,corrected
+oh-rakuten-overdrive-2015,sample,https://company.overdrive.com/2013/04/09/overdrive-announces-opening-of-world-headquarters/,Not in direct-request batch,,,corrected
+oh-rakuten-overdrive-2015,sample,https://global.rakuten.com/corp/news/press/2015/0428_01.html,Not in direct-request batch,,,corrected
+ca-kurita-avista-2019,sample,https://www.kurita.co.jp/english/aboutus/press190513.html,"<urlopen error [Errno 8] nodename nor servname provided, or not known>",,http://web.archive.org/web/20220704022928/https://www.kurita.co.jp/english/aboutus/press190513.html,
+ca-kurita-avista-2019,sample,https://www.waterworld.com/drinking-water-treatment/article/14033414/kurita-water-industries-ltd-acquires-avista-technologies-inc-and-avista-technologies-uk-ltd,200,https://www.waterworld.com/drinking-water-treatment/article/14033414/kurita-water-industries-ltd-acquires-avista-technologies-inc-and-avista-technologies-uk-ltd,,
+ca-kurita-avista-2019,sample,https://chemanager-online.com/en/news/japans-kurita-buys-us-uk-water-treatment-company,200,https://chemanager-online.com/en/news/japans-kurita-buys-us-uk-water-treatment-company,,
+ca-kurita-avista-2019,sample,https://www.kurita.co.jp/english/aboutus/press190516.html,"<urlopen error [Errno 8] nodename nor servname provided, or not known>",,http://web.archive.org/web/20241011092935/https://www.kurita.co.jp/english/aboutus/press190516.html,
+az-panasonic-blueyonder-stake-2020,sample,https://www2.jpx.co.jp/disc/67520/140120200519418213.pdf,200,https://www2.jpx.co.jp/disc/67520/140120200519418213.pdf,,corrected
+az-panasonic-blueyonder-stake-2020,sample,https://law360.com/amp/articles/1275348,200,https://www.law360.com/amp/articles/1275348,,corrected
+az-panasonic-blueyonder-stake-2020,sample,https://www.businessinsider.jp/article/214855/,200,https://www.businessinsider.jp/article/214855/,,corrected
+az-panasonic-blueyonder-stake-2020,sample,https://www.cep-research.com/2020/05/28/panasonic-buys-20-of-supply-chain-software-firm-blue-yonder/,200,https://www.cep-research.com/2020/05/28/panasonic-buys-20-of-supply-chain-software-firm-blue-yonder/,,corrected
+az-panasonic-blueyonder-stake-2020,sample,https://news.panasonic.com/jp/press/data/2021/04/jn210423-2/jn210423-2-1.pdf,200,https://news.panasonic.com/jp/press/data/2021/04/jn210423-2/jn210423-2-1.pdf,,corrected
+nc-tokaicarbon-sglgraphite-2017,sample,https://www.justice.gov/archives/opa/pr/justice-department-requires-divestiture-sgls-us-graphite-electrodes-business-order-sdk,200,https://www.justice.gov/archives/opa/pr/justice-department-requires-divestiture-sgls-us-graphite-electrodes-business-order-sdk,,
+nc-tokaicarbon-sglgraphite-2017,sample,https://www.justice.gov/media/915931/dl?inline=,200,https://www.justice.gov/atr/case-document/file/999542/dl?inline=,,
+nc-tokaicarbon-sglgraphite-2017,sample,https://fs2.magicalir.net/tdnet/2017/5301/20170927479999.pdf,200,https://fs2.magicalir.net/tdnet/2017/5301/20170927479999.pdf,,
+nc-tokaicarbon-sglgraphite-2017,sample,https://disclosure.tokyo/file/tdnet/20180213/140120180213470031,The read operation timed out,,,
+nc-tokaicarbon-sglgraphite-2017,sample,https://www.aist.org/u-s-graphite-electrode-plants-sold-to-japanese-manufacturer,200,https://www.aist.org/u-s-graphite-electrode-plants-sold-to-japanese-manufacturer,,
+nc-tokaicarbon-sglgraphite-2017,sample,https://www.federalreserve.gov/releases/h10/20171002/,200,https://www.federalreserve.gov/releases/h10/20171002/,,
+ma-astellas-ocata-2015,sample,https://www.sec.gov/Archives/edgar/data/1376684/000119312515373372/d146288dex991.htm,HTTP Error 403: Forbidden,,,
+ma-astellas-ocata-2015,sample,https://www.fiercebiotech.com/financials/astellas-offers-379m-buyout-for-a-pioneering-stem-cell-survivor,HTTP Error 403: Forbidden,,,
+ma-astellas-ocata-2015,sample,https://www.sec.gov/Archives/edgar/data/1140098/000119312516456606/d136269dex991.htm,HTTP Error 403: Forbidden,,,
+ma-astellas-ocata-2015,sample,https://jp.newsroom.astellas.com/2015-12-18-Ocata,200,https://jp.newsroom.astellas.com/2015-12-18-Ocata,,
+ks-marubeni-creekstone-2017,sample,https://www.marubeni.com/en/news/2017/release/201707202.pdf,200,https://www.marubeni.com/en/news/2017/release/201707202.pdf,,corrected
+ks-marubeni-creekstone-2017,sample,https://in.marketscreener.com/quote/stock/MARUBENI-CORPORATION-6491313/news/Marubeni-Corporation-acquired-Creekstone-Farms-Premium-Beef-LLC-from-Sun-Capital-Partners-Inc-for-35027231/,HTTP Error 403: Forbidden,,,corrected
+ks-marubeni-creekstone-2017,sample,https://globalaginvesting.com/marubeni-eyes-china-market-170m-u-s-beef-acquisition/,200,https://globalaginvesting.com/marubeni-eyes-china-market-170m-u-s-beef-acquisition/,https://web.archive.org/web/20260317123919/https://globalaginvesting.com/marubeni-eyes-china-market-170m-u-s-beef-acquisition/,corrected
+ks-marubeni-creekstone-2017,sample,https://www.irwebcasting.com/20191002/2/fa209ae90f/media/191002_marubeni_en_1.pdf,200,https://www.irwebcasting.com/20191002/2/fa209ae90f/media/191002_marubeni_en_1.pdf,,corrected
+ks-kubota-greatplains-2016,sample,https://www.kubota.co.jp/news/2016/data/16-13j.pdf,200,https://www.kubota.co.jp/news/2016/data/16-13j.pdf,,
+ks-kubota-greatplains-2016,sample,https://www.farm-equipment.com/ext/resources/aei/2016/May/AEI_May_0516_web.pdf,200,https://www.farm-equipment.com/ext/resources/aei/2016/May/AEI_May_0516_web.pdf,,
+ks-kubota-greatplains-2016,sample,https://www.farm-equipment.com/ext/resources/aei/2016/July/AEI_July_0716_web.pdf,200,https://www.farm-equipment.com/ext/resources/aei/2016/July/AEI_July_0716_web.pdf,,
+ks-kubota-greatplains-2016,sample,https://www.kubota.com/ir/news-support/news/data/yh127e.pdf,200,https://www.kubota.com/ir/news-support/news/data/yh127e.pdf,,
+mn-kurita-us-water-2019,sample,https://www.kurita.co.jp/english/aboutus/press190208.html,"<urlopen error [Errno 8] nodename nor servname provided, or not known>",,http://web.archive.org/web/20210923015449/https://www.kurita.co.jp/english/aboutus/press190208.html,corrected
+mn-kurita-us-water-2019,sample,https://smartwatermagazine.com/news/kurita-water-industries/kurita-acquires-us-water-services-inc,HTTP Error 429: Too Many Requests,,,corrected
+mn-kurita-us-water-2019,sample,https://waterworld.com/home/article/14071097/us-water-services-joins-kurita-water-industries-ltd-strengthening-its-integrated-solutions-platform,200,https://www.waterworld.com:443/home/article/14071097/us-water-services-joins-kurita-water-industries-ltd-strengthening-its-integrated-solutions-platform,,corrected
+mn-kurita-us-water-2019,sample,https://investor.allete.com/node/20001/pdf,"<urlopen error [Errno 8] nodename nor servname provided, or not known>",,,corrected
+mn-kurita-us-water-2019,sample,https://www.sec.gov/Archives/edgar/data/66756/000006675619000094/R9.htm,HTTP Error 403: Forbidden,,,corrected
+ny-otsuka-transcend-2026,sample,https://www.otsuka.co.jp/company/newsreleases/2026/20260327_2.html,200,https://www.otsuka.co.jp/company/newsreleases/2026/20260327_2.html,,confirmed
+ny-otsuka-transcend-2026,sample,https://www.kirkland.com/news/press-release/2026/03/kirkland-advises-transcend-therapeutics-on-sale-to-otsuka,200,https://www.kirkland.com/news/press-release/2026/03/kirkland-advises-transcend-therapeutics-on-sale-to-otsuka,,confirmed
+ny-otsuka-transcend-2026,sample,https://www.otsuka.co.jp/en/company/newsreleases/2026/20260615_1.html,200,https://www.otsuka.co.jp/en/company/newsreleases/2026/20260615_1.html,,confirmed
+ca-bridgestone-azuga-2021,sample,https://www.automotive-fleet.com/news/bridgestone-americas-to-acquire-azuga,200,https://www.automotive-fleet.com/news/bridgestone-americas-to-acquire-azuga,,
+ca-bridgestone-azuga-2021,sample,https://venturebeat.com/business/bridgestone-acquires-fleet-tracking-platform-azuga-for-391m,HTTP Error 429: Too Many Requests,,,
+ca-bridgestone-azuga-2021,sample,https://www.bridgestoneamericas.com/en/newsroom/press-releases/2021/bridgestone-completes-azuga-acquisition,200,https://www.bridgestoneamericas.com/en/newsroom/press-releases/2021/bridgestone-completes-azuga-acquisition,,
+wa-sekisui-aim-2019,sample,https://www.defensedaily.com/press-releases/liberty-hall-capital-partners-announces-sale-of-aim-aerospace-to-sekisui-chemical-group-for-us510-million,200,https://www.defensedaily.com/press-releases/liberty-hall-capital-partners-announces-sale-of-aim-aerospace-to-sekisui-chemical-group-for-us510-million/,,corrected
+wa-sekisui-aim-2019,sample,https://chemanager-online.com/en/news/sekisui-pays-510-million-for-aim-aerospace,200,https://chemanager-online.com/en/news/sekisui-pays-510-million-for-aim-aerospace,,corrected
+wa-sekisui-aim-2019,sample,https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/aircraft-airframe-accessories/press-release/21115873/sekisui-chemical-co-ltd-completes-acquisition-of-aim-aerospace-changes-name-to-sekisui-aerospace,200,https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/aircraft-airframe-accessories/press-release/21115873/sekisui-chemical-co-ltd-completes-acquisition-of-aim-aerospace-changes-name-to-sekisui-aerospace,,corrected
+wa-sekisui-aim-2019,sample,https://www.sekisui.co.jp/news/2019/1345029_34598.html,200,https://www.sekisuichemical.com/news/2019/,,corrected
+wa-sekisui-aim-2019,sample,https://www.sekisuichemical.com/news/2019/__icsFiles/afieldfile/2019/06/17/190617_en1.pdf,200,https://www.sekisuichemical.com/en/news/2019/,,corrected
+wa-sekisui-aim-2019,sample,https://www.libertyhallcapital.com/wp-content/uploads/2019/06/Liberty-Hall-PR-Project-Mariner.pdf,HTTP Error 404: Not Found,,,corrected
+wa-sekisui-aim-2019,sample,https://www.sekisui-corp.com/history/2019/,200,https://www.sekisui-corp.com/history/2019/,,corrected
+ny-uzabase-quartz-2018,sample,https://www.uzabase.com/en/info/quartz_newspicks_en/,200,https://www.uzabase.com/en/info/quartz_newspicks_en/,,corrected
+ny-uzabase-quartz-2018,sample,https://techcrunch.com/2018/07/02/quartz-sold-to-japanese-firm-110-million/,200,https://techcrunch.com/2018/07/02/quartz-sold-to-japanese-firm-110-million/,,corrected
+ny-uzabase-quartz-2018,sample,https://www.niemanlab.org/2018/07/newsonomics-atlantic-medias-quartz-sale-is-as-quirky-and-quartzy-as-the-site-itself/,HTTP Error 403: Forbidden,,,corrected
+ny-uzabase-quartz-2018,sample,https://www.uzabase.com/jp/info/jp-withdrawal-from-quartz-business/,200,https://www.uzabase.com/jp/info/jp-withdrawal-from-quartz-business/,,corrected
+in-toyotaindustries-bastian-2017,sample,https://www.toyotaforklift.com/news/toyota-industries-creates-new-advanced-logistics-division,200,https://www.toyotaforklift.com/news/toyota-industries-creates-new-advanced-logistics-division,,corrected
+in-toyotaindustries-bastian-2017,sample,https://www.ibj.com/articles/62351-japanese-firm-buying-indy-based-logistics-company-for-260m,200,https://www.ibj.com/articles/62351-japanese-firm-buying-indy-based-logistics-company-for-260m,,corrected
+in-toyotaindustries-bastian-2017,sample,https://www.toyota-shokki.co.jp/news/2017/02/03/004228/,200,https://www.toyota-shokki.co.jp/news/2017/02/03/004228/,,corrected
+in-toyotaindustries-bastian-2017,sample,https://links.sgx.com/FileOpen/Final%20Offering%20Circular%20%28Toyota%29.ashx?App=Prospectus&FileID=37383,200,https://links.sgx.com/FileOpen/Final%20Offering%20Circular%20%28Toyota%29.ashx?App=Prospectus&FileID=37383,,corrected
+in-toyotaindustries-bastian-2017,sample,https://www.toyota-industries.com/news/2017/02/03/004983/index.html,200,https://www.toyota-industries.com/news/2017/02/03/004983/index.html,,corrected
+tx-sony-funimation-2017,sample,https://www.sony.com/ja/SonyInfo/IR/news/20170801_J.pdf,HTTP Error 403: Forbidden,,,corrected
+tx-sony-funimation-2017,sample,https://labusinessjournal.com/technology/sony-pictures-television-acquire-funimation-produc/,200,https://labusinessjournal.com/technology/sony-pictures-television-acquire-funimation-produc/,,corrected
+tx-sony-funimation-2017,sample,https://www.sony.co.jp/SonyInfo/IR/library/101_ogm_J_all.pdf,HTTP Error 403: Forbidden,,,corrected
+tx-sony-funimation-2017,sample,https://www.sony.com/SonyInfo/IR/library/presen/er/17q3_supplement.pdf,Not in direct-request batch,,,corrected
+nv-angel-gaming-partners-2018,sample,https://www.sec.gov/Archives/edgar/data/918580/000114420418061737/tv507911_ex99-1.htm,HTTP Error 403: Forbidden,,,corrected
+nv-angel-gaming-partners-2018,sample,https://www.sec.gov/Archives/edgar/data/918580/000114420419005036/tv510554-defm14a.htm,HTTP Error 403: Forbidden,,,corrected
+nv-angel-gaming-partners-2018,sample,https://asgam.com/2018/11/28/japanese-playing-card-firm-angel-to-buy-out-gpi-in-us110-million-deal/,HTTP Error 403: Forbidden,,,corrected
+nv-angel-gaming-partners-2018,sample,https://ggbnews.com/article/gpi-angel-holdings-merger-to-close-may-1,200,https://ggbmagazine.com/articles/gpi-angel-holdings-merger-to-close-may-1/,,corrected
+nv-angel-gaming-partners-2018,sample,https://www.sec.gov/Archives/edgar/data/918580/000114420419023035/tv520158_ex99-1.htm,HTTP Error 403: Forbidden,,,corrected
+nv-angel-gaming-partners-2018,sample,https://www.sec.gov/Archives/edgar/data/918580/000114420419015943/tv515018_10k.htm,Not in direct-request batch,,,corrected
+nv-angel-gaming-partners-2018,sample,https://www.angelplayingcards.com/company/,Not in direct-request batch,,,corrected
+ma-otsuka-visterra-2018,sample,https://www2.jpx.co.jp/disc/45780/140120180711480095.pdf,200,https://www2.jpx.co.jp/disc/45780/140120180711480095.pdf,,downgraded
+ma-otsuka-visterra-2018,sample,https://www.fiercebiotech.com/medtech/otsuka-to-acquire-antibody-developer-visterra-430m-deal,HTTP Error 403: Forbidden,,,downgraded
+ma-otsuka-visterra-2018,sample,https://www.biospace.com/otsuka-pharmaceutical-completes-acquisition-of-visterra,<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>,,,downgraded
+ma-otsuka-visterra-2018,sample,https://www.otsuka.com/en/ir/stock/pdf/meeting/201812_01.pdf,Not in direct-request batch,,,downgraded
+ma-otsuka-visterra-2018,sample,https://www.otsuka.com/en/group_news/filedownload.php?name=d6c65d88eeb02d888bec85438d0a04af.pdf,Not in direct-request batch,,,downgraded

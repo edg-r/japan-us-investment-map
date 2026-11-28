@@ -118,11 +118,11 @@
    "fx_date": null,
    "jp_share_pct": 100,
    "jp_value_usd_m": 6700,
-   "announce_date": "2018-09-11",
+   "announce_date": "2018-09-10",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2019-03-30",
-   "status_source": "https://www.renesas.com/en/about/press-room/renesas-completes-acquisition-integrated-device-technology-0",
+   "status_date": "2019-03-29",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/703361/000119312519093186/d929249d8k.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -165,11 +165,29 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/703361/000119312519093186/d929249d8k.htm",
+     "title": "Integrated Device Technology Form 8-K reporting merger closing",
+     "publisher": "Integrated Device Technology",
+     "date": "2019-03-29",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "US$49.00 per share in cash, an equity value of about $6.7 billion (Renesas stated about ¥733 billion at its own assumed rate of ¥110 per dollar; the dollar figure is the source value). IDT was headquartered in San Jose, California. Completed March 30, 2019 (JST) after CFIUS clearance.",
-   "notes_ja": "1株当たり49.00ドルの現金による買収で、株式価値は約67億ドル（ルネサスは1ドル＝110円換算で約7,330億円と公表。ドル建て金額を採用）。IDTの本社はカリフォルニア州サンノゼ。対米外国投資委員会（CFIUS）の承認を経て2019年3月30日（日本時間）に完了。"
+   "notes": "Renesas announced approximately $6.7 billion of cash consideration at $49 per share for all outstanding shares of IDT, based in San Jose. The agreement was announced September 10, 2018 and the merger closed March 29, 2019, California time. The corresponding dates in Japan were September 11 and March 30.",
+   "notes_ja": "ルネサスはサンノゼに本社を置くIDTの全発行済み株式を1株49ドル、総額約67億ドルの現金で取得すると発表した。カリフォルニア州の現地時間では2018年9月10日に発表し、2019年3月29日に買収が完了した。日本時間ではそれぞれ9月11日と3月30日。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Aligned announcement and closing with the dates at the California target and confirmed equity value."
+   }
   },
   {
    "id": "CA-hitachi-globallogic-2021-unallocated",
@@ -335,8 +353,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record).",
-   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。"
+   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record). The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "AZ-panasonic-blueyonder-2021-unallocated",
@@ -413,8 +437,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "Version 1 id kept. $5.6 billion for the remaining 80% of shares; $7.1 billion including repayment of debt, implying an enterprise value of $8.5 billion for 100%. Adds to the 20% stake bought in 2020 (separate record, not superseded). Blue Yonder is headquartered in Scottsdale, Arizona.",
-   "notes_ja": "バージョン1のIDを維持。残る80%の株式を56億ドルで取得。有利子負債返済を含む総額は71億ドルで、100%の企業価値は85億ドル。2020年に取得した20%（別レコード、置き換えではない）に追加する取引。ブルーヨンダーの本社はアリゾナ州スコッツデール。"
+   "notes": "Version 1 id kept. $5.6 billion for the remaining 80% of shares; $7.1 billion including repayment of debt, implying an enterprise value of $8.5 billion for 100%. Adds to the 20% stake bought in 2020 (separate record, not superseded). Blue Yonder is headquartered in Scottsdale, Arizona. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "バージョン1のIDを維持。残る80%の株式を56億ドルで取得。有利子負債返済を含む総額は71億ドルで、100%の企業価値は85億ドル。2020年に取得した20%（別レコード、置き換えではない）に追加する取引。ブルーヨンダーの本社はアリゾナ州スコッツデール。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ca-recruit-glassdoor-2018",
@@ -444,8 +474,8 @@
    "announce_date": "2018-05-08",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2018-06",
-   "status_source": "https://en.wikipedia.org/wiki/Glassdoor",
+   "status_date": "2018-06-21",
+   "status_source": "https://recruit-holdings.com/en/ir/library/upload/report_201902_fs_en.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -490,11 +520,29 @@
       "location"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://recruit-holdings.com/en/ir/library/upload/report_201902_fs_en.pdf",
+     "title": "Consolidated Financial Results for Q2 FY2018, business combinations",
+     "publisher": "Recruit Holdings",
+     "date": "2018-11-13",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "All-cash acquisition for $1.2 billion of Glassdoor, headquartered in Mill Valley, California. Announced May 8, 2018 (U.S. time) and May 9 (Tokyo). Closing in June 2018 is reported by secondary sources; a primary closing notice was not opened.",
-   "notes_ja": "カリフォルニア州ミルバレーに本社を置くグラスドアを現金12億ドルで取得。米国時間2018年5月8日（東京時間5月9日）に発表。2018年6月の完了は二次資料による（一次資料の完了通知は未確認）。"
+   "notes": "Recruit announced a $1.2 billion all-cash purchase of Glassdoor, headquartered in Mill Valley, California, on May 8 U.S. time (May 9 in Japan). Its financial statements confirm the June 21 closing and report $1.294 billion of adjusted closing consideration.",
+   "notes_ja": "リクルートは米国時間の5月8日（日本時間9日）、カリフォルニア州ミルバレーに本社を置くグラスドアを12億ドルの現金で買収すると発表した。同社の決算資料によると、買収は6月21日に完了し、調整後の取得対価は12億9,400万ドルだった。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Replaced month-only secondary closing evidence with the buyer’s dated financial statement."
+   }
   },
   {
    "id": "ny-tokio-marine-pure-2019",
@@ -525,7 +573,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2020-02",
-   "status_source": "https://www.insurancejournal.com/news/national/2020/02/10/557953.htm",
+   "status_source": "https://www.tokiomarinehd.com/en/newsroom/release/k82ffv0000001e57-att/20200210_e.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -579,11 +627,43 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.tokiomarinehd.com/en/release_topics/release/pdf/20191003_e_release_final.pdf",
+     "title": "Acquisition of Privilege Underwriters, Inc.",
+     "publisher": "Tokio Marine Holdings",
+     "date": "2019-10-03",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent",
+      "value"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.tokiomarinehd.com/en/newsroom/release/k82ffv0000001e57-att/20200210_e.pdf",
+     "title": "Completion of the Acquisition of Privilege Underwriters, Inc.",
+     "publisher": "Tokio Marine Holdings",
+     "date": "2020-02-10",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Purchase of 100% of Privilege Underwriters, Inc., the holding company of the PURE Group, headquartered in White Plains, New York, for about $3.1 billion from Stone Point, KKR, AXA XL and management. The policyholder-owned reciprocal exchange was not acquired. The price is reported by trade press; Tokio Marine's own release was not opened.",
-   "notes_ja": "ニューヨーク州ホワイトプレインズに本社を置くPUREグループの持株会社プリビレッジ・アンダーライターズの全株式を、ストーンポイント、KKR、AXA XL、経営陣等から約31億ドルで取得。契約者所有の相互保険組織は買収対象外。金額は業界紙の報道によるもので、東京海上自身の発表資料は未確認。"
+   "notes": "Tokio Marine acquired all shares of Privilege Underwriters, based in White Plains, New York. Tokio Marine announced approximately $3.1 billion of consideration, corroborated by trade reporting. The buyer confirmed completion on February 10, 2020. The policyholder-owned reciprocal exchange was outside the sale.",
+   "notes_ja": "東京海上ホールディングスは、ニューヨーク州ホワイトプレーンズに本社を置くプリビレッジ・アンダーライターズの全株式を取得した。東京海上ホールディングスが公表した取得対価は約31億ドルで、業界報道も同額を伝えた。買い手は2020年2月10日に取得完了を公表した。契約者が所有する相互保険組織は取得の対象外だった。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added primary evidence of headquarters, full equity purchase and announced completion. February 10 is the confirmation date. The original buyer release specifies $3.1 billion, confirming the trade-press figure."
+   }
   },
   {
    "id": "co-dai-ichi-protective-great-west-2019",
@@ -614,7 +694,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2019-06-03",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/355429/000110465919033957/a19-10976_1ex99d1.htm",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/355429/000110465919033957/a19-10976_18k.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -667,11 +747,40 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1639105/000168386320003334/f3381d1.htm",
+     "title": "Great-West group variable annuity prospectus",
+     "publisher": "Great-West Life & Annuity Insurance Company (SEC filing)",
+     "date": "2020-05-01",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/355429/000110465919033957/a19-10976_18k.htm",
+     "title": "Protective Life Corporation Form 8-K, completion of reinsurance acquisition",
+     "publisher": "Protective Life Corporation",
+     "date": "2019-06-03",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Protective Life, owned by Dai-ichi Life since 2015, took over substantially all of Great-West's individual life and annuity business through reinsurance. The $1.2 billion is Protective's estimated capital investment, not an equity price (basis recorded as announced total). Credited to Colorado, the home state of the selling business (Great-West Life & Annuity, Greenwood Village); Protective itself is in Birmingham, Alabama.",
-   "notes_ja": "2015年から第一生命傘下のプロテクティブ生命が、グレートウエストの個人生命保険・年金事業の実質的に全部を再保険方式で引き受けた。12億ドルはプロテクティブによる推定資本投下額で、株式取得価格ではない（基準は公表総額）。売却事業の本拠地であるコロラド州（グリーンウッドビレッジ）に計上。プロテクティブ自身の本社はアラバマ州バーミングハム。"
+   "notes": "Protective Life, owned by Dai-ichi Life since 2015, took over substantially all of Great-West's individual life and annuity business through reinsurance. The $1.2 billion is Protective's estimated capital investment, not an equity price (basis recorded as announced total). Credited to Colorado, the home state of the selling business (Great-West Life & Annuity, Greenwood Village); Protective itself is in Birmingham, Alabama. The buyer’s closing filing separately reports a $767.6 million ceding commission and a June 3 legal close. The seller reports a June 1 effective date.",
+   "notes_ja": "2015年から第一生命傘下のプロテクティブ生命が、グレートウエストの個人生命保険・年金事業の実質的に全部を再保険方式で引き受けた。12億ドルはプロテクティブによる推定資本投下額で、株式取得価格ではない（基準は公表総額）。売却事業の本拠地であるコロラド州（グリーンウッドビレッジ）に計上。プロテクティブ自身の本社はアラバマ州バーミングハム。 買い手は6月3日の法的な取引完了と7億6,760万ドルの再保険手数料を開示した。売り手が示した効力発生日は6月1日。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added a seller filing locating the U.S. business in Greenwood Village. The filing identifies June 1 as the effective date, while the buyer reports the June 3 legal closing. Cited the buyer filing for the legal close and separately disclosed ceding commission. Kept the original announced investment basis."
+   }
   },
   {
    "id": "tx-shiseido-drunk-elephant-2019",
@@ -757,11 +866,30 @@
      ],
      "archived_url": null,
      "language": "ja"
+    },
+    {
+     "url": "https://corp.shiseido.com/en/ir/pdf/ir20191107_652.pdf",
+     "title": "Shiseido consolidated results, subsequent business combination",
+     "publisher": "Shiseido",
+     "date": "2019-11-07",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Purchase of 100% of Drunk Elephant Holdings, a Houston, Texas skincare brand founded in 2012, for $845 million, announced October 7, 2019 (U.S. time). The price is from press reports; the opened passage of Shiseido's Japanese release does not show it. Shiseido reported completion on November 6, 2019 (U.S. time).",
-   "notes_ja": "2012年にテキサス州ヒューストンで創業したスキンケアブランドを保有するドランクエレファント・ホールディングスの全持分を8億4,500万ドルで取得（米国時間2019年10月7日発表）。金額は報道によるもので、確認した資生堂の日本語リリースの範囲には記載がない。資生堂は米国時間2019年11月6日に手続き完了を公表。"
+   "notes": "Shiseido’s financial results report $845 million in cash for all equity, with closing on November 6 U.S. time. The brand was founded and described in reporting as based in Houston. The buyer’s closing notice calls Delaware the holding company’s head office. The operating-headquarters allocation to Houston is provisional pending better evidence of the exact acquired entity’s headquarters.",
+   "notes_ja": "資生堂の決算資料によると、全持分の取得対価は8億4,500万ドルの現金で、米国時間の11月6日に取引が完了した。同ブランドはヒューストンで創業し、報道でも同市を拠点としている。一方、買い手の完了通知では持株会社の本社をデラウェア州としている。取得対象会社の本社を確認できるまで、ヒューストンへの配分は暫定扱いとする。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Confirmed cash equity value but found a conflict between the holding company’s stated Delaware head office and Houston operating headquarters."
+   }
   },
   {
    "id": "ca-astellas-audentes-2019",
@@ -839,7 +967,13 @@
    ],
    "confidence": "high",
    "notes": "Cash tender offer at US$60.00 per share, a total equity value of about $3 billion, for San Francisco-based Audentes. Completed January 15, 2020.",
-   "notes_ja": "サンフランシスコのオーデンテスに対し1株当たり60.00ドルの現金公開買付けを実施。株式価値総額は約30億ドル。2020年1月15日に完了。"
+   "notes_ja": "サンフランシスコのオーデンテスに対し1株当たり60.00ドルの現金公開買付けを実施。株式価値総額は約30億ドル。2020年1月15日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened the joint announcement, buyer closing announcement and trade reporting. Confirmed December 2, $60 per share, about $3 billion equity, San Francisco, and January 15 completion."
+   }
   },
   {
    "id": "mi-hitachi-jr-automation-2019",
@@ -930,7 +1064,13 @@
    ],
    "confidence": "high",
    "notes": "Purchase price of $1,425 million on a cash-free, debt-free basis (enterprise basis) from Crestview Partners. JR Automation was headquartered in Holland, Michigan, at announcement; Michigan announced a new headquarters in Zeeland in 2025.",
-   "notes_ja": "クレストビュー・パートナーズから、キャッシュフリー・デットフリー（企業価値）ベース14億2,500万ドルで取得。発表時の本社はミシガン州ホランド。2025年にミシガン州がジーランドへの新本社設置を発表。"
+   "notes_ja": "クレストビュー・パートナーズから、キャッシュフリー・デットフリー（企業価値）ベース14億2,500万ドルで取得。発表時の本社はミシガン州ホランド。2025年にミシガン州がジーランドへの新本社設置を発表。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened buyer and seller releases. Confirmed $1.425 billion cash-free, debt-free price, April 23 agreement, Holland assignment and December 27 closing."
+   }
   },
   {
    "id": "sc-kyocera-avx-2020",
@@ -1016,11 +1156,43 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://global.kyocera.com/ir/news/pdf/200221_agreement_e.pdf",
+     "title": "Kyocera and AVX Announce Definitive Merger Agreement",
+     "publisher": "Kyocera Corporation and AVX Corporation",
+     "date": "2020-02-21",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "parent",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/859163/000095010320005270/dp123898_sctota.htm",
+     "title": "AVX tender offer Schedule TO amendment",
+     "publisher": "Kyocera Corporation (SEC filing)",
+     "date": "2020-03-30",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Kyocera already owned about 72% of AVX and bought the shares it did not own at $21.75 per share in cash (tender offer, then second-step merger). The recorded value is the price for those shares only: AVX's completion notice says the 31,763,490.559 tendered shares were about 67.0% of the shares not owned by Kyocera, implying about 47.41 million shares; 47.41 million x $21.75 = about $1,031 million, matching the $1.03 billion stated by Kyocera's counsel. AVX was headquartered in Fountain Inn, South Carolina.",
-   "notes_ja": "京セラは既にAVXの約72%を保有しており、未保有株式を1株21.75ドルの現金で取得（公開買付けと二段階目の合併）。計上額は今回取得した株式の対価のみ。AVXの完了通知によれば応募株式31,763,490.559株は京セラ未保有株式の約67.0%に当たり、未保有株式は約4,741万株と算出される。4,741万株×21.75ドル＝約10億3,100万ドルで、京セラの法律顧問が示した10億3,000万ドルと一致。AVXの本社はサウスカロライナ州ファウンテンイン。"
+   "notes": "Kyocera already held approximately 72% of AVX, headquartered in Fountain Inn, South Carolina. The offer filing reports 47,416,825 common shares outside Kyocera’s ownership. At $21.75 per share, these total about $1,031 million. Options and restricted units are itemized separately in the filing. The November 2019 proposal was nonbinding. The parties announced definitive terms February 21, 2020, and closed the merger March 30.",
+   "notes_ja": "京セラはサウスカロライナ州ファウンテンインに本社を置くAVXの株式を約72％保有していた。公開買付けの届出書によると、京セラが保有していなかった普通株式は47,416,825株で、1株21.75ドルで換算すると約10億3,100万ドルとなる。ストックオプションと譲渡制限付き株式ユニットの金額は別途記載されている。2019年11月の提案に法的拘束力はなく、2020年2月21日に最終合意が発表され、3月30日に合併が完了した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Replaced inferred share count with the tender filing’s reported count and distinguished definitive terms from the nonbinding proposal."
+   }
   },
   {
    "id": "il-fuji-oil-blommer-2018",
@@ -1276,8 +1448,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Under agreements signed January 31, 2018, Fujifilm was to buy newly issued Xerox shares for about $6.1 billion, giving it 50.1% of Xerox, while Xerox shareholders received a $2.5 billion special dividend and Fuji Xerox became a Xerox subsidiary. Xerox terminated the agreements on May 13, 2018; Fujifilm disputed the termination. Counts as withdrawn and is excluded from totals. The $6.1 billion value comes from press reports.",
-   "notes_ja": "2018年1月31日の契約では、富士フイルムがゼロックスの新株を約61億ドルで引き受けて50.1%を保有し、ゼロックス株主は25億ドルの特別配当を受け、富士ゼロックスはゼロックスの子会社となる予定であった。ゼロックスは2018年5月13日に契約を解除し、富士フイルムはこれに異議を唱えた。撤回案件として合計から除外。61億ドルは報道による金額。"
+   "notes": "Under agreements signed January 31, 2018, Fujifilm was to buy newly issued Xerox shares for about $6.1 billion, giving it 50.1% of Xerox, while Xerox shareholders received a $2.5 billion special dividend and Fuji Xerox became a Xerox subsidiary. Xerox terminated the agreements on May 13, 2018; Fujifilm disputed the termination. Counts as withdrawn and is excluded from totals. The $6.1 billion value comes from press reports. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "2018年1月31日の契約では、富士フイルムがゼロックスの新株を約61億ドルで引き受けて50.1%を保有し、ゼロックス株主は25億ドルの特別配当を受け、富士ゼロックスはゼロックスの子会社となる予定であった。ゼロックスは2018年5月13日に契約を解除し、富士フイルムはこれに異議を唱えた。撤回案件として合計から除外。61億ドルは報道による金額。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ca-sony-crunchyroll-2020",
@@ -1505,11 +1683,28 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://uspto.report/TM/88326653/",
+     "title": "GAME SHOW ENTERPRISES trademark application (serial 88326653)",
+     "publisher": "Game Show Network, LLC (USPTO record mirrored by USPTO.report)",
+     "date": "2019-03-05",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Sony already held 58% and bought AT&T's 42%, taking full ownership. The recorded value is the price for the 42% acquired in this event (buyout rule). Sony gave the purchase price as about $380 million; press reports of about $500 million add roughly $130 million of dividends paid to AT&T. The Santa Monica headquarters location is not stated in the opened sources and should be confirmed. Sony sold GSN to Scripps in 2021.",
-   "notes_ja": "既に58%を保有していたソニーがAT&Tの42%を取得し完全子会社化。計上額は今回取得した42%の対価（残余株式取得の規則）。ソニーは取得価格を約3億8,000万ドルと公表。約5億ドルとする報道はAT&Tへの配当約1億3,000万ドルを含む。サンタモニカの本社所在地は確認した資料に記載がなく要確認。ソニーは2021年にGSNをスクリップスへ売却。"
+   "notes": "Sony already held 58% and paid about $380 million for AT&T’s remaining 42%. The roughly $500 million reported elsewhere includes about $130 million in dividends to AT&T. In 2021 Sony agreed to sell the GSN Games division to Scopely.",
+   "notes_ja": "ソニーは従来58％を保有し、AT&Tが保有する残り42％を約3億8,000万ドルで取得した。報道された約5億ドルには、AT&Tへの配当約1億3,000万ドルが含まれる。ソニーは2021年にゲーム部門のGSN Gamesをスコープリーに売却することで合意した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added a contemporaneous trademark filing with the Santa Monica address. Corrected the later sale to cover only GSN Games and name Scopely."
+   }
   },
   {
    "id": "ma-otsuka-visterra-2018",
@@ -1527,20 +1722,20 @@
    "project_ja": "抗体医薬ベンチャー、ビステラの買収",
    "sector_naics2": "54",
    "record_kind": "acquisition",
-   "value_usd_m": 430,
-   "value_basis": "transaction_enterprise",
+   "value_usd_m": 428.73924,
+   "value_basis": "transaction_equity",
    "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
+   "orig_currency": "JPY",
+   "orig_value_m": 47813,
+   "fx_rate": 111.52,
+   "fx_date": "2018-07-11",
    "jp_share_pct": 100,
-   "jp_value_usd_m": 430,
+   "jp_value_usd_m": 428.73924,
    "announce_date": "2018-07-11",
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2018-08-31",
-   "status_source": "https://www.biospace.com/otsuka-pharmaceutical-completes-acquisition-of-visterra",
+   "status_source": "https://www.otsuka.com/en/group_news/filedownload.php?name=d6c65d88eeb02d888bec85438d0a04af.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1553,7 +1748,6 @@
      "date": "2018-07-11",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "location",
       "parent"
@@ -1568,7 +1762,6 @@
      "date": "2018-07-11",
      "type": "secondary",
      "supports": [
-      "value",
       "date",
       "location"
      ],
@@ -1584,11 +1777,42 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.otsuka.com/en/ir/stock/pdf/meeting/201812_01.pdf",
+     "title": "Otsuka Holdings 2018 consolidated financial statement notes",
+     "publisher": "Otsuka Holdings",
+     "date": "2019-03",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.otsuka.com/en/group_news/filedownload.php?name=d6c65d88eeb02d888bec85438d0a04af.pdf",
+     "title": "Otsuka Pharmaceutical Completes Acquisition of Visterra",
+     "publisher": "Otsuka Holdings",
+     "date": "2018-09-03",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "All-cash purchase of 100% of Visterra, Waltham, Massachusetts, for $430 million, which Otsuka described as the agreed enterprise value, adjusted at closing for cash and debt. Completed August 31, 2018.",
-   "notes_ja": "マサチューセッツ州ウォルサムのビステラの全株式を現金4億3,000万ドルで取得。大塚は同額を合意された企業価値とし、取得対価は完了時の現金・有利子負債で調整。2018年8月31日に完了。"
+   "confidence": "medium",
+   "notes": "Otsuka announced $430 million in agreed enterprise value for Visterra, headquartered in Waltham. Its financial statements disclose actual cash consideration of ¥47.813 billion for all voting shares, equivalent to roughly $428.7 million at the July 11 announcement-date rate. The acquisition closed August 31, 2018.",
+   "notes_ja": "大塚製薬は、ウォルサムに本社を置くビステラの企業価値を4億3,000万ドルと発表した。決算資料で示した全議決権株式の現金取得対価は478億1,300万円で、発表日である7月11日の為替レートでは約4億2,870万ドルに相当する。買収は2018年8月31日に完了した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Used the disclosed cash equity amount in place of the announced enterprise value. Only the financial statement gives the equity amount."
+   }
   },
   {
    "id": "ca-softbank-cruise-2018",
@@ -1677,8 +1901,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented.",
-   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。"
+   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "pa-toyota-denso-softbank-uber-atg-2019",
@@ -1704,7 +1934,7 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 13.8,
-   "jp_value_usd_m": 1000,
+   "jp_value_usd_m": null,
    "announce_date": "2019-04-18",
    "date_precision": "day",
    "status": "closed_deal",
@@ -1763,11 +1993,28 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://group.softbank/en/news/press/20170522",
+     "title": "SoftBank Vision Fund’s First Major Closing",
+     "publisher": "SoftBank Group",
+     "date": "2017-05-22",
+     "type": "primary",
+     "supports": [
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
-   "confidence": "medium",
-   "notes": "Toyota ($400 million), DENSO ($267 million) and SoftBank Vision Fund ($333 million) bought preferred units equal to 13.8% of Uber ATG, based in Pittsburgh, Pennsylvania, at a $7.25 billion post-money valuation; consummated July 2, 2019. Toyota's separate commitment of up to $300 million in development spending is excluded. Uber sold ATG to Aurora in 2020. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented.",
-   "notes_ja": "トヨタ（4億ドル）、デンソー（2億6,700万ドル）、ソフトバンク・ビジョン・ファンド（3億3,300万ドル）が、ペンシルベニア州ピッツバーグを拠点とするウーバーATGの優先持分13.8%を取得（ポストマネー評価額72億5,000万ドル）。2019年7月2日に実行。トヨタによる最大3億ドルの開発費拠出は除外。ウーバーは2020年にATGをオーロラへ売却。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。"
+   "confidence": "low",
+   "notes": "Toyota ($400 million), DENSO ($267 million) and a SoftBank Vision Fund affiliate ($333 million) acquired preferred units representing 13.8% of fully diluted equity in Pittsburgh-based Uber ATG on July 2, 2019. The figure covers all three investors. The filing does not specify their voting share. SoftBank Group committed $28 billion to the fund, which announced over $93 billion in commitments at its first closing. Toyota’s separate development commitment of up to $300 million is outside the equity transaction. The record is excluded from totals pending evidence of the voting share and Japanese capital attributable through the fund.",
+   "notes_ja": "トヨタ（4億ドル）、デンソー（2億6,700万ドル）、ソフトバンク・ビジョン・ファンドの関連会社（3億3,300万ドル）は、2019年7月2日にピッツバーグを拠点とするUber ATGの優先持分を取得した。3社合計で完全希薄化後の持分の13.8％に相当する。開示資料には議決権比率の記載がない。ソフトバンクグループは同ファンドに280億ドルの出資を約束し、同ファンドの初回募集では930億ドル超の出資が確約された。トヨタによる最大3億ドルの開発費負担は別契約である。 議決権比率とファンド経由の日本側出資額を確認できるまで、集計から除外する。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage. Added fund-level commitment evidence and documented that the 13.8% figure measures fully diluted ownership. The voting share remains unverified. Excluded from totals pending voting-equity evidence and cleared the unverified Japanese capital attribution."
+   }
   },
   {
    "id": "ny-softbank-wework-tender-2019",
@@ -1798,7 +2045,7 @@
    "date_precision": "day",
    "status": "withdrawn",
    "status_date": "2020-04-01",
-   "status_source": "https://fortune.com/2020/04/02/softbank-scraps-deal-buy-wework-stock-adam-neumann",
+   "status_source": "https://law.justia.com/cases/delaware/court-of-chancery/2020/ca-2020-0258-agb.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1839,11 +2086,51 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1533523/000119312519236798/d781982ds1a.htm",
+     "title": "The We Company Form S-1/A",
+     "publisher": "The We Company (SEC filing)",
+     "date": "2019-09-04",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://group.softbank/en/news/press/20200402_0",
+     "title": "SoftBank Group Announces End of WeWork Tender Offer Because Closing Conditions Not Met",
+     "publisher": "SoftBank Group",
+     "date": "2020-04-02",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://law.justia.com/cases/delaware/court-of-chancery/2020/ca-2020-0258-agb.html",
+     "title": "In re WeWork Litigation, C.A. No. 2020-0258-AGB",
+     "publisher": "Delaware Court of Chancery",
+     "date": "2020-10-30",
+     "type": "primary",
+     "supports": [
+      "status",
+      "date"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Part of the October 2019 $9.5 billion rescue of New York-based WeWork. Only the tender offer of up to $3 billion at $19.19 per share is recorded; SoftBank terminated it in April 2020, so the record is withdrawn and excluded from totals. The package's $5 billion of new debt is excluded as debt financing, and the $1.5 billion accelerated payment restated a January 2019 commitment.",
-   "notes_ja": "ニューヨークに本社を置くWeWorkに対する2019年10月の95億ドル規模の支援策の一部。1株19.19ドル、最大30億ドルの公開買付けのみを計上。ソフトバンクは2020年4月にこれを中止したため撤回扱いとし、合計から除外。支援策のうち50億ドルの新規債務は融資として除外し、15億ドルの払込前倒しは2019年1月の既存コミットメントの再掲である。"
+   "notes": "Part of the October 2019 $9.5 billion rescue of New York-based WeWork. Only the tender offer of up to $3 billion at $19.19 per share is recorded; SoftBank terminated it in April 2020, so the record is withdrawn and excluded from totals. The package's $5 billion of new debt is excluded as debt financing, and the $1.5 billion accelerated payment restated a January 2019 commitment. The court dates termination to April 1; SoftBank announced it April 2. A later settlement involved a separate $1.5 billion purchase in 2021.",
+   "notes_ja": "ニューヨークに本社を置くWeWorkに対する2019年10月の95億ドル規模の支援策の一部。1株19.19ドル、最大30億ドルの公開買付けのみを計上。ソフトバンクは2020年4月にこれを中止したため撤回扱いとし、合計から除外。支援策のうち50億ドルの新規債務は融資として除外し、15億ドルの払込前倒しは2019年1月の既存コミットメントの再掲である。 裁判所資料によると4月1日に打ち切られ、ソフトバンクは翌2日に公表した。その後の和解に基づき、2021年に別途15億ドルで株式を取得した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added the target’s principal executive offices from its 2019 filing and the buyer’s formal termination notice. Used the court’s April 1 termination date and distinguished the later settlement purchase."
+   }
   },
   {
    "id": "ct-marubeni-mizuho-aircastle-2019",
@@ -2524,11 +2811,28 @@
       "value"
      ],
      "archived_url": "http://web.archive.org/web/20260218133859/https://www.europeanpharmaceuticalreview.com/news/109466/astellas-has-announced-its-acquisition-of-xyphos-for-665m/"
+    },
+    {
+     "url": "https://www.astellas.com/en/system/files/news/2019-12/20191227_EN_1.pdf",
+     "title": "Astellas Strengthens Immuno-Oncology Pipeline with Acquisition of Xyphos Biosciences, Inc.",
+     "publisher": "Astellas Pharma",
+     "date": "2019-12-26",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "$120 million paid at closing, with up to $545 million more in development milestones ; only the closing payment is recorded. The deal is worth up to USD 665 million including milestones. Xyphos was based in South San Francisco, California; the city is not stated in the opened passages and should be confirmed. Announced and closed December 26, 2019.",
-   "notes_ja": "クロージング時に1億2,000万ドルを支払い、開発マイルストンとして最大5億4,500万ドルを追加。クロージング時支払額のみを計上。マイルストンを含めた総額は最大6億6,500万ドル。ザイフォスの所在地はカリフォルニア州サウスサンフランシスコだが、確認した箇所に市名の記載はなく要確認。2019年12月26日に発表・完了。"
+   "notes": "Astellas paid $120 million at closing on December 26, 2019. Contingent development milestones could raise total consideration to $665 million.",
+   "notes_ja": "アステラス製薬は2019年12月26日の買収完了時に1億2,000万ドルを支払った。開発の進捗に応じた条件付き支払いを含めると、取得対価は最大6億6,500万ドルとなる。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Verified South San Francisco in the acquirer announcement and removed the unresolved location caveat."
+   }
   },
   {
    "id": "ma-astellas-potenza-2018",
@@ -2788,7 +3092,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2019-11-21",
-   "status_source": "https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/aircraft-airframe-accessories/press-release/21115873/sekisui-chemical-co-ltd-completes-acquisition-of-aim-aerospace-changes-name-to-sekisui-aerospace",
+   "status_source": "https://www.sekisui.co.jp/news/2019/1345029_34598.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2830,11 +3134,67 @@
       "location"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sekisui.co.jp/news/2019/1345029_34598.html",
+     "title": "AIM Aerospaceグループの買収完了のお知らせ",
+     "publisher": "Sekisui Chemical",
+     "date": "2019-11-22",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sekisuichemical.com/news/2019/__icsFiles/afieldfile/2019/06/17/190617_en1.pdf",
+     "title": "Notice concerning the acquisition of AIM Aerospace Group",
+     "publisher": "Sekisui Chemical",
+     "date": "2019-06-17",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.libertyhallcapital.com/wp-content/uploads/2019/06/Liberty-Hall-PR-Project-Mariner.pdf",
+     "title": "Liberty Hall Capital Partners Announces Sale of AIM Aerospace to Sekisui Chemical Group",
+     "publisher": "Liberty Hall Capital Partners",
+     "date": "2019-06-17",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sekisui-corp.com/history/2019/",
+     "title": "AIM Aerospace joins Sekisui America",
+     "publisher": "Sekisui America",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Version 1 id kept. Version 1 left the value unallocated; version 2 credits the full $510 million cash price (subject to adjustments) to Washington under the target-headquarters rule. AIM Aerospace was based in Renton, Washington, with plants in Washington and Orange City, Iowa. Completed November 2019 and renamed SEKISUI Aerospace. The version 1 Sekisui Chemical release links no longer load and have no Wayback copy.",
-   "notes_ja": "バージョン1のIDを維持。バージョン1では金額を州に配分していなかったが、バージョン2では本社所在地ルールにより現金5億1,000万ドル（調整前）全額をワシントン州に計上。AIMエアロスペースの本拠はワシントン州レントンで、同州とアイオワ州オレンジシティに工場を持つ。2019年11月に完了し、積水エアロスペースに社名変更。バージョン1で参照した積水化学のリリースURLは現在読み込めず、Wayback Machineにも保存がない。"
+   "notes": "The buyer and seller disclosed approximately $510 million in cash for all shares, subject to adjustments. AIM Aerospace was based in Renton, Washington, and operated plants in Washington and Orange City, Iowa. The deal closed November 21, 2019.",
+   "notes_ja": "買い手と売り手は、全株式の取得対価を調整前で約5億1,000万ドルの現金と公表した。AIM Aerospaceはワシントン州レントンに本社を置き、同州とアイオワ州オレンジシティに工場を有していた。買収は2019年11月21日に完了した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added working buyer and seller documents for announced cash value, headquarters and completion."
+   }
   },
   {
    "id": "mn-kurita-us-water-2019",
@@ -2844,10 +3204,10 @@
    "target": "U.S. Water Services, Inc. (Global Water Services Holding Company)",
    "partners": null,
    "state_code": "MN",
-   "city": null,
-   "lat": 46.7296,
-   "lon": -94.6859,
-   "geo_precision": "state",
+   "city": "St. Michael",
+   "lat": 45.20996,
+   "lon": -93.66496,
+   "geo_precision": "city",
    "project_en": "Acquisition of U.S. Water Services from ALLETE",
    "project_ja": "ALLETEからの米ユーエス・ウォーター・サービシズの買収",
    "sector_naics2": "32",
@@ -2864,8 +3224,8 @@
    "announce_date": "2019-02-08",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2019-03",
-   "status_source": "https://waterworld.com/home/article/14071097/us-water-services-joins-kurita-water-industries-ltd-strengthening-its-integrated-solutions-platform",
+   "status_date": "2019-03-26",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/66756/000006675619000094/R9.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2906,11 +3266,45 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://investor.allete.com/node/20001/pdf",
+     "title": "ALLETE Announces Sale of U.S. Water Services",
+     "publisher": "ALLETE",
+     "date": "2019-02-08",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent",
+      "value"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/66756/000006675619000094/R9.htm",
+     "title": "ALLETE Form 10-Q, acquisitions and divestitures",
+     "publisher": "ALLETE",
+     "date": "2019-08-08",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "$270 million (about ¥29.4 billion as stated by Kurita) paid to ALLETE Enterprises for U.S. Water Services, a Minnesota water-treatment chemicals and equipment company; closed in late March 2019. Kurita gives the head office only as Minnesota, so the record is placed at state level. The primary release was read from its Wayback Machine copy.",
-   "notes_ja": "ALLETEエンタープライズに2億7,000万ドル（栗田工業公表では約294億円）を支払い、ミネソタ州の水処理薬品・装置会社ユーエス・ウォーター・サービシズを取得。2019年3月下旬に完了。栗田工業は本社所在地をミネソタ州とのみ記載しているため州レベルで位置付けた。一次資料はWayback Machineの保存版で確認。"
+   "notes": "ALLETE announced $270 million in cash for the sale of U.S. Water Services, headquartered in St. Michael, Minnesota. ALLETE’s quarterly filing reports the sale closed on March 26, 2019.",
+   "notes_ja": "アリートは、ミネソタ州セントマイケルに本社を置くU.S. Water Servicesを2億7,000万ドルの現金で売却すると発表した。同社の四半期報告書によると、取引は2019年3月26日に完了した。",
+   "city_ja": "セントマイケル",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Used the seller release for the target’s city and its regulatory filing for the exact closing date."
+   }
   },
   {
    "id": "ca-kurita-avista-2019",
@@ -3086,9 +3480,9 @@
    "target": "Gaming Partners International Corporation",
    "partners": null,
    "state_code": "NV",
-   "city": "Las Vegas",
-   "lat": 36.1699,
-   "lon": -115.1398,
+   "city": "North Las Vegas",
+   "lat": 36.19886,
+   "lon": -115.1175,
    "geo_precision": "city",
    "project_en": "Acquisition of Gaming Partners International (casino chips and table supplies)",
    "project_ja": "カジノ用チップ・テーブル用品メーカー、ゲーミング・パートナーズ・インターナショナルの買収",
@@ -3174,11 +3568,41 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/918580/000114420419015943/tv515018_10k.htm",
+     "title": "Gaming Partners International Corporation 2018 Form 10-K",
+     "publisher": "Gaming Partners International Corporation",
+     "date": "2019-03-28",
+     "type": "primary",
+     "supports": [
+      "location",
+      "date"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.angelplayingcards.com/company/",
+     "title": "エンゼルグループの会社情報",
+     "publisher": "Angel Group",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Cash merger at $13.75 per share, a transaction value of about $110 million, for Las Vegas-based GPIC. Angel is a Kyoto casino playing-card maker. The Japanese name エンゼルグループ株式会社 (formerly エンゼルプレイングカード株式会社) comes from the national corporate-number registry listing, not the company's own site. Completed May 1, 2019.",
-   "notes_ja": "ラスベガスのGPICを1株13.75ドルの現金合併で取得（取引総額約1億1,000万ドル）。エンゼルは京都のカジノ用トランプメーカー。和名エンゼルグループ株式会社（旧エンゼルプレイングカード株式会社）は法人番号公表サイトの掲載情報によるもので、同社サイトでは未確認。2019年5月1日に完了。"
+   "notes": "Angel Holdings Godo Kaisha acquired all shares of GPIC, headquartered in North Las Vegas, Nevada, in a $13.75-per-share cash merger valued at approximately $110 million. The deal closed May 1, 2019. Angel Group’s corporate site confirms its Kyoto headquarters and current Japanese name.",
+   "notes_ja": "エンゼルグループホールディングス合同会社は、ネバダ州ノースラスベガスに本社を置くGPICの全株式を、1株13.75ドル、総額約1億1,000万ドルの現金対価で取得した。合併は2019年5月1日に完了した。エンゼルグループの公式サイトで京都の本社と現在の社名を確認した。",
+   "city_ja": "ノースラスベガス",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Corrected the municipality from Las Vegas to North Las Vegas and verified the Japanese parent name on its own website."
+   }
   },
   {
    "id": "ca-takeda-maverick-2021",
@@ -3296,7 +3720,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2018-07",
-   "status_source": "https://techcrunch.com/2018/07/02/quartz-sold-to-japanese-firm-110-million/",
+   "status_source": "https://www.uzabase.com/jp/info/jp-withdrawal-from-quartz-business/",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3338,11 +3762,29 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.uzabase.com/jp/info/jp-withdrawal-from-quartz-business/",
+     "title": "Quartz事業からの撤退および代表取締役CEOの交代について",
+     "publisher": "Uzabase",
+     "date": "2020-11-09",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Uzabase valued the New York-based outlet at $75 million to $110 million in cash and stock, depending on Quartz's 2018 performance; the guaranteed minimum is recorded: up to USD 110 million including the performance-based payment. The completion date is not confirmed in the opened sources. Uzabase sold Quartz to its management in 2020.",
-   "notes_ja": "ユーザベースはニューヨークを拠点とするクオーツの評価額を、2018年の業績に応じて現金と株式で7,500万〜1億1,000万ドルとした。保証された最低額を計上（業績連動分を含め最大1億1,000万ドル）。確認した資料で完了日は未確認。ユーザベースは2020年にクオーツを経営陣に売却。"
+   "notes": "Uzabase valued the New York-based outlet at $75 million to $110 million in cash and stock, depending on 2018 performance. The guaranteed minimum is recorded. Uzabase confirmed it acquired 100% in July 2018, and transferred Quartz to a management-controlled company in 2020.",
+   "notes_ja": "ユーザベースはニューヨークを拠点とするクオーツの取得対価を、2018年の業績に応じて現金と株式で7,500万ドルから1億1,000万ドルとした。計上額は最低保証額。ユーザベースは2018年7月に完全子会社化し、2020年に経営陣が支配する会社に譲渡した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Cited primary confirmation that the purchase closed in July 2018. Reporting differs on the exact day, so the month is retained."
+   }
   },
   {
    "id": "tx-daiwa-house-castlerock-2021",
@@ -3360,7 +3802,7 @@
    "project_ja": "住宅建設会社キャッスルロック・コミュニティーズの持分80%の取得",
    "sector_naics2": "23",
    "record_kind": "acquisition",
-   "value_usd_m": 400,
+   "value_usd_m": 402,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -3368,11 +3810,11 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 80,
-   "jp_value_usd_m": 400,
+   "jp_value_usd_m": 402,
    "announce_date": "2021-08-10",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2021-09-03",
+   "status_date": "2021-09-02",
    "status_source": "https://www.daiwahouse.com/English/about/release/pdf/release_20210903e.pdf",
    "jobs_announced": null,
    "supersedes": null,
@@ -3415,11 +3857,31 @@
       "location"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.daiwahouse.com/English/about/release/pdf/release_20210810e.pdf",
+     "title": "Notification of Acquisition of Equity Interests in CastleRock Communities",
+     "publisher": "Daiwa House Industry",
+     "date": "2021-08-10",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "80% interest in Houston-headquartered CastleRock Communities at a reported $500 million valuation, implying about $400 million. The price comes from a single trade publisher; Daiwa House's release confirms the acquisition and completion but does not state a price. Completed September 2021.",
-   "notes_ja": "ヒューストンに本社を置くキャッスルロック・コミュニティーズの持分80%を、報道ベースの評価額5億ドルで取得（約4億ドル相当）。価格は業界紙1社の報道のみで、大和ハウスの発表は買収と完了を確認するが価格を記載していない。2021年9月に完了。"
+   "notes": "Daiwa House announced approximately $402 million of consideration for 80% of CastleRock and separately estimated $6 million in advisory and other expenses. HousingWire reported about $400 million. Daiwa House funded the entire equity purchase, which closed September 2, 2021, U.S. Central time.",
+   "notes_ja": "大和ハウス工業が公表した80％持分の取得対価は約4億200万ドルで、別途、助言手数料など約600万ドルを見込んだ。HousingWireは約4億ドルと報じた。持分の取得対価は全額大和ハウス工業が負担し、取得は米国中部時間の2021年9月2日に完了した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Replaced the press estimate with the disclosed equity consideration, excluded advisory costs, and used the local closing date."
+   }
   },
   {
    "id": "ca-zensho-afc-2018",

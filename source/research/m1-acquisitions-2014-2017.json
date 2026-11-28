@@ -474,7 +474,13 @@
    ],
    "confidence": "medium",
    "notes": "Rakuten announced approximately $1 billion for all voting stock and later reported $981 million at closing.",
-   "notes_ja": "楽天は全議決権株式の取得を約10億ドルで発表し、買収完了時に9億8,100万ドルと報告。"
+   "notes_ja": "楽天は全議決権株式の取得を約10億ドルで発表し、買収完了時に9億8,100万ドルと報告。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened the Rakuten announcement, Japanese closing notice and TechCrunch. Confirmed $1 billion announcement, full voting stake and San Francisco allocation."
+   }
   },
   {
    "id": "tx-ajinomoto-windsor-2014",
@@ -891,8 +897,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "Rakuten's $300 million bought an 11.9% stake. Other participants brought the full Series E round to $530 million. The recorded value is Rakuten's purchase price for the stake.",
-   "notes_ja": "楽天は3億ドルを出資し、11.9％の株式を取得。他の出資者を含むシリーズEの調達総額は5億3,000万ドル。記録額は楽天の持分取得対価。"
+   "notes": "Rakuten's $300 million bought an 11.9% stake. Other participants brought the full Series E round to $530 million. The recorded value is Rakuten's purchase price for the stake. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "楽天は3億ドルを出資し、11.9％の株式を取得。他の出資者を含むシリーズEの調達総額は5億3,000万ドル。記録額は楽天の持分取得対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ny-sony-orchard-2015",
@@ -996,8 +1008,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The March 17 financial results first disclosed $200 million for the remaining 49%. Sony later reported $185 million at closing. Sony Music previously held 51% under equity-method accounting and consolidated the company at closing. This is a buyout of the remaining shares, so the recorded value is the price for the 49% acquired in this event, not the whole-company value.",
-   "notes_ja": "3月17日の決算発表で残存持分49％の取得対価を約2億ドルと初公表。完了時の対価は1億8,500万ドル。ソニー・ミュージックは従来の持分51％を持分法で処理し、取得完了時に連結子会社化。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した49%の対価。"
+   "notes": "The March 17 financial results first disclosed $200 million for the remaining 49%. Sony later reported $185 million at closing. Sony Music previously held 51% under equity-method accounting and consolidated the company at closing. This is a buyout of the remaining shares, so the recorded value is the price for the 49% acquired in this event, not the whole-company value. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "3月17日の決算発表で残存持分49％の取得対価を約2億ドルと初公表。完了時の対価は1億8,500万ドル。ソニー・ミュージックは従来の持分51％を持分法で処理し、取得完了時に連結子会社化。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した49%の対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "oh-rakuten-overdrive-2015",
@@ -1007,9 +1025,9 @@
    "target": "OverDrive Holdings, Inc.",
    "partners": null,
    "state_code": "OH",
-   "city": "Cleveland",
-   "lat": 41.4993,
-   "lon": -81.6944,
+   "city": "Garfield Heights",
+   "lat": 41.417,
+   "lon": -81.60596,
    "geo_precision": "city",
    "project_en": "OverDrive Holdings, Inc. acquisition",
    "project_ja": "OverDrive Holdings, Inc.の買収",
@@ -1028,7 +1046,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2015-04-27",
-   "status_source": "https://global.rakuten.com/corp/investors/assets/doc/documents/ar_2015_all.pdf",
+   "status_source": "https://global.rakuten.com/corp/news/press/2015/0428_01.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1072,11 +1090,42 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://company.overdrive.com/2013/04/09/overdrive-announces-opening-of-world-headquarters/",
+     "title": "OverDrive Announces Opening of World Headquarters",
+     "publisher": "OverDrive",
+     "date": "2013-04-09",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://global.rakuten.com/corp/news/press/2015/0428_01.html",
+     "title": "Rakuten Completes Acquisition of OverDrive",
+     "publisher": "Rakuten",
+     "date": "2015-04-28",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Announced cash price for all shares was approximately $410 million.",
-   "notes_ja": "発表時の全株式取得対価は現金約4億1,000万ドル。"
+   "notes_ja": "発表時の全株式取得対価は現金約4億1,000万ドル。",
+   "city_ja": "ガーフィールドハイツ",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Used the target’s exact headquarters municipality within greater Cleveland and the buyer’s April 27 closing evidence."
+   }
   },
   {
    "id": "wi-fujifilm-cellulardynamics-2015",
@@ -1800,8 +1849,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing.",
-   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。"
+   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "mo-panasonic-hussmann-2015",
@@ -1853,7 +1908,7 @@
      "archived_url": null
     },
     {
-     "url": "https://news.panasonic.com/jp/press/jn151221-4",
+     "url": "https://news.panasonic.com/jp/press/jn151221-7",
      "title": "ハスマン社の買収（子会社化）に関するお知らせ",
      "publisher": "Panasonic",
      "date": "2015-12-21",
@@ -1904,12 +1959,18 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20250914075904/https://news.panasonic.com/global/press/data/2015/12/en151221-8/en151221-8-1.pdf"
     }
    ],
    "confidence": "high",
    "notes": "Panasonic disclosed $1.545 billion for the shares plus separate advisory fees.",
-   "notes_ja": "パナソニックは株式取得額を15億4,500万ドルと公表。助言費用等は別途。"
+   "notes_ja": "パナソニックは株式取得額を15億4,500万ドルと公表。助言費用等は別途。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added a snapshot listed by the Wayback availability service; direct archive retrieval could not be verified here. Restored the Japanese disclosure at the corrected company URL."
+   }
   },
   {
    "id": "pa-bridgestone-pepboys-dec24-2015",
@@ -2099,15 +2160,15 @@
    "announce_date": "2016-03-14",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2016-09",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/313838/000090342317000392/fina.htm",
+   "status_date": "2016-09-30",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/313838/000115752316006805/a51430836.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sony.com/en/SonyInfo/News/Press/201603/16-0315E/",
+     "url": "https://www.sony.com/en/SonyInfo/IR/news/20160315E.pdf",
      "title": "Sony and Jackson Estate Reach Agreement for Sony to Acquire Remaining Half of Sony/ATV Music Publishing",
      "publisher": "Sony and the Estate of Michael Jackson",
      "date": "2016-03-14",
@@ -2144,11 +2205,30 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/313838/000115752316006805/a51430836.htm",
+     "title": "Sony and Jackson Estate announce closing of remaining 50% purchase",
+     "publisher": "Sony and Estate of Michael Jackson",
+     "date": "2016-09-30",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Sony purchased a further 50%, bringing its ownership to 100%. The $750 million aggregate included $17 million of prior distribution commitments. The ledger uses $733 million in equity consideration. This is a buyout of the remaining shares, so the recorded value is the price for the 50% acquired in this event, not the whole-company value.",
-   "notes_ja": "ソニーは残る50％の持分を取得し、完全子会社化。総支払額7億5,000万ドルには既に約束していた1,700万ドルの分配金を含む。台帳では持分取得対価の7億3,300万ドルを計上。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した50%の対価。"
+   "notes": "Sony purchased a further 50%, bringing its ownership to 100%. The $750 million aggregate included $17 million of prior distribution commitments. The ledger uses $733 million in equity consideration. This is a buyout of the remaining shares, so the recorded value is the price for the 50% acquired in this event, not the whole-company value. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "ソニーは残る50％の持分を取得し、完全子会社化。総支払額7億5,000万ドルには既に約束していた1,700万ドルの分配金を含む。台帳では持分取得対価の7億3,300万ドルを計上。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した50%の対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage. Added September 30 closing date and a working copy of the joint announcement confirming $733 million plus separately committed distributions."
+   }
   },
   {
    "id": "tx-ntt-dellservices-2016",
@@ -2596,8 +2676,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Dentsu's financial statements report ¥101.218 billion cash for 68.3% of voting equity. The reported $869 million is a convenience translation. The ledger applies the Federal Reserve announcement-day rate of ¥102.53 per dollar. Trade coverage estimated over $1 billion without a matching stake-level price breakdown.",
-   "notes_ja": "電通の財務諸表では、議決権の68.3％に対する現金対価は1,012億1,800万円。8億6,900万ドルは参考換算額。本台帳では発表日の米連邦準備制度公表レート（1ドル＝102.53円）で換算。業界報道は10億ドル超と推定したが、取得持分に対応する内訳は不明。"
+   "notes": "Dentsu's financial statements report ¥101.218 billion cash for 68.3% of voting equity. The reported $869 million is a convenience translation. The ledger applies the Federal Reserve announcement-day rate of ¥102.53 per dollar. Trade coverage estimated over $1 billion without a matching stake-level price breakdown. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "電通の財務諸表では、議決権の68.3％に対する現金対価は1,012億1,800万円。8億6,900万ドルは参考換算額。本台帳では発表日の米連邦準備制度公表レート（1ドル＝102.53円）で換算。業界報道は10億ドル超と推定したが、取得持分に対応する内訳は不明。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ca-renesas-intersil-2016",
@@ -3159,7 +3245,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2017-04-03",
-   "status_source": "https://kitaishihon.s3.isk01.sakurastorage.jp/IrLibrary/6201_securities_2017_43a0.pdf",
+   "status_source": "https://links.sgx.com/FileOpen/Final%20Offering%20Circular%20%28Toyota%29.ashx?App=Prospectus&FileID=37383",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3193,19 +3279,6 @@
      "archived_url": null
     },
     {
-     "url": "https://kitaishihon.s3.isk01.sakurastorage.jp/IrLibrary/6201_securities_2017_43a0.pdf",
-     "title": "豊田自動織機 有価証券報告書",
-     "publisher": "Toyota Industries",
-     "date": "2018",
-     "type": "primary",
-     "supports": [
-      "status",
-      "value",
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
      "url": "https://www.toyota-shokki.co.jp/news/2017/02/03/004228/",
      "title": "北米で物流ソリューション事業強化",
      "publisher": "Toyota Industries",
@@ -3216,11 +3289,44 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://links.sgx.com/FileOpen/Final%20Offering%20Circular%20%28Toyota%29.ashx?App=Prospectus&FileID=37383",
+     "title": "Toyota Industries offering circular, business combinations",
+     "publisher": "Toyota Industries (SGX filing)",
+     "date": "2019-03-29",
+     "type": "primary",
+     "supports": [
+      "status",
+      "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.toyota-industries.com/news/2017/02/03/004983/index.html",
+     "title": "Toyota Industries to Acquire Bastian Solutions LLC",
+     "publisher": "Toyota Industries",
+     "date": "2017-02-03",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
    "notes": "The U.S. subsidiary announcement was dated February 2, followed by the Japanese release February 3. Toyota Industries acquired all voting equity.",
-   "notes_ja": "米国子会社は2月2日、日本では2月3日に発表。豊田自動織機は議決権のある持分を全て取得。"
+   "notes_ja": "米国子会社は2月2日、日本では2月3日に発表。豊田自動織機は議決権のある持分を全て取得。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Replaced the unavailable report mirror with the company’s Singapore Exchange circular confirming April 3 closing. Added the company’s $260 million announcement identifying Indianapolis headquarters."
+   }
   },
   {
    "id": "ny-softbank-fortress-2017",
@@ -3828,8 +3934,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Initial coverage reported a $360 million round. Guardant's prospectus itemizes $320.4 million in Series E proceeds, of which $287.7 million was from SoftBank affiliates. The purchase agreement's September adjustment brought SoftBank to 35% of fully diluted capital. The parallel overseas joint venture is outside this deal.",
-   "notes_ja": "当初の報道では調達総額は3億6,000万ドル。ガーダントの目論見書ではシリーズEの総受取額は3億2,040万ドルで、うちソフトバンクグループ関連会社からの出資は2億8,770万ドル。9月の契約に基づく調整後の完全希薄化ベース持分は35％。別途発表の海外合弁は含まない。"
+   "notes": "Initial coverage reported a $360 million round. Guardant's prospectus itemizes $320.4 million in Series E proceeds, of which $287.7 million was from SoftBank affiliates. The purchase agreement's September adjustment brought SoftBank to 35% of fully diluted capital. The parallel overseas joint venture is outside this deal. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "当初の報道では調達総額は3億6,000万ドル。ガーダントの目論見書ではシリーズEの総受取額は3億2,040万ドルで、うちソフトバンクグループ関連会社からの出資は2億8,770万ドル。9月の契約に基づく調整後の完全希薄化ベース持分は35％。別途発表の海外合弁は含まない。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ca-konicaminolta-ambry-2017",
@@ -3982,7 +4094,7 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20260317123919/https://globalaginvesting.com/marubeni-eyes-china-market-170m-u-s-beef-acquisition/"
     },
     {
      "url": "https://www.irwebcasting.com/20191002/2/fa209ae90f/media/191002_marubeni_en_1.pdf",
@@ -4000,7 +4112,13 @@
    ],
    "confidence": "medium",
    "notes": "Marubeni disclosed the deal on July 20. Independent deal reporting dates closing July 18 and describes the $170 million figure as including liabilities.",
-   "notes_ja": "丸紅の公表日は7月20日。取引報道によると完了日は7月18日で、取引額1億7,000万ドルには負債を含む。"
+   "notes_ja": "丸紅の公表日は7月20日。取引報道によると完了日は7月18日で、取引額1億7,000万ドルには負債を含む。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added a snapshot listed by the Wayback availability service; direct archive retrieval could not be verified here."
+   }
   },
   {
    "id": "tx-sony-funimation-2017",
@@ -4030,8 +4148,8 @@
    "announce_date": "2017-07-31",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2017-10",
-   "status_source": "https://www.sony.co.jp/SonyInfo/IR/library/101_ogm_J_all.pdf",
+   "status_date": "2017-10-10",
+   "status_source": "https://www.sony.com/SonyInfo/IR/library/presen/er/17q3_supplement.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -4076,11 +4194,29 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sony.com/SonyInfo/IR/library/presen/er/17q3_supplement.pdf",
+     "title": "Sony supplementary financial results for the quarter ended December 31, 2017",
+     "publisher": "Sony",
+     "date": "2018-02-02",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Sony agreed to pay approximately $143 million for 95%. The implied full-company valuation was $150 million. The founder retained the minority stake.",
-   "notes_ja": "ソニーは95％の持分を約1億4,300万ドルで取得することに合意。会社全体の評価額は約1億5,000万ドル。創業者は少数持分を維持。"
+   "notes": "Sony agreed to pay approximately $143 million for 95%. The implied full-company valuation was $150 million. The founder retained the minority stake. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake. Sony reports an October 10 acquisition date. Funimation publicly confirmed the deal on October 27.",
+   "notes_ja": "ソニーは95％の持分を約1億4,300万ドルで取得することに合意。会社全体の評価額は約1億5,000万ドル。創業者は少数持分を維持。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。 ソニーの決算資料では取得日は10月10日。Funimationは10月27日に買収完了を公表した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage. Used Sony’s October 10 acquisition date and distinguished it from the later public confirmation."
+   }
   },
   {
    "id": "pa-kuraray-calgon-2017",
@@ -4277,8 +4413,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Announced consideration was ¥32 billion for 95%. The ledger uses the Federal Reserve noon rate of ¥111.64 per dollar. The seller's counsel separately confirmed the deal.",
-   "notes_ja": "発表時の取得対価は95％の持分に対して320億円。米連邦準備制度公表の正午レート（1ドル＝111.64円）で換算。売り手の法律顧問も取引を確認。"
+   "notes": "Announced consideration was ¥32 billion for 95%. The ledger uses the Federal Reserve noon rate of ¥111.64 per dollar. The seller's counsel separately confirmed the deal. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "発表時の取得対価は95％の持分に対して320億円。米連邦準備制度公表の正午レート（1ドル＝111.64円）で換算。売り手の法律顧問も取引を確認。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "ca-softbank-uber-2017",
@@ -4391,8 +4533,14 @@
     }
    ],
    "confidence": "medium",
-   "notes": "SoftBank confirmed the tender launch on November 28. The tender result was announced December 28. SoftBank subsequently disclosed a $7.7 billion investment and a 15% holding as of January 18. The price represents SoftBank's own equity purchase and primary investment.",
-   "notes_ja": "ソフトバンクグループは11月28日に公開買付けの開始を確認。12月28日に結果を発表。その後、1月18日時点の出資額を77億ドル、持分を15％と開示。記録額は同社による既存株取得と新株出資の合計。"
+   "notes": "SoftBank confirmed the tender launch on November 28. The tender result was announced December 28. SoftBank subsequently disclosed a $7.7 billion investment and a 15% holding as of January 18. The price represents SoftBank's own equity purchase and primary investment. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
+   "notes_ja": "ソフトバンクグループは11月28日に公開買付けの開始を確認。12月28日に結果を発表。その後、1月18日時点の出資額を77億ドル、持分を15％と開示。記録額は同社による既存株取得と新株出資の合計。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+   }
   },
   {
    "id": "nc-tokaicarbon-sglgraphite-2017",
