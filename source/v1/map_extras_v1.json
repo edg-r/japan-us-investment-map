@@ -1,0 +1,341 @@
+{
+ "as_of": "2026-10-29",
+ "total_usd_m": 41036,
+ "records": {
+  "al-mazda-toyota-huntsville-2311": {
+   "year": "2022",
+   "origin_label": "Hiroshima area (Fuchu headquarters)",
+   "caveat": "Whole joint venture facility cost counted once, not $2.311B for each parent and not proven Japanese equity/cash contribution."
+  },
+  "ak-unisea-dock-2015": {
+   "year": null,
+   "origin_label": "Tokyo",
+   "caveat": "Company says OVER $20m invested in2015."
+  },
+  "AZ-fujifilm-mesa-2022": {
+   "year": "2022",
+   "origin_label": "Tokyo",
+   "caveat": "Facility-specific $88m completed expansion, not the company's total Arizona investment."
+  },
+  "AZ-panasonic-blueyonder-2021-unallocated": {
+   "year": "2021",
+   "origin_label": "Kadoma",
+   "caveat": "UNALLOCATED GLOBAL DEAL: Panasonic announced USD5,600m for the remaining shares and USD7,100m acquisition funding including debt repayment."
+  },
+  "ar-nucoryamato-sheetpiling": {
+   "year": null,
+   "origin_label": "Himeji",
+   "caveat": "Whole joint venture project total, not Japanese equity contribution."
+  },
+  "CA-hitachi-globallogic-2021-unallocated": {
+   "year": "2021",
+   "origin_label": "Tokyo",
+   "caveat": "UNALLOCATED GLOBAL DEAL: $8,500m equity value; $9,600m total acquisition cost including repayment of debt."
+  },
+  "CA-honda-firstelement-2014": {
+   "year": "2014",
+   "origin_label": "Tokyo",
+   "caveat": "The $13.8m is Honda's financial assistance for stations throughout California, not total station construction cost."
+  },
+  "CO-terumo-douglas-2022": {
+   "year": "2022",
+   "origin_label": "Tokyo",
+   "caveat": "Facility-specific $250m completed plant investment, not all Colorado investment."
+  },
+  "ct-indeed-stamford-2017": {
+   "year": "2017",
+   "origin_label": "Tokyo",
+   "caveat": "Site-specific announced company project total, not completed spending."
+  },
+  "de-fujifilm-inkjet-2022": {
+   "year": "2022",
+   "origin_label": "Tokyo",
+   "caveat": "Specific second facility investment, not the $47m-plus cumulative two-facility total also cited in release."
+  },
+  "dc-mori-601mass-2022": {
+   "year": "2022",
+   "origin_label": "Tokyo",
+   "caveat": "Whole property gross sales price, not seller net proceeds or new construction spending."
+  },
+  "fl-noven-miami-2024": {
+   "year": "2024",
+   "origin_label": "Tosu",
+   "caveat": "County-approved project commitment, not verified paid expenditure. $39.3M is private project capital expenditure, separate from $709,420 potential county incentives."
+  },
+  "fl-softbank-lumu-2021": {
+   "year": "2021",
+   "origin_label": "Tokyo",
+   "caveat": "Completed round total was $7.5M, but SoftBank-specific contribution is undisclosed and is not assigned a number."
+  },
+  "ga-kubota-gainesville-2022": {
+   "year": "2022",
+   "origin_label": "Osaka",
+   "caveat": "Separate loader building project, planned operational in 2024."
+  },
+  "ga-mhi-pooler-2026": {
+   "year": "2026",
+   "origin_label": "Tokyo",
+   "caveat": "October 2026 expansion only, not original 2009-2010 facility investment."
+  },
+  "hi-mitsui-halepuna-2019": {
+   "year": "2019",
+   "origin_label": "Tokyo",
+   "caveat": "Described only as a multimillion-dollar transformation, so no exact value is assigned."
+  },
+  "hi-resorttrust-kahala-2014": {
+   "year": "2014",
+   "origin_label": "Nagoya",
+   "caveat": "Completed-acquisition company release reports $290m on October14,2014."
+  },
+  "ID-sakae-office-2017": {
+   "year": "2017",
+   "origin_label": "Tokyo",
+   "caveat": "No corporate investment amount is disclosed."
+  },
+  "IL-ntt-itasca-2020": {
+   "year": "2022",
+   "origin_label": "Tokyo",
+   "caveat": "Historical 2020 program commitment, not a current full-campus valuation."
+  },
+  "IL-tokyo-century-ntt-equity-2024": {
+   "year": "2024",
+   "origin_label": "Tokyo",
+   "caveat": "Amount undisclosed."
+  },
+  "IN-toyota-princeton-bev-2024": {
+   "year": "2024",
+   "origin_label": "Toyota",
+   "caveat": "Project-specific $1.4 billion announcement."
+  },
+  "IA-spiber-clinton-2020": {
+   "year": "2020",
+   "origin_label": "Tsuruoka",
+   "caveat": "The 2021 City of Clinton project table reports $105m business capital investment, superseding the initial $101.4m 20 November 2020 city announcement for the same project (https://cityofclintoniowa.civicweb.net/document/33511/)."
+  },
+  "ks-panasonic-desoto": {
+   "year": null,
+   "origin_label": "Moriguchi",
+   "caveat": "Approximate announced capital investment, not verified completed expenditure or Japan-origin financing."
+  },
+  "ky-astemo-berea-2023": {
+   "year": "2023",
+   "origin_label": "Tokyo",
+   "caveat": "Amount covers this Berea expansion only."
+  },
+  "ky-toyota-paint-2024": {
+   "year": "2024",
+   "origin_label": "Toyota",
+   "caveat": "Project announcement, scheduled to open 2027; not realized expenditure."
+  },
+  "la-bluepoint-ammonia": {
+   "year": "2025",
+   "origin_label": "Tokyo",
+   "caveat": "Approximately $4bn is the WHOLE joint venture project including the US partner."
+  },
+  "me-aqua-ventus-2020": {
+   "year": "2020",
+   "origin_label": "Tokyo",
+   "caveat": "Joint venture project total; Mitsubishi subsidiary share and Japanese-funded portion undisclosed."
+  },
+  "md-shimadzu-innovation-2015": {
+   "year": "2015",
+   "origin_label": "Kyoto",
+   "caveat": "Planned investment over five years; source does not establish full completion or final spending."
+  },
+  "ma-olympus-westborough-2021": {
+   "year": "2021",
+   "origin_label": "Hachioji",
+   "caveat": "Local facility total described as nearly $45 million."
+  },
+  "ma-otsuka-jnana-2024": {
+   "year": "2024",
+   "origin_label": "Tokyo",
+   "caveat": "Boston is the target headquarters landing marker. $800 million is the company acquisition price, not geographically allocated Massachusetts investment; exclude from state sums."
+  },
+  "MI-ntt-secure24-acquisition-2018": {
+   "year": "2018",
+   "origin_label": "Tokyo",
+   "caveat": "Southfield is the target's headquarters, not the geographic scope of an allocated purchase price."
+  },
+  "MI-toyota-battery-lab-2023": {
+   "year": "2023",
+   "origin_label": "Toyota",
+   "caveat": "Michigan's announcement gives $47.7 million; Toyota rounded this to nearly $50 million."
+  },
+  "MN-daikin-plymouth-rd-2025": {
+   "year": "2025",
+   "origin_label": "Osaka",
+   "caveat": "Separate from Daikin's $30m Solutions & Technical Institute, which the 2026 announcement says complements this laboratory."
+  },
+  "MN-daikin-technical-institute-2026": {
+   "year": "2026",
+   "origin_label": "Osaka",
+   "caveat": "Company release is dated 19 June but dateline and groundbreaking announcement are 18 June 2026."
+  },
+  "ms-yokohama-west-point-2015": {
+   "year": "2015",
+   "origin_label": "Hiratsuka",
+   "caveat": "Completed opening in 2015 falls inside study window although groundbreaking and original announcement were in 2013."
+  },
+  "MO-ajinomoto-joplin-2017": {
+   "year": "2017",
+   "origin_label": "Tokyo",
+   "caveat": "Company retrospective reports about $50.1m invested and operation starting November 2017."
+  },
+  "MT-pastamontana-line-2017": {
+   "year": "2017",
+   "origin_label": "Tokyo",
+   "caveat": "$6.5m is the 2017 line, not the pre-window 2000 acquisition or all historical spending."
+  },
+  "ne-kawasaki-lincoln": {
+   "year": "2024",
+   "origin_label": "Akashi",
+   "caveat": "President Mike Boyle testified in 2024 that the $200m Lincoln expansion was announced in 2021."
+  },
+  "NV-panasonic-reno-2021": {
+   "year": "2021",
+   "origin_label": "Kadoma",
+   "caveat": "Primary release describes investment but gives no dollar value."
+  },
+  "nh-fujifilm-dimatix-presence": {
+   "year": null,
+   "origin_label": "Tokyo",
+   "caveat": "Operational presence only."
+  },
+  "nj-astellas-iveric-2023": {
+   "year": "2023",
+   "origin_label": "Tokyo",
+   "caveat": "Company acquisition price is unallocated geographically."
+  },
+  "nm-fujitsu-nmsu-testbed": {
+   "year": "2025",
+   "origin_label": "Kawasaki",
+   "caveat": "Research collaboration memorandum with no Fujitsu dollar commitment disclosed."
+  },
+  "nm-fujitsu-quantum": {
+   "year": "2026",
+   "origin_label": "Kawasaki",
+   "caveat": "No financial commitment disclosed."
+  },
+  "ny-sumitomo-tonawanda-2016": {
+   "year": "2016",
+   "origin_label": "Kobe",
+   "caveat": "Site-specific 2016 announcement."
+  },
+  "nc-fujifilm-holly-springs-3200": {
+   "year": "2025",
+   "origin_label": "Tokyo",
+   "caveat": "Full planned $3.2B campus scope, not completed capex."
+  },
+  "nc-toyota-liberty-13900": {
+   "year": "2025",
+   "origin_label": "Toyota",
+   "caveat": "Opening release restates full $13.9B investment scope accumulated through earlier announcements, including the 2023 expansion."
+  },
+  "nd-yamabiko-crary-westfargo": {
+   "year": null,
+   "origin_label": "Ome",
+   "caveat": "Legacy investment: ECHO acquisition predates the 2014 study window."
+  },
+  "OH-honda-ev-hub-retooling-2025": {
+   "year": "2025",
+   "origin_label": "Tokyo",
+   "caveat": "The amount is a lower bound: Honda said OVER $1 billion across three Ohio facilities."
+  },
+  "ok-mitsubishi-pci": {
+   "year": "2026",
+   "origin_label": "Tokyo",
+   "caveat": "Global base purchase price is USD1,400m for 100% equity, subject to closing adjustments."
+  },
+  "or-ntt-sunpower-2019": {
+   "year": null,
+   "origin_label": "Tokyo",
+   "caveat": "Entire price relates to the Hillsboro property transaction, not all later data center construction."
+  },
+  "pa-nippon-mon-valley-2025": {
+   "year": null,
+   "origin_label": "Tokyo",
+   "caveat": "Latest Mon Valley site-group commitment replaces earlier nested $1 billion modernization pledge."
+  },
+  "ri-toray-cogeneration-2014": {
+   "year": "2014",
+   "origin_label": "Tokyo",
+   "caveat": "Local project total includes National Grid program funds; Toray share and Japanese-origin financing are not disclosed."
+  },
+  "sc-toray-moore-2014": {
+   "year": "2014",
+   "origin_label": "Tokyo",
+   "caveat": "Announced decade-long commitment, not verified completed expenditure."
+  },
+  "sd-etria-mitchell": {
+   "year": "2024",
+   "origin_label": "Yokohama",
+   "caveat": "Existing Japanese-owned manufacturing operation included in business integration."
+  },
+  "tn-denso-maryville-2017": {
+   "year": "2017",
+   "origin_label": "Kariya",
+   "caveat": "2017 expansion commitment only, not DENSO lifetime Tennessee investment."
+  },
+  "tn-nttdata-nashville-2021": {
+   "year": "2021",
+   "origin_label": "Tokyo",
+   "caveat": "Local center investment, not NTT nationwide spending."
+  },
+  "tx-daikin-waller": {
+   "year": "2017",
+   "origin_label": "Osaka",
+   "caveat": "Use the later company memorandum value of $500m in place of the approximately $450m in the May 25, 2017 opening release."
+  },
+  "tx-toyota-sanantonio-drivetrain": {
+   "year": "2024",
+   "origin_label": "Toyota",
+   "caveat": "Incremental announced expansion, not Toyota cumulative Texas investment."
+  },
+  "UT-nippn-utahflour-2023": {
+   "year": "2023",
+   "origin_label": "Tokyo",
+   "caveat": "$25m is NIPPN's stated equity investment, not the entire mill's project cost or a 100% acquisition price."
+  },
+  "vt-omron-onlogic-2026": {
+   "year": "2026",
+   "origin_label": "Kyoto",
+   "caveat": "Global enterprise acquisition price is unallocated."
+  },
+  "va-ntt-va3-2016": {
+   "year": "2016",
+   "origin_label": "Tokyo",
+   "caveat": "The $160m is VA3 phase-one facility investment, not the entire multi-building Ashburn campus."
+  },
+  "wa-sekisui-aim-2019": {
+   "year": "2019",
+   "origin_label": "Osaka",
+   "caveat": "June announcement priced the whole multistate group at $510m, subject to adjustments."
+  },
+  "wa-shreit-ivey-2024": {
+   "year": "2024",
+   "origin_label": "Tokyo",
+   "caveat": "Property acquisition from NASH–Holland Boren & Lenora, an existing Sekisui House-associated venture."
+  },
+  "wa-nlm-2023": {
+   "year": "2023",
+   "origin_label": "Kawasaki",
+   "caveat": "The disclosed $1m is the entire financing round, not an investor-specific contribution."
+  },
+  "wv-toyota-hybrid-2025": {
+   "year": "2025",
+   "origin_label": "Toyota",
+   "caveat": "Incremental announced investment, distinct from the company historical $2.8bn-plus plant total."
+  },
+  "WI-kikkoman-jefferson-2024": {
+   "year": "2024",
+   "origin_label": "Noda",
+   "caveat": "The new facility was completed and celebrated its grand opening on 18 September 2026, but $560m remains a planned ten-year investment total in the 23 October 2026 release, not verified completed spending."
+  },
+  "WY-kawasaki-jcoal-demo-2023": {
+   "year": "2023",
+   "origin_label": "Tokyo",
+   "caveat": "No dollar budget disclosed in opened primary source."
+  }
+ }
+}
