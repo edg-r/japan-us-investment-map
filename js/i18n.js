@@ -1,5 +1,8 @@
 /* Interface language: one strings table (en, ja), the URL/localStorage choice,
-   and locale-aware money formatting. Loaded before app.js and downloads.js. */
+   and locale-aware money and date formatting. Loaded before the other scripts.
+   Company, project, city and note text in Japanese comes from the data
+   (parent_ja, project_ja, notes_ja); the tables below are the version 1
+   fallback that scripts/build_data.py also reads. */
 (function () {
   const STORE_KEY = "ji-lang";
   const LANGS = ["en", "ja"];
@@ -8,21 +11,48 @@
     en: {
       // Document and header
       docTitle: "Japanese investment, by state",
-      metaDescription: "Documented investment commitments and transactions involving Japanese firms, by U.S. state, 2014 through 29 October 2026. Not FDI stock.",
-      ogDescription: "One Toyota battery campus in North Carolina is about a third of the documented total. Explore state totals and sourced records, 2014–29 October 2026. Not FDI stock.",
-      ogImageAlt: "Map of documented Japanese investment by U.S. state, with North Carolina leading the recorded totals.",
+      metaDescription: "Documented investment events by Japanese-parented firms, by U.S. state, 2014 to 2026. Not FDI stock.",
+      ogDescription: "Explore state totals and sourced investment events by Japanese-parented firms in the United States, 2014 to 2026. Not FDI stock.",
+      ogImageAlt: "Map of documented Japanese investment by U.S. state.",
       title: "Japanese investment, by state",
-      subHtml: '<span class="sub-detail">Documented commitments and transactions, </span>2014–29 Oct 2026. Not FDI stock.',
+      subHtml: '<span class="sub-detail">Documented investment events by Japanese-parented firms. </span>Not FDI stock.',
       statLabel: "documented subtotal",
+      aboutOpenLabel: "{amount} documented subtotal. {coverage}. Open About these figures.",
+      coverageResearch: "{events} · {states} · USD 50M+ census, {range}",
+      coverageV1: "{events} · {states} · version 1 ledger, {range}",
+      events_one: "{n} event",
+      events_other: "{n} events",
+      rangeYears: "{from} to {to}",
       headlineBattery: "One {company} battery campus in {state} is {fraction} of the total.",
       headlineProject: "One {company} project in {state} is {fraction} of the total.",
+      headlineLargest: "Largest event: {company} in {state}, {amount}.",
+      headlineEmpty: "No events match these filters.",
       fractionThird: "about a third",
+      fractionHalf: "about half",
       fractionPercent: "about {pct}%",
       langToggle: "日本語",
       langToggleTitle: "View this page in Japanese",
       // Header controls
       statesButton: "States",
       companiesButton: "Companies",
+      filtersButton: "Filters",
+      filtersButtonActive: "Filters, {n} active",
+      filtersGroup: "Filters",
+      scopeLabel: "Investment types",
+      scopeAll: "All investments",
+      scopeGreenfield: "Greenfield only",
+      scopeGreenfieldTitle: "Hides acquisitions and stakes, which are credited to the target's headquarters state",
+      yearsLabel: "Years",
+      yearFrom: "From year",
+      yearTo: "To year",
+      yearSep: "to",
+      sectorLabel: "Sector",
+      sectorAll: "All sectors",
+      filtersReset: "Reset",
+      filtersResetLabel: "Reset filters",
+      undatedHidden_one: "{n} undated record is hidden by the year filter.",
+      undatedHidden_other: "{n} undated records are hidden by the year filter.",
+      statusFilters: "Filters updated: {events}, {total}.",
       mapLayers: "Map layers",
       modeHeat: "Heat map",
       modeFlows: "Flows",
@@ -35,11 +65,12 @@
       replayLabel: "Replay flow animation",
       replayTitle: "Replay flows",
       // Map
-      mapHelp: "Arrow keys move between states. Enter opens the records behind the focused state. Escape clears a company selection or closes the detail.",
+      mapHelp: "Arrow keys move to the nearest state in that direction. Enter opens the records behind the focused state. Escape clears a company selection or closes the detail.",
       clearCompany: "Clear company focus",
       showing: "Showing: {name}",
       statusCompany_one: "Showing: {name}, {total}, {n} state.",
       statusCompany_other: "Showing: {name}, {total}, {n} states.",
+      statusState: "{name}: {total}, {records}.",
       statusCleared: "Company focus cleared. Showing all investments.",
       statusAll: "Showing all investments.",
       japan: "Japan",
@@ -52,42 +83,105 @@
       stateLabel: "{code}  {amount}",
       stateHitLabel_one: "{name}, {total}, {n} record",
       stateHitLabel_other: "{name}, {total}, {n} records",
+      flowTipTitle: "{port} to {state}",
+      flowTipMore_one: "and {n} more",
+      flowTipMore_other: "and {n} more",
       // Legend
-      legendTitle: "Amount, log scale",
+      legendTitle: "Documented amount, log scale",
       noStateTotal: "No state total",
+      noRecordsKey: "No events in view",
       widthFollows: "Width follows amount",
       noAmount: "No amount",
+      flowsCombined: "Arcs combine events by Japanese region and state.",
+      flowsHint: "Select a state or company to see its flows.",
       motionNote: "Moving dots show direction of investment, not traced transfers.",
       // Amounts and qualifiers
       notDisclosed: "Not disclosed",
       undisclosed: "Undisclosed",
       atLeast: "At least",
       about: "About",
+      upTo: "Up to",
       atLeastAmount: "At least {amount}",
       aboutAmount: "About {amount}",
+      upToAmount: "Up to {amount}",
       // Tooltips
       records_one: "{n} record",
       records_other: "{n} records",
       tipStateReference: "State reference, {state}",
       tipPlace: "{place}, {state}",
-      // Record chips
-      basisAnnounced: "Announced commitment",
-      basisCompleted: "Completed project",
-      basisAcquisition: "Acquisition",
+      // Status, value basis and kind
       statusAnnounced: "Announced",
-      statusOperating: "Operating",
-      statusCompletedState: "Completed",
-      statusUnknown: "Status unresolved",
+      statusDealAnnounced: "Deal announced",
       statusUnderConstruction: "Under construction",
-      statusLaterClosed: "Later closed",
-      statusCanceled: "Plans later canceled",
-      chipPresence: "Presence only",
-      chipCooperation: "Cooperation",
-      chipOwnership: "Ownership transfer",
+      statusOperating: "Operating",
+      statusClosedDeal: "Deal closed",
+      statusUnconfirmed: "Operation unconfirmed",
+      statusDealUnconfirmed: "Completion unconfirmed",
+      statusCanceled: "Canceled",
+      statusWithdrawn: "Withdrawn",
+      basisAnnouncedTotal: "Announced commitment",
+      basisReportedCost: "Reported cost",
+      basisEquity: "Deal value, equity",
+      basisEnterprise: "Deal value, enterprise",
+      basisUndisclosed: "Value undisclosed",
+      kindGreenfield: "Greenfield",
+      kindExpansion: "Expansion",
+      kindJointVenture: "Joint venture",
+      kindAcquisition: "Acquisition",
+      kindMinorityStake: "Minority stake",
+      kindRealEstate: "Real estate",
+      kindCredited: "{kind} · credited to headquarters state",
+      // State summary
+      summaryStatus: "Status",
+      summaryValue: "Value basis",
+      sumOperating_one: "{n} operating facility",
+      sumOperating_other: "{n} operating facilities",
+      sumUnderConstruction_one: "{n} under construction",
+      sumUnderConstruction_other: "{n} under construction",
+      sumAnnounced_one: "{n} announced project",
+      sumAnnounced_other: "{n} announced projects",
+      sumDealAnnounced_one: "{n} announced deal",
+      sumDealAnnounced_other: "{n} announced deals",
+      sumClosedDeal_one: "{n} closed deal",
+      sumClosedDeal_other: "{n} closed deals",
+      sumUnconfirmed_one: "{n} operation unconfirmed",
+      sumUnconfirmed_other: "{n} operation unconfirmed",
+      sumDealUnconfirmed_one: "{n} completion unconfirmed",
+      sumDealUnconfirmed_other: "{n} completion unconfirmed",
+      sumCanceled_one: "{n} canceled",
+      sumCanceled_other: "{n} canceled",
+      sumWithdrawn_one: "{n} withdrawn",
+      sumWithdrawn_other: "{n} withdrawn",
+      sumBasisAnnounced: "{amount} announced commitments",
+      sumBasisReported: "{amount} reported cost",
+      sumBasisEquity: "{amount} deal value, equity",
+      sumBasisEnterprise: "{amount} deal value, enterprise",
+      sumUndisclosed_one: "{n} value undisclosed",
+      sumUndisclosed_other: "{n} values undisclosed",
+      // Record cards
       chipYear: "{year}",
-      stageLive: "{amount} operating or completed",
-      stagePending: "{amount} announced, not yet operating",
-      stageOther: "{amount} status unresolved",
+      jpShare: "Japanese share {pct}%",
+      jpShareValue: "Japanese share {pct}%, {amount}",
+      confHigh: "High confidence",
+      confMedium: "Medium confidence",
+      confLow: "Low confidence",
+      confV1: "Version 1, not yet re-verified",
+      belowThreshold: "Below USD 50M",
+      notInTotal: "Not in total",
+      reasonUndisclosed: "Not in total: value undisclosed",
+      reasonCanceled: "Not in total: canceled",
+      reasonWithdrawn: "Not in total: withdrawn",
+      reasonLow: "Not in total: low confidence",
+      reasonSuperseded: "Not in total: restated by a later record",
+      noteEnglish: "Note in English",
+      sourcesHeading_one: "{n} source",
+      sourcesHeading_other: "{n} sources",
+      sourcePrimary: "primary",
+      sourceSecondary: "secondary",
+      sourceArchived: "archived copy",
+      investingEntity: "Investor: {name}",
+      targetEntity: "Target: {name}",
+      partnersEntity: "Partners: {name}",
       // Bottom sheet
       sheetExpand: "Expand details; drag or use arrow keys to resize",
       sheetCollapse: "Collapse details; drag or use arrow keys to resize",
@@ -120,16 +214,13 @@
       states_other: "{n} states",
       // State detail
       closeDetails: "Close details",
-      mixAnnounced: "{amount} announced",
-      mixCompleted: "{amount} completed",
-      mixAcquisition: "{amount} acquisition",
-      notInTotal: "{count} · {n} not in the total",
+      notInTotalCount: "{count} · {n} not in the total",
+      noRecordsFiltered: "No records match the current filters.",
       showCompanyAcross: "Show {company} across the Pacific",
       // Company detail
       allCompanies: "← All companies",
       companyKicker: "Company",
       statesRecords: "{states} · {records}",
-      statusLine: "Status: {status}",
       // Footer and data dialog
       downloadData: "Download data",
       aboutData: "About the data & sources",
@@ -139,46 +230,84 @@
       aboutTab: "About these figures",
       downloadsTab: "Download data",
       aboutHeading: "About these figures",
-      aboutP1: "State color is the documented subtotal for 2014–29 Oct 2026. Larger amounts are darker green in the light theme and brighter green in the dark theme. A hatched state has a record and no total. That blank is not zero.",
-      methodsTotal: "The {amount}",
-      aboutP2Html: '<span id="methods-total"></span> sums sourced, state-specific project commitments, completed project totals and acquisition prices. It is not foreign direct investment (FDI) stock, an annual investment flow, or a verified transfer from Japan. Announced scope does not establish how much was spent. Unallocated deals and presence-only records are excluded from the subtotal.',
-      aboutP3: "Sources include company releases and reports, state and local government announcements, regulatory filings and public records. Each record links to its source. Full project scopes are counted once; missing state amounts remain blank. This is a documented ledger, not a complete census of Japanese investment. Click a company to see its other U.S. states.",
-      aboutP4: "Flow arcs are corporate links between a Japanese parent office and a U.S. project, headquarters or state reference. Moving dots show direction of investment, not traced bank transfers.",
+      aboutMapHtml: 'Each state\'s color is its documented subtotal, <span id="methods-total"></span>, on a log scale: darker green in the light theme, brighter green in the dark theme. A hatched state has events but no counted value. That blank is not zero.',
+      methodsTotal: "{amount} for the current view",
+      aboutV1: "This release still shows the {n} version 1 records, converted to the version 2 format. They have not yet been re-verified against the two-source rule, include events below USD 50 million, and do not form a complete census. Their confidence reads Version 1, not yet re-verified.",
+      methodHeading: "Method in brief",
+      methodUnit: "Unit: one investment event, a publicly announced commitment or completed transaction by one Japanese investor group at one site, or for one target company.",
+      methodUniverse: "Universe: the ultimate parent is in Japan, or a Japanese parent holds at least 10% of the voting equity; first announced from 1 January 2014 to 27 November 2026; at least USD 50 million; greenfield, expansion, joint venture, acquisition, minority stake (10% to 50%) or real estate.",
+      methodEvidence: "Evidence: at least two independent sources from different publishers, at least one of them primary (a company disclosure, a regulatory filing, or a government release).",
+      methodAllocation: "Geography: site events count in the state of the site. Acquisitions and stakes are credited to the state of the target's headquarters, so Greenfield only removes them.",
+      methodTotals: "Totals: the sum of event values with high or medium confidence, not canceled or withdrawn, and not restated by a later record. Announced totals are planned spending, often over many years, so each record shows its status and its value basis separately.",
+      methodNotFdi: "Not foreign direct investment (FDI): these are announced and completed events, not Bureau of Economic Analysis (BEA) FDI stock or flows, and not traced transfers from Japan.",
+      methodLink: "Read the full methodology",
+      aboutFlows: "Flow arcs link a Japanese parent's home region to the U.S. state of an event. Arcs combine events by region and state, and their width follows the documented amount. Moving dots show direction of investment, not traced bank transfers.",
       creditsHtml: 'Map: U.S. Census / Natural Earth state shapes via <a href="https://github.com/topojson/us-atlas">us-atlas</a>; Natural Earth Japan outline via <a href="https://github.com/topojson/world-atlas">world-atlas</a>; drawn with <a href="https://d3js.org/">D3</a>. Fonts: <a href="https://rsms.me/inter/">Inter</a> and <a href="https://github.com/productiontype/Newsreader">Newsreader</a>, under the SIL Open Font License.',
       downloadsHeading: "Download data",
-      downloadsIntro: "67 sourced records and 51 states, including DC. Research cutoff: 29 October 2026. Amounts are in U.S. dollars, millions. Blank amounts are missing, not zero.",
+      downloadsIntro: "{records} records across {states}, including DC. Research cutoff: {cutoff}. Amounts are in U.S. dollars, millions. Blank amounts are missing, not zero.",
       dlZip: "All formats · ZIP",
       dlRecordsCsv: "CSV · Records",
       dlStatesCsv: "CSV · States",
-      dlExcel: "Excel · Records, States & codebook",
+      dlSourcesCsv: "CSV · Sources, one row per link",
+      dlExclusionsCsv: "CSV · Excluded candidates and reasons",
+      dlExcel: "Excel · Records, states, sources & codebook",
       dlRecordsDta: "Stata · Records",
       dlStatesDta: "Stata · States",
       dlGpkg: "GeoPackage · States & projects for QGIS",
       dlCodebook: "Codebook · Definitions & limitations",
+      dlMethodology: "Methodology · Universe and verification rules",
       dlDo: "Stata import & labeling script",
       fileBytes: "{n} bytes",
       licenseHtml: 'Data compilation: <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Source materials and company marks retain their own rights.',
       citationHeading: "Suggested citation",
+      citationText: "Agunias, E. (2026). Japanese investment in U.S. states, 2014 to {month} [Data set]. https://edg-r.github.io/japan-us-investment-map/",
       copyCitation: "Copy citation",
       citationCopied: "Citation copied.",
       citationSelected: "Citation selected. Press Ctrl+C or ⌘C to copy.",
     },
     ja: {
       docTitle: "日本企業の対米投資（州別）",
-      metaDescription: "日本企業が関わる投資計画と取引のうち、出典で確認できたものを米国の州別に示します（2014年〜2026年10月29日）。直接投資（FDI）残高を示すものではありません。",
-      ogDescription: "ノースカロライナ州にあるトヨタ自動車の電池製造拠点1カ所が、記録上の合計の約3分の1を占めます。州別の合計と出典付きの記録を確認できます（2014年〜2026年10月29日）。直接投資（FDI）残高を示すものではありません。",
-      ogImageAlt: "日本企業の対米投資の記録を州別に示した地図。記録上の合計額はノースカロライナ州が最大。",
+      metaDescription: "日本企業（日本に親会社を持つ企業）による対米投資案件の記録を、米国の州別に示します（2014年〜2026年）。直接投資（FDI）残高を示すものではありません。",
+      ogDescription: "日本企業による対米投資案件を、州別の合計と出典付きの記録で確認できます（2014年〜2026年）。直接投資（FDI）残高を示すものではありません。",
+      ogImageAlt: "日本企業の対米投資の記録を州別に示した地図。",
       title: "日本企業の対米投資（州別）",
-      subHtml: '<span class="sub-detail">出典で確認できた投資計画と取引、</span>2014年〜2026年10月29日。直接投資残高ではありません。',
+      subHtml: '<span class="sub-detail">日本に親会社を持つ企業による投資案件の記録。</span>直接投資（FDI）残高ではありません。',
       statLabel: "記録上の小計",
+      aboutOpenLabel: "記録上の小計{amount}。{coverage}。「数値について」を開く。",
+      coverageResearch: "{events}・{states}・5,000万ドル以上の全数調査（{range}）",
+      coverageV1: "{events}・{states}・第1版の台帳（{range}）",
+      events_one: "{n}件",
+      events_other: "{n}件",
+      rangeYears: "{from}〜{to}",
       headlineBattery: "{state}にある{company}の電池製造拠点1カ所が、合計の{fraction}を占めます。",
       headlineProject: "{state}にある{company}のプロジェクト1件が、合計の{fraction}を占めます。",
+      headlineLargest: "最大の案件：{state}の{company}、{amount}。",
+      headlineEmpty: "この条件に該当する案件はありません。",
       fractionThird: "約3分の1",
+      fractionHalf: "約半分",
       fractionPercent: "約{pct}%",
       langToggle: "English",
       langToggleTitle: "英語で表示する",
       statesButton: "州別",
       companiesButton: "企業別",
+      filtersButton: "絞り込み",
+      filtersButtonActive: "絞り込み（{n}件適用中）",
+      filtersGroup: "絞り込み",
+      scopeLabel: "投資の種類",
+      scopeAll: "すべての投資",
+      scopeGreenfield: "拠点投資のみ",
+      scopeGreenfieldTitle: "買収と出資を除きます。これらは買収先の本社所在州に計上されています",
+      yearsLabel: "年",
+      yearFrom: "開始年",
+      yearTo: "終了年",
+      yearSep: "〜",
+      sectorLabel: "業種",
+      sectorAll: "すべての業種",
+      filtersReset: "リセット",
+      filtersResetLabel: "絞り込みをリセット",
+      undatedHidden_one: "年の絞り込みにより、日付不明の記録{n}件を除いています。",
+      undatedHidden_other: "年の絞り込みにより、日付不明の記録{n}件を除いています。",
+      statusFilters: "絞り込みを更新しました：{events}、{total}。",
       mapLayers: "地図の表示",
       modeHeat: "ヒートマップ",
       modeFlows: "フロー",
@@ -190,11 +319,12 @@
       motionReduced: "動きはオフです（視差効果を減らす設定）",
       replayLabel: "フローのアニメーションを最初から再生",
       replayTitle: "フローを再生",
-      mapHelp: "矢印キーで州の間を移動できます。Enterキーで選択中の州の記録を開きます。Escキーで企業の絞り込みを解除するか、詳細を閉じます。",
+      mapHelp: "矢印キーで、その方向にある最も近い州へ移動できます。Enterキーで選択中の州の記録を開きます。Escキーで企業の絞り込みを解除するか、詳細を閉じます。",
       clearCompany: "企業の絞り込みを解除",
       showing: "表示中：{name}",
       statusCompany_one: "表示中：{name}、{total}、{n}州。",
       statusCompany_other: "表示中：{name}、{total}、{n}州。",
+      statusState: "{name}：{total}、{records}。",
       statusCleared: "企業の絞り込みを解除しました。すべての投資を表示しています。",
       statusAll: "すべての投資を表示しています。",
       japan: "日本",
@@ -207,38 +337,99 @@
       stateLabel: "{code} {amount}",
       stateHitLabel_one: "{name}、{total}、記録{n}件",
       stateHitLabel_other: "{name}、{total}、記録{n}件",
-      legendTitle: "金額（対数目盛）",
+      flowTipTitle: "{port}から{state}へ",
+      flowTipMore_one: "ほか{n}件",
+      flowTipMore_other: "ほか{n}件",
+      legendTitle: "記録上の金額（対数目盛）",
       noStateTotal: "州別合計なし",
+      noRecordsKey: "表示中の案件なし",
       widthFollows: "線の太さは金額に対応",
       noAmount: "金額なし",
+      flowsCombined: "弧線は、日本の地域と州の組み合わせごとに案件をまとめたものです。",
+      flowsHint: "州または企業を選ぶと、投資のつながりを表示します。",
       motionNote: "動く点は投資の方向を示すもので、実際の資金移動を追跡したものではありません。",
       notDisclosed: "非公表",
       undisclosed: "非公表",
       atLeast: "下限値",
       about: "概算",
+      upTo: "上限値",
       atLeastAmount: "{amount}以上",
       aboutAmount: "約{amount}",
+      upToAmount: "最大{amount}",
       records_one: "記録{n}件",
       records_other: "記録{n}件",
       tipStateReference: "{state}（所在都市の記載なし）",
       tipPlace: "{state}　{place}",
-      basisAnnounced: "発表済みの投資計画",
-      basisCompleted: "完了済みプロジェクト",
-      basisAcquisition: "買収",
       statusAnnounced: "発表済み",
-      statusOperating: "稼働中",
-      statusCompletedState: "完了",
-      statusUnknown: "状況未確認",
+      statusDealAnnounced: "取引発表済み",
       statusUnderConstruction: "建設中",
-      statusLaterClosed: "その後閉鎖",
-      statusCanceled: "その後計画中止",
-      chipPresence: "拠点の存在のみ",
-      chipCooperation: "協力協定",
-      chipOwnership: "所有権の移転",
+      statusOperating: "稼働中",
+      statusClosedDeal: "取引完了",
+      statusUnconfirmed: "稼働未確認",
+      statusDealUnconfirmed: "完了未確認",
+      statusCanceled: "中止",
+      statusWithdrawn: "撤回",
+      basisAnnouncedTotal: "発表された投資計画額",
+      basisReportedCost: "報告された支出額",
+      basisEquity: "取引額（株式価値）",
+      basisEnterprise: "取引額（企業価値）",
+      basisUndisclosed: "金額非公表",
+      kindGreenfield: "新設",
+      kindExpansion: "拡張",
+      kindJointVenture: "合弁",
+      kindAcquisition: "買収",
+      kindMinorityStake: "少数株式の取得",
+      kindRealEstate: "不動産",
+      kindCredited: "{kind}・本社所在州に計上",
+      summaryStatus: "状況",
+      summaryValue: "金額の根拠",
+      sumOperating_one: "稼働中の施設{n}件",
+      sumOperating_other: "稼働中の施設{n}件",
+      sumUnderConstruction_one: "建設中{n}件",
+      sumUnderConstruction_other: "建設中{n}件",
+      sumAnnounced_one: "発表済みの計画{n}件",
+      sumAnnounced_other: "発表済みの計画{n}件",
+      sumDealAnnounced_one: "発表済みの取引{n}件",
+      sumDealAnnounced_other: "発表済みの取引{n}件",
+      sumClosedDeal_one: "完了した取引{n}件",
+      sumClosedDeal_other: "完了した取引{n}件",
+      sumUnconfirmed_one: "稼働未確認{n}件",
+      sumUnconfirmed_other: "稼働未確認{n}件",
+      sumDealUnconfirmed_one: "完了未確認{n}件",
+      sumDealUnconfirmed_other: "完了未確認{n}件",
+      sumCanceled_one: "中止{n}件",
+      sumCanceled_other: "中止{n}件",
+      sumWithdrawn_one: "撤回{n}件",
+      sumWithdrawn_other: "撤回{n}件",
+      sumBasisAnnounced: "発表された投資計画 {amount}",
+      sumBasisReported: "報告された支出 {amount}",
+      sumBasisEquity: "取引額（株式価値） {amount}",
+      sumBasisEnterprise: "取引額（企業価値） {amount}",
+      sumUndisclosed_one: "金額非公表{n}件",
+      sumUndisclosed_other: "金額非公表{n}件",
       chipYear: "{year}年",
-      stageLive: "稼働中・完了 {amount}",
-      stagePending: "発表済み・未稼働 {amount}",
-      stageOther: "状況未確認 {amount}",
+      jpShare: "日本側の持分 {pct}%",
+      jpShareValue: "日本側の持分 {pct}%（{amount}）",
+      confHigh: "確度：高",
+      confMedium: "確度：中",
+      confLow: "確度：低",
+      confV1: "第1版（再検証前）",
+      belowThreshold: "5,000万ドル未満",
+      notInTotal: "合計に含まず",
+      reasonUndisclosed: "合計に含まず：金額非公表",
+      reasonCanceled: "合計に含まず：中止",
+      reasonWithdrawn: "合計に含まず：撤回",
+      reasonLow: "合計に含まず：確度が低い",
+      reasonSuperseded: "合計に含まず：後の記録で更新",
+      noteEnglish: "注記（英語のみ）",
+      sourcesHeading_one: "出典{n}件",
+      sourcesHeading_other: "出典{n}件",
+      sourcePrimary: "一次資料",
+      sourceSecondary: "二次資料",
+      sourceArchived: "アーカイブ",
+      investingEntity: "投資主体：{name}",
+      targetEntity: "買収・出資先：{name}",
+      partnersEntity: "共同出資者：{name}",
       sheetExpand: "詳細を広げる。ドラッグまたは矢印キーで大きさを変えられます",
       sheetCollapse: "詳細を縮める。ドラッグまたは矢印キーで大きさを変えられます",
       closeRanking: "ランキングを閉じる",
@@ -267,15 +458,12 @@
       states_one: "{n}州",
       states_other: "{n}州",
       closeDetails: "詳細を閉じる",
-      mixAnnounced: "発表済み {amount}",
-      mixCompleted: "完了 {amount}",
-      mixAcquisition: "買収 {amount}",
-      notInTotal: "{count} · うち{n}件は合計に含まれません",
+      notInTotalCount: "{count} · うち{n}件は合計に含まれません",
+      noRecordsFiltered: "現在の条件に該当する記録はありません。",
       showCompanyAcross: "{company}の太平洋をまたぐ投資を表示",
       allCompanies: "← 企業一覧に戻る",
       companyKicker: "企業",
       statesRecords: "{states} · {records}",
-      statusLine: "状況：{status}",
       downloadData: "データをダウンロード",
       aboutData: "データと出典について",
       notesTitle: "データと出典",
@@ -284,30 +472,65 @@
       aboutTab: "数値について",
       downloadsTab: "データのダウンロード",
       aboutHeading: "数値について",
-      aboutP1: "州の色は、2014年から2026年10月29日までの記録上の小計を表します。金額が大きいほど、ライトテーマでは濃い緑、ダークテーマでは明るい緑で示します。斜線の州は、記録はあるものの合計額が空欄の州です。この空欄はゼロを意味しません。",
-      methodsTotal: "小計{amount}",
-      aboutP2Html: '<span id="methods-total"></span>は、出典のある州別のプロジェクト投資計画額、完了済みプロジェクトの総額、および買収価格を合計したものです。直接投資（FDI）残高でも、年間の投資フローでも、日本からの資金移転を確認したものでもありません。発表された事業規模は、実際の支出額を裏付けるものではありません。州に配分されていない案件と、拠点の存在のみを示す記録は小計から除いています。',
-      aboutP3: "出典には、企業のプレスリリースや報告書、州・地方政府の発表、規制当局への提出書類、公的記録が含まれます。各記録には出典へのリンクを付けています。プロジェクト全体の規模は一度だけ計上し、州別の金額が不明なものは空欄のままとしています。これは出典で確認できた記録の台帳であり、日本からの対米投資を網羅した全数調査ではありません。企業をクリックすると、その企業が投資している米国の他の州を表示します。",
-      aboutP4: "フローの弧線は、日本の親会社の拠点と、米国のプロジェクト、本社、または州（所在都市が不明な場合）との企業上のつながりを示します。動く点は投資の方向を示すもので、実際の銀行送金を追跡したものではありません。",
+      aboutMapHtml: '州の色は、記録上の小計（<span id="methods-total"></span>）を対数目盛で表します。金額が大きいほど、ライトテーマでは濃い緑、ダークテーマでは明るい緑で示します。斜線の州は、案件はあるものの合計に含まれる金額がない州です。この空欄はゼロを意味しません。',
+      methodsTotal: "現在の表示で{amount}",
+      aboutV1: "このリリースは、第1版の記録{n}件を第2版の形式に変換して表示しています。これらは2出典の基準による再検証が済んでおらず、5,000万ドル未満の案件を含み、全数調査でもありません。確度は「第1版（再検証前）」と表示しています。",
+      methodHeading: "方法の概要",
+      methodUnit: "単位：投資案件1件。1つの日本の投資グループが、1つの拠点または1つの買収・出資先について公表した投資計画、または完了した取引です。",
+      methodUniverse: "対象：最終親会社が日本にあるか、日本の親会社が議決権の10%以上を保有していること。最初の公表が2014年1月1日から2026年11月27日までであること。金額が5,000万ドル以上であること。種類は新設、拡張、合弁、買収、少数株式の取得（10%〜50%）、不動産です。",
+      methodEvidence: "根拠：発行元の異なる独立した出典を2件以上確認し、そのうち1件以上は一次資料（企業の開示、規制当局への提出書類、政府の発表）とします。",
+      methodAllocation: "地域の割り当て：拠点への投資は、その拠点がある州に計上します。買収と出資は買収先の本社所在州に計上するため、「拠点投資のみ」ではこれらを除きます。",
+      methodTotals: "合計：確度が高または中で、中止・撤回されておらず、後の記録で更新されていない案件の金額を合計します。発表された投資計画額は複数年にわたる計画支出であることが多いため、各記録には状況と金額の根拠を分けて表示します。",
+      methodNotFdi: "直接投資（FDI）ではありません：公表・完了した投資案件の記録であり、米国経済分析局（BEA）の直接投資残高やフローでも、日本からの資金移転を追跡したものでもありません。",
+      methodLink: "方法の全文を読む（英語）",
+      aboutFlows: "フローの弧線は、日本の親会社の所在地域と、案件のある米国の州を結びます。弧線は地域と州の組み合わせごとに案件をまとめ、線の太さは記録上の金額に対応します。動く点は投資の方向を示すもので、実際の銀行送金を追跡したものではありません。",
       creditsHtml: '地図：米国国勢調査局／Natural Earthの州境界データ（<a href="https://github.com/topojson/us-atlas">us-atlas</a>経由）、Natural Earthの日本の輪郭データ（<a href="https://github.com/topojson/world-atlas">world-atlas</a>経由）。描画には<a href="https://d3js.org/">D3</a>を使用。フォント：<a href="https://rsms.me/inter/">Inter</a>および<a href="https://github.com/productiontype/Newsreader">Newsreader</a>（SIL Open Font License）。',
       downloadsHeading: "データのダウンロード",
-      downloadsIntro: "出典付きの記録67件と、ワシントンD.C.を含む51州・地域のデータです。調査の基準日は2026年10月29日です。金額の単位は百万米ドルです。金額の空欄は欠測を意味し、ゼロではありません。ダウンロード用のファイルとコードブックは英語のみです。",
+      downloadsIntro: "ワシントンD.C.を含む{states}の記録{records}件です。調査の基準日は{cutoff}です。金額の単位は百万米ドルです。金額の空欄は欠測を意味し、ゼロではありません。ダウンロード用のファイルとコードブックは英語のみです。",
       dlZip: "全形式 · ZIP",
       dlRecordsCsv: "CSV · 記録",
       dlStatesCsv: "CSV · 州",
-      dlExcel: "Excel · 記録、州、コードブック",
+      dlSourcesCsv: "CSV · 出典（リンクごとに1行）",
+      dlExclusionsCsv: "CSV · 除外した候補とその理由",
+      dlExcel: "Excel · 記録、州、出典、コードブック",
       dlRecordsDta: "Stata · 記録",
       dlStatesDta: "Stata · 州",
       dlGpkg: "GeoPackage · QGIS用の州とプロジェクト",
       dlCodebook: "コードブック · 定義と限界",
+      dlMethodology: "方法 · 対象範囲と検証の基準",
       dlDo: "Stata用の読み込み・ラベル付けスクリプト",
       fileBytes: "{n}バイト",
       licenseHtml: 'データの編集物：<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a>。出典資料と企業ロゴの権利は、それぞれの権利者に帰属します。',
       citationHeading: "推奨する引用表記",
+      citationText: "Agunias, E. (2026). Japanese investment in U.S. states, 2014 to {month} [Data set]. https://edg-r.github.io/japan-us-investment-map/",
       copyCitation: "引用をコピー",
       citationCopied: "引用をコピーしました。",
       citationSelected: "引用を選択しました。Ctrl+C または ⌘C でコピーしてください。",
     },
+  };
+
+  // Two-digit NAICS sectors (official ranges for 31-33, 44-45 and 48-49).
+  const SECTORS = {
+    "11": ["Agriculture, forestry and fishing", "農林水産業"],
+    "21": ["Mining, oil and gas", "鉱業・石油・ガス"],
+    "22": ["Utilities", "電気・ガス・水道"],
+    "23": ["Construction", "建設業"],
+    "31-33": ["Manufacturing", "製造業"],
+    "42": ["Wholesale trade", "卸売業"],
+    "44-45": ["Retail trade", "小売業"],
+    "48-49": ["Transportation and warehousing", "運輸・倉庫業"],
+    "51": ["Information", "情報通信業"],
+    "52": ["Finance and insurance", "金融・保険業"],
+    "53": ["Real estate", "不動産業"],
+    "54": ["Professional, scientific and technical services", "専門・科学技術サービス業"],
+    "55": ["Management of companies", "持株会社・経営管理"],
+    "56": ["Administrative and support services", "管理・支援サービス業"],
+    "61": ["Educational services", "教育"],
+    "62": ["Health care and social assistance", "医療・福祉"],
+    "71": ["Arts, entertainment and recreation", "娯楽業"],
+    "72": ["Accommodation and food services", "宿泊・飲食サービス業"],
+    "81": ["Other services", "その他のサービス業"],
+    "92": ["Public administration", "公務"],
   };
 
   // U.S. states and DC, by postal code.
@@ -555,30 +778,36 @@
   }
   // Plural forms: key_one / key_other.
   function tn(key, n, vars) {
-    return t(key + (n === 1 ? "_one" : "_other"), Object.assign({ n }, vars));
+    return t(key + (n === 1 ? "_one" : "_other"), Object.assign({ n: number(n) }, vars));
+  }
+  function number(n) {
+    return Number(n).toLocaleString(lang === "ja" ? "ja-JP" : "en-US");
   }
 
   /* Money arrives in U.S. dollar millions. English rounds billions to two
      decimals and millions to one; Japanese keeps the same precision in 億/万.
-     style: "long" (sentences, totals), "short" (labels, ranking), "tick". */
+     style: "long" (sentences, totals), "short" (labels, ranking), "tick",
+     "headline" (one decimal in billions: $41.0 billion, 410億ドル). */
   function money(m, style) {
     style = style || "long";
-    const long = style === "long";
+    const long = style === "long" || style === "headline";
     if (m == null) return t(long ? "noStateTotal" : "notDisclosed");
     if (style === "tick" && m >= 100) m = Math.round(m);
-    if (lang === "ja") return moneyJa(m, long);
+    if (lang === "ja") return moneyJa(m, long, style === "headline");
     const billions = Math.abs(m) >= 1000;
-    const text = billions ? (Math.round(m / 10) / 100).toFixed(2) : (Math.round(m * 10) / 10).toFixed(1).replace(/\.0$/, "");
+    let text;
+    if (style === "headline") text = billions ? (Math.round(m / 100) / 10).toFixed(1) : String(Math.round(m));
+    else text = billions ? (Math.round(m / 10) / 100).toFixed(2) : (Math.round(m * 10) / 10).toFixed(1).replace(/\.0$/, "");
     return "$" + text + (long ? (billions ? " billion" : " million") : (billions ? "B" : "M"));
   }
-  function moneyJa(m, long) {
+  function moneyJa(m, long, headline) {
     const group = (n) => n.toLocaleString("ja-JP");
     if (Math.abs(m) >= 1000) {
       // $41.04 billion = 410.4億ドル: ten-million precision in both languages.
-      const oku = Math.round(m / 10) / 10;
+      const oku = headline ? Math.round(m / 100) : Math.round(m / 10) / 10;
       return group(oku).replace(/\.0$/, "") + "億ドル";
     }
-    const man = Math.round(m * 10) * 10; // 0.1 million = 10万
+    const man = Math.round(m * (headline ? 1 : 10)) * (headline ? 100 : 10); // 0.1 million = 10万
     if (man < 10000) return group(man) + "万ドル";
     if (!long) return String(Math.round(man) / 10000).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "") + "億ドル";
     const oku = Math.floor(man / 10000);
@@ -586,45 +815,93 @@
     return oku + "億" + (rest ? group(rest) + "万" : "") + "ドル";
   }
   function qualified(q, amountText) {
-    if (q === "at least") return t("atLeastAmount", { amount: amountText });
+    if (q === "at_least" || q === "at least") return t("atLeastAmount", { amount: amountText });
     if (q === "about") return t("aboutAmount", { amount: amountText });
+    if (q === "up_to") return t("upToAmount", { amount: amountText });
     return amountText;
   }
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function monthYear(iso) {
+    const [y, m] = String(iso).split("-").map(Number);
+    return lang === "ja" ? y + "年" + m + "月" : MONTHS[m - 1] + " " + y;
+  }
+  function dateLong(iso) {
+    const [y, m, d] = String(iso).split("-").map(Number);
+    if (lang === "ja") return y + "年" + (m ? m + "月" : "") + (d ? d + "日" : "");
+    return (d ? d + " " : "") + (m ? MONTHS_LONG[m - 1] + " " : "") + y;
+  }
+  // Dataset titles stay in English in both interfaces.
+  function monthYearEnglish(iso) {
+    const [y, m] = String(iso).split("-").map(Number);
+    return MONTHS_LONG[m - 1] + " " + y;
+  }
+  function year(y) {
+    return lang === "ja" ? y + "年" : String(y);
+  }
 
+  // Company groups named in the data (group_ja, group_kana) take precedence
+  // over the version 1 table, so new firms need no hand-written entries.
+  const registry = new Map();
+  function registerCompany(name, ja, kana) {
+    if (!name || registry.has(name)) return;
+    const known = COMPANIES_JA[name];
+    registry.set(name, [ja || (known && known[0]) || null, kana || (known && known[1]) || null]);
+  }
   function stateName(code, english) {
     return lang === "ja" && STATES_JA[code] ? STATES_JA[code] : english;
   }
+  function companyJa(name) {
+    const entry = registry.get(name) || COMPANIES_JA[name];
+    return entry ? entry : [null, null];
+  }
   function companyName(name) {
-    return lang === "ja" && COMPANIES_JA[name] ? COMPANIES_JA[name][0] : name;
+    return lang === "ja" ? companyJa(name)[0] || name : name;
   }
   function companySortKey(name) {
-    return lang === "ja" && COMPANIES_JA[name] ? COMPANIES_JA[name][1] : name;
+    if (lang !== "ja") return name;
+    const [ja, kana] = companyJa(name);
+    return kana || ja || name;
   }
   // Search matches English and Japanese names, and readings typed in katakana.
   function companySearchText(name) {
-    const ja = COMPANIES_JA[name];
-    return ja ? ja[0] + " " + ja[1] : "";
+    const [ja, kana] = companyJa(name);
+    return [ja, kana].filter(Boolean).join(" ");
   }
   function foldKana(text) {
     return String(text).toLocaleLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
   }
   function project(p) {
-    return lang === "ja" && PROJECTS_JA[p.id] ? PROJECTS_JA[p.id] : p.project;
+    if (lang !== "ja") return p.project_en;
+    return p.project_ja || PROJECTS_JA[p.id] || p.project_en;
   }
-  function firm(name) {
-    return lang === "ja" && FIRMS_JA[name] ? FIRMS_JA[name] : name;
+  // True when the Japanese interface shows an English fallback for this record.
+  function projectIsEnglish(p) {
+    return lang === "ja" && !p.project_ja && !PROJECTS_JA[p.id];
   }
-  function city(name) {
+  function firm(name, ja) {
+    if (lang !== "ja") return name;
+    return ja || FIRMS_JA[name] || name;
+  }
+  function city(name, ja) {
     if (!name) return name;
-    return lang === "ja" && CITIES_JA[name] ? CITIES_JA[name] : name;
+    return lang === "ja" ? ja || CITIES_JA[name] || name : name;
+  }
+  function notes(p) {
+    if (lang === "ja" && p.notes_ja) return { text: p.notes_ja, lang: "ja" };
+    return { text: p.notes || "", lang: "en" };
+  }
+  function sectorName(code) {
+    const entry = SECTORS[code];
+    return entry ? entry[lang === "ja" ? 1 : 0] : code;
   }
   function compare(a, b) {
-    return a.localeCompare(b, lang === "ja" ? "ja" : "en");
+    return String(a).localeCompare(String(b), lang === "ja" ? "ja" : "en");
   }
 
   // Hash helpers keep "#company=toyota&lang=ja" style links intact.
   function hashBase() {
-    return location.hash.slice(1).split("&").filter((part) => !/^lang=(en|ja)$/i.test(part)).join("&");
+    return location.hash.slice(1).split("&").filter((part) => part && !/^lang=(en|ja)$/i.test(part)).join("&");
   }
   function url(base) {
     const parts = [];
@@ -692,11 +969,12 @@
 
   window.I18N = {
     get lang() { return lang; },
-    t, tn, money, qualified, stateName, companyName, companySortKey, companySearchText, foldKana,
-    project, firm, city, compare, hashBase, hashLang, queryLang, url, applyStatic, setLang,
+    t, tn, number, money, qualified, monthYear, monthYearEnglish, dateLong, year, registerCompany, stateName,
+    companyName, companySortKey, companySearchText, foldKana, project, projectIsEnglish, firm, city,
+    notes, sectorName, compare, hashBase, hashLang, queryLang, url, applyStatic, setLang,
     onChange(fn) { listeners.push(fn); },
     // Exposed for the strings dump; not used by the page.
-    tables: { STRINGS, STATES_JA, COMPANIES_JA, PROJECTS_JA, FIRMS_JA, CITIES_JA },
+    tables: { STRINGS, SECTORS, STATES_JA, COMPANIES_JA, PROJECTS_JA, FIRMS_JA, CITIES_JA },
   };
 
   applyStatic();

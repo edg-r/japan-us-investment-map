@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Japanese investment, by state</title>
-  <meta name="description" content="Documented investment commitments and transactions involving Japanese firms, by U.S. state, 2014 through 29 October 2026. Not FDI stock.">
+  <meta name="description" content="Documented investment events by Japanese-parented firms, by U.S. state, 2014 to 2026. Not FDI stock.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Japanese investment, by state">
-  <meta property="og:description" content="One Toyota battery campus in North Carolina is about a third of the documented total. Explore state totals and sourced records, 2014–29 October 2026. Not FDI stock.">
+  <meta property="og:description" content="Explore state totals and sourced investment events by Japanese-parented firms in the United States, 2014 to 2026. Not FDI stock.">
   <meta property="og:url" content="https://edg-r.github.io/japan-us-investment-map/">
   <meta property="og:image" content="https://edg-r.github.io/japan-us-investment-map/share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Map of documented Japanese investment by U.S. state, with North Carolina leading the recorded totals.">
+  <meta property="og:image:alt" content="Map of documented Japanese investment by U.S. state.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Japanese investment, by state">
-  <meta name="twitter:description" content="One Toyota battery campus in North Carolina is about a third of the documented total. Explore state totals and sourced records. Not FDI stock.">
+  <meta name="twitter:description" content="Explore state totals and sourced investment events by Japanese-parented firms in the United States, 2014 to 2026. Not FDI stock.">
   <meta name="twitter:url" content="https://edg-r.github.io/japan-us-investment-map/">
   <meta name="twitter:image" content="https://edg-r.github.io/japan-us-investment-map/share.png">
-  <meta name="twitter:image:alt" content="Map of documented Japanese investment by U.S. state, with North Carolina leading the recorded totals.">
+  <meta name="twitter:image:alt" content="Map of documented Japanese investment by U.S. state.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0e13'/%3E%3Cpath d='M6 22c6-12 14-12 20-2' fill='none' stroke='%23e6c98a' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=20261128a">
+  <link rel="stylesheet" href="css/styles.css?v=20261128b">
   <script>
     (function () {
       try { localStorage.removeItem("ji-theme"); localStorage.removeItem("ji-theme-v2"); localStorage.removeItem("ji-theme-v3"); } catch (e) {}
@@ -49,40 +49,62 @@
   <header>
     <div class="brand">
       <h1 data-i18n="title">Japanese investment, by state</h1>
+      <p class="sub" data-i18n-html="subHtml"><span class="sub-detail">Documented investment events by Japanese-parented firms. </span>Not FDI stock.</p>
       <p class="headline" id="headline"></p>
-      <p class="sub" data-i18n-html="subHtml"><span class="sub-detail">Documented commitments and transactions, </span>2014–29 Oct 2026. Not FDI stock.</p>
     </div>
-    <button type="button" class="lang-toggle" id="lang-toggle" lang="ja" title="View this page in Japanese">日本語</button>
     <button type="button" class="stat" id="about-open" aria-haspopup="dialog" aria-controls="notes">
-      <span class="stat-value" id="stat-value">$41.04 billion</span>
-      <span class="stat-label" data-i18n="statLabel">documented subtotal</span>
+      <span class="stat-line"><span class="stat-value" id="stat-value"></span><span class="stat-label" data-i18n="statLabel">documented subtotal</span></span>
+      <span class="stat-coverage" id="stat-coverage"></span>
     </button>
-    <div class="tools">
-      <button type="button" class="ranking-toggle" id="ranking-open" aria-controls="panel" aria-expanded="false" data-i18n="statesButton">States</button>
-      <button type="button" class="ranking-toggle" id="companies-open" aria-controls="panel" aria-expanded="false" data-i18n="companiesButton">Companies</button>
-      <div class="seg" role="radiogroup" aria-label="Map layers" data-i18n-attr="aria-label:mapLayers">
-        <button type="button" role="radio" data-mode="heat" aria-checked="false" data-i18n="modeHeat">Heat map</button>
-        <button type="button" role="radio" data-mode="flows" aria-checked="false" data-i18n="modeFlows">Flows</button>
-        <button type="button" role="radio" data-mode="both" aria-checked="true" data-i18n="modeBoth">Both</button>
+    <button type="button" class="lang-toggle" id="lang-toggle" lang="ja" title="View this page in Japanese">日本語</button>
+    <div class="toolbar">
+      <div class="tool-group nav-tools">
+        <button type="button" class="pill" id="ranking-open" aria-controls="panel" aria-expanded="false" data-i18n="statesButton">States</button>
+        <button type="button" class="pill" id="companies-open" aria-controls="panel" aria-expanded="false" data-i18n="companiesButton">Companies</button>
+        <button type="button" class="pill filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false"><span data-i18n="filtersButton">Filters</span><span class="badge" hidden></span></button>
       </div>
-      <button type="button" class="icon" id="theme" aria-label="Switch to light theme">
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-moon"><path d="M14.5 3.2a8.2 8.2 0 1 0 6.3 12.8A7.2 7.2 0 0 1 14.5 3.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-sun"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      </button>
-      <button type="button" class="icon" id="flow-motion" aria-label="Pause motion" aria-pressed="false" title="Pause motion">
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="motion-pause"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="motion-play"><path d="m9 6 9 6-9 6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        <span class="control-tip" aria-hidden="true">Pause motion</span>
-      </button>
-      <button type="button" class="icon" id="replay" aria-label="Replay flow animation" title="Replay flows" data-i18n-attr="aria-label:replayLabel;title:replayTitle">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19.6 4.8v4.2h-4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="control-tip" aria-hidden="true" data-i18n="replayTitle">Replay flows</span>
-      </button>
+      <div class="filters" id="filters" role="group" aria-label="Filters" data-i18n-attr="aria-label:filtersGroup">
+        <div class="seg seg-scope" role="radiogroup" aria-label="Investment types" data-i18n-attr="aria-label:scopeLabel">
+          <button type="button" role="radio" data-scope="all" aria-checked="true" data-i18n="scopeAll">All investments</button>
+          <button type="button" role="radio" data-scope="greenfield" aria-checked="false" data-i18n="scopeGreenfield" data-i18n-attr="title:scopeGreenfieldTitle">Greenfield only</button>
+        </div>
+        <div class="field years">
+          <span class="field-label" id="years-label" data-i18n="yearsLabel">Years</span>
+          <select id="year-from" aria-label="From year" data-i18n-attr="aria-label:yearFrom"></select>
+          <span class="field-sep" aria-hidden="true" data-i18n="yearSep">to</span>
+          <select id="year-to" aria-label="To year" data-i18n-attr="aria-label:yearTo"></select>
+        </div>
+        <div class="field" id="sector-field" hidden>
+          <label class="field-label" for="sector" data-i18n="sectorLabel">Sector</label>
+          <select id="sector"></select>
+        </div>
+        <button type="button" class="text-btn reset" id="filters-reset" aria-label="Reset filters" data-i18n="filtersReset" data-i18n-attr="aria-label:filtersResetLabel" hidden>Reset</button>
+      </div>
+      <div class="tool-group view-tools">
+        <div class="seg seg-mode" role="radiogroup" aria-label="Map layers" data-i18n-attr="aria-label:mapLayers">
+          <button type="button" role="radio" data-mode="heat" aria-checked="true" data-i18n="modeHeat">Heat map</button>
+          <button type="button" role="radio" data-mode="flows" aria-checked="false" data-i18n="modeFlows">Flows</button>
+          <button type="button" role="radio" data-mode="both" aria-checked="false" data-i18n="modeBoth">Both</button>
+        </div>
+        <button type="button" class="icon" id="theme" aria-label="Switch to light theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-moon"><path d="M14.5 3.2a8.2 8.2 0 1 0 6.3 12.8A7.2 7.2 0 0 1 14.5 3.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-sun"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="icon" id="flow-motion" aria-label="Pause motion" aria-pressed="false" title="Pause motion">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="motion-pause"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="motion-play"><path d="m9 6 9 6-9 6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="control-tip" aria-hidden="true">Pause motion</span>
+        </button>
+        <button type="button" class="icon" id="replay" aria-label="Replay flow animation" title="Replay flows" data-i18n-attr="aria-label:replayLabel;title:replayTitle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19.6 4.8v4.2h-4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="control-tip" aria-hidden="true" data-i18n="replayTitle">Replay flows</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
-    <p class="sr" id="map-help" data-i18n="mapHelp">Arrow keys move between states. Enter opens the records behind the focused state. Escape clears a company selection or closes the detail.</p>
+    <p class="sr" id="map-help" data-i18n="mapHelp">Arrow keys move to the nearest state in that direction. Enter opens the records behind the focused state. Escape clears a company selection or closes the detail.</p>
     <div id="stage">
       <svg id="map" role="group" aria-describedby="map-help"></svg>
       <div id="company-focus" hidden><span id="company-focus-label"></span><button type="button" id="company-clear" aria-label="Clear company focus" data-i18n-attr="aria-label:clearCompany">×</button></div>
@@ -108,46 +130,60 @@
     </div>
     <div class="dialog-body">
       <section id="about-figures" role="tabpanel" aria-labelledby="about-tab">
-      <h3 data-i18n="aboutHeading">About these figures</h3>
-      <p data-i18n="aboutP1">State color is the documented subtotal for 2014–29 Oct 2026. Larger amounts are darker green in the light theme and brighter green in the dark theme. A hatched state has a record and no total. That blank is not zero.</p>
-      <p data-i18n-html="aboutP2Html"><span id="methods-total">The $41.04 billion</span> sums sourced, state-specific project commitments, completed project totals and acquisition prices. It is not foreign direct investment (FDI) stock, an annual investment flow, or a verified transfer from Japan. Announced scope does not establish how much was spent. Unallocated deals and presence-only records are excluded from the subtotal.</p>
-      <p data-i18n="aboutP3">Sources include company releases and reports, state and local government announcements, regulatory filings and public records. Each record links to its source. Full project scopes are counted once; missing state amounts remain blank. This is a documented ledger, not a complete census of Japanese investment. Click a company to see its other U.S. states.</p>
-      <p data-i18n="aboutP4">Flow arcs are corporate links between a Japanese parent office and a U.S. project, headquarters or state reference. Moving dots show direction of investment, not traced bank transfers.</p>
-      <p class="credits" data-i18n-html="creditsHtml">Map: U.S. Census / Natural Earth state shapes via <a href="https://github.com/topojson/us-atlas">us-atlas</a>; Natural Earth Japan outline via <a href="https://github.com/topojson/world-atlas">world-atlas</a>; drawn with <a href="https://d3js.org/">D3</a>. Fonts: <a href="https://rsms.me/inter/">Inter</a> and <a href="https://github.com/productiontype/Newsreader">Newsreader</a>, under the SIL Open Font License.</p>
+        <h3 data-i18n="aboutHeading">About these figures</h3>
+        <p data-i18n-html="aboutMapHtml"></p>
+        <p class="about-v1" id="about-v1" hidden></p>
+        <h3 data-i18n="methodHeading">Method in brief</h3>
+        <ul class="method-list">
+          <li data-i18n="methodUnit"></li>
+          <li data-i18n="methodUniverse"></li>
+          <li data-i18n="methodEvidence"></li>
+          <li data-i18n="methodAllocation"></li>
+          <li data-i18n="methodTotals"></li>
+          <li data-i18n="methodNotFdi"></li>
+        </ul>
+        <p><a class="method-link" href="data/METHODOLOGY.md" data-i18n="methodLink">Read the full methodology</a></p>
+        <p data-i18n="aboutFlows"></p>
+        <p class="credits" data-i18n-html="creditsHtml"></p>
       </section>
       <section class="download-section" id="downloads" role="tabpanel" aria-labelledby="downloads-tab" hidden>
         <h3 id="downloads-title" tabindex="-1" data-i18n="downloadsHeading">Download data</h3>
-        <p data-i18n="downloadsIntro">67 sourced records and 51 states, including DC. Research cutoff: 29 October 2026. Amounts are in U.S. dollars, millions. Blank amounts are missing, not zero.</p>
+        <p id="downloads-intro"></p>
         <ul class="download-list">
-          <li><a href="data/japan_us_investment_data.zip" download><strong data-i18n="dlZip">All formats · ZIP</strong><span class="file-size">460 KB</span></a></li>
-          <li><a href="data/japan_us_investment_records.csv" download><span data-i18n="dlRecordsCsv">CSV · Records</span><span class="file-size">82 KB</span></a></li>
-          <li><a href="data/japan_us_investment_states.csv" download><span data-i18n="dlStatesCsv">CSV · States</span><span class="file-size">2.4 KB</span></a></li>
-          <li><a href="data/japan_us_investment.xlsx" download><span data-i18n="dlExcel">Excel · Records, States &amp; codebook</span><span class="file-size">55 KB</span></a></li>
-          <li><a href="data/japan_us_investment_records.dta" download><span data-i18n="dlRecordsDta">Stata · Records</span><span class="file-size">199 KB</span></a></li>
-          <li><a href="data/japan_us_investment_states.dta" download><span data-i18n="dlStatesDta">Stata · States</span><span class="file-size">12 KB</span></a></li>
-          <li><a href="data/japan_us_investment.gpkg" download><span data-i18n="dlGpkg">GeoPackage · States &amp; projects for QGIS</span><span class="file-size">484 KB</span></a></li>
-          <li><a href="data/CODEBOOK.md" download><span data-i18n="dlCodebook">Codebook · Definitions &amp; limitations</span><span class="file-size">14 KB</span></a></li>
-          <li><a href="data/import_stata.do" download><span data-i18n="dlDo">Stata import &amp; labeling script</span><span class="file-size">7.5 KB</span></a></li>
+          <li><a href="data/japan_us_investment_data.zip" download><strong data-i18n="dlZip">All formats · ZIP</strong><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_records.csv" download><span data-i18n="dlRecordsCsv">CSV · Records</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_states.csv" download><span data-i18n="dlStatesCsv">CSV · States</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_sources.csv" download><span data-i18n="dlSourcesCsv">CSV · Sources</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_exclusions.csv" download><span data-i18n="dlExclusionsCsv">CSV · Exclusions</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment.xlsx" download><span data-i18n="dlExcel">Excel</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_records.dta" download><span data-i18n="dlRecordsDta">Stata · Records</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment_states.dta" download><span data-i18n="dlStatesDta">Stata · States</span><span class="file-size"></span></a></li>
+          <li><a href="data/japan_us_investment.gpkg" download><span data-i18n="dlGpkg">GeoPackage</span><span class="file-size"></span></a></li>
+          <li><a href="data/CODEBOOK.md" download><span data-i18n="dlCodebook">Codebook</span><span class="file-size"></span></a></li>
+          <li><a href="data/METHODOLOGY.md" download><span data-i18n="dlMethodology">Methodology</span><span class="file-size"></span></a></li>
+          <li><a href="data/import_stata.do" download><span data-i18n="dlDo">Stata import script</span><span class="file-size"></span></a></li>
         </ul>
-        <p data-i18n-html="licenseHtml">Data compilation: <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Source materials and company marks retain their own rights.</p>
+        <p data-i18n-html="licenseHtml"></p>
         <h3 data-i18n="citationHeading">Suggested citation</h3>
-        <p class="citation-text" id="data-citation">Agunias, E. (2026). Japanese investment in U.S. states, 2014 to October 2026 [Data set]. https://edg-r.github.io/japan-us-investment-map/</p>
+        <p class="citation-text" id="data-citation">Agunias, E. (2026). Japanese investment in U.S. states, 2014 to November 2026 [Data set]. https://edg-r.github.io/japan-us-investment-map/</p>
         <button type="button" class="text-btn" id="copy-citation" data-i18n="copyCitation">Copy citation</button><span class="citation-status" id="citation-status" role="status" aria-live="polite"></span>
       </section>
     </div>
   </dialog>
 
   <noscript>
-    <p class="noscript">This map needs JavaScript. The documented subtotal is $41.04 billion across 41 states. Ten states have records without a state total.</p>
-    <p class="noscript" lang="ja">この地図の表示にはJavaScriptが必要です。記録上の小計は41州で410.4億ドルです。10州には、州別の合計額のない記録があります。</p>
+    <p class="noscript">This map needs JavaScript. The records are in data/japan_us_investment_data.zip.</p>
+    <p class="noscript" lang="ja">この地図の表示にはJavaScriptが必要です。記録はdata/japan_us_investment_data.zipに収録しています。</p>
   </noscript>
 
-  <script src="js/i18n.js?v=20261128a"></script>
-  <script src="vendor/d3.min.js?v=20261128a"></script>
-  <script src="vendor/topojson-client.min.js?v=20261128a"></script>
-  <script src="js/atlas.js?v=20261128a"></script>
-  <script src="js/data.js?v=20261128a"></script>
-  <script src="js/app.js?v=20261128a"></script>
-  <script src="js/downloads.js?v=20261128a"></script>
+  <script src="js/i18n.js?v=20261128b"></script>
+  <script src="vendor/d3.min.js?v=20261128b"></script>
+  <script src="vendor/topojson-client.min.js?v=20261128b"></script>
+  <script src="js/atlas.js?v=20261128b"></script>
+  <script src="js/data.js?v=20261128b"></script>
+  <script src="js/model.js?v=20261128b"></script>
+  <script src="js/cards.js?v=20261128b"></script>
+  <script src="js/app.js?v=20261128b"></script>
+  <script src="js/downloads.js?v=20261128b"></script>
 </body>
 </html>

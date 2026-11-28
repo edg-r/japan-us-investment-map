@@ -1,540 +1,372 @@
-/* Japanese investment map.
-   State color uses the documented subtotal. Blank totals stay undisclosed.
-   Arc width uses a square-root scale of the state-allocated amount. */
+/* Japanese investment map: map drawing, panels and interaction.
+   Data and filters: js/model.js. Card markup: js/cards.js. Strings: js/i18n.js.
+   State color uses the filtered documented subtotal on a fixed log scale.
+   SVG nodes persist across redraws; a camera change only moves them, so
+   keyboard focus on a state survives panels opening and closing. */
 (function () {
-  /* Log ramps: more green means more documented funding. Blank totals use the hatch, not the low stop. */
+  /* Log ramps: more green means more documented funding. Blank totals use the hatch. */
   const LIGHT = ["#e7f6ec", "#b7e4c7", "#6fbf8d", "#2d9a58", "#15723c", "#08472a"];
   const DARK = ["#143528", "#20573c", "#328254", "#4eaf76", "#75cf99", "#9be5b4"];
   const i18n = window.I18N;
+  const model = window.JIM_MODEL;
+  const cards = window.JIM_CARDS;
   const t = i18n.t;
   const tn = i18n.tn;
-  // Values are keys in the strings table (js/i18n.js).
-  const BASIS = {
-    announced_project_total: "basisAnnounced",
-    completed_project_total: "basisCompleted",
-    acquisition_price: "basisAcquisition",
-  };
-  const STATUS = {
-    announced: "statusAnnounced",
-    operating: "statusOperating",
-    completed: "statusCompletedState",
-    unknown: "statusUnknown",
-    under_construction: "statusUnderConstruction",
-    "closed subsequently": "statusLaterClosed",
-    "status uncertain; models canceled": "statusCanceled",
-  };
+  const esc = cards.esc;
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const data = window.MAP_DATA;
+  const touchInput = window.matchMedia("(hover: none), (pointer: coarse)");
   const svg = d3.select("#map");
   const stage = document.getElementById("stage");
   const panel = document.getElementById("panel");
   const tip = document.getElementById("tip");
   const legend = document.getElementById("legend");
-
-  const stateByCode = new Map(data.states.map((s) => [s.code, s]));
-  const stateByName = new Map(data.states.map((s) => [s.name, s]));
-  // Decode static geography once, rather than during each camera transition.
-  const stateFeatures = topojson.feature(window.US_ATLAS, window.US_ATLAS.objects.states).features
-    .filter((feature) => stateByName.has(feature.properties.name));
-  for (const feature of stateFeatures) {
-    const record = stateByName.get(feature.properties.name);
-    feature.properties.code = record.code;
-    feature.properties.total = record.total;
-  }
-  const meshCache = new Map();
-  const projectById = new Map(data.projects.map((p) => [p.id, p]));
-  const projectsByState = d3.group(data.projects, (p) => p.state);
-  for (const list of projectsByState.values()) {
-    list.sort((a, b) => (b.amount ?? -1) - (a.amount ?? -1) || a.firm.localeCompare(b.firm));
-  }
-
-  // Use the same grouping as the map focus, including joint ventures once.
-  const companies = [...d3.group(data.projects, (p) => p.firmGroup || p.firm)]
-    .map(([name, records]) => {
-      const allocated = records.filter((p) => p.allocated && p.amount != null);
-      return { name, slug: logoSlug(name), records,
-        total: allocated.length ? d3.sum(allocated, (p) => p.amount) : null,
-        states: new Set(records.map((p) => p.state)),
-        search: i18n.foldKana([name, i18n.companySearchText(name), ...records.flatMap((p) => [p.firm, p.parent])].join(" ")) };
-    });
-  const companyByName = new Map(companies.map((c) => [c.name, c]));
-  const companyBySlug = new Map(companies.map((c) => [c.slug, c]));
-  const maxCompanyTotal = d3.max(companies, (c) => c.total) || 1;
-
-  const totals = data.states.map((s) => s.total).filter((v) => v != null);
-  const MIN = d3.min(totals);
-  const MAX = d3.max(totals);
-  const maxFlow = d3.max(data.projects, (p) => p.amount) || MAX;
-  const widthScale = d3.scaleSqrt().domain([0, maxFlow]).range([1.6, 7.5]);
-  const touchInput = window.matchMedia("(hover: none), (pointer: coarse)");
-
-  const qMode = new URLSearchParams(location.search).get("mode");
-  let mode = qMode === "heat" || qMode === "flows" || qMode === "both" ? qMode : "both";
-  let hoverCompany = null;
-  let hoveredPanelRow = null;
-  let focusedPanelRow = null;
-  let hoverCode = null;
-  let hoverFlow = null;
-  let selectedCode = null;
-  let selectedFlow = null;
-  let selectedCompany = null;
-  let lastFocus = "NC";
-  let introStarted = false;
-  let introRunning = false;
-  let renderedFrame = "";
-  let timers = [];
-  let introFrame = null;
+  const header = document.querySelector("header");
   const motionButton = document.getElementById("flow-motion");
-  const MOTION_LIMIT = 64;
-  let motionPaused = false;
-  try { motionPaused = localStorage.getItem("ji-flow-motion-paused") === "true"; } catch (e) {}
-  let flowEls = [];
-  let hits = new Map();
-  let centroids = new Map();
-  let originNodes = [];
-  let labelNodes = [];
-  const labelMetrics = new Map();
-  let resizeQueued = false;
-  let fontsReady = false;
-  let booted = false;
-  let panelView = "details";
-  let companySort = "amount";
-  let companyAscending = false;
-  let companySearch = "";
-  let lastCompany = null;
-  let panelOpener = null;
   const companiesButton = document.getElementById("companies-open");
+  const rankingButton = document.getElementById("ranking-open");
   const companyChip = document.getElementById("company-focus");
   const selectionStatus = document.getElementById("selection-status");
-  let rankingSort = "amount";
-  let rankingAscending = false;
-  let sheetHeight = null;
-  let sheetFraction = 0.4;
-  let sheetDrag = null;
-  const rankingButton = document.getElementById("ranking-open");
+  const filtersToggle = document.getElementById("filters-toggle");
+  const yearFrom = document.getElementById("year-from");
+  const yearTo = document.getElementById("year-to");
+  const sectorSelect = document.getElementById("sector");
 
-  const largestProject = data.projects.filter((p) => p.amount != null).sort((a, b) => b.amount - a.amount)[0];
-  function renderHeaderText() {
-    document.getElementById("stat-value").textContent = formatLong(data.total);
-    document.getElementById("methods-total").textContent = t("methodsTotal", { amount: formatLong(data.total) });
-    if (largestProject && data.total > 0) {
-      const share = largestProject.amount / data.total;
-      const fraction = Math.abs(share - 1 / 3) < 0.035 ? t("fractionThird") : t("fractionPercent", { pct: Math.round(share * 100) });
-      const isBattery = /batter/i.test(largestProject.project);
-      document.getElementById("headline").textContent = t(isBattery ? "headlineBattery" : "headlineProject", {
-        company: i18n.companyName(largestProject.firmGroup || largestProject.firm),
-        state: stateName(largestProject.state),
-        fraction,
-      });
-    }
-  }
-  renderHeaderText();
+  const stateByCode = model.stateByCode;
+  const stateByName = new Map(model.states.map((s) => [s.name, s]));
+  const stateFeatures = topojson.feature(window.US_ATLAS, window.US_ATLAS.objects.states).features
+    .filter((feature) => stateByName.has(feature.properties.name));
+  for (const feature of stateFeatures) feature.properties.code = stateByName.get(feature.properties.name).code;
+  const meshCache = new Map();
 
-  function theme() {
-    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-  }
-  function reduced() {
-    return reducedMotion.matches;
-  }
-  function norm(value) {
-    return Math.log(value / MIN) / Math.log(MAX / MIN);
-  }
+  const PORTS = ["Tsuruoka", "Tokyo area", "Nagoya area", "Osaka area", "Western Japan"];
+  const PORT_KEYS = { "Tsuruoka": "regionTsuruoka", "Tokyo area": "regionTokyo", "Nagoya area": "regionNagoya",
+    "Osaka area": "regionOsaka", "Western Japan": "regionWestern" };
+  const PORT_AT = { "Tsuruoka": [139.830214, 38.700414], "Tokyo area": [139.749462, 35.686963],
+    "Nagoya area": [136.913046, 35.156943], "Osaka area": [135.503754, 34.691095], "Western Japan": [132.440967, 34.389781] };
+  const MOTION_LIMIT = 24;
+  const LOGO_READY = new Set("ajinomoto astellas astemo daikin denso etria fujifilm fujitsu hitachi honda kawasaki kikkoman kubota mazda-toyota mitsubishi-corporation mitsubishi-electric mitsubishi-heavy-industries mitsui-fudosan mitsui-jera mori-trust nippn nippon-steel nissui-corporation ntt olympus omron otsuka panasonic recruit resorttrust sekisui-chemical sekisui-house-reit softbank spiber sumitomo-rubber terumo tokyo-century tokyo-ohka-hamamatsu toray toyota yamato-kogyo yokohama-rubber".split(" "));
+
+  const params = new URLSearchParams(location.search);
+  const qMode = params.get("mode");
+  let mode = qMode === "heat" || qMode === "flows" || qMode === "both" ? qMode : "heat";
+  let filters = model.normalizeFilters(model.DEFAULTS);
+  let agg = model.aggregate(filters);
+  let hoverCompany = null, hoveredPanelRow = null, focusedPanelRow = null;
+  let hoverCode = null, hoverFlow = null;
+  let selectedCode = null, selectedFlow = null, selectedCompany = null;
+  let lastFocus = "NC";
+  let lastCompany = null;
+  let hashTarget = "";
+  let panelOpener = null;
+  let panelView = "details";
+  let companySort = "amount", companyAscending = false, companySearch = "";
+  let rankingSort = "amount", rankingAscending = false;
+  let sheetHeight = null, sheetFraction = 0.42, sheetDrag = null;
+  let renderedFrame = "";
+  let resizeQueued = false, fontsReady = false, booted = false, introDone = false;
+  let motionPaused = false;
+  try { motionPaused = localStorage.getItem("ji-flow-motion-paused") === "true"; } catch (e) {}
+  let statusMessage = null;
+  let geo = null;
+  let flowEls = [];
+  let flowKey = "";
+  let labelKey = "";
+  let centroids = new Map();
+  let originNodes = [];
+  const hits = new Map();
+  const labelMetrics = new Map();
+
+  // ------------------------------------------------------------ helpers
+  function theme() { return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
+  function reduced() { return reducedMotion.matches; }
+  function mobileWidth() { return stage.clientWidth <= 860; }
+  function norm(value) { return Math.log(value / model.domain.min) / Math.log(model.domain.max / model.domain.min); }
   function colorFor(total) {
-    if (total == null) return "url(#unquantified)";
-    const t = Math.max(0, Math.min(1, norm(total)));
-    return d3.interpolateRgbBasis(theme() === "light" ? LIGHT : DARK)(t);
+    const x = Math.max(0, Math.min(1, norm(total)));
+    return d3.interpolateRgbBasis(theme() === "light" ? LIGHT : DARK)(x);
   }
-  // Rounding and locale formatting live in js/i18n.js.
+  function fillFor(code) {
+    const s = agg.byState.get(code);
+    if (!s || !s.records.length) return "var(--empty)";
+    if (s.total == null) return "url(#unquantified)";
+    return mode === "flows" ? "var(--flat)" : colorFor(s.total);
+  }
   function formatShort(m) { return i18n.money(m, "short"); }
-  function formatLabel(m) { return i18n.money(m, "short"); }
   function formatTick(m) { return i18n.money(m, "tick"); }
   function formatLong(m) { return i18n.money(m, "long"); }
   function stateName(code) {
     const s = stateByCode.get(code);
     return i18n.stateName(code, s ? s.name : code);
   }
-  function companyLabel(name) {
-    return i18n.companyName(name);
+  function companyLabel(name) { return i18n.companyName(name); }
+  function logoSlug(name) { return model.slug(name); }
+  function monogram(name) {
+    const parts = String(name).split(/[^A-Za-z0-9]+/).filter(Boolean);
+    return ((parts[0] || "?").slice(0, 1) + (parts[1] ? parts[1].slice(0, 1) : "")).toUpperCase();
   }
-  function esc(s) {
-    return String(s ?? "").replace(/[&<>"']/g, (c) => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;",
-    }[c]));
+  function logoMark(company) {
+    const mono = esc(monogram(company));
+    const slug = logoSlug(company);
+    if (!LOGO_READY.has(slug)) return '<span class="logo is-fallback" aria-hidden="true"><span class="mono">' + mono + "</span></span>";
+    return '<span class="logo" data-logo="' + slug + '" aria-hidden="true"><img src="logos/' + slug +
+      '.png?v=20261106a" alt="" onerror="this.parentNode.classList.add(\'is-fallback\')"><span class="mono">' + mono + "</span></span>";
   }
-  function stateQualifier(code) {
-    const priced = (projectsByState.get(code) || []).filter((p) => p.amount != null);
-    const kinds = new Set(priced.map((p) => p.qualifier));
-    if (priced.length && kinds.size === 1) {
-      const q = [...kinds][0];
-      if (q === "at least" || q === "about") return q;
-    }
-    return "";
+  function stateTotalText(code) {
+    const s = agg.byState.get(code);
+    return i18n.qualified(model.sharedQualifier(s.records), formatLong(s.total));
   }
-  function qualifierLabel(q) {
-    return q === "at least" ? t("atLeast") : q === "about" ? t("about") : "";
+  function setStatus(fn) {
+    statusMessage = fn;
+    selectionStatus.textContent = fn ? fn() : "";
   }
-  // Stage drives chip color: solid green once money is in the ground, pale green while only announced.
-  const LIVE = new Set(["operating", "completed"]);
-  const PENDING = new Set(["announced", "under_construction"]);
-  function stageOf(p) {
-    return LIVE.has(p.status) ? "live" : PENDING.has(p.status) ? "pending" : "other";
+  function portOf(r) {
+    const p = r.hasOrigin ? r.origin : PORT_AT["Tokyo area"];
+    return p[1] >= 37 ? "Tsuruoka" : p[0] >= 138 ? "Tokyo area" : p[0] >= 136 ? "Nagoya area" : p[0] >= 134 ? "Osaka area" : "Western Japan";
   }
-  function chipsFor(p) {
-    const chips = [];
-    const tone = stageOf(p);
-    const basis = BASIS[p.basis];
-    const status = STATUS[p.status] && t(STATUS[p.status]);
-    const repeat =
-      (p.status === "announced" && p.basis === "announced_project_total") ||
-      (p.status === "completed" && p.basis === "completed_project_total");
-    if (status && !repeat) chips.push({ tone, text: status });
-    if (basis) chips.push({ strong: !repeat, tone: repeat ? tone : "", text: t(basis) });
-    if (p.qualifier === "at least") chips.push({ text: t("atLeast") });
-    if (p.qualifier === "about") chips.push({ text: t("about") });
-    if (p.recordKind === "existing presence") chips.push({ text: t("chipPresence") });
-    if (p.recordKind === "cooperation agreement") chips.push({ text: t("chipCooperation") });
-    if (p.recordKind === "ownership transfer between Japanese-affiliated parties") {
-      chips.push({ text: t("chipOwnership") });
-    }
-    if (p.year) chips.push({ text: t("chipYear", { year: p.year }) });
-    return chips;
+  function activeCode() { return hoverCode || selectedCode; }
+  function flowCompany() { return hoverCompany || (hoverCode ? null : selectedCompany); }
+  // Flows show for a selected company or state; Both and Flows show them all.
+  // On phones a selected state keeps the whole map; a company still shows Japan.
+  function layoutFlows() {
+    if (mode !== "heat" || selectedCompany) return true;
+    return !mobileWidth() && !!selectedCode;
   }
 
-  function clearTimers() {
-    if (introFrame != null) cancelAnimationFrame(introFrame);
-    introFrame = null;
-    timers.forEach(clearTimeout);
-    timers = [];
+  // ------------------------------------------------------------ header
+  function rangeText() {
+    const f = agg.filters;
+    const to = f.to >= model.YEAR_MAX ? i18n.monthYear(model.asOf) : i18n.year(f.to);
+    return t("rangeYears", { from: i18n.year(f.from), to });
+  }
+  function coverageText() {
+    return t(model.mode === "research" ? "coverageResearch" : "coverageV1",
+      { events: tn("events", agg.events), states: tn("states", agg.statesWithRecords), range: rangeText() });
+  }
+  function renderHeaderText() {
+    const amount = agg.total == null ? formatLong(null) : i18n.money(agg.total, "headline");
+    document.getElementById("stat-value").textContent = amount;
+    document.getElementById("stat-coverage").textContent = coverageText();
+    document.getElementById("about-open").setAttribute("aria-label", t("aboutOpenLabel", { amount, coverage: coverageText() }));
+    const methods = document.getElementById("methods-total");
+    if (methods) methods.textContent = t("methodsTotal", { amount: agg.total == null ? formatLong(null) : formatLong(agg.total) });
+    const headline = document.getElementById("headline");
+    const p = agg.largest;
+    if (!p || !agg.total) headline.textContent = t("headlineEmpty");
+    else {
+      const share = p.value / agg.total;
+      const company = companyLabel(p.group);
+      if (share >= 0.2) {
+        const fraction = Math.abs(share - 1 / 3) < 0.035 ? t("fractionThird") : Math.abs(share - 0.5) < 0.04 ? t("fractionHalf") :
+          t("fractionPercent", { pct: Math.round(share * 100) });
+        headline.textContent = t(/batter/i.test(p.project_en) ? "headlineBattery" : "headlineProject", { company, state: stateName(p.state), fraction });
+      } else headline.textContent = t("headlineLargest", { company, state: stateName(p.state), amount: formatLong(p.value) });
+    }
+    const intro = document.getElementById("downloads-intro");
+    if (intro) intro.textContent = t("downloadsIntro", { records: i18n.number(model.all.length), states: tn("states", model.states.length), cutoff: i18n.dateLong(model.asOf) });
+    document.getElementById("data-citation").textContent = t("citationText", { month: i18n.monthYearEnglish(model.asOf) });
+    const v1 = document.getElementById("about-v1");
+    if (v1) { v1.hidden = model.mode !== "v1"; v1.textContent = t("aboutV1", { n: i18n.number(model.all.length) }); }
   }
 
+  // ------------------------------------------------------------ filters UI
+  function renderFilterControls() {
+    const years = d3.range(model.YEAR_MIN, model.YEAR_MAX + 1);
+    for (const [select, value] of [[yearFrom, filters.from], [yearTo, filters.to]]) {
+      select.innerHTML = years.map((y) => '<option value="' + y + '"' + (y === value ? " selected" : "") + ">" + esc(i18n.year(y)) + "</option>").join("");
+    }
+    const sectorWrap = document.getElementById("sector-field");
+    sectorWrap.hidden = !model.sectorsClean;
+    sectorSelect.innerHTML = '<option value="all">' + esc(t("sectorAll")) + "</option>" +
+      model.sectors.map((s) => '<option value="' + esc(s) + '"' + (s === filters.sector ? " selected" : "") + ">" + esc(i18n.sectorName(s)) + "</option>").join("");
+    sectorSelect.value = filters.sector;
+    document.querySelectorAll("[data-scope]").forEach((btn) => {
+      btn.setAttribute("aria-checked", String(btn.dataset.scope === filters.scope));
+      btn.tabIndex = btn.dataset.scope === filters.scope ? 0 : -1;
+    });
+    const active = model.activeCount(filters);
+    document.getElementById("filters-reset").hidden = !active;
+    const badge = filtersToggle.querySelector(".badge");
+    badge.textContent = active ? i18n.number(active) : "";
+    badge.hidden = !active;
+    filtersToggle.setAttribute("aria-label", active ? t("filtersButtonActive", { n: active }) : t("filtersButton"));
+  }
+
+  function setFilters(next, options) {
+    options = options || {};
+    const normalized = model.normalizeFilters(next);
+    if (model.sameFilters(normalized, filters) && !options.force) { renderFilterControls(); return; }
+    filters = normalized;
+    agg = model.aggregate(filters);
+    renderFilterControls();
+    renderHeaderText();
+    renderLegend();
+    refreshPanel();
+    updateHitLabels();
+    flowKey = labelKey = "";
+    applyFocus();
+    if (geo) updateLabels(true);
+    if (!options.silent) {
+      writeHash();
+      setStatus(() => t("statusFilters", { events: tn("events", agg.events), total: agg.total == null ? formatLong(null) : i18n.money(agg.total, "headline") }));
+    }
+  }
+
+  // ------------------------------------------------------------ legend
+  function renderLegend() {
+    const range = theme() === "light" ? LIGHT : DARK;
+    const stops = [0, 0.25, 0.5, 0.75, 1].map((x) => d3.interpolateRgbBasis(range)(x) + " " + x * 100 + "%").join(", ");
+    const at = (x) => model.domain.min * Math.pow(model.domain.max / model.domain.min, x);
+    const flows = flowEls.length > 0;
+    legend.innerHTML =
+      '<div class="heat-key">' +
+      '<p class="legend-title">' + esc(t("legendTitle")) + "</p>" +
+      '<div class="bar" style="background:linear-gradient(90deg,' + stops + ')"></div>' +
+      '<div class="ticks"><span>' + formatTick(at(0)) + "</span><span>" + formatTick(at(0.5)) + "</span><span>" + formatTick(at(1)) + "</span></div>" +
+      '<div class="key-rows"><div class="key-row"><span class="swatch"></span><span>' + esc(t("noStateTotal")) + "</span></div>" +
+      '<div class="key-row"><span class="swatch empty"></span><span>' + esc(t("noRecordsKey")) + "</span></div></div>" +
+      "</div>" +
+      '<div class="flow-key">' +
+      (flows
+        ? '<div class="key-row"><span class="strokes" aria-hidden="true"><i style="height:1.6px"></i><i style="height:4px"></i><i style="height:7.5px"></i></span><span>' + esc(t("widthFollows")) + "</span></div>" +
+          '<div class="key-row"><span class="dash-sample" aria-hidden="true"></span><span>' + esc(t("noAmount")) + "</span></div>" +
+          '<p class="motion-note">' + esc(t("flowsCombined")) + " " + esc(t("motionNote")) + "</p>"
+        : '<p class="motion-note">' + esc(t("flowsHint")) + "</p>") +
+      "</div>" +
+      (agg.undatedHidden ? '<p class="legend-note">' + esc(tn("undatedHidden", agg.undatedHidden)) + "</p>" : "");
+    legend.classList.toggle("is-heat-off", mode === "flows");
+  }
+
+  // ------------------------------------------------------------ SVG skeleton (built once)
+  const defs = svg.append("defs");
+  const pattern = defs.append("pattern").attr("id", "unquantified").attr("width", 6).attr("height", 6)
+    .attr("patternUnits", "userSpaceOnUse").attr("patternTransform", "rotate(32)");
+  pattern.append("rect").attr("width", 6).attr("height", 6).attr("fill", "var(--unq)");
+  pattern.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 6).attr("stroke", "var(--unq-line)").attr("stroke-width", 1.35);
+  const oceanHit = svg.append("rect").attr("class", "ocean-hit").attr("fill", "transparent")
+    .on("click", () => { if (selectedCode) closePanel(); });
+  const japanLayer = svg.append("g").attr("class", "japan-layer");
+  const japanPath = japanLayer.append("path").attr("class", "japan");
+  const japanPlace = japanLayer.append("text").attr("class", "place").attr("text-anchor", "middle");
+  const fills = svg.append("g").attr("class", "fills");
+  const statePaths = fills.selectAll("path.state").data(stateFeatures, (d) => d.properties.code).join("path")
+    .attr("class", "state").attr("data-state", (d) => d.properties.code);
+  const meshLayer = svg.append("g").attr("class", "meshes");
+  const meshPaths = {};
+  for (const key of ["lower", "AK", "HI"]) {
+    meshPaths[key] = [meshLayer.append("path").attr("class", "border"), meshLayer.append("path").attr("class", "coast")];
+  }
+  const insetLabels = { AK: svg.append("text").attr("class", "inset-label").text("AK"), HI: svg.append("text").attr("class", "inset-label").text("HI") };
+  const dotLayer = svg.append("g").attr("class", "dots");
+  const flowLayer = svg.append("g").attr("class", "flows").attr("aria-hidden", "true");
+  const originLayer = svg.append("g").attr("class", "origins").attr("aria-hidden", "true");
+  const ringUnder = svg.append("path").attr("class", "active-ring").attr("fill", "none").attr("stroke", "var(--bg)").attr("stroke-width", 4.5).attr("display", "none");
+  const ring = svg.append("path").attr("class", "active-ring").attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5).attr("display", "none");
+  const labelLayer = svg.append("g").attr("class", "labels").attr("aria-hidden", "true");
+  const interaction = svg.append("g").attr("class", "interaction");
+  const smallHitLayer = svg.append("g").attr("class", "small-hits").attr("aria-hidden", "true");
+
+  function previewState(code, event) {
+    if (touchInput.matches || (event && event.pointerType === "touch")) return;
+    hoverFlow = null;
+    hoverCode = code;
+    applyFocus();
+    showStateTip(code);
+    if (event) moveTip(event);
+  }
+  function endPreview(code) {
+    if (hoverCode === code) hoverCode = null;
+    applyFocus();
+    hideTip();
+  }
+  function toggleState(code) {
+    lastFocus = code;
+    if (selectedCode === code && !selectedFlow && !selectedCompany) closePanel();
+    else openState(code);
+  }
+  for (const feature of stateFeatures) {
+    const code = feature.properties.code;
+    const hit = interaction.append("path")
+      .attr("class", "hit").attr("data-state", code).attr("fill", "transparent")
+      .attr("role", "button").attr("tabindex", code === lastFocus ? 0 : -1)
+      .attr("aria-describedby", "tip").attr("aria-expanded", "false")
+      .on("pointerenter", (event) => previewState(code, event))
+      .on("pointermove", moveTip)
+      .on("pointerleave", () => endPreview(code))
+      .on("click", (event) => { event.stopPropagation(); toggleState(code); })
+      .on("keydown", (event) => {
+        const dir = { ArrowRight: "right", ArrowLeft: "left", ArrowDown: "down", ArrowUp: "up" }[event.key];
+        if (dir) {
+          event.preventDefault();
+          const next = neighbor(code, dir);
+          if (next) focusState(next);
+          return;
+        }
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          toggleState(code);
+        }
+      })
+      .on("focus", () => {
+        lastFocus = code;
+        for (const [c, node] of hits) node.setAttribute("tabindex", c === code ? "0" : "-1");
+        hoverCode = code;
+        hoverFlow = null;
+        applyFocus();
+        showStateTip(code);
+        const b = hit.node().getBoundingClientRect();
+        moveTip({ clientX: b.left + b.width / 2, clientY: b.top + Math.min(24, b.height / 2) });
+      })
+      .on("blur", () => endPreview(code));
+    hits.set(code, hit.node());
+  }
+
+  function updateHitLabels() {
+    for (const [code, node] of hits) {
+      const s = agg.byState.get(code);
+      node.setAttribute("aria-label", tn("stateHitLabel", s.records.length, { name: stateName(code), total: stateTotalText(code) }));
+    }
+  }
+
+  // ------------------------------------------------------------ layout and camera
   function layout(w, h) {
-    const mobile = w <= 860;
     const legendH = legend.getBoundingClientRect().height + 24;
-    if (mobile) {
-      const available = panel.hidden ? h : Math.max(180, window.innerHeight -
-        (sheetHeight || window.innerHeight * 0.4) - stage.getBoundingClientRect().top - 12);
-      const top = Math.max(168, Math.min(180, available * 0.3));
+    const flows = layoutFlows();
+    if (w <= 860) {
+      const available = panel.hidden ? h : Math.max(150, window.innerHeight -
+        (sheetHeight || window.innerHeight * sheetFraction) - stage.getBoundingClientRect().top - 6);
+      const jTop = flows ? (panel.hidden ? Math.max(120, Math.min(160, available * 0.26)) : Math.max(64, Math.min(110, available * 0.3))) : 0;
       return {
-        mobile,
-        japan: [18, selectedCompany ? 50 : 20, w - 18, selectedCompany ? top - 8 : top - 50],
-        lower: [8, top, w - 8, Math.max(top + 100, available - (panel.hidden ? legendH : 12))],
+        mobile: true,
+        // The company chip sits top-left, so Japan moves to the right half.
+        japan: flows ? [selectedCompany ? Math.round(w * 0.55) : 14, 6, w - 14, jTop] : null,
+        lower: [8, flows ? jTop + 4 : 8, w - 8, Math.max(jTop + 90, available - (panel.hidden ? legendH : 6))],
       };
     }
     const pacific = !!selectedCompany;
     const available = w - (panel.hidden ? 0 : panel.getBoundingClientRect().width);
     const left = panel.hidden ? Math.min(pacific ? 310 : 280, w * 0.22) : 300;
     return {
-      mobile,
-      pacific,
+      mobile: false,
       japan: [20, 24, panel.hidden ? 278 : 220, Math.max(150, Math.min(h - legendH - 110, 310))],
-      lower: [left + 20, Math.max(84, h * 0.12), available - 20, h - 24],
+      lower: [left + 20, flows ? Math.max(84, h * 0.12) : Math.max(36, h * 0.05), available - 20, h - 24],
     };
   }
-
   function fit(proj, box, feature, inset) {
     const pad = inset || 0;
     if (box[2] - box[0] < 4 || box[3] - box[1] < 4) return proj;
-    proj.fitExtent(
-      [
-        [box[0] + pad, box[1] + pad],
-        [box[2] - pad, box[3] - pad],
-      ],
-      feature
-    );
+    proj.fitExtent([[box[0] + pad, box[1] + pad], [box[2] - pad, box[3] - pad]], feature);
     return proj;
   }
-
-  function activeCode() {
-    return hoverCode || selectedCode;
-  }
-
-  function renderLegend() {
-    const previousGradient = legend.querySelector(".bar")?.style.background;
-    const range = theme() === "light" ? LIGHT : DARK;
-    const stops = [0, 0.25, 0.5, 0.75, 1]
-      .map((t) => d3.interpolateRgbBasis(range)(t) + " " + t * 100 + "%")
-      .join(", ");
-    const at = (t) => MIN * Math.pow(MAX / MIN, t);
-    legend.innerHTML =
-      '<div class="heat-key">' +
-      '<p class="legend-title">' + esc(t("legendTitle")) + '</p>' +
-      '<div class="bar" style="background:linear-gradient(90deg,' + stops + ')"></div>' +
-      '<div class="ticks"><span>' + formatTick(at(0)) + "</span><span>" + formatTick(at(0.5)) + "</span><span>" + formatTick(at(1)) + "</span></div>" +
-      '<div class="key-row"><span class="swatch"></span><span>' + esc(t("noStateTotal")) + '</span></div>' +
-      "</div>" +
-      '<div class="flow-key">' +
-      '<div class="key-row"><span class="strokes" aria-hidden="true"><i style="height:1.6px"></i><i style="height:4px"></i><i style="height:7.5px"></i></span><span>' + esc(t("widthFollows")) + '</span></div>' +
-      '<div class="key-row"><span class="dash-sample" aria-hidden="true"></span><span>' + esc(t("noAmount")) + '</span></div>' +
-      '<p class="motion-note">' + esc(t("motionNote")) + '</p>' +
-      "</div>";
-    const bar = legend.querySelector(".bar");
-    if (previousGradient && previousGradient !== bar.style.background && !reduced()) {
-      const fading = document.createElement("span");
-      fading.style.cssText = "position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:" + previousGradient;
-      bar.appendChild(fading);
-      fading.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: "ease" })
-        .onfinish = () => fading.remove();
-    }
-    legend.classList.toggle("is-heat-off", mode === "flows");
-    legend.classList.toggle("is-flow-off", mode === "heat");
-  }
-
-  function companyStates() {
-    if (!selectedCompany) return null;
-    return companyByName.get(selectedCompany).states;
-  }
-
-  function applyFocus() {
-    companyChip.hidden = !selectedCompany;
-    document.getElementById("company-focus-label").textContent = selectedCompany ? t("showing", { name: companyLabel(selectedCompany) }) : "";
-    const company = hoverCompany || selectedCompany;
-    // A temporary state preview takes precedence over a selected company.
-    const states = hoverCompany ? companyByName.get(hoverCompany).states : hoverCode ? null : companyStates();
-    const code = states ? null : activeCode();
-    const flowId = states ? null : (hoverFlow || selectedFlow);
-    svg.selectAll(".state").each(function (d) {
-      const id = d.properties.code;
-      const on = states ? states.has(id) : !code || id === code;
-      this.style.opacity = on ? "1" : "0.22";
-    });
-    svg.selectAll(".active-ring").attr("display", code ? null : "none");
-    if (code) {
-      const visual = svg.select('.state[data-state="' + code + '"]');
-      if (!visual.empty()) {
-        svg.selectAll(".active-ring").attr("d", visual.attr("d"));
-        visual.node().parentNode.appendChild(visual.node());
-      }
-    }
-    const hotOrigins = new Set();
-    for (const f of flowEls) {
-      const mine = states ? f.firmGroup === company : !code || f.state === code;
-      const hot = flowId ? f.id === flowId : mine && (!!code || !!states);
-      if (hot) hotOrigins.add(f.originKey);
-      let op = 0.27;
-      let w = f.amount == null ? 1.4 : widthScale(f.amount);
-      if ((code || states) && !mine) op = 0.04;
-      if (hot) {
-        op = 1;
-        w += 0.8;
-      }
-      if (f.quiet && !f.revealed) op = 0;
-      f.path.style.strokeOpacity = String(op);
-      f.path.style.strokeWidth = w + "px";
-      if (f.mark) f.mark.style.opacity = f.revealed ? String(op) : "0";
-      if (f.motion) {
-        f.motion.style.opacity = String(hot ? 0.85 : (code || states) && !mine ? 0.025 : 0.3);
-        f.animation.updatePlaybackRate(hot ? 1.2 : 1);
-      }
-      if (hot) f.group.raise();
-    }
-    for (const o of originNodes) {
-      const hot = o.keys.some((key) => hotOrigins.has(key));
-      const idle = !code && !states;
-      o.node.style.opacity = idle || hot ? "1" : "0.25";
-      o.node.setAttribute("r", String(hot && (code || states) ? o.r + 1.5 : o.r));
-    }
-    const showFlows = mode !== "heat";
-    svg.select(".flows").attr("visibility", showFlows ? "visible" : "hidden");
-    svg.select(".flows").style("pointer-events", showFlows ? "auto" : "none");
-    svg.selectAll(".state").each(function (d) {
-      if (d.properties.total == null) this.style.fill = "url(#unquantified)";
-      else if (mode === "flows") this.style.fill = "var(--flat)";
-      else this.style.fill = colorFor(d.properties.total);
-    });
-    svg.selectAll(".state-dot").each(function () {
-      const s = stateByCode.get(this.getAttribute("data-state"));
-      this.setAttribute("fill", s.total == null ? "url(#unquantified)" : mode === "flows" ? "var(--flat)" : colorFor(s.total));
-    });
-    for (const hit of hits.values()) {
-      hit.setAttribute("aria-expanded", hit.getAttribute("data-state") === selectedCode ? "true" : "false");
-    }
-    legend.classList.toggle("is-heat-off", mode === "flows");
-    legend.classList.toggle("is-flow-off", mode === "heat");
-    syncFlowMotion();
-  }
-
-  // One native dash animation per priced arc, capped independently of ledger size.
-  // Negative offsets carry the mark forward along the Japan-to-state path.
-  function syncFlowMotion() {
-    const available = !reduced() && mode !== "heat" && !introRunning && introStarted;
-    const running = available && !motionPaused && !document.hidden;
-    for (const f of flowEls) {
-      if (!f.animation) continue;
-      f.motion.style.visibility = available ? "visible" : "hidden";
-      if (running && f.animation.playState !== "running") f.animation.play();
-      else if (!running && f.animation.playState !== "paused") f.animation.pause();
-    }
-    const label = t(motionPaused ? "motionPlay" : "motionPause");
-    motionButton.setAttribute("aria-label", label);
-    motionButton.setAttribute("aria-pressed", String(motionPaused));
-    motionButton.title = label;
-    motionButton.querySelector(".control-tip").textContent = label;
-    motionButton.disabled = reduced();
-    if (reduced()) {
-      motionButton.setAttribute("aria-label", t("motionReduced"));
-      motionButton.title = t("motionReduced");
-      motionButton.querySelector(".control-tip").textContent = motionButton.title;
-    }
-  }
-
-  function armAnimation() {
-    clearTimers();
-    introRunning = !reduced();
-    for (const f of flowEls) {
-      if (f.animation) f.animation.currentTime = f.motionPhase;
-    }
-    syncFlowMotion();
-    const items = flowEls.slice().sort((a, b) => (b.amount ?? 0) - (a.amount ?? 0));
-    const stateLayers = svg.selectAll(".fills,.border,.coast,.japan,.origins,.place,.inset-label,.state-dot").interrupt("intro");
-    const labels = svg.select(".labels").interrupt("intro");
-    if (reduced()) {
-      stateLayers.style("opacity", null);
-      labels.style("opacity", null);
-      for (const f of items) {
-        f.revealed = true;
-        f.path.style.transition = "none";
-        f.path.style.strokeDasharray = f.quiet ? "2.2 3.4" : "none";
-        f.path.style.strokeDashoffset = "0";
-      }
-      applyFocus();
-      return;
-    }
-    stateLayers.style("opacity", 0).transition("intro").duration(360).style("opacity", null);
-    labels.style("opacity", 0).transition("intro").delay(380)
-      .duration(240).style("opacity", 1);
-    items.forEach((f) => {
-      f.revealed = false;
-      const len = f.path.getTotalLength();
-      f.path.style.transition = "none";
-      if (f.quiet) {
-        f.path.style.strokeDasharray = "2.2 3.4";
-        f.path.style.strokeDashoffset = "0";
-      } else {
-        f.path.style.strokeDasharray = String(len);
-        f.path.style.strokeDashoffset = String(len);
-      }
-    });
-    applyFocus();
-    introFrame = requestAnimationFrame(() => {
-      introFrame = null;
-      items.forEach((f, i) => {
-        const delay = 360 + i / Math.max(1, items.length - 1) * 650;
-        if (!f.quiet) {
-          f.path.style.transition = "stroke-dashoffset 820ms cubic-bezier(.22,.61,.36,1) " + delay +
-            "ms, stroke-opacity 150ms ease, stroke-width 150ms ease, stroke 260ms ease";
-          f.path.style.strokeDashoffset = "0";
-        }
-        timers.push(setTimeout(() => {
-          f.revealed = true;
-          if (!f.quiet) {
-            f.path.style.transition = "";
-            f.path.style.strokeDasharray = "none";
-            f.path.style.strokeDashoffset = "0";
-          }
-          applyFocus();
-        }, delay + 820));
-      });
-      timers.push(setTimeout(() => { introRunning = false; syncFlowMotion(); }, 2100));
-    });
-  }
-
-  function neighbor(code, dir) {
-    const cur = centroids.get(code);
-    if (!cur) return null;
-    const v = { right: [1, 0], left: [-1, 0], down: [0, 1], up: [0, -1] }[dir];
-    let best = null;
-    let bestScore = Infinity;
-    for (const [c, p] of centroids) {
-      if (c === code) continue;
-      const dx = p[0] - cur[0];
-      const dy = p[1] - cur[1];
-      const along = dx * v[0] + dy * v[1];
-      if (along < 10) continue;
-      const cross = Math.abs(dx * v[1] - dy * v[0]);
-      const score = cross * 1.35 + along;
-      if (score < bestScore) {
-        bestScore = score;
-        best = c;
-      }
-    }
-    return best;
-  }
-
-  function focusState(code) {
-    const hit = hits.get(code);
-    if (!hit) return;
-    lastFocus = code;
-    for (const [c, node] of hits) node.setAttribute("tabindex", c === code ? "0" : "-1");
-    hit.focus({ preventScroll: true });
-    hoverFlow = null;
-    hoverCode = code;
-    applyFocus();
-    showStateTip(code);
-    const box = hit.getBoundingClientRect();
-    moveTip({ clientX: box.left + box.width / 2, clientY: box.top + Math.min(24, box.height / 2) });
-  }
-
-  function showStateTip(code) {
-    if (touchInput.matches) return;
-    const s = stateByCode.get(code);
-    const q = stateQualifier(code);
-    tip.hidden = false;
-    tip.innerHTML =
-      '<p class="tip-name">' + esc(stateName(code)) + "</p>" +
-      '<p class="tip-total">' + esc(i18n.qualified(q, formatLong(s.total))) + "</p>" +
-      '<p class="tip-meta">' + esc(tn("records", s.records)) + "</p>";
-  }
-  function showFlowTip(id) {
-    if (touchInput.matches) return;
-    const p = projectById.get(id);
-    const ja = i18n.lang === "ja";
-    // Japanese names the company group first; the U.S. entity keeps its legal name.
-    const company = p.firmGroup || p.firm;
-    const place = p.city ? (ja && p.state === "DC" ? stateName(p.state) : t("tipPlace", { place: i18n.city(p.city), state: stateName(p.state) })) :
-      p.destKind === "state" ? t("tipStateReference", { state: stateName(p.state) }) :
-      ja ? stateName(p.state) : t("tipPlace", { place: stateName(p.state), state: stateName(p.state) });
-    tip.hidden = false;
-    tip.innerHTML =
-      '<p class="tip-name">' + esc(ja ? companyLabel(company) : p.firm) + "</p>" +
-      '<p class="tip-total">' + esc(p.amount == null ? t("undisclosed") : i18n.qualified(p.qualifier, formatLong(p.amount))) + "</p>" +
-      (ja && p.firm !== company ? '<p class="tip-meta">' + esc(i18n.firm(p.firm)) + "</p>" : "") +
-      '<p class="tip-meta">' + esc(i18n.project(p)) + "</p>" +
-      '<p class="tip-meta">' + esc(place) + "</p>";
-  }
-  function moveTip(event) {
-    if (tip.hidden) return;
-    const rect = tip.getBoundingClientRect();
-    let x = event.clientX + 16;
-    let y = event.clientY + 18;
-    if (x + rect.width > window.innerWidth - 8) x = event.clientX - rect.width - 14;
-    if (y + rect.height > window.innerHeight - 8) y = event.clientY - rect.height - 12;
-    tip.style.left = Math.max(8, x) + "px";
-    tip.style.top = Math.max(8, y) + "px";
-  }
-  function hideTip() {
-    tip.hidden = true;
-  }
-
-  function sheetHandle() {
-    return '<button type="button" class="grabber" aria-label="' + esc(t("sheetExpand")) + '" aria-expanded="false"></button>';
-  }
-
-  function frameBesidePanel() {
-    if (renderedFrame !== frameKey()) draw(!sheetDrag);
-  }
-
   function frameKey() {
     return [stage.clientWidth, stage.clientHeight, panel.hidden,
       stage.clientWidth <= 860 ? Math.round(sheetHeight || 0) : panel.offsetWidth,
-      selectedCompany || ""].join(":");
+      selectedCompany ? 1 : 0, layoutFlows() ? 1 : 0].join(":");
   }
-
-  // Read the shared panel timing so subsequent CSS changes keep the camera in sync.
+  function frameBesidePanel() {
+    if (renderedFrame !== frameKey()) draw(!sheetDrag);
+  }
+  // Read the shared panel timing so later CSS changes keep the camera in sync.
   function panelMotion() {
     const style = getComputedStyle(panel);
     const index = Math.max(0, style.transitionProperty.split(",").map((s) => s.trim()).indexOf("transform"));
@@ -542,42 +374,664 @@
     const duration = durations[index % durations.length].trim();
     const easings = style.transitionTimingFunction.match(/cubic-bezier\([^)]+\)|[a-z-]+/g) || ["ease"];
     const easing = easings[index % easings.length];
-    const presets = { linear: [0, 0, 1, 1], ease: [0.25, 0.1, 0.25, 1],
-      "ease-in": [0.42, 0, 1, 1], "ease-out": [0, 0, 0.58, 1], "ease-in-out": [0.42, 0, 0.58, 1] };
+    const presets = { linear: [0, 0, 1, 1], ease: [0.25, 0.1, 0.25, 1], "ease-in": [0.42, 0, 1, 1],
+      "ease-out": [0, 0, 0.58, 1], "ease-in-out": [0.42, 0, 0.58, 1] };
     const controls = presets[easing] || (easing.match(/[\d.]+/g) || []).map(Number);
-    return { duration: parseFloat(duration) * (duration.endsWith("ms") ? 1 : 1000),
-      ease: (t) => panelEase(t, ...(controls.length === 4 ? controls : presets.ease)) };
+    return { duration: Math.max(1, parseFloat(duration) * (duration.endsWith("ms") ? 1 : 1000)),
+      ease: (x) => panelEase(x, ...(controls.length === 4 ? controls : presets.ease)) };
   }
-
-  // Interpolate screen coordinates, never type size, with the panel's cubic Bezier.
-  function panelEase(t, x1, y1, x2, y2) {
+  function panelEase(x, x1, y1, x2, y2) {
     const bezier = (s, a, b) => 3 * (1 - s) * (1 - s) * s * a + 3 * (1 - s) * s * s * b + s * s * s;
     let low = 0, high = 1;
     for (let i = 0; i < 16; i++) {
       const mid = (low + high) / 2;
-      if (bezier(mid, x1, x2) < t) low = mid;
-      else high = mid;
+      if (bezier(mid, x1, x2) < x) low = mid; else high = mid;
     }
     return bezier((low + high) / 2, y1, y2);
   }
-
-  function mapGeometry() {
-    const counts = new Map();
-    return [...svg.node().querySelectorAll("path,rect,circle,line,text")]
-      .filter((node) => !node.closest("defs"))
-      .map((node) => {
-        const base = [node.tagName, node.getAttribute("class"), node.getAttribute("data-state"),
-          node.parentNode.getAttribute("data-flow"), node.tagName === "text" ? node.textContent : ""].join(":");
-        const n = counts.get(base) || 0;
-        counts.set(base, n + 1);
-        const attrs = {};
-        for (const attr of ["d", "x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "width", "height", "opacity"]) {
-          if (node.hasAttribute(attr)) attrs[attr] = node.getAttribute(attr);
-        }
-        return [base + ":" + n, { node, attrs }];
-      });
+  const GEOMETRY_ATTRS = ["d", "x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "width", "height"];
+  function snapshotGeometry() {
+    const out = new Map();
+    for (const node of svg.node().querySelectorAll("path,rect,circle,line,text")) {
+      if (node.closest("defs")) continue;
+      const attrs = {};
+      for (const attr of GEOMETRY_ATTRS) if (node.hasAttribute(attr)) attrs[attr] = node.getAttribute(attr);
+      out.set(node, attrs);
+    }
+    return out;
+  }
+  function animateFrom(snapshot) {
+    const motion = panelMotion();
+    for (const [node, old] of snapshot) {
+      if (!node.isConnected) continue;
+      let transition = null;
+      for (const attr of GEOMETRY_ATTRS) {
+        const target = node.getAttribute(attr);
+        if (old[attr] == null || target == null || old[attr] === target) continue;
+        if (!transition) transition = d3.select(node).transition("frame").duration(motion.duration).ease(motion.ease);
+        node.setAttribute(attr, old[attr]);
+        transition.attr(attr, target);
+      }
+    }
   }
 
+  function draw(animateRefit = false) {
+    const w = Math.round(stage.clientWidth);
+    const h = Math.round(stage.clientHeight);
+    if (w < 40 || h < 40) return;
+    svg.selectAll("*").interrupt("frame");
+    const snapshot = animateRefit && booted && !reduced() ? snapshotGeometry() : null;
+    renderedFrame = frameKey();
+    const box = layout(w, h);
+    if (stateFeatures.length !== 51) {
+      stage.insertAdjacentHTML("beforeend", '<p class="noscript">' + esc(t("shapesMismatch")) + "</p>");
+      return;
+    }
+    const lowerFeatures = stateFeatures.filter((f) => f.properties.code !== "AK" && f.properties.code !== "HI");
+    const alaska = stateFeatures.find((f) => f.properties.code === "AK");
+    const hawaii = stateFeatures.find((f) => f.properties.code === "HI");
+    const lowerGeo = { type: "FeatureCollection", features: lowerFeatures };
+    const usProj = fit(d3.geoAlbers(), box.lower, lowerGeo, 2);
+    const usBounds = d3.geoPath(usProj).bounds(lowerGeo);
+    const usW = usBounds[1][0] - usBounds[0][0];
+    const usH = usBounds[1][1] - usBounds[0][1];
+    const insetBottom = usBounds[1][1] - 6;
+    box.alaska = [usBounds[0][0] + usW * 0.01, insetBottom - usH * 0.23, usBounds[0][0] + usW * 0.20, insetBottom];
+    box.hawaii = [usBounds[0][0] + usW * 0.22, insetBottom - usH * 0.13, usBounds[0][0] + usW * 0.33, insetBottom];
+    if (!box.mobile) {
+      const bottom = legend.getBoundingClientRect().top - stage.getBoundingClientRect().top - 30;
+      box.alaska = [24, bottom - 78, 142, bottom];
+      box.hawaii = [174, bottom - 43, 222, bottom];
+    }
+    const akProj = fit(d3.geoConicEqualArea().rotate([154, 0]).center([-2, 58.5]).parallels([55, 65]), box.alaska, alaska, 1);
+    const hiProj = fit(d3.geoConicEqualArea().rotate([157, 0]).center([-3, 19.9]).parallels([8, 18]), box.hawaii, hawaii, 1);
+    const jpProj = d3.geoMercator();
+    if (box.japan) {
+      const side = box.mobile && box.japan[2] - box.japan[0] > 250 ? 60 : 12;
+      jpProj.fitExtent([[box.japan[0] + side, box.japan[1] + (box.mobile ? 20 : 28)],
+        [box.japan[2] - side, box.japan[3] - (box.mobile ? 8 : 14)]], window.JAPAN);
+    }
+    const projFor = (code) => (code === "AK" ? akProj : code === "HI" ? hiProj : usProj);
+    geo = { w, h, box, usProj, akProj, hiProj, jpProj, projFor };
+
+    svg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
+    oceanHit.attr("width", w).attr("height", h);
+    japanLayer.attr("display", box.japan ? null : "none");
+    if (box.japan) {
+      japanPath.attr("d", d3.geoPath(jpProj)(window.JAPAN));
+      japanPlace.attr("x", (box.japan[0] + box.japan[2]) / 2).attr("y", box.japan[1] + (box.mobile ? 12 : 17)).text(t("japan"));
+    }
+    centroids = new Map();
+    const boxes = new Map();
+    statePaths.each(function (d) {
+      const path = d3.geoPath(projFor(d.properties.code));
+      this.setAttribute("d", path(d));
+      const c = path.centroid(d);
+      if (Number.isFinite(c[0]) && Number.isFinite(c[1])) centroids.set(d.properties.code, c);
+    });
+    // DC has no area at this scale; anchor it inside Maryland's eastern shore gap.
+    for (const [key, features, projection] of [["lower", lowerFeatures, usProj], ["AK", [alaska], akProj], ["HI", [hawaii], hiProj]]) {
+      const meshKey = features.map((f) => f.id).join(",");
+      if (!meshCache.has(meshKey)) {
+        const ids = new Set(features.map((f) => String(f.id).padStart(2, "0")));
+        const obj = { type: "GeometryCollection", geometries: window.US_ATLAS.objects.states.geometries.filter((g) => ids.has(String(g.id).padStart(2, "0"))) };
+        meshCache.set(meshKey, [topojson.mesh(window.US_ATLAS, obj, (a, b) => a !== b), topojson.mesh(window.US_ATLAS, obj, (a, b) => a === b)]);
+      }
+      const [border, coast] = meshCache.get(meshKey);
+      const path = d3.geoPath(projection);
+      meshPaths[key][0].attr("d", path(border));
+      meshPaths[key][1].attr("d", path(coast));
+    }
+    for (const code of ["AK", "HI"]) {
+      const b = d3.geoPath(projFor(code)).bounds(code === "AK" ? alaska : hawaii);
+      insetLabels[code].attr("x", b[1][0] + (box.mobile ? 3 : 7)).attr("y", (b[0][1] + b[1][1]) / 2 + 4);
+    }
+    for (const [code, node] of hits) {
+      const visual = fills.select('.state[data-state="' + code + '"]').node();
+      node.setAttribute("d", visual.getAttribute("d"));
+      const b = visual.getBBox();
+      boxes.set(code, b);
+    }
+    drawSmallStates(boxes, w, h);
+    if (!introDone && !reduced()) {
+      svg.selectAll(".fills,.meshes,.japan-layer,.origins,.inset-label,.dots").style("opacity", 0)
+        .transition("intro").duration(360).style("opacity", null);
+      labelLayer.style("opacity", 0).transition("intro").delay(380).duration(240).style("opacity", 1);
+    }
+    introDone = true;
+    drawOrigins();
+    flowKey = labelKey = "";
+    applyFocus();
+    updateLabels(true);
+    if (!booted) {
+      booted = true;
+      openHash();
+    }
+    if (snapshot) animateFrom(snapshot);
+    frameBesidePanel();
+  }
+
+  // Small states: a visible dot, plus a tap target of a Voronoi cell clipped to
+  // a disk, so DC, Delaware and Rhode Island can be tapped without overlap.
+  function drawSmallStates(boxes, w, h) {
+    const coarse = touchInput.matches;
+    const minSize = coarse ? 22 : 16;
+    const radius = coarse ? 22 : 12;
+    const lower = [...centroids].filter(([code]) => code !== "AK" && code !== "HI");
+    const small = lower.filter(([code]) => { const b = boxes.get(code); return b && (b.width < minSize || b.height < minSize); });
+    const dots = dotLayer.selectAll("circle").data(small.filter(([code]) => { const b = boxes.get(code); return b.width < 16 || b.height < 16; }), (d) => d[0])
+      .join("circle").attr("class", "state-dot").attr("data-state", (d) => d[0])
+      .attr("cx", (d) => d[1][0]).attr("cy", (d) => d[1][1]).attr("r", 3.2)
+      .attr("stroke", "var(--line-strong)").attr("stroke-width", 0.6).attr("pointer-events", "none");
+    dots.attr("fill", (d) => fillFor(d[0]));
+    const delaunay = d3.Delaunay.from(lower.map((d) => d[1]));
+    const voronoi = delaunay.voronoi([0, 0, w, h]);
+    const index = new Map(lower.map((d, i) => [d[0], i]));
+    const shapes = small.map(([code, c]) => {
+      const cell = voronoi.cellPolygon(index.get(code));
+      const disk = d3.range(24).map((k) => [c[0] + radius * Math.cos(k / 24 * 2 * Math.PI), c[1] + radius * Math.sin(k / 24 * 2 * Math.PI)]);
+      const clipped = cell ? clipConvex(disk, cell) : disk;
+      return { code, d: clipped.length > 2 ? "M" + clipped.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join("L") + "Z" : null };
+    }).filter((s) => s.d);
+    smallHitLayer.selectAll("path").data(shapes, (d) => d.code).join((enter) => enter.append("path")
+      .attr("class", "small-hit").attr("fill", "transparent")
+      .on("pointerenter", (event, d) => previewState(d.code, event))
+      .on("pointermove", moveTip)
+      .on("pointerleave", (event, d) => endPreview(d.code))
+      .on("click", (event, d) => { event.stopPropagation(); toggleState(d.code); }))
+      .attr("data-state", (d) => d.code).attr("d", (d) => d.d);
+  }
+  // Sutherland-Hodgman clip of a polygon by a convex polygon.
+  function clipConvex(subject, clip) {
+    let output = subject;
+    const n = clip.length - (clip[0][0] === clip[clip.length - 1][0] && clip[0][1] === clip[clip.length - 1][1] ? 1 : 0);
+    let area = 0; // standard shoelace sign, matching the cross product below
+    for (let i = 0; i < n; i++) area += clip[i][0] * clip[(i + 1) % n][1] - clip[(i + 1) % n][0] * clip[i][1];
+    const inside = (p, a, b) => ((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])) * Math.sign(area) >= 0;
+    const cross = (p, q, a, b) => {
+      const a1 = q[1] - p[1], b1 = p[0] - q[0], c1 = a1 * p[0] + b1 * p[1];
+      const a2 = b[1] - a[1], b2 = a[0] - b[0], c2 = a2 * a[0] + b2 * a[1];
+      const det = a1 * b2 - a2 * b1 || 1e-9;
+      return [(b2 * c1 - b1 * c2) / det, (a1 * c2 - a2 * c1) / det];
+    };
+    for (let i = 0; i < n && output.length; i++) {
+      const a = clip[i], b = clip[(i + 1) % n];
+      const input = output;
+      output = [];
+      for (let j = 0; j < input.length; j++) {
+        const p = input[j], q = input[(j + 1) % input.length];
+        const pin = inside(p, a, b), qin = inside(q, a, b);
+        if (pin) output.push(p);
+        if (pin !== qin) output.push(cross(p, q, a, b));
+      }
+    }
+    return output;
+  }
+
+  // ------------------------------------------------------------ origins (five regional ports)
+  function drawOrigins() {
+    originNodes = [];
+    originLayer.selectAll("*").remove();
+    if (!geo.box.japan) return;
+    const { jpProj, box, w } = geo;
+    const at = Object.fromEntries(PORTS.map((name) => [name, jpProj(PORT_AT[name])]));
+    const southernPort = d3.max(PORTS, (name) => at[name][1]);
+    const small = box.mobile && !panel.hidden;
+    const offsets = {
+      "Tsuruoka": [-80, -18], "Tokyo area": [box.mobile ? 42 : 18, box.mobile ? 5 : -4],
+      "Nagoya area": [34, southernPort + 30], "Osaka area": [0, southernPort + 60], "Western Japan": [18, southernPort + 30],
+    };
+    for (const name of PORTS) {
+      const p = at[name];
+      const node = originLayer.append("circle").attr("class", "origin").attr("data-origin", name)
+        .attr("cx", p[0]).attr("cy", p[1]).attr("r", 2.5).attr("fill", "var(--japan-line)").node();
+      originNodes.push({ name, node, r: 2.5 });
+      if (small) continue;
+      const [dx, dy] = offsets[name];
+      const southern = ["Western Japan", "Osaka area", "Nagoya area"].includes(name);
+      const text = originLayer.append("text").attr("class", "origin-label").attr("data-origin", name)
+        .attr("text-anchor", name === "Osaka area" ? "middle" : "start")
+        .attr("x", name === "Western Japan" || (name === "Tokyo area" && !box.mobile) ? dx : p[0] + dx)
+        .attr("y", southern ? dy : p[1] + dy).text(t(PORT_KEYS[name]));
+      let b = text.node().getBBox();
+      const shift = Math.max(0, 18 - b.x) - Math.max(0, b.x + b.width - (w - 18));
+      text.attr("x", +text.attr("x") + shift);
+      b = text.node().getBBox();
+      const end = southern ? [b.x + b.width / 2, b.y - 6] :
+        [name === "Tsuruoka" || (name === "Tokyo area" && !box.mobile) ? b.x + b.width + 6 : b.x - 6, b.y + b.height / 2];
+      const vx = end[0] - p[0], vy = end[1] - p[1];
+      const distance = Math.hypot(vx, vy) || 1;
+      originLayer.insert("line", "circle").attr("class", "origin-leader").attr("data-origin", name)
+        .attr("x1", p[0] + vx / distance * 6).attr("y1", p[1] + vy / distance * 6).attr("x2", end[0]).attr("y2", end[1]);
+    }
+  }
+
+  // ------------------------------------------------------------ flows
+  function arcRecords() {
+    const company = flowCompany();
+    if (company) return { list: (agg.companyByName.get(company) || { records: [] }).records, all: true, key: "c:" + company };
+    if (mode !== "heat") return { list: agg.list, all: false, key: "all" };
+    if (selectedCode) return { list: agg.byState.get(selectedCode).records, all: true, key: "s:" + selectedCode };
+    return { list: [], all: false, key: "none" };
+  }
+  function destination(r) {
+    const proj = geo.projFor(r.state);
+    if (r.lat != null && r.lon != null) {
+      const p = proj([r.lon, r.lat]);
+      if (p && Number.isFinite(p[0])) return p;
+    }
+    return centroids.get(r.state) || null;
+  }
+  // One arc per Japanese region and state; the end point is the value-weighted
+  // mean of the events' projected sites.
+  function aggregateArcs(list) {
+    const arcs = new Map();
+    for (const r of list) {
+      const xy = destination(r);
+      if (!xy) continue;
+      const port = portOf(r);
+      const key = port + ">" + r.state;
+      let a = arcs.get(key);
+      if (!a) arcs.set(key, a = { key, port, state: r.state, amount: 0, priced: 0, records: [], wx: 0, wy: 0, w: 0, sx: 0, sy: 0 });
+      a.records.push(r);
+      const weight = r.counted ? r.value : 0;
+      if (r.counted) { a.amount += r.value; a.priced += 1; }
+      a.wx += xy[0] * weight; a.wy += xy[1] * weight; a.w += weight;
+      a.sx += xy[0]; a.sy += xy[1];
+    }
+    return [...arcs.values()].map((a) => Object.assign(a, {
+      amount: a.priced ? a.amount : null,
+      xy: a.w > 0 ? [a.wx / a.w, a.wy / a.w] : [a.sx / a.records.length, a.sy / a.records.length],
+      origin: geo.jpProj(PORT_AT[a.port]),
+    }));
+  }
+  let widthDomain = null;
+  function widthScale(amount) {
+    if (!widthDomain) widthDomain = d3.max(aggregateArcs(model.baseline.list), (a) => a.amount) || 1;
+    return d3.scaleSqrt().domain([0, widthDomain]).range([1.6, 7.5]).clamp(true)(amount);
+  }
+  function curve(a, b, fan, inset) {
+    const dx = b[0] - a[0];
+    const dy = b[1] - a[1];
+    const dist = Math.hypot(dx, dy) || 1;
+    if (!inset && geo.box.mobile) {
+      const side = 24 + fan * 22;
+      const m1 = [a[0] + dx * 0.2 + side, a[1] + dy * 0.45];
+      const m2 = [b[0] + side * 0.6, b[1] - dy * 0.35];
+      return { c: m2, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + m1[0].toFixed(1) + "," + m1[1].toFixed(1) +
+        " " + m2[0].toFixed(1) + "," + m2[1].toFixed(1) + " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
+    }
+    if (inset) {
+      const bend = Math.min(80, dist * 0.25);
+      const outer = geo.box.mobile ? geo.w - 24 : Math.max(318, a[0] + 135);
+      const turn = [outer, a[1] + 90];
+      const c1 = [a[0] + 65, a[1] - 42];
+      const c = [b[0] + bend + fan * 18, b[1] - bend];
+      return { c, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
+        " " + outer.toFixed(1) + "," + (a[1] - 50).toFixed(1) + " " + turn[0].toFixed(1) + "," + turn[1].toFixed(1) +
+        " C" + outer.toFixed(1) + "," + (a[1] + 180).toFixed(1) + " " + c[0].toFixed(1) + "," + c[1].toFixed(1) +
+        " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
+    }
+    const band = 14 + (fan + 0.5) * Math.min(78, geo.h * 0.12);
+    const c1 = [a[0] + dx * 0.22, band];
+    const c2 = [a[0] + dx * 0.78 + fan * 24, band];
+    return { c: c2, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
+      " " + c2[0].toFixed(1) + "," + c2[1].toFixed(1) + " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
+  }
+  function arrowPath(c, b, size) {
+    const tx = b[0] - c[0], ty = b[1] - c[1];
+    const len = Math.hypot(tx, ty) || 1;
+    const ux = tx / len, uy = ty / len, px = -uy, py = ux;
+    const bx = b[0] - ux * size, by = b[1] - uy * size, w = size * 0.42;
+    return "M" + b[0].toFixed(1) + "," + b[1].toFixed(1) + " L" + (bx + px * w).toFixed(1) + "," + (by + py * w).toFixed(1) +
+      " L" + (bx - px * w).toFixed(1) + "," + (by + py * w).toFixed(1) + " Z";
+  }
+
+  function updateFlows(force) {
+    if (!geo) return;
+    const source = arcRecords();
+    const key = [source.key, mode, renderedFrame, filters.from, filters.to, filters.scope, filters.sector, theme()].join("|");
+    if (!force && key === flowKey) return;
+    flowKey = key;
+    for (const f of flowEls) f.animation?.cancel();
+    const arcs = geo.box.japan ? aggregateArcs(source.list) : [];
+    const fans = d3.group(arcs, (a) => a.port);
+    for (const list of fans.values()) {
+      list.sort((a, b) => a.xy[0] - b.xy[0] || a.xy[1] - b.xy[1]);
+      list.forEach((a, i) => { a.fan = list.length === 1 ? 0 : i / (list.length - 1) - 0.5; });
+    }
+    arcs.sort((a, b) => (a.amount ?? 0) - (b.amount ?? 0));
+    const moving = new Set(arcs.filter((a) => a.amount != null).slice(-MOTION_LIMIT).map((a) => a.key));
+    const previous = new Set(flowEls.map((f) => f.key));
+    const groups = flowLayer.selectAll("g.flow").data(arcs, (a) => a.key).join((enter) => {
+      const g = enter.append("g").attr("class", "flow");
+      g.append("path").attr("class", "flow-hit").attr("stroke", "#000").attr("stroke-opacity", 0).attr("stroke-width", 12)
+        .on("pointerenter", (event, a) => {
+          if (touchInput.matches || event.pointerType === "touch") return;
+          hoverFlow = a.key;
+          applyFocus();
+          showFlowTip(a);
+          moveTip(event);
+        })
+        .on("pointermove", moveTip)
+        .on("pointerleave", () => { hoverFlow = null; applyFocus(); hideTip(); })
+        .on("click", (event, a) => { event.stopPropagation(); openArc(a); });
+      g.append("path").attr("class", "flow-line");
+      g.append("path").attr("class", "mark");
+      g.append("path").attr("class", "flow-motion").style("visibility", "hidden");
+      return g;
+    });
+    groups.order();
+    flowEls = [];
+    groups.each(function (a, index) {
+      const g = d3.select(this).attr("data-flow", a.key).attr("data-state", a.state);
+      const inset = a.state === "AK" || a.state === "HI";
+      const shape = curve(a.origin, a.xy, a.fan, inset);
+      const quiet = a.amount == null;
+      g.select(".flow-hit").attr("d", shape.d);
+      const path = g.select(".flow-line").attr("d", shape.d).attr("stroke", quiet ? "var(--flow-quiet)" : "var(--flow)").node();
+      const size = Math.max(5, Math.min(12, (quiet ? 1.4 : widthScale(a.amount)) * 1.35));
+      const mark = g.select(".mark").attr("d", quiet
+        ? "M" + (a.xy[0] - 2.2).toFixed(1) + "," + a.xy[1].toFixed(1) + "a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0"
+        : arrowPath(shape.c, a.xy, size))
+        .attr("fill", quiet ? "var(--flow-quiet)" : "var(--flow)").node();
+      const motionNode = g.select(".flow-motion").node();
+      let animation = null, motionPhase = 0;
+      if (moving.has(a.key) && !reduced()) {
+        const length = path.getTotalLength();
+        motionNode.setAttribute("d", shape.d);
+        motionNode.setAttribute("stroke", "var(--flow)");
+        motionNode.setAttribute("stroke-dasharray", "1.8 " + Math.max(0, length - 1.8));
+        const duration = 5400 + (index * 431 % 1500);
+        animation = motionNode.animate([{ strokeDashoffset: "0px" }, { strokeDashoffset: -length + "px" }],
+          { duration, iterations: Infinity, easing: "linear" });
+        animation.pause();
+        motionPhase = (index * 0.61803398875 % 1) * duration;
+        animation.currentTime = motionPhase;
+      } else motionNode.removeAttribute("d");
+      const entering = !previous.has(a.key);
+      flowEls.push({ key: a.key, arc: a, state: a.state, port: a.port, amount: a.amount, quiet, path, mark, group: g,
+        motion: animation ? motionNode : null, animation, entering });
+    });
+    revealFlows(flowEls.filter((f) => f.entering));
+    renderLegend();
+    syncFlowMotion();
+  }
+  // Draw entering arcs from Japan outward, largest first.
+  function revealFlows(list, stagger) {
+    for (const f of list) {
+      f.path.style.transition = "none";
+      f.path.style.strokeDasharray = f.quiet ? "2.2 3.4" : "none";
+      f.path.style.strokeDashoffset = "0";
+    }
+    if (reduced() || !list.length) return;
+    const items = list.filter((f) => !f.quiet).sort((a, b) => (b.amount ?? 0) - (a.amount ?? 0));
+    for (const f of items) {
+      const len = f.path.getTotalLength();
+      f.path.style.strokeDasharray = String(len);
+      f.path.style.strokeDashoffset = String(len);
+      f.mark.style.opacity = "0";
+    }
+    requestAnimationFrame(() => {
+      items.forEach((f, i) => {
+        const delay = stagger ? 120 + i / Math.max(1, items.length - 1) * 650 : 0;
+        const duration = stagger ? 820 : 520;
+        f.path.style.transition = "stroke-dashoffset " + duration + "ms cubic-bezier(.22,.61,.36,1) " + delay +
+          "ms, stroke-opacity 150ms ease, stroke-width 150ms ease, stroke 260ms ease";
+        f.path.style.strokeDashoffset = "0";
+        setTimeout(() => {
+          if (!f.path.isConnected) return;
+          f.path.style.transition = "";
+          f.path.style.strokeDasharray = "none";
+          f.mark.style.opacity = "";
+          applyFocus();
+        }, delay + duration);
+      });
+    });
+  }
+  function syncFlowMotion() {
+    const available = !reduced() && flowEls.length > 0;
+    const running = available && !motionPaused && !document.hidden;
+    for (const f of flowEls) {
+      if (!f.animation) continue;
+      f.motion.style.visibility = available ? "visible" : "hidden";
+      if (running && f.animation.playState !== "running") f.animation.play();
+      else if (!running && f.animation.playState !== "paused") f.animation.pause();
+    }
+    const label = reduced() ? t("motionReduced") : t(motionPaused ? "motionPlay" : "motionPause");
+    motionButton.setAttribute("aria-label", label);
+    motionButton.setAttribute("aria-pressed", String(motionPaused));
+    motionButton.title = label;
+    motionButton.querySelector(".control-tip").textContent = label;
+    motionButton.disabled = reduced();
+  }
+  function openArc(a) {
+    if (selectedCompany) {
+      const card = panel.querySelector('[data-preview-state="' + a.state + '"]');
+      if (card) { card.scrollIntoView({ block: "nearest", behavior: reduced() ? "auto" : "smooth" }); card.classList.add("is-current"); setTimeout(() => card.classList.remove("is-current"), 1600); }
+      return;
+    }
+    if (a.records.length === 1) openRecord(a.records[0].id);
+    else openState(a.state);
+  }
+
+  // ------------------------------------------------------------ labels
+  function segmentsCross(p1, p2, p3, p4) {
+    const d = (a, b, c) => (c[0] - a[0]) * (b[1] - a[1]) - (b[0] - a[0]) * (c[1] - a[1]);
+    const d1 = d(p3, p4, p1), d2 = d(p3, p4, p2), d3v = d(p1, p2, p3), d4 = d(p1, p2, p4);
+    return ((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3v > 0 && d4 < 0) || (d3v < 0 && d4 > 0));
+  }
+  function segmentHitsBox(a, z, b, pad = 5) {
+    for (let k = 0; k <= 1; k += 0.025) {
+      const x = a[0] + (z[0] - a[0]) * k, y = a[1] + (z[1] - a[1]) * k;
+      if (x > b.x - pad && x < b.x + b.width + pad && y > b.y - pad && y < b.y + b.height + pad) return true;
+    }
+    return false;
+  }
+  function labelItems() {
+    const small = geo.w < 600;
+    if (selectedCompany) {
+      const c = agg.companyByName.get(selectedCompany);
+      if (!c) return [];
+      return [...c.byState].sort((a, b) => b[1] - a[1]).slice(0, small ? 4 : 10).map(([code, amount]) => ({ code, amount }));
+    }
+    return [...agg.byState.values()].filter((s) => s.total != null).sort((a, b) => b.total - a.total)
+      .slice(0, small ? 3 : 10).map((s) => ({ code: s.code, amount: s.total }));
+  }
+  function updateLabels(force) {
+    if (!geo) return;
+    const items = labelItems();
+    const key = [renderedFrame, i18n.lang, selectedCompany || "", items.map((d) => d.code + d.amount).join(",")].join("|");
+    if (!force && key === labelKey) return;
+    labelKey = key;
+    const { w, h, box } = geo;
+    // Obstacles: the Japan frame, the legend and the company chip.
+    const stageBox = stage.getBoundingClientRect();
+    const obstacles = [];
+    const rel = (el) => { const r = el.getBoundingClientRect(); return { x: r.left - stageBox.left, y: r.top - stageBox.top, width: r.width, height: r.height }; };
+    if (box.japan) obstacles.push({ x: box.japan[0], y: box.japan[1], width: box.japan[2] - box.japan[0], height: box.japan[3] - box.japan[1] });
+    if (!legend.hidden && getComputedStyle(legend).visibility !== "hidden") obstacles.push(rel(legend));
+    if (!companyChip.hidden) obstacles.push(rel(companyChip));
+    for (const node of Object.values(insetLabels)) obstacles.push(node.node().getBBox());
+    const overlaps = (b, p, gap) => b.x < p.x + p.width + gap && b.x + b.width + gap > p.x && b.y < p.y + p.height + gap && b.y + b.height + gap > p.y;
+    const placed = [], leaders = [], out = [];
+    for (const item of items) {
+      const c = centroids.get(item.code);
+      if (!c) continue;
+      const text = t("stateLabel", { code: item.code, amount: formatShort(item.amount) });
+      const metricKey = i18n.lang + (w < 600 ? ":small:" : ":desktop:") + text;
+      let metrics = labelMetrics.get(metricKey);
+      if (!metrics) {
+        const probe = labelLayer.append("text").attr("class", "state-label").attr("text-anchor", "middle").attr("x", 0).attr("y", 0).text(text);
+        const b = probe.node().getBBox();
+        probe.remove();
+        metrics = { left: b.x, top: b.y, width: b.width, height: b.height };
+        labelMetrics.set(metricKey, metrics);
+      }
+      const statePath = fills.select('.state[data-state="' + item.code + '"]').node();
+      const preferred = { OH: [8, -10], IN: [0, 0], KY: [22, 8], TN: [-15, 14], AL: [0, 8] }[item.code] || [0, 0];
+      const candidates = [preferred, [0, 0], [0, -32], [0, 32], [-44, 0], [44, 0], [0, -56], [0, 56], [-48, -32], [48, 32],
+        [-72, 0], [72, 0], [-48, 32], [48, -32],
+        ...[56, 80, 104, 128, 152, 176, 200].flatMap((radius) => d3.range(8).map((n) =>
+          [Math.round(Math.cos(n * Math.PI / 4) * radius), Math.round(Math.sin(n * Math.PI / 4) * radius)]))];
+      for (const [dx, dy] of candidates) {
+        const b = { x: c[0] + dx + metrics.left, y: c[1] + 4 + dy + metrics.top, width: metrics.width, height: metrics.height };
+        if (b.x < 8 || b.y < 4 || b.x + b.width > w - 8 || b.y + b.height > h - 4) continue;
+        if (b.x + b.width > box.lower[2] + 12) continue;
+        if (items.some((other) => {
+          const anchor = centroids.get(other.code);
+          return other.code !== item.code && anchor && anchor[0] > b.x - 6 && anchor[0] < b.x + b.width + 6 && anchor[1] > b.y - 6 && anchor[1] < b.y + b.height + 6;
+        })) continue;
+        if (placed.some((p) => overlaps(b, p, 12)) || obstacles.some((o) => overlaps(b, o, 6))) continue;
+        const inside = [0, 0.5, 1].every((x) => [0, 0.5, 1].every((y) =>
+          statePath.isPointInFill(new DOMPoint(b.x - 2 + (b.width + 4) * x, b.y - 2 + (b.height + 4) * y))));
+        if (!inside && Math.hypot(dx, dy) < 32) continue;
+        const center = [b.x + b.width / 2, b.y + b.height / 2];
+        const vx = c[0] - center[0], vy = c[1] - center[1];
+        const edge = Math.min((b.width / 2 + 6) / (Math.abs(vx) || 1e-6), (b.height / 2 + 6) / (Math.abs(vy) || 1e-6));
+        const end = [center[0] + vx * edge, center[1] + vy * edge];
+        if (leaders.some(([a, z]) => segmentHitsBox(a, z, b))) continue;
+        if (!inside && (placed.some((p) => segmentHitsBox(c, end, p)) || leaders.some(([a, z]) => segmentsCross(a, z, c, end)) ||
+          obstacles.some((o) => segmentHitsBox(c, end, o, 2)))) continue;
+        placed.push(b);
+        if (!inside) leaders.push([c, end]);
+        out.push({ code: item.code, text, x: c[0] + dx, y: c[1] + 4 + dy, inside, c, end });
+        break;
+      }
+    }
+    const groups = labelLayer.selectAll("g.label").data(out, (d) => d.code).join((enter) => {
+      const g = enter.append("g").attr("class", "label");
+      g.append("line").attr("class", "label-leader");
+      g.append("circle").attr("class", "label-anchor").attr("r", 2).attr("fill", "var(--ink)");
+      g.append("text").attr("class", "state-label").attr("text-anchor", "middle").attr("fill", "var(--ink)").attr("stroke", "var(--bg)");
+      return g;
+    });
+    groups.attr("data-state", (d) => d.code);
+    groups.select("line").attr("x1", (d) => d.c[0]).attr("y1", (d) => d.c[1]).attr("x2", (d) => (d.inside ? d.c[0] : d.end[0]))
+      .attr("y2", (d) => (d.inside ? d.c[1] : d.end[1])).attr("opacity", (d) => (d.inside ? 0 : 1));
+    groups.select("circle").attr("cx", (d) => d.c[0]).attr("cy", (d) => d.c[1]).attr("opacity", (d) => (d.inside ? 0 : 1));
+    groups.select("text").attr("x", (d) => d.x).attr("y", (d) => d.y).text((d) => d.text);
+    // Layers keep their DOM order; re-inserting the interaction layer would
+    // blur a focused state.
+  }
+
+  // ------------------------------------------------------------ focus and emphasis
+  function applyFocus() {
+    companyChip.hidden = !selectedCompany;
+    document.getElementById("company-focus-label").textContent = selectedCompany ? t("showing", { name: companyLabel(selectedCompany) }) : "";
+    updateFlows(false);
+    const company = flowCompany();
+    const states = company ? (agg.companyByName.get(company) || { states: new Set() }).states : null;
+    const code = states ? null : activeCode();
+    statePaths.each(function (d) {
+      const id = d.properties.code;
+      const on = states ? states.has(id) : !code || id === code;
+      this.style.opacity = on ? "1" : "0.22";
+      this.style.fill = fillFor(id);
+    });
+    dotLayer.selectAll("circle").attr("fill", (d) => fillFor(d[0]))
+      .style("opacity", (d) => (states ? (states.has(d[0]) ? 1 : 0.22) : !code || d[0] === code ? 1 : 0.22));
+    svg.selectAll(".active-ring").attr("display", code ? null : "none");
+    if (code) {
+      const visual = fills.select('.state[data-state="' + code + '"]');
+      if (!visual.empty()) {
+        ringUnder.attr("d", visual.attr("d"));
+        ring.attr("d", visual.attr("d"));
+        visual.raise();
+      }
+    }
+    const allHot = arcRecords().all;
+    const hotPorts = new Set();
+    for (const f of flowEls) {
+      const mine = allHot || !code || f.state === code;
+      const hot = hoverFlow ? f.key === hoverFlow : allHot || (!!code && f.state === code);
+      if (hot) hotPorts.add(f.port);
+      let op = allHot ? 0.62 : 0.27;
+      let width = f.quiet ? 1.2 : widthScale(f.amount);
+      if (code && !mine && !allHot) op = 0.04;
+      if (hot && (!allHot || hoverFlow)) { op = 1; width += 0.8; }
+      if (hoverFlow && f.key !== hoverFlow) op = Math.min(op, 0.18);
+      f.path.style.strokeOpacity = String(op);
+      f.path.style.strokeWidth = width + "px";
+      if (f.mark.style.opacity !== "0") f.mark.style.opacity = String(Math.max(op, 0.3));
+      if (f.motion) f.motion.style.opacity = String(hot ? 0.85 : code && !mine ? 0.025 : 0.3);
+      if (hot && hoverFlow) f.group.raise();
+    }
+    const idle = !code && !states && !allHot;
+    for (const o of originNodes) {
+      const hot = hotPorts.has(o.name);
+      o.node.style.opacity = idle || hot ? "1" : "0.25";
+      o.node.setAttribute("r", String(hot && !idle ? o.r + 1.5 : o.r));
+    }
+    for (const [c, node] of hits) node.setAttribute("aria-expanded", c === selectedCode && !panel.hidden ? "true" : "false");
+    legend.classList.toggle("is-heat-off", mode === "flows");
+    syncFlowMotion();
+  }
+
+  function neighbor(code, dir) {
+    const cur = centroids.get(code);
+    if (!cur) return null;
+    const v = { right: [1, 0], left: [-1, 0], down: [0, 1], up: [0, -1] }[dir];
+    // Nearest centroid in the arrow direction: inside a 60-degree cone, scored
+    // by distance along the arrow plus a penalty for drifting off its axis.
+    // Widen to 80 degrees when the cone is empty.
+    for (const slope of [1.73, 5.67]) {
+      let best = null, bestScore = Infinity;
+      for (const [c, p] of centroids) {
+        if (c === code) continue;
+        const dx = p[0] - cur[0], dy = p[1] - cur[1];
+        const along = dx * v[0] + dy * v[1];
+        if (along <= 4) continue;
+        const cross = Math.abs(dx * v[1] - dy * v[0]);
+        if (cross > along * slope) continue;
+        const score = along + cross * 1.6;
+        if (score < bestScore) { bestScore = score; best = c; }
+      }
+      if (best) return best;
+    }
+    return null;
+  }
+  function focusState(code) {
+    const hit = hits.get(code);
+    if (!hit) return;
+    hit.focus({ preventScroll: true });
+  }
+
+  // ------------------------------------------------------------ tooltips
+  function showStateTip(code) {
+    if (touchInput.matches) return;
+    const s = agg.byState.get(code);
+    tip.hidden = false;
+    tip.innerHTML = '<p class="tip-name">' + esc(stateName(code)) + "</p>" +
+      '<p class="tip-total">' + esc(stateTotalText(code)) + "</p>" +
+      '<p class="tip-meta">' + esc(tn("records", s.records.length)) + "</p>";
+  }
+  function showFlowTip(a) {
+    if (touchInput.matches) return;
+    const byCompany = d3.rollups(a.records, (rs) => d3.sum(rs, (r) => (r.counted ? r.value : 0)), (r) => r.group).sort((x, y) => y[1] - x[1]);
+    tip.hidden = false;
+    tip.innerHTML = '<p class="tip-name">' + esc(t("flowTipTitle", { port: t(PORT_KEYS[a.port]), state: stateName(a.state) })) + "</p>" +
+      '<p class="tip-total">' + esc(a.amount == null ? t("undisclosed") : formatLong(a.amount)) + "</p>" +
+      '<p class="tip-meta">' + esc(tn("records", a.records.length)) + "</p>" +
+      "<ul>" + byCompany.slice(0, 3).map(([name, amount]) => "<li><span>" + esc(companyLabel(name)) + "</span><span>" +
+        esc(amount ? formatShort(amount) : t("undisclosed")) + "</span></li>").join("") +
+      (byCompany.length > 3 ? '<li><span class="tip-more">' + esc(tn("flowTipMore", byCompany.length - 3)) + "</span><span></span></li>" : "") + "</ul>";
+  }
+  function moveTip(event) {
+    if (tip.hidden) return;
+    const rect = tip.getBoundingClientRect();
+    let x = event.clientX + 16, y = event.clientY + 18;
+    if (x + rect.width > window.innerWidth - 8) x = event.clientX - rect.width - 14;
+    if (y + rect.height > window.innerHeight - 8) y = event.clientY - rect.height - 12;
+    tip.style.left = Math.max(8, x) + "px";
+    tip.style.top = Math.max(8, y) + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+
+  // ------------------------------------------------------------ panels
+  function sheetHandle() {
+    return '<button type="button" class="grabber" aria-label="' + esc(t("sheetExpand")) + '" aria-expanded="false"></button>';
+  }
   function setSheetHeight(height) {
     sheetHeight = Math.max(window.innerHeight * 0.2, Math.min(window.innerHeight * 0.94, height));
     sheetFraction = sheetHeight / window.innerHeight;
@@ -591,13 +1045,11 @@
     }
     frameBesidePanel();
   }
-
   function resetPanelPreview() {
     hoverCompany = null;
     hoveredPanelRow = focusedPanelRow = null;
     hoverCode = hoverFlow = null;
   }
-
   function showPanel(view) {
     resetPanelPreview();
     const wasHidden = panel.hidden;
@@ -608,45 +1060,66 @@
     document.body.classList.add("has-panel");
     panel.hidden = false;
     if (wasHidden || changedView) sheetHeight = null;
-    setSheetHeight(sheetHeight || window.innerHeight * 0.4);
-    // Commit the offscreen position before starting the opaque slide.
+    setSheetHeight(sheetHeight || window.innerHeight * 0.42);
     if (wasHidden) panel.getBoundingClientRect();
     requestAnimationFrame(() => { if (!panel.hidden) panel.classList.add("is-in"); });
   }
-
-  function renderRanking(focusTitle = true) {
-    const rows = data.states.slice().sort((a, b) => {
-      if ((a.total == null) !== (b.total == null)) return a.total == null ? 1 : -1;
-      const byName = i18n.compare(stateName(a.code), stateName(b.code));
-      const diff = rankingSort === "state" ? byName :
-        rankingSort === "records" ? a.records - b.records : (a.total || 0) - (b.total || 0);
-      return (rankingAscending ? diff : -diff) || byName;
-    });
-    const column = (key, label) => '<th scope="col" aria-sort="' +
-      (rankingSort === key ? (rankingAscending ? "ascending" : "descending") : "none") +
-      '"><button type="button" data-sort="' + key + '">' + label +
-      (rankingSort === key ? (rankingAscending ? " ↑" : " ↓") : "") + '</button></th>';
-    panel.innerHTML = sheetHandle() + '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeRanking")) + '">×</button>' +
-      '<h2 id="panel-title" tabindex="-1">' + esc(t("rankingTitle")) + '</h2>' +
-      '<p class="quiet">' + esc(t("rankingHint")) + '</p></div>' +
-      '<div class="panel-scroll"><table class="ranking-table"><caption class="sr">' + esc(t("rankingCaption")) + '</caption><thead><tr>' +
-      column("state", esc(t("colState"))) + column("amount", esc(t("colAmount"))) + column("records", esc(t("colRecords"))) +
-      '</tr></thead><tbody>' + rows.map((s) => '<tr data-ranking-state="' + s.code + '"><td><button type="button" data-select-state="' + s.code +
-        '" aria-label="' + esc(t("openStateLabel", { name: stateName(s.code), total: formatLong(s.total), n: s.records })) + '">' + esc(stateName(s.code)) +
-        '</button></td><td class="ranking-amount' + (s.total == null ? ' no-total' : '') + '">' + esc(s.total == null ? t("noStateTotal") : formatShort(s.total)) +
-        (s.total == null ? '' : '<span class="ranking-bar" aria-hidden="true"><i style="width:' + (s.total / MAX * 100) + '%"></i></span>') +
-        '</td><td>' + s.records + '</td></tr>').join("") + '</tbody></table></div>';
-    showPanel("ranking");
-    if (focusTitle) document.getElementById("panel-title").focus({ preventScroll: true });
+  function focusPanelTitle() {
+    const title = document.getElementById("panel-title");
+    if (title) title.focus({ preventScroll: true });
+  }
+  function closeButton(key) {
+    return '<button type="button" class="panel-close" data-close aria-label="' + esc(t(key)) + '">×</button>';
+  }
+  // Re-render the open panel in place (filters or language changed).
+  function refreshPanel() {
+    if (panel.hidden) return;
+    const scroller = panel.querySelector(".panel-scroll");
+    const top = scroller ? scroller.scrollTop : 0;
+    const focusedId = document.activeElement && panel.contains(document.activeElement) ? document.activeElement.id : null;
+    if (panelView === "ranking") renderRanking(false);
+    else if (panelView === "companies") renderCompanies(false);
+    else if (panelView === "company" && selectedCompany) renderCompanyPanel(false);
+    else if (panelView === "details" && selectedCode) renderPanel(false);
+    const next = panel.querySelector(".panel-scroll");
+    if (next) next.scrollTop = top;
+    if (focusedId && document.getElementById(focusedId)) document.getElementById(focusedId).focus({ preventScroll: true });
   }
 
+  function renderRanking(focusTitle = true) {
+    const rows = [...agg.byState.values()].sort((a, b) => {
+      const ra = a.records.length ? (a.total == null ? 1 : 0) : 2, rb = b.records.length ? (b.total == null ? 1 : 0) : 2;
+      if (ra !== rb && rankingSort === "amount") return ra - rb;
+      const byName = i18n.compare(stateName(a.code), stateName(b.code));
+      const diff = rankingSort === "state" ? byName : rankingSort === "records" ? a.records.length - b.records.length : (a.total || 0) - (b.total || 0);
+      return (rankingAscending ? diff : -diff) || byName;
+    });
+    const max = d3.max(rows, (s) => s.total) || 1;
+    const column = (key, label) => '<th scope="col" aria-sort="' + (rankingSort === key ? (rankingAscending ? "ascending" : "descending") : "none") +
+      '"><button type="button" data-sort="' + key + '">' + label + (rankingSort === key ? (rankingAscending ? " ↑" : " ↓") : "") + "</button></th>";
+    panel.innerHTML = sheetHandle() + '<div class="panel-head">' + closeButton("closeRanking") +
+      '<h2 id="panel-title" tabindex="-1">' + esc(t("rankingTitle")) + "</h2>" +
+      '<p class="quiet">' + esc(t("rankingHint")) + "</p></div>" +
+      '<div class="panel-scroll"><table class="ranking-table"><caption class="sr">' + esc(t("rankingCaption")) + "</caption><thead><tr>" +
+      column("state", esc(t("colState"))) + column("amount", esc(t("colAmount"))) + column("records", esc(t("colRecords"))) +
+      "</tr></thead><tbody>" + rows.map((s) => {
+        const amount = s.records.length ? (s.total == null ? t("noStateTotal") : formatShort(s.total)) : t("noRecordsKey");
+        return '<tr data-ranking-state="' + s.code + '"><td><button type="button" id="rank-' + s.code + '" data-select-state="' + s.code +
+          '" aria-label="' + esc(t("openStateLabel", { name: stateName(s.code), total: stateTotalText(s.code), n: s.records.length })) + '">' +
+          esc(stateName(s.code)) + '</button></td><td class="ranking-amount' + (s.total == null ? " no-total" : "") + '">' + esc(amount) +
+          (s.total == null ? "" : '<span class="ranking-bar" aria-hidden="true"><i style="width:' + (s.total / max * 100) + '%"></i></span>') +
+          "</td><td>" + i18n.number(s.records.length) + "</td></tr>";
+      }).join("") + "</tbody></table></div>";
+    showPanel("ranking");
+    if (focusTitle) focusPanelTitle();
+  }
   function openRanking() {
     if (!panel.hidden && panelView === "ranking") { closePanel(); return; }
     panelOpener = rankingButton;
     selectedCode = selectedFlow = selectedCompany = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", i18n.url(""));
+    hashTarget = "";
+    writeHash();
     renderRanking();
     frameBesidePanel();
     applyFocus();
@@ -655,913 +1128,198 @@
   function renderCompanyRows() {
     resetPanelPreview();
     const query = i18n.foldKana(companySearch.trim());
-    const rows = companies.filter((c) => c.search.includes(query))
-      .sort((a, b) => {
-        if (companySort === "amount" && (a.total == null) !== (b.total == null)) return a.total == null ? 1 : -1;
-        const byName = i18n.compare(i18n.companySortKey(a.name), i18n.companySortKey(b.name));
-        const diff = companySort === "name" ? byName :
-          companySort === "states" ? a.states.size - b.states.size : (a.total || 0) - (b.total || 0);
-        return (companyAscending ? diff : -diff) || byName;
-      });
-    document.getElementById("company-count").textContent = t("companyCount", { shown: rows.length, all: companies.length });
+    const max = d3.max(agg.companies, (c) => c.total) || 1;
+    const rows = agg.companies.filter((c) => c.search.includes(query)).sort((a, b) => {
+      if (companySort === "amount" && (a.total == null) !== (b.total == null)) return a.total == null ? 1 : -1;
+      const byName = i18n.compare(i18n.companySortKey(a.name), i18n.companySortKey(b.name));
+      const diff = companySort === "name" ? byName : companySort === "states" ? a.states.size - b.states.size : (a.total || 0) - (b.total || 0);
+      return (companyAscending ? diff : -diff) || byName;
+    });
+    document.getElementById("company-count").textContent = t("companyCount", { shown: i18n.number(rows.length), all: i18n.number(agg.companies.length) });
     document.getElementById("company-list").innerHTML = rows.map((c) =>
-      '<li><button type="button" class="company-row" data-company="' + esc(c.name) + '">' + logoMark(c.name) +
-      '<span class="company-row-body"><span class="company-row-name">' + esc(companyLabel(c.name)) + '</span>' +
-      '<span class="company-row-metrics"><span>' + esc(formatLong(c.total)) + '</span><span>' + esc(tn("states", c.states.size)) + '</span></span>' +
-      '<span class="ranking-bar" aria-hidden="true"><i style="width:' + ((c.total || 0) / maxCompanyTotal * 100) +
-      '%"></i></span></span></button></li>').join("");
+      '<li><button type="button" class="company-row" id="co-' + esc(c.slug) + '" data-company="' + esc(c.name) + '">' + logoMark(c.name) +
+      '<span class="company-row-body"><span class="company-row-name">' + esc(companyLabel(c.name)) + "</span>" +
+      '<span class="company-row-metrics"><span>' + esc(formatLong(c.total)) + "</span><span>" + esc(tn("states", c.states.size)) + "</span></span>" +
+      '<span class="ranking-bar" aria-hidden="true"><i style="width:' + ((c.total || 0) / max * 100) + '%"></i></span></span></button></li>').join("");
     document.getElementById("company-empty").hidden = !!rows.length;
     applyFocus();
   }
-
   function renderCompanies(focusTitle = true) {
-    const sortButton = (key, label) => '<button type="button" data-company-sort="' + key +
-      '" aria-pressed="' + (companySort === key) + '" aria-label="' +
-      esc(t(companySort === key ? (companyAscending ? "sortByAsc" : "sortByDesc") : "sortBy",
-        { label: i18n.lang === "en" ? label.toLowerCase() : label })) + '">' + esc(label) +
-      (companySort === key ? (companyAscending ? ' ↑' : ' ↓') : '') + '</button>';
-    panel.innerHTML = sheetHandle() + '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeCompanies")) + '">×</button>' +
-      '<h2 id="panel-title" tabindex="-1">' + esc(t("companiesTitle")) + '</h2>' +
-      '<p class="quiet">' + esc(t("companiesHint")) + '</p></div>' +
-      '<div class="company-controls"><label for="company-search">' + esc(t("searchLabel")) + '</label>' +
+    const sortButton = (key, label) => '<button type="button" id="sort-' + key + '" data-company-sort="' + key + '" aria-pressed="' + (companySort === key) +
+      '" aria-label="' + esc(t(companySort === key ? (companyAscending ? "sortByAsc" : "sortByDesc") : "sortBy", { label: i18n.lang === "en" ? label.toLowerCase() : label })) +
+      '">' + esc(label) + (companySort === key ? (companyAscending ? " ↑" : " ↓") : "") + "</button>";
+    panel.innerHTML = sheetHandle() + '<div class="panel-head">' + closeButton("closeCompanies") +
+      '<h2 id="panel-title" tabindex="-1">' + esc(t("companiesTitle")) + "</h2>" +
+      '<p class="quiet">' + esc(t("companiesHint")) + "</p></div>" +
+      '<div class="company-controls"><label for="company-search">' + esc(t("searchLabel")) + "</label>" +
       '<input type="search" id="company-search" autocomplete="off" placeholder="' + esc(t("searchPlaceholder")) + '" value="' + esc(companySearch) + '">' +
       '<div class="company-sort" role="group" aria-label="' + esc(t("sortCompanies")) + '">' + sortButton("amount", t("sortTotal")) +
-      sortButton("name", t("sortName")) + sortButton("states", t("sortStates")) + '</div>' +
+      sortButton("name", t("sortName")) + sortButton("states", t("sortStates")) + "</div>" +
       '<p id="company-count" class="quiet" role="status" aria-live="polite"></p></div>' +
       '<div class="panel-scroll"><ul id="company-list" class="company-list" aria-label="' + esc(t("companiesList")) + '"></ul>' +
-      '<p id="company-empty" class="quiet" hidden>' + esc(t("noCompanies")) + '</p></div>';
+      '<p id="company-empty" class="quiet" hidden>' + esc(t("noCompanies")) + "</p></div>";
     renderCompanyRows();
     showPanel("companies");
-    if (focusTitle) document.getElementById("panel-title").focus({ preventScroll: true });
+    if (focusTitle) focusPanelTitle();
   }
-
   function openCompanies() {
     if (!panel.hidden && (panelView === "companies" || panelView === "company")) { closePanel(); return; }
     panelOpener = companiesButton;
     selectedCompany = selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", i18n.url(""));
+    hashTarget = "";
+    writeHash();
     renderCompanies();
     frameBesidePanel();
     applyFocus();
   }
-
   function clearCompany() {
     if (!selectedCompany) return;
     selectedCompany = selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
-    history.replaceState(null, "", i18n.url(""));
+    hashTarget = "";
+    writeHash();
     renderCompanies(false);
     frameBesidePanel();
     applyFocus();
-    selectionStatus.textContent = t("statusCleared");
+    updateLabels(true);
+    setStatus(() => t("statusCleared"));
     const row = [...panel.querySelectorAll("[data-company]")].find((el) => el.dataset.company === lastCompany);
     (row || document.getElementById("company-search")).focus({ preventScroll: true });
     row?.scrollIntoView({ block: "nearest" });
   }
 
   function renderPanel(focusTitle) {
-    const s = stateByCode.get(selectedCode);
-    const rows = projectsByState.get(selectedCode) || [];
-    const q = stateQualifier(selectedCode);
-    const parts = [
-      ["mixAnnounced", s.announced, "var(--mix-ann)"],
-      ["mixCompleted", s.completed, "var(--mix-comp)"],
-      ["mixAcquisition", s.acquisition, "var(--mix-acq)"],
-    ].filter((d) => d[1]);
-    const stageSum = { live: 0, pending: 0, other: 0 };
-    rows.forEach((p) => { if (p.amount != null) stageSum[stageOf(p)] += p.amount; });
-    const stageLine = ["live", "pending", "other"].filter((k) => stageSum[k] > 0).map((k) =>
-      '<span class="stage-item"><i class="stage-dot stage-' + k + '" aria-hidden="true"></i>' +
-      esc(t("stage" + k[0].toUpperCase() + k.slice(1), { amount: formatShort(stageSum[k]) })) + "</span>"
-    ).join("");
+    const s = agg.byState.get(selectedCode);
+    const rows = s.records;
+    const q = model.sharedQualifier(rows);
     let count = tn("records", rows.length);
-    if (s.total != null && s.unpriced) count = t("notInTotal", { count, n: s.unpriced });
-    const mix = parts.length > 1
-      ? '<div class="mix">' + parts.map((d) =>
-          '<span style="width:' + (d[1] / s.total) * 100 + "%;background:" + d[2] + '"></span>'
-        ).join("") + "</div>" +
-        '<p class="mix-label">' + parts.map((d) => esc(t(d[0], { amount: formatShort(d[1]) }))).join(" · ") + "</p>"
-      : "";
-    panel.innerHTML =
-      sheetHandle() +
-      '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeDetails")) + '">×</button>' +
-      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(stateName(s.code)) + "</h2>" +
-      (q ? '<p class="kicker">' + esc(qualifierLabel(q)) + "</p>" : "") +
+    if (s.total != null && s.unpriced) count = t("notInTotalCount", { count, n: i18n.number(s.unpriced) });
+    panel.innerHTML = sheetHandle() + '<div class="panel-head">' + closeButton("closeDetails") +
+      '<h2 id="panel-title" tabindex="-1">' + esc(stateName(s.code)) + "</h2>" +
+      (q ? '<p class="kicker">' + esc(t(q === "at_least" ? "atLeast" : q === "about" ? "about" : "upTo")) + "</p>" : "") +
       '<p class="big" id="panel-total">' + esc(formatLong(s.total)) + "</p>" +
-      '<p class="quiet">' + esc(count) + "</p>" +
-      mix +
-      (stageLine ? '<p class="stage-line">' + stageLine + "</p>" : "") +
-      "</div>" +
-      '<div class="panel-scroll">' +
-      rows.map((p) => {
-        const chipHtml = chipsFor(p).map((c) =>
-          '<li class="chip' + (c.strong ? " strong" : "") + (c.tone ? " stage-" + c.tone : "") + '">' + esc(c.text) + "</li>"
-        ).join("");
-        const company = p.firmGroup || p.firm;
-        return (
-          '<article class="record' + (p.id === selectedFlow ? " is-current" : "") + '" id="rec-' + esc(p.id) + '">' +
-          '<div class="record-top">' +
-          '<button type="button" class="company-btn" data-company="' + esc(company) + '" aria-label="' + esc(t("showCompanyAcross", { company: companyLabel(company) })) + '">' +
-          logoMark(company) +
-          '<span class="name">' + esc(companyLabel(company)) + "</span></button>" +
-          '<p class="amt">' + esc(p.amount == null ? t("undisclosed") : formatLong(p.amount)) + "</p></div>" +
-          '<p class="project">' + esc(i18n.project(p)) + "</p>" +
-          (p.firm && p.firm !== company ? '<p class="parent">' + esc(i18n.firm(p.firm)) + "</p>" : "") +
-          '<ul class="chips">' + chipHtml + "</ul>" +
-          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.sourceTitle) + "</a>" +
-          "</article>"
-        );
-      }).join("") +
-      "</div>";
+      '<p class="quiet">' + esc(rows.length ? count : t("noRecordsFiltered")) + "</p>" +
+      cards.summaryHtml(rows) + "</div>" +
+      '<div class="panel-scroll">' + rows.map((p) => cards.recordCard(p, { heading: "company", logo: logoMark, current: p.id === selectedFlow })).join("") + "</div>";
     showPanel("details");
-    if (focusTitle) {
-      const title = document.getElementById("panel-title");
-      if (title) title.focus({ preventScroll: true });
-    }
-    if (selectedFlow) {
-      const el = document.getElementById("rec-" + selectedFlow);
-      if (el) el.scrollIntoView({ block: "nearest" });
-    }
+    if (focusTitle) focusPanelTitle();
+    if (selectedFlow) document.getElementById("rec-" + selectedFlow)?.scrollIntoView({ block: "nearest" });
   }
-
-  function monogram(name) {
-    const parts = String(name).split(/[^A-Za-z0-9]+/).filter(Boolean);
-    return ((parts[0] || "?").slice(0, 1) + (parts[1] ? parts[1].slice(0, 1) : "")).toUpperCase();
-  }
-
-  const LOGO_READY = new Set("ajinomoto astellas astemo daikin denso etria fujifilm fujitsu hitachi honda kawasaki kikkoman kubota mazda-toyota mitsubishi-corporation mitsubishi-electric mitsubishi-heavy-industries mitsui-fudosan mitsui-jera mori-trust nippn nippon-steel nissui-corporation ntt olympus omron otsuka panasonic recruit resorttrust sekisui-chemical sekisui-house-reit softbank spiber sumitomo-rubber terumo tokyo-century tokyo-ohka-hamamatsu toray toyota yamato-kogyo yokohama-rubber".split(" "));
-
-  function logoSlug(name) {
-    return String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  }
-
-  function logoMark(company) {
-    const mono = esc(monogram(company));
-    const slug = logoSlug(company);
-    if (!LOGO_READY.has(slug)) {
-      return '<span class="logo is-fallback" aria-hidden="true"><span class="mono">' + mono + "</span></span>";
-    }
-    return '<span class="logo" data-logo="' + slug + '" aria-hidden="true"><img src="logos/' + slug + '.png?v=20261106a" alt="" onerror="this.parentNode.classList.add(\'is-fallback\')"><span class="mono">' + mono + "</span></span>";
-  }
-
-  function projectsForCompany(name) {
-    return (companyByName.get(name)?.records || [])
-      .slice()
-      .sort((a, b) => (b.amount ?? -1) - (a.amount ?? -1) || a.state.localeCompare(b.state));
-  }
-
   function renderCompanyPanel(focusTitle) {
-    const rows = projectsForCompany(selectedCompany);
-    const { total, states } = companyByName.get(selectedCompany);
-    panel.innerHTML =
-      sheetHandle() +
-      '<div class="panel-head">' +
-      '<button type="button" class="panel-close" data-close aria-label="' + esc(t("closeDetails")) + '">×</button>' +
-      '<button type="button" class="text-btn" data-company-back>' + esc(t("allCompanies")) + '</button>' +
-      '<p class="kicker">' + esc(t("companyKicker")) + '</p>' +
-      '<div class="company-lockup">' + logoMark(selectedCompany) +
-      "<h2 id=\"panel-title\" tabindex=\"-1\">" + esc(companyLabel(selectedCompany)) + "</h2></div>" +
-      '<p class="big">' + esc(formatLong(total)) + "</p>" +
-      '<p class="quiet">' + esc(t("statesRecords", { states: tn("states", states.size), records: tn("records", rows.length) })) + "</p>" +
-      "</div>" +
-      '<div class="panel-scroll">' +
-      rows.map((p) => {
-        const state = stateByCode.get(p.state);
-        const chipHtml = chipsFor(p).map((c) =>
-          '<li class="chip' + (c.strong ? " strong" : "") + (c.tone ? " stage-" + c.tone : "") + '">' + esc(c.text) + "</li>"
-        ).join("");
-        return (
-          '<article class="record" data-preview-state="' + esc(p.state) + '">' +
-          '<div class="record-top"><h3><button type="button" class="state-link" data-company-state="' + esc(p.state) + '">' + esc(state ? stateName(p.state) : p.state) + "</button></h3>" +
-          '<p class="amt">' + esc(p.amount == null ? t("undisclosed") : formatLong(p.amount)) + "</p></div>" +
-          '<p class="project">' + esc(i18n.project(p)) + "</p>" +
-          '<p class="parent">' + esc(t("statusLine", { status: STATUS[p.status] ? t(STATUS[p.status]) : p.status || t("statusUnknown") })) + '</p>' +
-          '<ul class="chips">' + chipHtml + "</ul>" +
-          '<a class="source" href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener noreferrer" lang="en">' + esc(p.sourceTitle) + "</a>" +
-          "</article>"
-        );
-      }).join("") +
-      "</div>";
+    const c = agg.companyByName.get(selectedCompany) || { records: [], total: null, states: new Set() };
+    panel.innerHTML = sheetHandle() + '<div class="panel-head">' + closeButton("closeDetails") +
+      '<button type="button" class="text-btn" data-company-back>' + esc(t("allCompanies")) + "</button>" +
+      '<p class="kicker">' + esc(t("companyKicker")) + "</p>" +
+      '<div class="company-lockup">' + logoMark(selectedCompany) + '<h2 id="panel-title" tabindex="-1">' + esc(companyLabel(selectedCompany)) + "</h2></div>" +
+      '<p class="big">' + esc(formatLong(c.total)) + "</p>" +
+      '<p class="quiet">' + esc(c.records.length ? t("statesRecords", { states: tn("states", c.states.size), records: tn("records", c.records.length) }) : t("noRecordsFiltered")) + "</p>" +
+      cards.summaryHtml(c.records) + "</div>" +
+      '<div class="panel-scroll">' + c.records.map((p) => cards.recordCard(p, { heading: "state" })).join("") + "</div>";
     showPanel("company");
-    if (focusTitle) {
-      const title = document.getElementById("panel-title");
-      if (title) title.focus({ preventScroll: true });
-    }
+    if (focusTitle) focusPanelTitle();
   }
 
+  // ------------------------------------------------------------ selection
+  function writeHash() {
+    const parts = [];
+    if (hashTarget) parts.push(hashTarget);
+    parts.push(...model.filterHash(filters));
+    history.replaceState(null, "", i18n.url(parts.join("&")));
+  }
   function openCompany(name, focusTitle) {
-    const company = companyByName.get(name);
-    if (!company) return;
+    if (!agg.companyByName.has(name) && !model.baseline.companyByName.has(name)) return;
     if (panel.hidden) panelOpener = companiesButton;
     selectedCompany = lastCompany = name;
     selectedCode = selectedFlow = hoverCode = hoverFlow = null;
     hideTip();
     renderCompanyPanel(focusTitle !== false);
-    history.replaceState(null, "", i18n.url("company=" + encodeURIComponent(company.slug)));
-    selectionStatus.textContent = tn("statusCompany", company.states.size, { name: companyLabel(name), total: formatLong(company.total) });
+    hashTarget = "company=" + encodeURIComponent(model.slug(name));
+    writeHash();
+    const c = agg.companyByName.get(name);
+    setStatus(() => tn("statusCompany", c ? c.states.size : 0, { name: companyLabel(name), total: formatLong(c ? c.total : null) }));
     frameBesidePanel();
     applyFocus();
+    updateLabels(true);
   }
-
   function openState(code, focusTitle) {
     if (panel.hidden) panelOpener = null;
+    const hadCompany = !!selectedCompany;
     selectedCompany = hoverCode = hoverFlow = null;
     selectedCode = code;
     selectedFlow = null;
     lastFocus = code;
+    for (const [c, node] of hits) node.setAttribute("tabindex", c === code ? "0" : "-1");
     hideTip();
     renderPanel(focusTitle !== false);
-    history.replaceState(null, "", i18n.url(code));
+    hashTarget = code;
+    writeHash();
+    setStatus(() => t("statusState", { name: stateName(code), total: stateTotalText(code), records: tn("records", agg.byState.get(code).records.length) }));
     frameBesidePanel();
     applyFocus();
+    if (hadCompany) updateLabels(true);
   }
   function openRecord(id, focusTitle) {
-    const p = projectById.get(id);
-    if (!p) return;
+    const p = model.byId.get(id);
+    if (!p || !stateByCode.has(p.state)) return;
     if (panel.hidden) panelOpener = null;
+    const hadCompany = !!selectedCompany;
     selectedCompany = hoverCode = hoverFlow = null;
     selectedCode = p.state;
     selectedFlow = id;
     lastFocus = p.state;
     hideTip();
     renderPanel(focusTitle !== false);
-    history.replaceState(null, "", i18n.url(encodeURIComponent(id)));
+    hashTarget = encodeURIComponent(id);
+    writeHash();
     frameBesidePanel();
     applyFocus();
+    if (hadCompany) updateLabels(true);
   }
   function closePanel() {
+    const hadCompany = !!selectedCompany;
     resetPanelPreview();
-    selectedCompany = hoverCode = hoverFlow = null;
-    selectedCode = null;
-    selectedFlow = null;
+    selectedCompany = selectedCode = selectedFlow = null;
     panel.classList.remove("is-in");
     panel.hidden = true;
-    document.body.classList.remove("has-panel");
+    document.body.classList.remove("has-panel", "company-sheet-expanded");
     rankingButton.setAttribute("aria-expanded", "false");
     companiesButton.setAttribute("aria-expanded", "false");
-    history.replaceState(null, "", i18n.url(""));
+    hashTarget = "";
+    writeHash();
     frameBesidePanel();
-    applyFocus();
     const hit = hits.get(lastFocus);
-    if (panelOpener) panelOpener.focus({ preventScroll: true });
+    if (panelOpener && panelOpener.isConnected) panelOpener.focus({ preventScroll: true });
     else if (hit) {
       for (const [c, node] of hits) node.setAttribute("tabindex", c === lastFocus ? "0" : "-1");
       hit.focus({ preventScroll: true });
     }
     hoverCode = hoverFlow = null;
     applyFocus();
+    if (hadCompany) updateLabels(true);
     hideTip();
-    selectionStatus.textContent = t("statusAll");
+    setStatus(() => t("statusAll"));
   }
 
-  function curve(a, b, fan, inset) {
-    const dx = b[0] - a[0];
-    const dy = b[1] - a[1];
-    const dist = Math.hypot(dx, dy) || 1;
-    // Mobile stacks Japan above the U.S., so a plain downward bow reads best.
-    if (!inset && stage.clientWidth <= 860) {
-      const side = 24 + fan * 22;
-      const m1 = [a[0] + dx * 0.2 + side, a[1] + dy * 0.45];
-      const m2 = [b[0] + side * 0.6, b[1] - dy * 0.35];
-      return {
-        c: m2,
-        d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) +
-          " C" + m1[0].toFixed(1) + "," + m1[1].toFixed(1) +
-          " " + m2[0].toFixed(1) + "," + m2[1].toFixed(1) +
-          " " + b[0].toFixed(1) + "," + b[1].toFixed(1),
-      };
-    }
-    // Leave the Japan inset to the right before turning toward the western insets.
-    if (inset) {
-      const bend = Math.min(80, dist * 0.25);
-      const outer = stage.clientWidth <= 860 ? stage.clientWidth - 24 : Math.max(318, a[0] + 135);
-      const turn = [outer, a[1] + 90];
-      const c1 = [a[0] + 65, a[1] - 42];
-      const c = [b[0] + bend + fan * 18, b[1] - bend];
-      return {
-        c,
-        d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) +
-          " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
-          " " + outer.toFixed(1) + "," + (a[1] - 50).toFixed(1) +
-          " " + turn[0].toFixed(1) + "," + turn[1].toFixed(1) +
-          " C" + outer.toFixed(1) + "," + (a[1] + 180).toFixed(1) +
-          " " + c[0].toFixed(1) + "," + c[1].toFixed(1) +
-          " " + b[0].toFixed(1) + "," + b[1].toFixed(1),
-      };
-    }
-    const band = 14 + (fan + 0.5) * Math.min(78, stage.clientHeight * 0.12);
-    const c1 = [a[0] + dx * 0.22, band];
-    const c2 = [a[0] + dx * 0.78 + fan * 24, band];
-    return {
-      c: c2,
-      d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) +
-        " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
-        " " + c2[0].toFixed(1) + "," + c2[1].toFixed(1) +
-        " " + b[0].toFixed(1) + "," + b[1].toFixed(1),
-    };
-  }
-  function arrowPath(c, b, size) {
-    const tx = b[0] - c[0];
-    const ty = b[1] - c[1];
-    const len = Math.hypot(tx, ty) || 1;
-    const ux = tx / len;
-    const uy = ty / len;
-    const px = -uy;
-    const py = ux;
-    const bx = b[0] - ux * size;
-    const by = b[1] - uy * size;
-    const w = size * 0.42;
-    return "M" + b[0].toFixed(1) + "," + b[1].toFixed(1) +
-      " L" + (bx + px * w).toFixed(1) + "," + (by + py * w).toFixed(1) +
-      " L" + (bx - px * w).toFixed(1) + "," + (by + py * w).toFixed(1) + " Z";
-  }
-
-  function draw(animateRefit = false) {
-    const w = Math.round(stage.clientWidth);
-    const h = Math.round(stage.clientHeight);
-    if (w < 40 || h < 40) return;
-    const previous = animateRefit && !reduced() ? new Map(mapGeometry()) : null;
-    renderedFrame = frameKey();
-    clearTimers();
-    for (const f of flowEls) f.animation?.cancel();
-    const box = layout(w, h);
-    const usTopo = window.US_ATLAS;
-    const matched = stateFeatures;
-    if (matched.length !== 51) {
-      stage.insertAdjacentHTML("beforeend", '<p class="noscript">' + esc(t("shapesMismatch")) + '</p>');
-      return;
-    }
-    const lowerFeatures = matched.filter((f) => f.properties.code !== "AK" && f.properties.code !== "HI");
-    const alaskaFeature = matched.find((f) => f.properties.code === "AK");
-    const hawaiiFeature = matched.find((f) => f.properties.code === "HI");
-    const lowerGeo = { type: "FeatureCollection", features: lowerFeatures };
-
-    const usProj = fit(d3.geoAlbers(), box.lower, lowerGeo, 2);
-    // Reserve the space above the desktop legend, independently of the map camera.
-    const usBounds = d3.geoPath(usProj).bounds(lowerGeo);
-    const usW = usBounds[1][0] - usBounds[0][0];
-    const usH = usBounds[1][1] - usBounds[0][1];
-    const insetBottom = usBounds[1][1] - 6;
-    box.alaska = [usBounds[0][0] + usW * 0.01, insetBottom - usH * 0.23,
-      usBounds[0][0] + usW * 0.20, insetBottom];
-    box.hawaii = [usBounds[0][0] + usW * 0.22, insetBottom - usH * 0.13,
-      usBounds[0][0] + usW * 0.33, insetBottom];
-    if (!box.mobile) {
-      const bottom = legend.getBoundingClientRect().top - stage.getBoundingClientRect().top - 30;
-      box.alaska = [24, bottom - 78, 142, bottom];
-      box.hawaii = [174, bottom - 43, 222, bottom];
-    }
-    const akProj = fit(
-      d3.geoConicEqualArea().rotate([154, 0]).center([-2, 58.5]).parallels([55, 65]),
-      box.alaska,
-      alaskaFeature,
-      1
-    );
-    const hiProj = fit(
-      d3.geoConicEqualArea().rotate([157, 0]).center([-3, 19.9]).parallels([8, 18]),
-      box.hawaii,
-      hawaiiFeature,
-      1
-    );
-    const jpProj = d3.geoMercator();
-    const jpFrame = box.japan;
-    jpProj.fitExtent(
-      [
-        [jpFrame[0] + (box.mobile ? 70 : 12), jpFrame[1] + 28],
-        [jpFrame[2] - (box.mobile ? 70 : 12), jpFrame[3] - 14],
-      ],
-      window.JAPAN
-    );
-
-    function projFor(code) {
-      if (code === "AK") return akProj;
-      if (code === "HI") return hiProj;
-      return usProj;
-    }
-    function subset(features) {
-      const ids = new Set(features.map((f) => String(f.id).padStart(2, "0")));
-      return {
-        type: "GeometryCollection",
-        geometries: usTopo.objects.states.geometries.filter((g) => ids.has(String(g.id).padStart(2, "0"))),
-      };
-    }
-
-    svg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
-    svg.selectAll("*").remove();
-    hits = new Map();
-    centroids = new Map();
-    originNodes = [];
-    labelNodes = [];
-    flowEls = [];
-
-    const defs = svg.append("defs");
-    const pattern = defs.append("pattern")
-      .attr("id", "unquantified")
-      .attr("width", 6)
-      .attr("height", 6)
-      .attr("patternUnits", "userSpaceOnUse")
-      .attr("patternTransform", "rotate(32)");
-    pattern.append("rect").attr("width", 6).attr("height", 6).attr("fill", "var(--unq)");
-    pattern.append("line")
-      .attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 6)
-      .attr("stroke", "var(--unq-line)").attr("stroke-width", 1.35);
-
-    svg.append("rect")
-      .attr("class", "ocean-hit")
-      .attr("width", w)
-      .attr("height", h)
-      .attr("fill", "transparent")
-      .on("click", () => { if (selectedCode) closePanel(); });
-
-    svg.append("rect")
-      .attr("class", "japan-frame")
-      .attr("x", jpFrame[0]).attr("y", jpFrame[1])
-      .attr("width", jpFrame[2] - jpFrame[0]).attr("height", jpFrame[3] - jpFrame[1])
-      .attr("rx", 12);
-    svg.append("path")
-      .attr("class", "japan")
-      .attr("d", d3.geoPath(jpProj)(window.JAPAN));
-    svg.append("text")
-      .attr("class", "place")
-      .attr("text-anchor", "middle")
-      .attr("x", (jpFrame[0] + jpFrame[2]) / 2)
-      .attr("y", jpFrame[1] + 17)
-      .text(t("japan"));
-
-    const fills = svg.append("g").attr("class", "fills");
-    function addStates(features, projection) {
-      const path = d3.geoPath(projection);
-      fills.selectAll(null)
-        .data(features)
-        .join("path")
-        .attr("class", "state")
-        .attr("data-state", (d) => d.properties.code)
-        .attr("fill", (d) => d.properties.total == null ? "url(#unquantified)" :
-          mode === "flows" ? "var(--flat)" : colorFor(d.properties.total))
-        .attr("d", path)
-        .each(function (d) {
-          const c = path.centroid(d);
-          if (Number.isFinite(c[0]) && Number.isFinite(c[1])) centroids.set(d.properties.code, c);
-        });
-      const meshKey = features.map((f) => f.id).join(",");
-      if (!meshCache.has(meshKey)) {
-        const obj = subset(features);
-        meshCache.set(meshKey, [topojson.mesh(usTopo, obj, (a, b) => a !== b),
-          topojson.mesh(usTopo, obj, (a, b) => a === b)]);
-      }
-      const [border, coast] = meshCache.get(meshKey);
-      svg.append("path").attr("class", "border").attr("d", path(border));
-      svg.append("path").attr("class", "coast").attr("d", path(coast));
-    }
-    addStates(lowerFeatures, usProj);
-    addStates([alaskaFeature], akProj);
-    addStates([hawaiiFeature], hiProj);
-    for (const code of ["AK", "HI"]) {
-      const feature = code === "AK" ? alaskaFeature : hawaiiFeature;
-      const bounds = d3.geoPath(projFor(code)).bounds(feature);
-      svg.append("text").attr("class", "inset-label")
-        .attr("x", bounds[1][0] + (box.mobile ? 3 : 7))
-        .attr("y", (bounds[0][1] + bounds[1][1]) / 2 + 4).text(code);
-    }
-
-    const flowData = [];
-    for (const p of data.projects) {
-      const origin = jpProj(p.origin);
-      if (!origin) continue;
-      let dest = null;
-      if (p.dest) dest = projFor(p.state)(p.dest);
-      if (!dest || !Number.isFinite(dest[0])) dest = centroids.get(p.state);
-      if (!dest) continue;
-      flowData.push({
-        id: p.id,
-        state: p.state,
-        firmGroup: p.firmGroup || p.firm,
-        amount: p.amount,
-        quiet: p.amount == null,
-        originKey: p.origin.map((n) => n.toFixed(2)).join(","),
-        originLabel: p.originLabel,
-        origin,
-        xy: dest.slice(),
-      });
-    }
-    // Representative cities keep the five merged regions attached to real geography.
-    const regions = d3.group(flowData, (d) => {
-      const p = projectById.get(d.id).origin;
-      return p[1] >= 37 ? "Tsuruoka" : p[0] >= 138 ? "Tokyo area" :
-        p[0] >= 136 ? "Nagoya area" : p[0] >= 134 ? "Osaka area" : "Western Japan";
-    });
-    const REGION_KEYS = { "Tsuruoka": "regionTsuruoka", "Tokyo area": "regionTokyo", "Nagoya area": "regionNagoya",
-      "Osaka area": "regionOsaka", "Western Japan": "regionWestern" };
-    const ports = [...regions].sort((a, b) => d3.mean(a[1], (d) => d.origin[1]) - d3.mean(b[1], (d) => d.origin[1]));
-    const portLocations = {
-      "Tsuruoka": [139.830214, 38.700414], "Tokyo area": [139.749462, 35.686963],
-      "Nagoya area": [136.913046, 35.156943], "Osaka area": [135.503754, 34.691095],
-      "Western Japan": [132.440967, 34.389781],
-    };
-    ports.forEach(([name, rows]) => {
-      const port = jpProj(portLocations[name]);
-      rows.forEach((d) => { d.origin = port; d.originRegion = name; });
-    });
-    const piles = d3.group(flowData, (d) => Math.round(d.xy[0] / 2) + ":" + Math.round(d.xy[1] / 2));
-    for (const arr of piles.values()) {
-      if (arr.length < 2) continue;
-      arr.forEach((d, i) => {
-        d.xy[0] += (i - (arr.length - 1) / 2) * 6;
-      });
-    }
-    const fans = d3.group(flowData, (d) => d.originKey);
-    for (const arr of fans.values()) {
-      arr.sort((a, b) => a.xy[0] - b.xy[0] || a.xy[1] - b.xy[1]);
-      arr.forEach((d, i) => {
-        d.fan = arr.length === 1 ? 0 : i / (arr.length - 1) - 0.5;
-      });
-    }
-    flowData.sort((a, b) => (a.amount ?? 0) - (b.amount ?? 0));
-
-    const flows = svg.append("g").attr("class", "flows").attr("aria-hidden", "true");
-    const flowColor = theme() === "light" ? "var(--flow)" : "var(--flow)";
-    let movingMarks = 0;
-    for (const [index, d] of flowData.entries()) {
-      const shape = curve(d.origin, d.xy, d.fan, d.state === "AK" || d.state === "HI");
-      const g = flows.append("g").attr("data-flow", d.id).attr("data-state", d.state);
-      g.append("path")
-        .attr("class", "flow-hit")
-        .attr("d", shape.d)
-        .attr("stroke", "#000")
-        .attr("stroke-opacity", 0)
-        .attr("stroke-width", 10)
-        .on("pointerenter", (event) => {
-          if (touchInput.matches || event.pointerType === "touch") return;
-          hoverFlow = d.id;
-          hoverCode = d.state;
-          applyFocus();
-          showFlowTip(d.id);
-          moveTip(event);
-        })
-        .on("pointermove", moveTip)
-        .on("pointerleave", () => {
-          hoverFlow = null;
-          hoverCode = null;
-          applyFocus();
-          hideTip();
-        })
-        .on("click", (event) => {
-          event.stopPropagation();
-          if (selectedFlow === d.id) closePanel();
-          else openRecord(d.id);
-        });
-      const path = g.append("path")
-        .attr("class", "flow-line")
-        .attr("d", shape.d)
-        .attr("stroke", d.quiet ? "var(--flow-quiet)" : flowColor)
-        .attr("stroke-opacity", 0.27)
-        .attr("stroke-width", d.quiet ? 1.2 : widthScale(d.amount))
-        .node();
-      let mark;
-      if (d.quiet) {
-        mark = g.append("circle")
-          .attr("class", "mark")
-          .attr("cx", d.xy[0])
-          .attr("cy", d.xy[1])
-          .attr("r", 2.2)
-          .attr("fill", "var(--flow-quiet)")
-          .node();
-      } else {
-        const size = Math.max(5, Math.min(12, widthScale(d.amount) * 1.35));
-        mark = g.append("path")
-          .attr("class", "arrow mark")
-          .attr("d", arrowPath(shape.c, d.xy, size))
-          .attr("fill", flowColor)
-          .node();
-      }
-      let motion, animation, motionPhase;
-      if (!d.quiet && movingMarks < MOTION_LIMIT) {
-        movingMarks++;
-        const length = path.getTotalLength();
-        motion = g.append("path").attr("class", "flow-motion")
-          .attr("d", shape.d).attr("stroke", flowColor)
-          .attr("stroke-dasharray", "1.8 " + Math.max(0, length - 1.8))
-          .style("visibility", "hidden").node();
-        const duration = 5400 + (index * 431 % 1500);
-        animation = motion.animate([
-          { strokeDashoffset: "0px" }, { strokeDashoffset: -length + "px" },
-        ], { duration, iterations: Infinity, easing: "linear" });
-        animation.pause();
-        motionPhase = (index * 0.61803398875 % 1) * duration;
-        animation.currentTime = motionPhase;
-      }
-      flowEls.push({
-        motion, animation, motionPhase,
-        id: d.id,
-        state: d.state,
-        firmGroup: d.firmGroup,
-        amount: d.amount,
-        quiet: d.quiet,
-        originKey: d.originKey,
-        path,
-        mark,
-        group: g,
-        revealed: introStarted || reduced(),
-      });
-    }
-
-    const origins = svg.append("g").attr("class", "origins").attr("aria-hidden", "true");
-    const southernPort = d3.max(ports, ([, rows]) => rows[0].origin[1]);
-    // The three Kansai/western labels fan below their dots. Their leaders leave
-    // the south side, away from the arc bundle, in separate left-to-right lanes.
-    const originOffsets = {
-      "Tsuruoka": [-80, -18], "Tokyo area": [box.mobile ? 42 : 18, box.mobile ? 5 : -4],
-      "Nagoya area": [34, southernPort + 30],
-      "Osaka area": [0, southernPort + 60],
-      "Western Japan": [18, southernPort + 30],
-    };
-    for (const [name, rows] of ports) {
-      const d = rows[0];
-      const r = 2.5;
-      const node = origins.append("circle")
-        .attr("class", "origin")
-        .attr("data-origin", name)
-        .attr("cx", d.origin[0])
-        .attr("cy", d.origin[1])
-        .attr("r", r)
-        .attr("fill", "var(--japan-line)")
-        .node();
-      originNodes.push({ keys: rows.map((d) => d.originKey), node, r });
-      const [dx, dy] = originOffsets[name];
-      const southern = ["Western Japan", "Osaka area", "Nagoya area"].includes(name);
-      const text = origins.append("text")
-        .attr("class", "origin-label")
-        .attr("data-origin", name)
-        .attr("text-anchor", name === "Osaka area" ? "middle" : "start")
-        .attr("x", name === "Western Japan" || (name === "Tokyo area" && !box.mobile) ? dx : d.origin[0] + dx)
-        .attr("y", southern ? dy : d.origin[1] + dy)
-        .text(t(REGION_KEYS[name]));
-      // Clamp measured text, including its halo, to a safe screen-pixel inset.
-      let b = text.node().getBBox();
-      const shift = Math.max(0, 18 - b.x) - Math.max(0, b.x + b.width - (w - 18));
-      text.attr("x", +text.attr("x") + shift);
-      b = text.node().getBBox();
-      const end = southern ? [b.x + b.width / 2, b.y - 6] :
-        [name === "Tsuruoka" || (name === "Tokyo area" && !box.mobile) ? b.x + b.width + 6 : b.x - 6, b.y + b.height / 2];
-      const vx = end[0] - d.origin[0], vy = end[1] - d.origin[1];
-      const distance = Math.hypot(vx, vy);
-      origins.insert("line", "circle")
-        .attr("class", "origin-leader").attr("data-origin", name)
-        .attr("x1", d.origin[0] + vx / distance * 6).attr("y1", d.origin[1] + vy / distance * 6)
-        .attr("x2", end[0]).attr("y2", end[1]);
-    }
-
-    const top = data.states.filter((s) => s.total != null).sort((a, b) => b.total - a.total).slice(0, w < 600 ? 3 : 10);
-    const labels = svg.append("g").attr("class", "labels");
-    const placedLabels = [];
-    const placedLeaders = [];
-    const crosses = (a, z, b, pad = 5) => {
-      for (let t = 0; t <= 1; t += 0.025) {
-        const x = a[0] + (z[0] - a[0]) * t, y = a[1] + (z[1] - a[1]) * t;
-        if (x > b.x - pad && x < b.x + b.width + pad && y > b.y - pad && y < b.y + b.height + pad) return true;
-      }
-      return false;
-    };
-    for (const s of top) {
-      const c = centroids.get(s.code);
-      if (!c) continue;
-      const statePath = svg.select('.state[data-state="' + s.code + '"]').node();
-      const node = labels.append("text")
-        .attr("class", "state-label")
-        .attr("data-state", s.code)
-        .attr("text-anchor", "middle")
-        .attr("x", c[0])
-        .attr("y", c[1] + 4)
-        .attr("fill", "var(--ink)")
-        .attr("stroke", "var(--bg)")
-        .text(t("stateLabel", { code: s.code, amount: formatLabel(s.total) }))
-        .node();
-      // Measure once per text size. Candidate placement is numeric, so moving
-      // the camera does not force SVG text layout for every trial position.
-      const metricKey = i18n.lang + (w < 600 ? ":small:" : ":desktop:") + node.textContent;
-      let metrics = labelMetrics.get(metricKey);
-      if (!metrics) {
-        const b = node.getBBox();
-        metrics = { left: b.x - c[0], top: b.y - (c[1] + 4), width: b.width, height: b.height };
-        labelMetrics.set(metricKey, metrics);
-      }
-      const preferred = { OH: [8, -10], IN: [0, 0], KY: [22, 8], TN: [-15, 14], AL: [0, 8] }[s.code] || [0, 0];
-      const candidates = [preferred, [0, 0], [0, -32], [0, 32], [-44, 0], [44, 0],
-        [0, -56], [0, 56], [-48, -32], [48, 32], [-72, 0], [72, 0], [-48, 32], [48, -32],
-        ...[56, 80, 104, 128, 152, 176, 200].flatMap((radius) => d3.range(8).map((n) =>
-          [Math.round(Math.cos(n * Math.PI / 4) * radius), Math.round(Math.sin(n * Math.PI / 4) * radius)]))];
-      let placed = false;
-      for (const [dx, dy] of candidates) {
-        const b = { x: c[0] + dx + metrics.left, y: c[1] + 4 + dy + metrics.top,
-          width: metrics.width, height: metrics.height };
-        // Keep every top state's anchor available for its own label/leader.
-        if (top.some((other) => {
-          const anchor = centroids.get(other.code);
-          return other.code !== s.code && anchor && anchor[0] > b.x - 6 && anchor[0] < b.x + b.width + 6 &&
-            anchor[1] > b.y - 6 && anchor[1] < b.y + b.height + 6;
-        })) continue;
-        if (b.x < 16 || b.x + b.width > box.lower[2] - 4 || placedLabels.some((p) =>
-          b.x < p.x + p.width + 12 && b.x + b.width + 12 > p.x &&
-          b.y < p.y + p.height + 12 && b.y + b.height + 12 > p.y)) continue;
-        // Check the whole text rectangle against the actual state path, rather
-        // than its bounding box. Narrow states get an explicit callout instead.
-        const inside = [0, 0.5, 1].every((x) => [0, 0.5, 1].every((y) =>
-          statePath.isPointInFill(new DOMPoint(b.x - 2 + (b.width + 4) * x, b.y - 2 + (b.height + 4) * y))));
-        if (!inside && Math.hypot(dx, dy) < 32) continue;
-        const center = [b.x + b.width / 2, b.y + b.height / 2];
-        const vx = c[0] - center[0], vy = c[1] - center[1];
-        const edge = Math.min((b.width / 2 + 6) / (Math.abs(vx) || 1e-6), (b.height / 2 + 6) / (Math.abs(vy) || 1e-6));
-        const end = [center[0] + vx * edge, center[1] + vy * edge];
-        if (placedLeaders.some(([a, z]) => crosses(a, z, b))) continue;
-        if (!inside && placedLabels.some((p) => crosses(c, end, p))) continue;
-        placedLabels.push(b);
-        placed = true;
-        node.setAttribute("x", c[0] + dx);
-        node.setAttribute("y", c[1] + 4 + dy);
-        node.setAttribute("data-contained", String(inside));
-        // Retain invisible leaders for contained labels. Their coordinates and
-        // opacity can then interpolate with the camera on panel open/close.
-        labels.insert("line", "text")
-          .attr("class", "label-leader").attr("data-state", s.code).attr("opacity", inside ? 0 : 1)
-          .attr("x1", c[0]).attr("y1", c[1]).attr("x2", inside ? c[0] : end[0]).attr("y2", inside ? c[1] : end[1]);
-        labels.insert("circle", "text").attr("class", "label-anchor").attr("data-state", s.code)
-          .attr("cx", c[0]).attr("cy", c[1]).attr("r", 2).attr("fill", "var(--ink)").attr("opacity", inside ? 0 : 1);
-        if (!inside) placedLeaders.push([c, end]);
-        break;
-      }
-      if (!placed) { node.remove(); continue; }
-      labelNodes.push({ code: s.code, total: s.total, node });
-    }
-
-    const ringUnder = svg.append("path").attr("class", "active-ring").attr("fill", "none")
-      .attr("stroke", "var(--bg)").attr("stroke-width", 4.5);
-    const ring = svg.append("path").attr("class", "active-ring").attr("fill", "none")
-      .attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
-    ringUnder.attr("display", "none");
-    ring.attr("display", "none");
-    labels.raise();
-
-    const interaction = svg.append("g").attr("class", "interaction");
-    svg.selectAll(".state").each(function (d) {
-      const code = d.properties.code;
-      const s = stateByCode.get(code);
-      const q = stateQualifier(code);
-      const label = tn("stateHitLabel", s.records, { name: stateName(code), total: i18n.qualified(q, formatLong(s.total)) });
-      const hit = interaction.append("path")
-        .attr("class", "hit")
-        .attr("data-state", code)
-        .attr("d", this.getAttribute("d"))
-        .attr("fill", "transparent")
-        .attr("role", "button")
-        .attr("tabindex", code === lastFocus ? 0 : -1)
-        .attr("aria-label", label)
-        .attr("aria-describedby", "tip")
-        .attr("aria-expanded", "false")
-        .on("pointerenter", (event) => {
-          if (touchInput.matches || event.pointerType === "touch") return;
-          hoverFlow = null;
-          hoverCode = code;
-          applyFocus();
-          showStateTip(code);
-          moveTip(event);
-        })
-        .on("pointermove", moveTip)
-        .on("pointerleave", () => {
-          if (hoverCode === code) hoverCode = null;
-          applyFocus();
-          hideTip();
-        })
-        .on("click", (event) => {
-          event.stopPropagation();
-          lastFocus = code;
-          if (selectedCode === code && !selectedFlow) closePanel();
-          else openState(code);
-        })
-        .on("keydown", (event) => {
-          const dir = { ArrowRight: "right", ArrowLeft: "left", ArrowDown: "down", ArrowUp: "up" }[event.key];
-          if (dir) {
-            event.preventDefault();
-            const next = neighbor(code, dir);
-            if (next) focusState(next);
-            return;
-          }
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            if (selectedCode === code && !selectedFlow) closePanel();
-            else openState(code);
-          }
-        })
-        .on("focus", () => {
-          lastFocus = code;
-          hoverCode = code;
-          hoverFlow = null;
-          applyFocus();
-          showStateTip(code);
-          const b = hit.getBoundingClientRect();
-          moveTip({ clientX: b.left + b.width / 2, clientY: b.top + Math.min(24, b.height / 2) });
-        })
-        .on("blur", () => {
-          if (hoverCode === code) hoverCode = null;
-          applyFocus();
-          hideTip();
-        })
-        .node();
-      hits.set(code, hit);
-      const box = this.getBBox();
-      if (box.width < 16 || box.height < 16) {
-        const c = centroids.get(code);
-        if (!c) return;
-        fills.append("circle")
-          .attr("class", "state-dot")
-          .attr("data-state", code)
-          .attr("cx", c[0]).attr("cy", c[1]).attr("r", 3.2)
-          .attr("fill", mode === "flows" && s.total != null ? "var(--flat)" : colorFor(s.total))
-          .attr("stroke", "var(--line-strong)").attr("stroke-width", 0.6)
-          .attr("pointer-events", "none");
-        interaction.append("circle")
-          .attr("cx", c[0]).attr("cy", c[1]).attr("r", 11)
-          .attr("fill", "transparent")
-          .attr("role", "presentation")
-          .on("pointerenter", (event) => {
-            if (touchInput.matches || event.pointerType === "touch") return;
-            hoverCode = code;
-            hoverFlow = null;
-            applyFocus();
-            showStateTip(code);
-            moveTip(event);
-          })
-          .on("pointermove", moveTip)
-          .on("pointerleave", () => {
-            if (hoverCode === code) hoverCode = null;
-            applyFocus();
-            hideTip();
-          })
-          .on("click", (event) => {
-            event.stopPropagation();
-            lastFocus = code;
-            if (selectedCode === code && !selectedFlow) closePanel();
-            else openState(code);
-          });
-      }
-    });
-
-    applyFocus();
-    if (!introStarted || introRunning) {
-      introStarted = true;
-      armAnimation();
-    } else {
-      for (const f of flowEls) {
-        f.revealed = true;
-        f.path.style.strokeDasharray = f.quiet ? "2.2 3.4" : "none";
-      }
-      applyFocus();
-    }
-
-    if (!booted) {
-      booted = true;
-      openHash();
-    } else if (selectedCode) {
-      applyFocus();
-    }
-    if (previous) {
-      const motion = panelMotion();
-      for (const [key, { node, attrs }] of mapGeometry()) {
-        const old = previous.get(key);
-        if (!old) continue;
-        const transition = d3.select(node).transition("frame").duration(motion.duration).ease(motion.ease);
-        for (const [attr, target] of Object.entries(attrs)) {
-          if (old.attrs[attr] == null || old.attrs[attr] === target) continue;
-          node.setAttribute(attr, old.attrs[attr]);
-          transition.attr(attr, target);
-        }
-      }
-    }
-    frameBesidePanel();
-  }
-
+  // ------------------------------------------------------------ redraw scheduling
   function schedule() {
     if (!fontsReady || resizeQueued) return;
     resizeQueued = true;
     requestAnimationFrame(() => {
       resizeQueued = false;
-      draw();
       renderLegend();
+      draw();
     });
   }
-
   function setMode(next) {
     mode = next;
-    document.querySelectorAll(".seg button").forEach((btn) => {
-      btn.setAttribute("aria-checked", btn.getAttribute("data-mode") === mode ? "true" : "false");
+    document.querySelectorAll("[data-mode]").forEach((btn) => {
+      btn.setAttribute("aria-checked", String(btn.dataset.mode === mode));
+      btn.tabIndex = btn.dataset.mode === mode ? 0 : -1;
     });
-    if (mode !== "heat" && flowEls.some((f) => !f.revealed)) armAnimation();
-    applyFocus();
+    if (geo) { frameBesidePanel(); applyFocus(); }
     renderLegend();
   }
-
   function setTheme(next) {
     document.documentElement.setAttribute("data-theme", next);
     try { localStorage.setItem("ji-theme-v4", next); } catch (e) {}
@@ -1569,28 +1327,56 @@
     applyFocus();
     renderLegend();
   }
+  function radioKeys(group, selector) {
+    group.addEventListener("keydown", (event) => {
+      if (!["ArrowRight", "ArrowLeft", "ArrowDown", "ArrowUp"].includes(event.key)) return;
+      event.preventDefault();
+      const buttons = [...group.querySelectorAll(selector)];
+      let i = buttons.findIndex((b) => b.getAttribute("aria-checked") === "true");
+      const forward = event.key === "ArrowRight" || event.key === "ArrowDown";
+      i = (i + (forward ? 1 : buttons.length - 1)) % buttons.length;
+      buttons[i].click();
+      buttons[i].focus();
+    });
+  }
 
-  document.querySelectorAll(".seg button").forEach((btn) => {
-    btn.addEventListener("click", () => setMode(btn.getAttribute("data-mode")));
+  function openHash() {
+    const hashLang = i18n.hashLang();
+    if (hashLang && !i18n.queryLang() && hashLang !== i18n.lang) i18n.setLang(hashLang, { fromHash: true });
+    const parsed = model.parseHash(i18n.hashBase());
+    const nextFilters = model.normalizeFilters(parsed.filters);
+    if (!model.sameFilters(nextFilters, filters)) setFilters(nextFilters, { silent: true });
+    if (parsed.company) {
+      const c = agg.companyBySlug.get(parsed.company) || model.baseline.companyBySlug.get(parsed.company);
+      if (c) openCompany(c.name, false);
+    } else if (parsed.target.startsWith("co-")) openCompany(parsed.target.slice(3), false);
+    else if (model.byId.has(parsed.target)) openRecord(parsed.target, false);
+    else if (stateByCode.has(parsed.target.toUpperCase())) openState(parsed.target.toUpperCase(), false);
+    else if (!parsed.target && !panel.hidden) closePanel();
+  }
+
+  // ------------------------------------------------------------ events
+  document.querySelectorAll("[data-mode]").forEach((btn) => btn.addEventListener("click", () => setMode(btn.dataset.mode)));
+  radioKeys(document.querySelector(".seg-mode"), "[data-mode]");
+  document.querySelectorAll("[data-scope]").forEach((btn) => btn.addEventListener("click", () => setFilters(Object.assign({}, filters, { scope: btn.dataset.scope }))));
+  radioKeys(document.querySelector(".seg-scope"), "[data-scope]");
+  yearFrom.addEventListener("change", () => setFilters(Object.assign({}, filters, { from: +yearFrom.value })));
+  yearTo.addEventListener("change", () => setFilters(Object.assign({}, filters, { to: +yearTo.value })));
+  sectorSelect.addEventListener("change", () => setFilters(Object.assign({}, filters, { sector: sectorSelect.value })));
+  document.getElementById("filters-reset").addEventListener("click", () => {
+    setFilters(model.DEFAULTS);
+    filtersToggle.offsetParent ? filtersToggle.focus() : yearFrom.focus();
   });
-  document.querySelector(".seg").addEventListener("keydown", (event) => {
-    if (!["ArrowRight", "ArrowLeft", "ArrowDown", "ArrowUp"].includes(event.key)) return;
-    event.preventDefault();
-    const buttons = [...document.querySelectorAll(".seg button")];
-    let i = buttons.findIndex((b) => b.getAttribute("aria-checked") === "true");
-    const forward = event.key === "ArrowRight" || event.key === "ArrowDown";
-    i = (i + (forward ? 1 : buttons.length - 1)) % buttons.length;
-    buttons[i].click();
-    buttons[i].focus();
+  filtersToggle.addEventListener("click", () => {
+    const open = !header.classList.contains("filters-open");
+    header.classList.toggle("filters-open", open);
+    filtersToggle.setAttribute("aria-expanded", String(open));
   });
-  document.getElementById("theme").addEventListener("click", () => {
-    setTheme(theme() === "dark" ? "light" : "dark");
-  });
+  document.getElementById("theme").addEventListener("click", () => setTheme(theme() === "dark" ? "light" : "dark"));
   document.getElementById("theme").setAttribute("aria-label", t(theme() === "dark" ? "themeToLight" : "themeToDark"));
   document.getElementById("replay").addEventListener("click", () => {
-    if (mode === "heat") setMode("both");
-    introStarted = true;
-    armAnimation();
+    if (!flowEls.length) setMode("both");
+    revealFlows(flowEls, true);
   });
   motionButton.addEventListener("click", () => {
     motionPaused = !motionPaused;
@@ -1598,20 +1384,6 @@
     syncFlowMotion();
   });
   document.addEventListener("visibilitychange", syncFlowMotion);
-  function openHash() {
-    // A ?lang= query outranks #lang=, as it does on first load.
-    const hashLang = i18n.hashLang();
-    if (hashLang && !i18n.queryLang() && hashLang !== i18n.lang) i18n.setLang(hashLang, { fromHash: true });
-    let hash;
-    try { hash = decodeURIComponent(i18n.hashBase()); } catch { return; }
-    if (hash.startsWith("company=")) {
-      const company = companyBySlug.get(hash.slice(8));
-      if (company) openCompany(company.name, false);
-    } else if (hash.startsWith("co-")) openCompany(hash.slice(3), false);
-    else if (projectById.has(hash)) openRecord(hash, false);
-    else if (stateByCode.has(hash)) openState(hash, false);
-    else if (!hash && !panel.hidden) closePanel();
-  }
   window.addEventListener("hashchange", openHash);
   rankingButton.addEventListener("click", openRanking);
   companiesButton.addEventListener("click", openCompanies);
@@ -1621,12 +1393,10 @@
     companySearch = event.target.value;
     renderCompanyRows();
   });
-  // Delegate all panel previews to the existing map focus path. Pointer previews
-  // are mouse-only; keyboard focus still works on devices with a touch screen.
+  // Panel previews reuse the map focus path. Pointer previews are mouse-only.
   const previewRowSelector = "[data-ranking-state],.company-row[data-company],[data-preview-state]";
   function previewPanelRow() {
-    const row = hoveredPanelRow?.isConnected ? hoveredPanelRow :
-      focusedPanelRow?.isConnected ? focusedPanelRow : null;
+    const row = hoveredPanelRow?.isConnected ? hoveredPanelRow : focusedPanelRow?.isConnected ? focusedPanelRow : null;
     hoverCompany = row?.dataset.company || null;
     hoverCode = row?.dataset.rankingState || row?.dataset.previewState || null;
     hoverFlow = null;
@@ -1647,16 +1417,12 @@
     previewPanelRow();
   });
   panel.addEventListener("focusin", (event) => {
-    // A tap focuses a button too; reserve previews for visible keyboard focus.
     const row = event.target.closest(previewRowSelector);
     focusedPanelRow = row && event.target.matches(":focus-visible") ? row : null;
     if (focusedPanelRow) hoveredPanelRow = null;
     previewPanelRow();
   });
-  panel.addEventListener("focusout", (event) => {
-    focusedPanelRow = null;
-    previewPanelRow();
-  });
+  panel.addEventListener("focusout", () => { focusedPanelRow = null; previewPanelRow(); });
   let suppressHandleClick = false;
   panel.addEventListener("pointerdown", (event) => {
     if (!event.target.closest(".grabber") || window.innerWidth > 860) return;
@@ -1682,9 +1448,8 @@
     if (!drag.moved || event.type === "pointercancel") { setSheetHeight(drag.height); return; }
     if (sheetHeight < window.innerHeight * 0.28) closePanel();
     else {
-      const upward = drag.y - event.clientY > 35;
-      const downward = event.clientY - drag.y > 35;
-      setSheetHeight(window.innerHeight * (upward ? 0.94 : downward ? 0.4 : sheetHeight > window.innerHeight * 0.67 ? 0.94 : 0.4));
+      const upward = drag.y - event.clientY > 35, downward = event.clientY - drag.y > 35;
+      setSheetHeight(window.innerHeight * (upward ? 0.94 : downward ? 0.42 : sheetHeight > window.innerHeight * 0.67 ? 0.94 : 0.42));
     }
   }
   panel.addEventListener("pointerup", finishSheetDrag);
@@ -1692,8 +1457,8 @@
   panel.addEventListener("keydown", (event) => {
     if (event.target.closest(".grabber") && ["ArrowUp", "ArrowDown", "Home", "End"].includes(event.key)) {
       event.preventDefault();
-      if (event.key === "ArrowDown" && sheetHeight <= window.innerHeight * 0.41) closePanel();
-      else setSheetHeight(window.innerHeight * (["ArrowUp", "End"].includes(event.key) ? 0.94 : 0.4));
+      if (event.key === "ArrowDown" && sheetHeight <= window.innerHeight * 0.43) closePanel();
+      else setSheetHeight(window.innerHeight * (["ArrowUp", "End"].includes(event.key) ? 0.94 : 0.42));
       return;
     }
     const selector = panelView === "companies" ? "[data-company]" : panelView === "company" ? "[data-company-state]" : "[data-select-state]";
@@ -1702,19 +1467,18 @@
     event.preventDefault();
     const buttons = [...panel.querySelectorAll(selector)];
     const index = buttons.indexOf(row);
-    const next = event.key === "Home" ? 0 : event.key === "End" ? buttons.length - 1 :
-      (index + (event.key === "ArrowDown" ? 1 : buttons.length - 1)) % buttons.length;
+    const next = event.key === "Home" ? 0 : event.key === "End" ? buttons.length - 1 : (index + (event.key === "ArrowDown" ? 1 : buttons.length - 1)) % buttons.length;
     buttons[next].focus();
   });
   panel.addEventListener("click", (event) => {
     if (event.target.closest(".grabber")) {
-      if (!suppressHandleClick) setSheetHeight(window.innerHeight * (sheetHeight > window.innerHeight * 0.65 ? 0.4 : 0.94));
+      if (!suppressHandleClick) setSheetHeight(window.innerHeight * (sheetHeight > window.innerHeight * 0.65 ? 0.42 : 0.94));
       suppressHandleClick = false;
       return;
     }
-    const companySortButton = event.target.closest("[data-company-sort]");
-    if (companySortButton) {
-      const key = companySortButton.dataset.companySort;
+    const sortButton = event.target.closest("[data-company-sort]");
+    if (sortButton) {
+      const key = sortButton.dataset.companySort;
       companyAscending = companySort === key ? !companyAscending : key === "name";
       companySort = key;
       renderCompanies(false);
@@ -1735,10 +1499,7 @@
     }
     const stateRow = event.target.closest("[data-ranking-state]");
     if (stateRow) { openState(stateRow.getAttribute("data-ranking-state")); return; }
-    if (event.target.closest("[data-close]")) {
-      closePanel();
-      return;
-    }
+    if (event.target.closest("[data-close]")) { closePanel(); return; }
     const company = event.target.closest("[data-company]");
     if (company) openCompany(company.getAttribute("data-company"));
   });
@@ -1754,31 +1515,28 @@
   i18n.onChange(() => {
     hideTip();
     renderHeaderText();
+    renderFilterControls();
     document.getElementById("theme").setAttribute("aria-label", t(theme() === "dark" ? "themeToLight" : "themeToDark"));
-    syncFlowMotion();
-    if (!panel.hidden) {
-      if (panelView === "ranking") renderRanking(false);
-      else if (panelView === "companies") renderCompanies(false);
-      else if (panelView === "company" && selectedCompany) renderCompanyPanel(false);
-      else if (panelView === "details" && selectedCode) renderPanel(false);
-    }
+    agg = model.aggregate(filters);
+    refreshPanel();
+    updateHitLabels();
     renderLegend();
-    if (fontsReady) draw();
-    applyFocus();
+    if (geo) { japanPlace.text(t("japan")); drawOrigins(); flowKey = ""; applyFocus(); updateLabels(true); }
+    if (statusMessage) selectionStatus.textContent = statusMessage();
   });
+
+  // ------------------------------------------------------------ boot
+  renderFilterControls();
+  renderHeaderText();
+  updateHitLabels();
   setMode(mode);
   new ResizeObserver(schedule).observe(stage);
-  Promise.all([document.fonts.ready, document.fonts.load("600 12.5px Inter")]).then(() => {
-    fontsReady = true;
-    schedule();
-  });
+  Promise.all([document.fonts.ready, document.fonts.load("600 12.5px Inter")]).then(() => { fontsReady = true; schedule(); });
   const panelObserver = new ResizeObserver(frameBesidePanel);
   panelObserver.observe(stage);
   panelObserver.observe(panel);
-  reducedMotion.addEventListener("change", () => {
-    if (reduced()) { svg.selectAll("*").interrupt("frame"); draw(); armAnimation(); }
-    syncFlowMotion();
-  });
+  reducedMotion.addEventListener("change", () => { svg.selectAll("*").interrupt("frame"); flowKey = ""; applyFocus(); syncFlowMotion(); });
+  touchInput.addEventListener?.("change", () => { renderedFrame = ""; schedule(); });
   window.addEventListener("resize", () => {
     if (!panel.hidden && window.innerWidth <= 860) setSheetHeight(window.innerHeight * sheetFraction);
     else frameBesidePanel();
