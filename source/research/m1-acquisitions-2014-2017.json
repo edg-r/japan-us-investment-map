@@ -212,7 +212,7 @@
   {
    "id": "al-daiichi-protective-2014",
    "parent_en": "Dai-ichi Life Insurance",
-   "parent_ja": "第一生命保険株式会社",
+   "parent_ja": "株式会社第一ライフグループ（当時 第一生命保険株式会社）",
    "investing_entity": "DL Investment (Delaware), Inc.",
    "target": "Protective Life Corporation",
    "partners": null,
@@ -409,8 +409,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The joint announcement values the shares Murata did not already own at $465 million. The $471 million headline includes Murata’s existing shares. Murata paid the entire incremental consideration and owned 100% of Peregrine after closing. The independent closing coverage reports the headline value.",
-   "notes_ja": "共同発表によると、村田製作所の既保有分を除く株式の取得対価は4億6,500万ドル。公表総額4億7,100万ドルには既保有株式も含まれる。今回の取得対価は全額を村田製作所が負担し、買収後の持分は100％となった。第三者の買収完了報道は公表総額を伝えている。",
+   "notes": "The joint announcement values the shares Murata did not already own at $465 million. The $471 million headline includes Murata’s existing shares. Murata paid the entire incremental consideration and owned 100% of Peregrine after closing. The independent closing coverage reports the headline value. The recorded value rests on one source (Murata and Peregrine, 2014-08-22); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "共同発表によると、村田製作所の既保有分を除く株式の取得対価は4億6,500万ドル。公表総額4億7,100万ドルには既保有株式も含まれる。今回の取得対価は全額を村田製作所が負担し、買収後の持分は100％となった。第三者の買収完了報道は公表総額を伝えている。計上額の根拠は1件の資料（Murata and Peregrine、2014年8月22日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -421,7 +421,7 @@
   {
    "id": "ca-rakuten-ebates-2014",
    "parent_en": "Rakuten",
-   "parent_ja": "楽天株式会社",
+   "parent_ja": "楽天グループ株式会社（当時 楽天株式会社）",
    "investing_entity": "Rakuten, Inc.",
    "target": "Ebates Inc.",
    "partners": null,
@@ -671,7 +671,7 @@
    ],
    "confidence": "medium",
    "notes": "Upfront equity consideration was approximately $315 million. Commercialization milestones are contingent. The recorded value is the upfront payment; the deal is worth up to USD 410 million including milestones. The independent source check could not reproduce full corroboration of the recorded value.",
-   "notes_ja": "株式取得時の現金対価は約3億1,500万ドル。販売に関するマイルストンは条件付き。計上額は取得時の支払額で、マイルストンを含めた総額は最大4億1,000万ドル。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "notes_ja": "株式取得時の現金対価は約3億1,500万ドル。販売に関するマイルストンは条件付き。計上額は取得時の支払額で、マイルストンを含めた総額は最大4億1,000万ドル。今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -772,7 +772,7 @@
    ],
    "confidence": "medium",
    "notes": "The issuer presentation estimated $3.539 billion on a fully diluted basis. The initial press release rounded the figure to $3.5 billion. The independent source check could not reproduce full corroboration of the recorded value.",
-   "notes_ja": "発表資料の株式取得対価は完全希薄化ベースで35億3,900万ドル。初回のプレスリリースでは約35億ドルと発表。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "notes_ja": "発表資料の株式取得対価は完全希薄化ベースで35億3,900万ドル。初回のプレスリリースでは約35億ドルと発表。今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -880,7 +880,7 @@
   {
    "id": "ca-rakuten-lyft-2015",
    "parent_en": "Rakuten",
-   "parent_ja": "楽天株式会社",
+   "parent_ja": "楽天グループ株式会社（当時 楽天株式会社）",
    "investing_entity": "Rakuten USA, Inc.",
    "target": "Lyft, Inc.",
    "partners": null,
@@ -900,7 +900,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 11.9,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 300,
    "announce_date": "2015-03-12",
    "date_precision": "day",
@@ -943,8 +943,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Rakuten's $300 million bought an 11.9% stake. Other participants brought the full Series E round to $530 million. The recorded value is Rakuten's purchase price for the stake. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "楽天は3億ドルを出資し、11.9％の株式を取得。他の出資者を含むシリーズEの調達総額は5億3,000万ドル。記録額は楽天の持分取得対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Rakuten's $300 million bought an 11.9% stake. Other participants brought the full Series E round to $530 million. The recorded value is Rakuten's purchase price for the stake. Ownership of the target: this event bought 11.9% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "楽天は3億ドルを出資し、11.9％の株式を取得。他の出資者を含むシリーズEの調達総額は5億3,000万ドル。記録額は楽天の持分取得対価。対象会社の持分：本件で対象会社の11.9％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -955,7 +955,7 @@
   {
    "id": "ny-sony-orchard-2015",
    "parent_en": "Sony Corporation",
-   "parent_ja": "ソニー株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Sony Music Entertainment",
    "target": "Orchard Media, Inc.",
    "partners": null,
@@ -975,7 +975,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 49,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 200,
    "announce_date": "2015-03-17",
    "date_precision": "day",
@@ -1054,8 +1054,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The March 17 financial results first disclosed $200 million for the remaining 49%. Sony later reported $185 million at closing. Sony Music previously held 51% under equity-method accounting and consolidated the company at closing. This is a buyout of the remaining shares, so the recorded value is the price for the 49% acquired in this event, not the whole-company value. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "3月17日の決算発表で残存持分49％の取得対価を約2億ドルと初公表。完了時の対価は1億8,500万ドル。ソニー・ミュージックは従来の持分51％を持分法で処理し、取得完了時に連結子会社化。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した49%の対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "The March 17 financial results first disclosed $200 million for the remaining 49%. Sony later reported $185 million at closing. Sony Music previously held 51% under equity-method accounting and consolidated the company at closing. This is a buyout of the remaining shares, so the recorded value is the price for the 49% acquired in this event, not the whole-company value. Ownership of the target: this event bought 49% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "3月17日の決算発表で残存持分49％の取得対価を約2億ドルと初公表。完了時の対価は1億8,500万ドル。ソニー・ミュージックは従来の持分51％を持分法で処理し、取得完了時に連結子会社化。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した49%の対価。対象会社の持分：本件で対象会社の49％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1066,7 +1066,7 @@
   {
    "id": "oh-rakuten-overdrive-2015",
    "parent_en": "Rakuten",
-   "parent_ja": "楽天株式会社",
+   "parent_ja": "楽天グループ株式会社（当時 楽天株式会社）",
    "investing_entity": "Rakuten, Inc.",
    "target": "OverDrive Holdings, Inc.",
    "partners": null,
@@ -1708,7 +1708,7 @@
    ],
    "confidence": "medium",
    "notes": "The original offer was $15.00 per share. Two signed price amendments followed, then the proposed transaction was withdrawn. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. The independent source check could not reproduce full corroboration of the recorded value.",
-   "notes_ja": "当初提案は1株15.00ドル。その後、対価に関する契約を2回改定し、買収提案を撤回。 ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "notes_ja": "当初提案は1株15.00ドル。その後、対価に関する契約を2回改定し、買収提案を撤回。ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1900,8 +1900,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The first signed amendment raised consideration to $15.50 per share. The December 24 amendment superseded it. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. Reuters corroborates the $15.50 per-share price. The aggregate is an estimate.",
-   "notes_ja": "最初の契約改定で取得対価を1株15.50ドルに引き上げ。12月24日の改定により更新。 ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。 ロイターは1株当たり15.50ドルと報道しており、総額は概算である。",
+   "notes": "The first signed amendment raised consideration to $15.50 per share. The December 24 amendment superseded it. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. Reuters corroborates the $15.50 per-share price. The aggregate is an estimate. The recorded value rests on one source (Bridgestone, 2015-12); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "最初の契約改定で取得対価を1株15.50ドルに引き上げ。12月24日の改定により更新。ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。ロイターは1株当たり15.50ドルと報道しており、総額は概算である。計上額の根拠は1件の資料（Bridgestone、2015年12月）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1932,7 +1932,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 10.1,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 1000,
    "announce_date": "2015-12-21",
    "date_precision": "day",
@@ -1988,8 +1988,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing. Ownership of the target: this event bought 10.1% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。対象会社の持分：本件で対象会社の10.1％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2000,7 +2000,7 @@
   {
    "id": "mo-panasonic-hussmann-2015",
    "parent_en": "Panasonic Corporation",
-   "parent_ja": "パナソニック株式会社",
+   "parent_ja": "パナソニック ホールディングス株式会社（当時 パナソニック株式会社）",
    "investing_entity": "Panasonic Corporation",
    "target": "Hussmann Parent Inc.",
    "partners": null,
@@ -2201,7 +2201,7 @@
    ],
    "confidence": "medium",
    "notes": "The second signed amendment raised consideration to $17.00 per share. Pep Boys accepted a competing offer and Bridgestone terminated its tender offer. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. The independent source check could not reproduce full corroboration of the recorded value.",
-   "notes_ja": "2回目の契約改定で取得対価を1株17.00ドルに引き上げ。ペップ・ボーイズは競合提案を受諾し、ブリヂストンは公開買付けを中止。 ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "notes_ja": "2回目の契約改定で取得対価を1株17.00ドルに引き上げ。ペップ・ボーイズは競合提案を受諾し、ブリヂストンは公開買付けを中止。ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2299,7 +2299,7 @@
   {
    "id": "ny-sony-sonyatv-2016",
    "parent_en": "Sony Corporation",
-   "parent_ja": "ソニー株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Sony Corporation of America",
    "target": "Sony/ATV Music Publishing LLC",
    "partners": null,
@@ -2319,7 +2319,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 50,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 733,
    "announce_date": "2016-03-14",
    "date_precision": "day",
@@ -2385,8 +2385,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Sony purchased a further 50%, bringing its ownership to 100%. The $750 million aggregate included $17 million of prior distribution commitments. The ledger uses $733 million in equity consideration. This is a buyout of the remaining shares, so the recorded value is the price for the 50% acquired in this event, not the whole-company value. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "ソニーは残る50％の持分を取得し、完全子会社化。総支払額7億5,000万ドルには既に約束していた1,700万ドルの分配金を含む。台帳では持分取得対価の7億3,300万ドルを計上。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した50%の対価。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Sony purchased a further 50%, bringing its ownership to 100%. The $750 million aggregate included $17 million of prior distribution commitments. The ledger uses $733 million in equity consideration. This is a buyout of the remaining shares, so the recorded value is the price for the 50% acquired in this event, not the whole-company value. Ownership of the target: this event bought 50% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "ソニーは残る50％の持分を取得し、完全子会社化。総支払額7億5,000万ドルには既に約束していた1,700万ドルの分配金を含む。台帳では持分取得対価の7億3,300万ドルを計上。残余株式の取得であり、計上額は会社全体の価値ではなく今回取得した50%の対価。対象会社の持分：本件で対象会社の50％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2397,7 +2397,7 @@
   {
    "id": "tx-ntt-dellservices-2016",
    "parent_en": "Nippon Telegraph and Telephone",
-   "parent_ja": "日本電信電話株式会社",
+   "parent_ja": "NTT株式会社（当時 日本電信電話株式会社）",
    "investing_entity": "NTT Data International L.L.C. and NTT DATA, Inc.",
    "target": "Dell Services",
    "partners": null,
@@ -2768,8 +2768,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The announced $2.891 billion equity price differs from $3.7 billion including debt. Komatsu reported $2.820 billion in common-share consideration at closing. Komatsu’s initial release gives the aggregate equity estimate. Joy Global confirms the per-share terms and separately gives the debt-inclusive figure.",
-   "notes_ja": "発表時の株式取得対価は約28億9,100万ドル。債務を含む取引総額は約37億ドル。コマツは買収完了時の普通株式取得対価を約28億2,000万ドルと報告。 小松製作所の当初発表に株式取得額の総額見積もりがある。ジョイ・グローバルは1株当たりの価格と、債務を含む取引額を公表した。",
+   "notes": "The announced $2.891 billion equity price differs from $3.7 billion including debt. Komatsu reported $2.820 billion in common-share consideration at closing. Komatsu’s initial release gives the aggregate equity estimate. Joy Global confirms the per-share terms and separately gives the debt-inclusive figure. The recorded value rests on one source (Komatsu, 2016-07-21); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "発表時の株式取得対価は約28億9,100万ドル。債務を含む取引総額は約37億ドル。コマツは買収完了時の普通株式取得対価を約28億2,000万ドルと報告。小松製作所の当初発表に株式取得額の総額見積もりがある。ジョイ・グローバルは1株当たりの価格と、債務を含む取引額を公表した。計上額の根拠は1件の資料（Komatsu、2016年7月21日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2780,7 +2780,7 @@
   {
    "id": "md-dentsu-merkle-2016",
    "parent_en": "Dentsu",
-   "parent_ja": "株式会社電通",
+   "parent_ja": "株式会社電通グループ（当時 株式会社電通）",
    "investing_entity": "Dentsu Aegis Network Ltd.",
    "target": "Merkle Group Inc.",
    "partners": null,
@@ -2800,7 +2800,7 @@
    "orig_value_m": 101218,
    "fx_rate": 102.53,
    "fx_date": "2016-08-08",
-   "jp_share_pct": 68.3,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 987.203745245294,
    "announce_date": "2016-08-08",
    "date_precision": "day",
@@ -2876,8 +2876,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Dentsu's financial statements report ¥101.218 billion cash for 68.3% of voting equity. The reported $869 million is a convenience translation. The ledger applies the Federal Reserve announcement-day rate of ¥102.53 per dollar. Trade coverage estimated over $1 billion without a matching stake-level price breakdown. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "電通の財務諸表では、議決権の68.3％に対する現金対価は1,012億1,800万円。8億6,900万ドルは参考換算額。本台帳では発表日の米連邦準備制度公表レート（1ドル＝102.53円）で換算。業界報道は10億ドル超と推定したが、取得持分に対応する内訳は不明。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Dentsu's financial statements report ¥101.218 billion cash for 68.3% of voting equity. The reported $869 million is a convenience translation. The ledger applies the Federal Reserve announcement-day rate of ¥102.53 per dollar. Trade coverage estimated over $1 billion without a matching stake-level price breakdown. Ownership of the target: this event bought 68.3% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "電通の財務諸表では、議決権の68.3％に対する現金対価は1,012億1,800万円。8億6,900万ドルは参考換算額。本台帳では発表日の米連邦準備制度公表レート（1ドル＝102.53円）で換算。業界報道は10億ドル超と推定したが、取得持分に対応する内訳は不明。対象会社の持分：本件で対象会社の68.3％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -3481,8 +3481,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The tender filing estimates $4.899 billion for common shares and equity awards, using the announced $24 cash offer and January 13 share and award counts. The $5.4 billion funding figure includes convertible-note obligations. The parties announced the deal publicly January 9 and reported closing February 16. The tender fee table is the only source used for the fully diluted equity estimate.",
-   "notes_ja": "公開買付届出書は、公表価格の1株24ドルと1月13日時点の株式・株式報酬の数量を基に、株式等取得額を約48億9,900万ドルと見積もった。54億ドルの必要資金には転換社債に係る支払いが含まれる。両社は1月9日に買収を発表し、2月16日に完了した。 希薄化後の株式取得額は公開買付手数料の算定表に基づく。",
+   "notes": "The tender filing estimates $4.899 billion for common shares and equity awards, using the announced $24 cash offer and January 13 share and award counts. The $5.4 billion funding figure includes convertible-note obligations. The parties announced the deal publicly January 9 and reported closing February 16. The tender fee table is the only source used for the fully diluted equity estimate. The recorded value rests on one source (Takeda, 2017-01-19); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "公開買付届出書は、公表価格の1株24ドルと1月13日時点の株式・株式報酬の数量を基に、株式等取得額を約48億9,900万ドルと見積もった。54億ドルの必要資金には転換社債に係る支払いが含まれる。両社は1月9日に買収を発表し、2月16日に完了した。希薄化後の株式取得額は公開買付手数料の算定表に基づく。計上額の根拠は1件の資料（Takeda、2017年1月19日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4217,7 +4217,7 @@
    ],
    "confidence": "medium",
    "notes": "Olympus’s financial statements report ¥8.835 billion in cash for 100% of the shares. This is converted at ¥111.44 per dollar, the April 28 Federal Reserve noon rate. The $78 million announcement was enterprise value. The announced maximum was $87 million including milestones. Only Olympus’s financial statements disaggregate cash equity consideration.",
-   "notes_ja": "オリンパスの連結財務諸表によると、全株式の取得に現金88億3,500万円を支払った。発表日の米連邦準備制度の正午レートは1ドル111.44円。発表時の7,800万ドルは企業価値で、条件付対価を含む公表上限は8,700万ドルだった。 株式取得時の現金対価はオリンパスの連結財務諸表で確認できる。",
+   "notes_ja": "オリンパスの連結財務諸表によると、全株式の取得に現金88億3,500万円を支払った。発表日の米連邦準備制度の正午レートは1ドル111.44円。発表時の7,800万ドルは企業価値で、条件付対価を含む公表上限は8,700万ドルだった。株式取得時の現金対価はオリンパスの連結財務諸表で確認できる。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4248,7 +4248,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 35,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 287.7,
    "announce_date": "2017-05-11",
    "date_precision": "day",
@@ -4303,8 +4303,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Initial coverage reported a $360 million round. Guardant's prospectus itemizes $320.4 million in Series E proceeds, of which $287.7 million was from SoftBank affiliates. The purchase agreement's September adjustment brought SoftBank to 35% of fully diluted capital. The parallel overseas joint venture is outside this deal. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "当初の報道では調達総額は3億6,000万ドル。ガーダントの目論見書ではシリーズEの総受取額は3億2,040万ドルで、うちソフトバンクグループ関連会社からの出資は2億8,770万ドル。9月の契約に基づく調整後の完全希薄化ベース持分は35％。別途発表の海外合弁は含まない。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Initial coverage reported a $360 million round. Guardant's prospectus itemizes $320.4 million in Series E proceeds, of which $287.7 million was from SoftBank affiliates. The purchase agreement's September adjustment brought SoftBank to 35% of fully diluted capital. The parallel overseas joint venture is outside this deal. Ownership of the target: this event bought 35% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "当初の報道では調達総額は3億6,000万ドル。ガーダントの目論見書ではシリーズEの総受取額は3億2,040万ドルで、うちソフトバンクグループ関連会社からの出資は2億8,770万ドル。9月の契約に基づく調整後の完全希薄化ベース持分は35％。別途発表の海外合弁は含まない。対象会社の持分：本件で対象会社の35％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4498,7 +4498,7 @@
   {
    "id": "tx-sony-funimation-2017",
    "parent_en": "Sony Corporation",
-   "parent_ja": "ソニー株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Affiliate of Sony Pictures Television Networks",
    "target": "Funimation Productions, Ltd.",
    "partners": null,
@@ -4518,7 +4518,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 95,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 143,
    "announce_date": "2017-07-31",
    "date_precision": "day",
@@ -4584,8 +4584,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Sony agreed to pay approximately $143 million for 95%. The implied full-company valuation was $150 million. The founder retained the minority stake. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake. Sony reports an October 10 acquisition date. Funimation publicly confirmed the deal on October 27.",
-   "notes_ja": "ソニーは95％の持分を約1億4,300万ドルで取得することに合意。会社全体の評価額は約1億5,000万ドル。創業者は少数持分を維持。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。 ソニーの決算資料では取得日は10月10日。Funimationは10月27日に買収完了を公表した。",
+   "notes": "Sony agreed to pay approximately $143 million for 95%. The implied full-company valuation was $150 million. The founder retained the minority stake. Ownership of the target: this event bought 95% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%. Sony reports an October 10 acquisition date. Funimation publicly confirmed the deal on October 27.",
+   "notes_ja": "ソニーは95％の持分を約1億4,300万ドルで取得することに合意。会社全体の評価額は約1億5,000万ドル。創業者は少数持分を維持。対象会社の持分：本件で対象会社の95％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。ソニーの決算資料では取得日は10月10日。Funimationは10月27日に買収完了を公表した。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4728,7 +4728,7 @@
    "orig_value_m": 32000,
    "fx_rate": 111.64,
    "fx_date": "2017-09-25",
-   "jp_share_pct": 95,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 286.6356144750985,
    "announce_date": "2017-09-25",
    "date_precision": "day",
@@ -4806,8 +4806,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Announced consideration was ¥32 billion for 95%. The ledger uses the Federal Reserve noon rate of ¥111.64 per dollar. The seller's counsel separately confirmed the deal. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "発表時の取得対価は95％の持分に対して320億円。米連邦準備制度公表の正午レート（1ドル＝111.64円）で換算。売り手の法律顧問も取引を確認。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Announced consideration was ¥32 billion for 95%. The ledger uses the Federal Reserve noon rate of ¥111.64 per dollar. The seller's counsel separately confirmed the deal. Ownership of the target: this event bought 95% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "発表時の取得対価は95％の持分に対して320億円。米連邦準備制度公表の正午レート（1ドル＝111.64円）で換算。売り手の法律顧問も取引を確認。対象会社の持分：本件で対象会社の95％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4838,7 +4838,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 15,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 7700,
    "announce_date": "2017-11-28",
    "date_precision": "day",
@@ -4926,8 +4926,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "SoftBank confirmed the tender launch on November 28. The tender result was announced December 28. SoftBank subsequently disclosed a $7.7 billion investment and a 15% holding as of January 18. The price represents SoftBank's own equity purchase and primary investment. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "ソフトバンクグループは11月28日に公開買付けの開始を確認。12月28日に結果を発表。その後、1月18日時点の出資額を77億ドル、持分を15％と開示。記録額は同社による既存株取得と新株出資の合計。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "SoftBank confirmed the tender launch on November 28. The tender result was announced December 28. SoftBank subsequently disclosed a $7.7 billion investment and a 15% holding as of January 18. The price represents SoftBank's own equity purchase and primary investment. Ownership of the target: this event bought 15% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "ソフトバンクグループは11月28日に公開買付けの開始を確認。12月28日に結果を発表。その後、1月18日時点の出資額を77億ドル、持分を15％と開示。記録額は同社による既存株取得と新株出資の合計。対象会社の持分：本件で対象会社の15％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",

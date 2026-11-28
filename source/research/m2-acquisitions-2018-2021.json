@@ -295,7 +295,7 @@
   {
    "id": "az-panasonic-blueyonder-stake-2020",
    "parent_en": "Panasonic Holdings Corporation (then Panasonic Corporation)",
-   "parent_ja": "パナソニック ホールディングス株式会社",
+   "parent_ja": "パナソニック ホールディングス株式会社（当時 パナソニック株式会社）",
    "investing_entity": "Panasonic Corporation",
    "target": "Blue Yonder Group, Inc.",
    "partners": null,
@@ -315,7 +315,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 20,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 800,
    "announce_date": "2020-05-20",
    "date_precision": "day",
@@ -378,8 +378,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record). The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record). Ownership of the target: this event bought 20% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。対象会社の持分：本件で対象会社の20％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -390,7 +390,7 @@
   {
    "id": "AZ-panasonic-blueyonder-2021-unallocated",
    "parent_en": "Panasonic Holdings Corporation (then Panasonic Corporation)",
-   "parent_ja": "パナソニック ホールディングス株式会社",
+   "parent_ja": "パナソニック ホールディングス株式会社（当時 パナソニック株式会社）",
    "investing_entity": "Panasonic Corporation",
    "target": "Blue Yonder Holding, Inc.",
    "partners": null,
@@ -410,7 +410,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 80,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 5600,
    "announce_date": "2021-04-23",
    "date_precision": "day",
@@ -462,8 +462,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Version 1 id kept. $5.6 billion for the remaining 80% of shares; $7.1 billion including repayment of debt, implying an enterprise value of $8.5 billion for 100%. Adds to the 20% stake bought in 2020 (separate record, not superseded). Blue Yonder is headquartered in Scottsdale, Arizona. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "バージョン1のIDを維持。残る80%の株式を56億ドルで取得。有利子負債返済を含む総額は71億ドルで、100%の企業価値は85億ドル。2020年に取得した20%（別レコード、置き換えではない）に追加する取引。ブルーヨンダーの本社はアリゾナ州スコッツデール。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Version 1 id kept. $5.6 billion for the remaining 80% of shares; $7.1 billion including repayment of debt, implying an enterprise value of $8.5 billion for 100%. Adds to the 20% stake bought in 2020 (separate record, not superseded). Blue Yonder is headquartered in Scottsdale, Arizona. Ownership of the target: this event bought 80% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "バージョン1のIDを維持。残る80%の株式を56億ドルで取得。有利子負債返済を含む総額は71億ドルで、100%の企業価値は85億ドル。2020年に取得した20%（別レコード、置き換えではない）に追加する取引。ブルーヨンダーの本社はアリゾナ州スコッツデール。対象会社の持分：本件で対象会社の80％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -693,7 +693,7 @@
   {
    "id": "co-dai-ichi-protective-great-west-2019",
    "parent_en": "Dai-ichi Life Holdings, Inc.",
-   "parent_ja": "第一生命ホールディングス株式会社",
+   "parent_ja": "株式会社第一ライフグループ（当時 第一生命ホールディングス株式会社）",
    "investing_entity": "Protective Life Insurance Company",
    "target": "Great-West Life & Annuity Insurance Company individual life and annuity business",
    "partners": null,
@@ -799,7 +799,7 @@
    ],
    "confidence": "medium",
    "notes": "Protective Life, owned by Dai-ichi Life since 2015, took over substantially all of Great-West's individual life and annuity business through reinsurance. The $1.2 billion is Protective's estimated capital investment, not an equity price (basis recorded as announced total). Credited to Colorado, the home state of the selling business (Great-West Life & Annuity, Greenwood Village); Protective itself is in Birmingham, Alabama. The buyer’s closing filing separately reports a $767.6 million ceding commission and a June 3 legal close. The seller reports a June 1 effective date.",
-   "notes_ja": "2015年から第一生命傘下のプロテクティブ生命が、グレートウエストの個人生命保険・年金事業の実質的に全部を再保険方式で引き受けた。12億ドルはプロテクティブによる推定資本投下額で、株式取得価格ではない（基準は公表総額）。売却事業の本拠地であるコロラド州（グリーンウッドビレッジ）に計上。プロテクティブ自身の本社はアラバマ州バーミングハム。 買い手は6月3日の法的な取引完了と7億6,760万ドルの再保険手数料を開示した。売り手が示した効力発生日は6月1日。",
+   "notes_ja": "2015年から第一生命傘下のプロテクティブ生命が、グレートウエストの個人生命保険・年金事業の実質的に全部を再保険方式で引き受けた。12億ドルはプロテクティブによる推定資本投下額で、株式取得価格ではない（基準は公表総額）。売却事業の本拠地であるコロラド州（グリーンウッドビレッジ）に計上。プロテクティブ自身の本社はアラバマ州バーミングハム。買い手は6月3日の法的な取引完了と7億6,760万ドルの再保険手数料を開示した。売り手が示した効力発生日は6月1日。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1222,7 +1222,7 @@
   {
    "id": "il-fuji-oil-blommer-2018",
    "parent_en": "Fuji Oil Holdings Inc.",
-   "parent_ja": "不二製油グループ本社株式会社",
+   "parent_ja": "不二製油株式会社（当時 不二製油グループ本社株式会社）",
    "investing_entity": "Fuji Oil Holdings Inc. (Aztec Sub Inc.)",
    "target": "Blommer Chocolate Company",
    "partners": null,
@@ -1319,7 +1319,7 @@
    ],
    "confidence": "medium",
    "notes": "Fuji Oil disclosed $750 million in enterprise value for 100% of Blommer, subject to net-debt adjustments. Its announcement gives a Chicago head office, and Blommer later identified Chicago as its corporate headquarters and East Greenville as a plant. The Real Deal reported a Pennsylvania headquarters. Fuji Oil confirms January 28, 2019 completion. The announced value remains on the enterprise basis because an announcement-date equity price was unavailable.",
-   "notes_ja": "不二製油グループ本社は、全株式取得の企業価値を7億5,000万ドルと公表した。純有利子負債による調整がある。買収発表では本社をシカゴとし、ブロマーも後にシカゴを本社、ペンシルベニア州イーストグリーンビルを工場と記載した。一部報道は本社をペンシルベニア州とした。2019年1月28日の買収完了は買い手が確認した。 発表時の株式取得額を確認できないため、公表された企業価値を用いた。",
+   "notes_ja": "不二製油グループ本社は、全株式取得の企業価値を7億5,000万ドルと公表した。純有利子負債による調整がある。買収発表では本社をシカゴとし、ブロマーも後にシカゴを本社、ペンシルベニア州イーストグリーンビルを工場と記載した。一部報道は本社をペンシルベニア州とした。2019年1月28日の買収完了は買い手が確認した。発表時の株式取得額を確認できないため、公表された企業価値を用いた。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1434,7 +1434,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 50.1,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 6100,
    "announce_date": "2018-01-31",
    "date_precision": "day",
@@ -1498,8 +1498,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Under agreements signed January 31, 2018, Fujifilm was to buy newly issued Xerox shares for about $6.1 billion, giving it 50.1% of Xerox, while Xerox shareholders received a $2.5 billion special dividend and Fuji Xerox became a Xerox subsidiary. Xerox terminated the agreements on May 13, 2018; Fujifilm disputed the termination. Counts as withdrawn and is excluded from totals. The $6.1 billion value comes from press reports. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "2018年1月31日の契約では、富士フイルムがゼロックスの新株を約61億ドルで引き受けて50.1%を保有し、ゼロックス株主は25億ドルの特別配当を受け、富士ゼロックスはゼロックスの子会社となる予定であった。ゼロックスは2018年5月13日に契約を解除し、富士フイルムはこれに異議を唱えた。撤回案件として合計から除外。61億ドルは報道による金額。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Under agreements signed January 31, 2018, Fujifilm was to buy newly issued Xerox shares for about $6.1 billion, giving it 50.1% of Xerox, while Xerox shareholders received a $2.5 billion special dividend and Fuji Xerox became a Xerox subsidiary. Xerox terminated the agreements on May 13, 2018; Fujifilm disputed the termination. Counts as withdrawn and is excluded from totals. The $6.1 billion value comes from press reports. Ownership of the target: this event bought 50.1% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "2018年1月31日の契約では、富士フイルムがゼロックスの新株を約61億ドルで引き受けて50.1%を保有し、ゼロックス株主は25億ドルの特別配当を受け、富士ゼロックスはゼロックスの子会社となる予定であった。ゼロックスは2018年5月13日に契約を解除し、富士フイルムはこれに異議を唱えた。撤回案件として合計から除外。61億ドルは報道による金額。対象会社の持分：本件で対象会社の50.1％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1510,7 +1510,7 @@
   {
    "id": "ca-sony-crunchyroll-2020",
    "parent_en": "Sony Group Corporation (then Sony Corporation)",
-   "parent_ja": "ソニーグループ株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Funimation Global Group, LLC (Sony Pictures Entertainment and Aniplex)",
    "target": "Ellation Holdings, Inc. (Crunchyroll)",
    "partners": null,
@@ -1595,7 +1595,7 @@
   {
    "id": "ca-sony-insomniac-2019",
    "parent_en": "Sony Corporation",
-   "parent_ja": "ソニー株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Sony Interactive Entertainment LLC",
    "target": "Insomniac Games, Inc.",
    "partners": null,
@@ -1701,7 +1701,7 @@
   {
    "id": "ca-sony-gsn-2019",
    "parent_en": "Sony Group Corporation (then Sony Corporation)",
-   "parent_ja": "ソニーグループ株式会社",
+   "parent_ja": "ソニーグループ株式会社（当時 ソニー株式会社）",
    "investing_entity": "Sony Pictures Entertainment Inc.",
    "target": "Game Show Network, LLC (AT&T's 42% stake)",
    "partners": null,
@@ -1892,8 +1892,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Otsuka announced $430 million in agreed enterprise value for Visterra, headquartered in Waltham. Its financial statements disclose actual cash consideration of ¥47.813 billion for all voting shares, equivalent to roughly $428.7 million at the July 11 announcement-date rate. The acquisition closed August 31, 2018.",
-   "notes_ja": "大塚製薬は、ウォルサムに本社を置くビステラの企業価値を4億3,000万ドルと発表した。決算資料で示した全議決権株式の現金取得対価は478億1,300万円で、発表日である7月11日の為替レートでは約4億2,870万ドルに相当する。買収は2018年8月31日に完了した。",
+   "notes": "Otsuka announced $430 million in agreed enterprise value for Visterra, headquartered in Waltham. Its financial statements disclose actual cash consideration of ¥47.813 billion for all voting shares, equivalent to roughly $428.7 million at the July 11 announcement-date rate. The acquisition closed August 31, 2018. The recorded value rests on one source (Otsuka Holdings, 2019-03); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "大塚製薬は、ウォルサムに本社を置くビステラの企業価値を4億3,000万ドルと発表した。決算資料で示した全議決権株式の現金取得対価は478億1,300万円で、発表日である7月11日の為替レートでは約4億2,870万ドルに相当する。買収は2018年8月31日に完了した。計上額の根拠は1件の資料（Otsuka Holdings、2019年3月）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1924,8 +1924,8 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 10.9,
-   "jp_value_usd_m": 900,
+   "jp_share_pct": null,
+   "jp_value_usd_m": null,
    "announce_date": "2018-05-31",
    "date_precision": "day",
    "status": "closed_deal",
@@ -1988,8 +1988,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented. Ownership of the target: the paid tranche bought 10.9% of Cruise. SoftBank Group's share of SoftBank Vision Fund 1 capital behind this investment is not disclosed, so the Japanese share of the event and the implied Japanese value are left blank.",
+   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。対象会社の持分：払込済みトランシェでクルーズの10.9％を取得。本件出資に占めるソフトバンクグループのビジョン・ファンド1への出資割合は開示されていないため、本件の日本側比率と日本側金額は空欄とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2000,7 +2000,7 @@
   {
    "id": "pa-toyota-denso-softbank-uber-atg-2019",
    "parent_en": "Toyota Motor Corporation; DENSO Corporation; SoftBank Group Corp.",
-   "parent_ja": "トヨタ自動車株式会社；株式会社デンソー；ソフトバンクグループ株式会社",
+   "parent_ja": "トヨタ自動車株式会社／株式会社デンソー／ソフトバンクグループ株式会社",
    "investing_entity": "Toyota Motor Corporation; DENSO Corporation; SoftBank Vision Fund",
    "target": "Uber Advanced Technologies Group (Apparate USA LLC)",
    "partners": null,
@@ -2020,7 +2020,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 13.8,
+   "jp_share_pct": null,
    "jp_value_usd_m": null,
    "announce_date": "2019-04-18",
    "date_precision": "day",
@@ -2094,8 +2094,8 @@
     }
    ],
    "confidence": "low",
-   "notes": "Toyota ($400 million), DENSO ($267 million) and a SoftBank Vision Fund affiliate ($333 million) acquired preferred units representing 13.8% of fully diluted equity in Pittsburgh-based Uber ATG on July 2, 2019. The figure covers all three investors. The filing does not specify their voting share. SoftBank Group committed $28 billion to the fund, which announced over $93 billion in commitments at its first closing. Toyota’s separate development commitment of up to $300 million is outside the equity transaction. The record is excluded from totals pending evidence of the voting share and Japanese capital attributable through the fund.",
-   "notes_ja": "トヨタ（4億ドル）、デンソー（2億6,700万ドル）、ソフトバンク・ビジョン・ファンドの関連会社（3億3,300万ドル）は、2019年7月2日にピッツバーグを拠点とするUber ATGの優先持分を取得した。3社合計で完全希薄化後の持分の13.8％に相当する。開示資料には議決権比率の記載がない。ソフトバンクグループは同ファンドに280億ドルの出資を約束し、同ファンドの初回募集では930億ドル超の出資が確約された。トヨタによる最大3億ドルの開発費負担は別契約である。 議決権比率とファンド経由の日本側出資額を確認できるまで、集計から除外する。",
+   "notes": "Toyota ($400 million), DENSO ($267 million) and a SoftBank Vision Fund affiliate ($333 million) acquired preferred units representing 13.8% of fully diluted equity in Pittsburgh-based Uber ATG on July 2, 2019. The figure covers all three investors. The filing does not specify their voting share. SoftBank Group committed $28 billion to the fund, which announced over $93 billion in commitments at its first closing. Toyota’s separate development commitment of up to $300 million is outside the equity transaction. The record is excluded from totals pending evidence of the voting share and Japanese capital attributable through the fund. The 13.8% is the stake bought in Uber ATG, not the Japanese share of the event. Toyota and DENSO paid $667 million directly; the Japanese capital in the fund's $333 million is not disclosed, so the Japanese share and value are left blank.",
+   "notes_ja": "トヨタ（4億ドル）、デンソー（2億6,700万ドル）、ソフトバンク・ビジョン・ファンドの関連会社（3億3,300万ドル）は、2019年7月2日にピッツバーグを拠点とするUber ATGの優先持分を取得した。3社合計で完全希薄化後の持分の13.8％に相当する。開示資料には議決権比率の記載がない。ソフトバンクグループは同ファンドに280億ドルの出資を約束し、同ファンドの初回募集では930億ドル超の出資が確約された。トヨタによる最大3億ドルの開発費負担は別契約である。議決権比率とファンド経由の日本側出資額を確認できるまで、集計から除外する。13.8％はUber ATGに対する取得持分であり、本件の日本側比率ではない。トヨタとデンソーの直接出資は計6億6,700万ドル。ファンド経由の3億3,300万ドルに占める日本側資本は開示されていないため、日本側比率と日本側金額は空欄とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2211,7 +2211,7 @@
    ],
    "confidence": "medium",
    "notes": "Part of the October 2019 $9.5 billion rescue of New York-based WeWork. Only the tender offer of up to $3 billion at $19.19 per share is recorded; SoftBank terminated it in April 2020, so the record is withdrawn and excluded from totals. The package's $5 billion of new debt is excluded as debt financing, and the $1.5 billion accelerated payment restated a January 2019 commitment. The court dates termination to April 1; SoftBank announced it April 2. A later settlement involved a separate $1.5 billion purchase in 2021.",
-   "notes_ja": "ニューヨークに本社を置くWeWorkに対する2019年10月の95億ドル規模の支援策の一部。1株19.19ドル、最大30億ドルの公開買付けのみを計上。ソフトバンクは2020年4月にこれを中止したため撤回扱いとし、合計から除外。支援策のうち50億ドルの新規債務は融資として除外し、15億ドルの払込前倒しは2019年1月の既存コミットメントの再掲である。 裁判所資料によると4月1日に打ち切られ、ソフトバンクは翌2日に公表した。その後の和解に基づき、2021年に別途15億ドルで株式を取得した。",
+   "notes_ja": "ニューヨークに本社を置くWeWorkに対する2019年10月の95億ドル規模の支援策の一部。1株19.19ドル、最大30億ドルの公開買付けのみを計上。ソフトバンクは2020年4月にこれを中止したため撤回扱いとし、合計から除外。支援策のうち50億ドルの新規債務は融資として除外し、15億ドルの払込前倒しは2019年1月の既存コミットメントの再掲である。裁判所資料によると4月1日に打ち切られ、ソフトバンクは翌2日に公表した。その後の和解に基づき、2021年に別途15億ドルで株式を取得した。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2222,7 +2222,7 @@
   {
    "id": "ct-marubeni-mizuho-aircastle-2019",
    "parent_en": "Marubeni Corporation; Mizuho Leasing Company, Limited",
-   "parent_ja": "丸紅株式会社；みずほリース株式会社",
+   "parent_ja": "丸紅株式会社／みずほリース株式会社",
    "investing_entity": "MM Air Limited (entity controlled by affiliates of Marubeni and Mizuho Leasing)",
    "target": "Aircastle Limited",
    "partners": null,
@@ -2723,8 +2723,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "JSR already held 21.3% of Inpria and acquired the remaining 78.7% on October 29, 2021. The announced $514 million was business value. Only JSR’s closing disclosure supports the approximately $421 million paid for the additional stake.",
-   "notes_ja": "JSRはインプリアの株式21.3％を保有しており、2021年10月29日に残り78.7％を取得した。発表時の5億1,400万ドルは事業価値を示す。追加取得の対価約4億2,100万ドルは、JSRの買収完了時の開示で確認できる。",
+   "notes": "JSR already held 21.3% of Inpria and acquired the remaining 78.7% on October 29, 2021. The announced $514 million was business value. Only JSR’s closing disclosure supports the approximately $421 million paid for the additional stake. The recorded value rests on one source (JSR, 2021-10-29); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "JSRはインプリアの株式21.3％を保有しており、2021年10月29日に残り78.7％を取得した。発表時の5億1,400万ドルは事業価値を示す。追加取得の対価約4億2,100万ドルは、JSRの買収完了時の開示で確認できる。計上額の根拠は1件の資料（JSR、2021年10月29日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -3766,7 +3766,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 80,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 402,
    "announce_date": "2021-08-10",
    "date_precision": "day",
@@ -3831,8 +3831,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Daiwa House announced approximately $402 million of consideration for 80% of CastleRock and separately estimated $6 million in advisory and other expenses. HousingWire reported about $400 million. Daiwa House funded the entire equity purchase, which closed September 2, 2021, U.S. Central time.",
-   "notes_ja": "大和ハウス工業が公表した80％持分の取得対価は約4億200万ドルで、別途、助言手数料など約600万ドルを見込んだ。HousingWireは約4億ドルと報じた。持分の取得対価は全額大和ハウス工業が負担し、取得は米国中部時間の2021年9月2日に完了した。",
+   "notes": "Daiwa House announced approximately $402 million of consideration for 80% of CastleRock and separately estimated $6 million in advisory and other expenses. HousingWire reported about $400 million. Daiwa House funded the entire equity purchase, which closed September 2, 2021, U.S. Central time. Ownership of the target: this event bought 80% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "大和ハウス工業が公表した80％持分の取得対価は約4億200万ドルで、別途、助言手数料など約600万ドルを見込んだ。HousingWireは約4億ドルと報じた。持分の取得対価は全額大和ハウス工業が負担し、取得は米国中部時間の2021年9月2日に完了した。対象会社の持分：本件で対象会社の80％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -4074,7 +4074,7 @@
    ],
    "confidence": "medium",
    "notes": "Shionogi disclosed ¥10.290 billion in cash for the remaining 50% of voting rights, acquired May 26, 2020. Shionogi held 100% thereafter and supplied the entire consideration for this purchase. The Federal Reserve noon rate was ¥107.64 per dollar on announcement. The filing reports up to $380 million in additional milestones and separately values the 50% previously held. The exact cash amount is supported by the buyer’s securities report.",
-   "notes_ja": "塩野義製薬は2020年5月26日に残る議決権50％を現金102億9,000万円で取得し、議決権比率は100％となった。今回の取得対価は全額を同社が負担した。発表日の米連邦準備制度の正午レートは1ドル107.64円。追加のマイルストーン支払いは最大3億8,000万ドルで、既保有分50％の評価額は別途開示された。 現金支払額の根拠は買い手の有価証券報告書である。",
+   "notes_ja": "塩野義製薬は2020年5月26日に残る議決権50％を現金102億9,000万円で取得し、議決権比率は100％となった。今回の取得対価は全額を同社が負担した。発表日の米連邦準備制度の正午レートは1ドル107.64円。追加のマイルストーン支払いは最大3億8,000万ドルで、既保有分50％の評価額は別途開示された。現金支払額の根拠は買い手の有価証券報告書である。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",

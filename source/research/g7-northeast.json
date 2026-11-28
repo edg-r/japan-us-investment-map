@@ -872,8 +872,8 @@
       "announce_date": "2016-08-05",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status_date": "2024-11-26",
+      "status_source": "https://www4.erie.gov/exec/press/erie-county-announces-establishment-task-force-address-consequences-closure-sumitomo-rubber",
       "jobs_announced": 30,
       "supersedes": null,
       "allocation_rule": "site",
@@ -933,8 +933,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Tonawanda tire production ended November 7, 2024. The incentives case relates to the 2017 project. The schema has no shutdown status and the closure does not establish cancellation of the earlier capital spending.",
-      "notes_ja": "トナワンダ工場は2024年11月7日にタイヤ生産を終了。優遇措置の審査資料は2017年の事業に言及。工場閉鎖は当初の設備投資が中止されたことを示すものではない。",
+      "notes": "Tonawanda tire production ended November 7, 2024. The incentives case relates to the 2017 project. The schema has no shutdown status and the closure does not establish cancellation of the earlier capital spending. Sumitomo Rubber announced the immediate closure of the Tonawanda plant on November 7, 2024. The status list has no value for a completed facility that later closed, so the status reads unconfirmed and the status source is the closure evidence.",
+      "notes_ja": "トナワンダ工場は2024年11月7日にタイヤ生産を終了。優遇措置の審査資料は2017年の事業に言及。工場閉鎖は当初の設備投資が中止されたことを示すものではない。住友ゴム工業は2024年11月7日にトナワンダ工場の即時閉鎖を発表した。状況区分には完成後に閉鎖した施設を示す値がないため、状況は未確認とし、状況の出典には閉鎖に関する資料を用いる。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1016,8 +1016,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million.",
-      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。",
+      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million. The recorded value rests on one source (Olympus Corporation of the Americas, 2021-04-06); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。計上額の根拠は1件の資料（Olympus Corporation of the Americas、2021年4月6日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1634,8 +1634,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
-      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work. The recorded value rests on one source (Hitachi, 2024-09-23); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。計上額の根拠は1件の資料（Hitachi、2024年9月23日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1732,7 +1732,7 @@
       }
     },
     {
-      "id": "ny-mitsui-55-hudson-2015",
+      "id": "ny-mitsui-55-hudson-2014",
       "parent_en": "Mitsui Fudosan",
       "parent_ja": "三井不動産株式会社",
       "investing_entity": "Mitsui Fudosan America, Inc.",
@@ -1972,8 +1972,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions. Alexandria’s filing separately reports $66.1 million for the 18% interest it sold. The other seller’s 2% interest has no disclosed price in the filing.",
-      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。 アレクサンドリアの開示では、同社が売却した18％の持分の対価は6,610万ドル。別の売り手が売却した2％の対価は同資料では明らかにされていない。",
+      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions. Alexandria’s filing separately reports $66.1 million for the 18% interest it sold. The other seller’s 2% interest has no disclosed price in the filing. The recorded value rests on one source (Alexandria Real Estate Equities, 2023-04-24); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。アレクサンドリアの開示では、同社が売却した18％の持分の対価は6,610万ドル。別の売り手が売却した2％の対価は同資料では明らかにされていない。計上額の根拠は1件の資料（Alexandria Real Estate Equities、2023年4月24日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2009,8 +2009,8 @@
       "announce_date": "2017-09-20",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status_date": "2026-11-03",
+      "status_source": "https://www.hgpauction.com/auctions/307215/airm/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2073,7 +2073,8 @@
           "date": "2026-11-03",
           "type": "primary",
           "supports": [
-            "location"
+            "location",
+            "status"
           ],
           "archived_url": null
         },
@@ -2094,8 +2095,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff. The state lists the project with a September 20, 2017 award date. The linked successor is the counted record for the same project.",
-      "notes_ja": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。州の報告書では認定日は2017年9月20日。同じ事業の後続レコードが集計対象となる。",
+      "notes": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff. The state lists the project with a September 20, 2017 award date. The linked successor is the counted record for the same project. The institute opened in October 2020. The latest dated evidence is the November 3, 2026 auction of the site's equipment, which does not establish whether the facility still operated at the cutoff, so the status remains unconfirmed.",
+      "notes_ja": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。州の報告書では認定日は2017年9月20日。同じ事業の後続レコードが集計対象となる。同研究所は2020年10月に開所した。最新の日付入り資料は2026年11月3日の設備競売であり、基準日時点で施設が稼働していたかは確認できないため、状況は未確認とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2104,7 +2105,7 @@
       }
     },
     {
-      "id": "ma-astellas-westborough-2020",
+      "id": "ma-astellas-westborough-completion-2017",
       "parent_en": "Astellas Pharma",
       "parent_ja": "アステラス製薬株式会社",
       "investing_entity": "Astellas Institute for Regenerative Medicine",
@@ -2131,8 +2132,8 @@
       "announce_date": "2017-12-04",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status_date": "2026-11-03",
+      "status_source": "https://www.hgpauction.com/auctions/307215/airm/",
       "jobs_announced": null,
       "supersedes": "ma-astellas-westborough-2017",
       "allocation_rule": "site",
@@ -2203,8 +2204,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The town held a public hearing on December 4, 2017. Massachusetts reported a planned investment of about $80 million. Trade reporting put the cost at opening in October 2020 at $120 million. Equipment offered at auction in November 2026 does not establish ongoing site status.",
-      "notes_ja": "町は2017年12月4日に公聴会を開いた。マサチューセッツ州が発表した投資予定額は約8,000万ドル。業界報道によると、2020年10月の開所時の費用は1億2,000万ドルだった。2026年11月の設備競売情報からは、施設の稼働状況は確定できない。",
+      "notes": "The town held a public hearing on December 4, 2017. Massachusetts reported a planned investment of about $80 million. Trade reporting put the cost at opening in October 2020 at $120 million. Equipment offered at auction in November 2026 does not establish ongoing site status. The institute opened in October 2020. The latest dated evidence is the November 3, 2026 auction of the site's equipment, which does not establish whether the facility still operated at the cutoff, so the status remains unconfirmed. The recorded value rests on one source (Massachusetts Office of Business Development, 2017); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "町は2017年12月4日に公聴会を開いた。マサチューセッツ州が発表した投資予定額は約8,000万ドル。業界報道によると、2020年10月の開所時の費用は1億2,000万ドルだった。2026年11月の設備競売情報からは、施設の稼働状況は確定できない。同研究所は2020年10月に開所した。最新の日付入り資料は2026年11月3日の設備競売であり、基準日時点で施設が稼働していたかは確認できないため、状況は未確認とする。計上額の根拠は1件の資料（Massachusetts Office of Business Development、2017年）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2235,8 +2236,8 @@
       "orig_value_m": 100000,
       "fx_rate": 143.55,
       "fx_date": "2023-06-26",
-      "jp_share_pct": 49.9,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 696.6213862765587,
       "announce_date": "2023-06-26",
       "date_precision": "day",
       "status": "closed_deal",
@@ -2307,8 +2308,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase. The property venture share was 49.9%. The converted amount represents Mori Trust’s own disclosed commitment, so no further pro-rata deduction is applied.",
-      "notes_ja": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。不動産共同事業での持分は49.9％。換算額は森トラスト自身が公表した投資予定額であり、持分比率による再按分は行わない。",
+      "notes": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase. The converted amount represents Mori Trust’s own disclosed commitment, so no further pro-rata deduction is applied. The 49.9% is Mori Trust's interest in the property venture; the recorded amount is paid entirely by the Japanese investor, so the Japanese share of the event is 100%.",
+      "notes_ja": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。換算額は森トラスト自身が公表した投資予定額であり、持分比率による再按分は行わない。49.9％は不動産共同事業における森トラストの持分であり、計上額は全額日本側の投資家が負担するため、本件の日本側比率は100％とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2431,8 +2432,8 @@
       "announce_date": "2021-10-26",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status_date": "2024-11-07",
+      "status_source": "https://www.btpm.org/from-wbfo-and-our-partners/2024-11-07/breaking-sumitomo-rubber-announces-immediate-closure-of-tonawanda-plant",
       "jobs_announced": 50,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2507,8 +2508,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified. The initial incentive proposal was $126 million. Later coverage reported a $129 million plan in 2022. The expansion was publicly discussed by the October 26, 2021 hearing.",
-      "notes_ja": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。当初の優遇措置申請に記載された投資額は1億2,600万ドル。2022年の計画額はその後の報道で1億2,900万ドルとされた。2021年10月26日の公聴会までに計画が公表された。",
+      "notes": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified. The initial incentive proposal was $126 million. Later coverage reported a $129 million plan in 2022. The expansion was publicly discussed by the October 26, 2021 hearing. Sumitomo Rubber announced the immediate closure of the Tonawanda plant on November 7, 2024. The status list has no value for a completed facility that later closed, so the status reads unconfirmed and the status source is the closure evidence.",
+      "notes_ja": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。当初の優遇措置申請に記載された投資額は1億2,600万ドル。2022年の計画額はその後の報道で1億2,900万ドルとされた。2021年10月26日の公聴会までに計画が公表された。住友ゴム工業は2024年11月7日にトナワンダ工場の即時閉鎖を発表した。状況区分には完成後に閉鎖した施設を示す値がないため、状況は未確認とし、状況の出典には閉鎖に関する資料を用いる。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2539,8 +2540,8 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": 11,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 189.5,
       "announce_date": "2024-11-21",
       "date_precision": "day",
       "status": "closed_deal",
@@ -2595,8 +2596,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased. Net proceeds already reflect only that interest.",
-      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分。純受取額は当該持分のみの金額。",
+      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased, and the net proceeds reflect only that interest. The recorded amount is paid entirely by the Japanese investor, so the Japanese share of the event is 100%. The recorded value rests on one source (SL Green Realty, 2025-02-18); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分であり、純受取額は当該持分のみの金額である。計上額は全額日本側の投資家が負担するため、本件の日本側比率は100％とする。計上額の根拠は1件の資料（SL Green Realty、2025年2月18日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

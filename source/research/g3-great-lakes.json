@@ -2694,7 +2694,7 @@
     {
       "id": "IL-ntt-itasca-2020",
       "parent_en": "NTT, Inc. (formerly Nippon Telegraph and Telephone Corporation)",
-      "parent_ja": "NTT株式会社",
+      "parent_ja": "NTT株式会社（当時 日本電信電話株式会社）",
       "investing_entity": "NTT Global Data Centers Americas, Inc.",
       "target": null,
       "partners": null,
@@ -2778,8 +2778,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "v1 record re-verified. The USD 276 million is a program-year 2020 investment commitment in the state's certification table (USD 151.2 million reported spent by 31 May 2022; not additive). Under program rules the commitment may include eligible tenants' spending. No second source gives a dollar value; NTT has not published a campus cost. The CH1 building opened in March 2021; the campus is planned for over 200 MW. Tokyo Century's 2024 equity stake in the campus is a minority-stake event for the acquisition shards (handoff).",
-      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。",
+      "notes": "v1 record re-verified. The USD 276 million is a program-year 2020 investment commitment in the state's certification table (USD 151.2 million reported spent by 31 May 2022; not additive). Under program rules the commitment may include eligible tenants' spending. No second source gives a dollar value; NTT has not published a campus cost. The CH1 building opened in March 2021; the campus is planned for over 200 MW. Tokyo Century's 2024 equity stake in the campus is a minority-stake event for the acquisition shards (handoff). The recorded value rests on one source (Illinois Department of Commerce and Economic Opportunity, 2022-07-01); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。計上額の根拠は1件の資料（Illinois Department of Commerce and Economic Opportunity、2022年7月1日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3538,7 +3538,7 @@
       ],
       "confidence": "high",
       "notes": "Disclosed at the start of production (reported spending), just above the threshold. IBJ rounds to USD 50 million. Honda publicly identified Greensburg as the production site in April 2021, before disclosing the cost at launch.",
-      "notes_ja": "生産開始時に公表された支出額で、基準額をわずかに上回る。IBJは5,000万ドルと概数表示。 ホンダは2021年4月にグリーンズバーグでの生産を公表し、生産開始時に投資額を明らかにした。",
+      "notes_ja": "生産開始時に公表された支出額で、基準額をわずかに上回る。IBJは5,000万ドルと概数表示。ホンダは2021年4月にグリーンズバーグでの生産を公表し、生産開始時に投資額を明らかにした。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3549,7 +3549,7 @@
     {
       "id": "mi-hemlock-semiconductor-thomas-twp-2022",
       "parent_en": "Shin-Etsu Chemical Co., Ltd. (via Shin-Etsu Handotai Co., Ltd.)",
-      "parent_ja": "信越化学工業株式会社（信越半導体株式会社）",
+      "parent_ja": "信越化学工業株式会社（子会社の信越半導体株式会社を通じて）",
       "investing_entity": "Hemlock Semiconductor Operations LLC (Shin-Etsu Handotai 19.5%)",
       "target": null,
       "partners": "Corning Incorporated (United States)",
@@ -3570,7 +3570,7 @@
       "fx_rate": null,
       "fx_date": null,
       "jp_share_pct": 19.5,
-      "jp_value_usd_m": 73.1,
+      "jp_value_usd_m": 73.125,
       "announce_date": "2022-09-07",
       "date_precision": "day",
       "status": "under_construction",
@@ -3632,7 +3632,7 @@
       ],
       "confidence": "low",
       "notes": "Full JV value recorded; Shin-Etsu Handotai holds 19.5% (Corning 2015 8-K; Hemlock names Corning and Shin-Etsu Handotai as its owners). Value is 'up to' USD 375 million in phases over three years. HSC's site (updated September 2025) describes the phased program as underway. The separate October 2024 proposed USD 325 million CHIPS award for a new facility is federal funding with no disclosed total project cost and is not recorded. The disclosed ceiling is excluded from the total.",
-      "notes_ja": "合弁事業の総額を計上。信越半導体の出資比率は19.5%（コーニング社2015年8-K。ヘムロック社は株主をコーニングと信越半導体と明記）。投資額は3年間の段階的計画で最大3.75億ドル。同社サイト（2025年9月更新）は段階的計画が進行中と説明。2024年10月の新施設向けCHIPS補助金3.25億ドル（提案）は連邦資金であり、総事業費が非開示のため計上しない。 公表された上限額は合計から除外した。",
+      "notes_ja": "合弁事業の総額を計上。信越半導体の出資比率は19.5%（コーニング社2015年8-K。ヘムロック社は株主をコーニングと信越半導体と明記）。投資額は3年間の段階的計画で最大3.75億ドル。同社サイト（2025年9月更新）は段階的計画が進行中と説明。2024年10月の新施設向けCHIPS補助金3.25億ドル（提案）は連邦資金であり、総事業費が非開示のため計上しない。公表された上限額は合計から除外した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

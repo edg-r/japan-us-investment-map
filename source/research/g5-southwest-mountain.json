@@ -1724,8 +1724,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation.",
-      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。",
+      "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation. The recorded value rests on one source (Kyoei Steel, 2025-01-31); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。計上額の根拠は1件の資料（Kyoei Steel、2025年1月31日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

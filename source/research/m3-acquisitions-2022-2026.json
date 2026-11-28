@@ -90,8 +90,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Sony’s final purchase accounting discloses $1.505 billion upfront and $612 million in deferred consideration, both included here. It separately identifies $304 million tied to employee shareholders’ continued employment. The $3.6 billion announcement included additional employee incentives. Only Sony’s final filing provides the consideration breakdown.",
-   "notes_ja": "ソニーの確定した取得会計では、一時金15億500万ドルと繰延対価6億1,200万ドルを計上した。株式を保有していた従業員の継続勤務を条件とする3億400万ドルは除いた。発表時の36億ドルには、これ以外の従業員向けインセンティブも含まれる。 対価の内訳はソニーの確定決算で確認できる。",
+   "notes": "Sony’s final purchase accounting discloses $1.505 billion upfront and $612 million in deferred consideration, both included here. It separately identifies $304 million tied to employee shareholders’ continued employment. The $3.6 billion announcement included additional employee incentives. Only Sony’s final filing provides the consideration breakdown. The recorded value rests on one source (Sony Group, 2023-04-28); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "ソニーの確定した取得会計では、一時金15億500万ドルと繰延対価6億1,200万ドルを計上した。株式を保有していた従業員の継続勤務を条件とする3億400万ドルは除いた。発表時の36億ドルには、これ以外の従業員向けインセンティブも含まれる。対価の内訳はソニーの確定決算で確認できる。計上額の根拠は1件の資料（Sony Group、2023年4月28日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -535,7 +535,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 25,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 25,
    "announce_date": "2023-05-15",
    "date_precision": "day",
@@ -610,8 +610,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Denver is the target headquarters. The $25 million is the consideration NIPPN paid for 25% of the target and is wholly attributable to NIPPN. Version 1 included this stake, so it is retained below the $50 million threshold. The Richmond, Utah, mill is a separate project.",
-   "notes_ja": "対象会社の本社はコロラド州デンバーにある。2,500万ドルはニップンが25％の持分取得のために全額を負担した金額である。初版に掲載した案件のため、5,000万ドルの基準を下回るが収録する。ユタ州リッチモンドの製粉工場は別案件として扱う。",
+   "notes": "Denver is the target headquarters. The $25 million is the consideration NIPPN paid for 25% of the target and is wholly attributable to NIPPN. Version 1 included this stake, so it is retained below the $50 million threshold. The Richmond, Utah, mill is a separate project. Ownership of the target: this event bought 25% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "対象会社の本社はコロラド州デンバーにある。2,500万ドルはニップンが25％の持分取得のために全額を負担した金額である。初版に掲載した案件のため、5,000万ドルの基準を下回るが収録する。ユタ州リッチモンドの製粉工場は別案件として扱う。対象会社の持分：本件で対象会社の25％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -694,8 +694,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "JETRO reports $371 million in its 2023 deal table. The joint announcement quoted $15 per share and approximately $550 million of enterprise value, including assumed debt. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value.",
-   "notes_ja": "ジェトロの2023年取引表に基づき3億7,100万ドルを計上。共同発表では1株15ドル、引受債務込みの企業価値は約5億5,000万ドル。 株式取得額の総額は日本貿易振興機構の集計に基づく。買収発表では1株当たりの価格と企業価値を公表している。",
+   "notes": "JETRO reports $371 million in its 2023 deal table. The joint announcement quoted $15 per share and approximately $550 million of enterprise value, including assumed debt. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value. The recorded value rests on one source (JETRO); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "ジェトロの2023年取引表に基づき3億7,100万ドルを計上。共同発表では1株15ドル、引受債務込みの企業価値は約5億5,000万ドル。株式取得額の総額は日本貿易振興機構の集計に基づく。買収発表では1株当たりの価格と企業価値を公表している。計上額の根拠は1件の資料（JETRO）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -706,7 +706,7 @@
   {
    "id": "pa-denso-mitsubishi-silicon-carbide-2023",
    "parent_en": "DENSO Corporation and Mitsubishi Electric Corporation",
-   "parent_ja": "株式会社デンソー、三菱電機株式会社",
+   "parent_ja": "株式会社デンソー／三菱電機株式会社",
    "investing_entity": "DENSO Corporation and Mitsubishi Electric Corporation",
    "target": "Silicon Carbide LLC (Coherent silicon carbide business)",
    "partners": null,
@@ -726,7 +726,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 25,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 1000,
    "announce_date": "2023-10-10",
    "date_precision": "day",
@@ -792,8 +792,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "One coordinated transaction. DENSO and Mitsubishi Electric each paid $500 million for 12.5% of the common units. Coherent retained 75% and operational control. The 25% is the combined target stake. Both investors are Japanese, and together they funded the full recorded amount.",
-   "notes_ja": "共同出資につき1案件として計上。デンソーと三菱電機は各5億ドルを出資し、普通持分を各12.5％取得。Coherentは75％の持分と事業支配権を維持。 25％は両社を合わせた対象会社の持分であり、計上した金額は全額日本側が負担した。",
+   "notes": "One coordinated transaction. DENSO and Mitsubishi Electric each paid $500 million for 12.5% of the common units. Coherent retained 75% and operational control. The 25% is the combined target stake. Both investors are Japanese, and together they funded the full recorded amount. Ownership of the target: this event bought 25% of the target. The two Japanese investors together paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "共同出資につき1案件として計上。デンソーと三菱電機は各5億ドルを出資し、普通持分を各12.5％取得。Coherentは75％の持分と事業支配権を維持。25％は両社を合わせた対象会社の持分であり、計上した金額は全額日本側が負担した。対象会社の持分：本件で対象会社の25％を取得。計上額は全額日本側の投資家2社が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -876,8 +876,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "At announcement, about $554 million was attributable to equity holders, versus $620 million headline value. Buyer reported $545 million at closing after adjustments. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders.",
-   "notes_ja": "公表時の持分取得額は約5億5,400万ドル、取引総額は6億2,000万ドル。買い手によると、完了時の調整後の取得価額は5億4,500万ドル。 株主に帰属する取得対価は味の素の買収説明会資料で確認できる。",
+   "notes": "At announcement, about $554 million was attributable to equity holders, versus $620 million headline value. Buyer reported $545 million at closing after adjustments. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders. The recorded value rests on one source (Ajinomoto, 2023-11-13); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "公表時の持分取得額は約5億5,400万ドル、取引総額は6億2,000万ドル。買い手によると、完了時の調整後の取得価額は5億4,500万ドル。株主に帰属する取得対価は味の素の買収説明会資料で確認できる。計上額の根拠は1件の資料（Ajinomoto、2023年11月13日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1269,7 +1269,7 @@
   {
    "id": "ca-renesas-transphorm-2024",
    "parent_en": "Renesas Electronics Corporation",
-   "parent_ja": "ルネサスエレクトロニクス株式会社",
+   "parent_ja": "ルネサス エレクトロニクス株式会社",
    "investing_entity": "Renesas Electronics America Inc.",
    "target": "Transphorm, Inc.",
    "partners": null,
@@ -1566,8 +1566,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Miura announced enterprise value of $774 million, which its adviser Houlihan Lokey corroborated. Its subsequent financial statements report ¥126.461 billion in cash equity consideration, equivalent to about $836.3 million at the March 29 announcement-date rate. The equity figure comes from Miura’s financial statements.",
-   "notes_ja": "三浦工業は企業価値を7億7,400万ドルと公表し、買い手側の財務アドバイザーであるフーリハン・ローキーも同額を示した。その後、三浦工業が決算資料で開示した株式の現金取得対価は1,264億6,100万円で、発表日である3月29日の為替レートでは約8億3,630万ドルに相当する。",
+   "notes": "Miura announced enterprise value of $774 million, which its adviser Houlihan Lokey corroborated. Its subsequent financial statements report ¥126.461 billion in cash equity consideration, equivalent to about $836.3 million at the March 29 announcement-date rate. The equity figure comes from Miura’s financial statements. The recorded value rests on one source (Miura, 2025-02-07); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "三浦工業は企業価値を7億7,400万ドルと公表し、買い手側の財務アドバイザーであるフーリハン・ローキーも同額を示した。その後、三浦工業が決算資料で開示した株式の現金取得対価は1,264億6,100万円で、発表日である3月29日の為替レートでは約8億3,630万ドルに相当する。計上額の根拠は1件の資料（Miura、2025年2月7日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1699,7 +1699,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 20,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 3838.01215882,
    "announce_date": "2024-05-16",
    "date_precision": "day",
@@ -1767,8 +1767,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Announced amount for approximately 20% of common shares outstanding at signing. The parties reported a 21.6% ownership stake at closing and rounded the price to $3.8 billion. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "契約締結時の発行済普通株式の約20％に対する公表額。完了時の取得比率は21.6％、両社が公表した概算額は38億ドル。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Announced amount for approximately 20% of common shares outstanding at signing. The parties reported a 21.6% ownership stake at closing and rounded the price to $3.8 billion. Ownership of the target: this event bought 20% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "契約締結時の発行済普通株式の約20％に対する公表額。完了時の取得比率は21.6％、両社が公表した概算額は38億ドル。対象会社の持分：本件で対象会社の20％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1984,7 +1984,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 85.5,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 101.135832,
    "announce_date": "2024-09-12",
    "date_precision": "day",
@@ -2040,8 +2040,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "Cash consideration at closing for the approximately 85.5% Tadano did not own. The whole-company valuation including outstanding debt was $223 million. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "タダノが未保有だった約85.5％に対して完了時に支払った現金対価。未返済債務を含めた全社の取引総額は2億2,300万ドル。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "Cash consideration at closing for the approximately 85.5% Tadano did not own. The whole-company valuation including outstanding debt was $223 million. Ownership of the target: this event bought 85.5% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "タダノが未保有だった約85.5％に対して完了時に支払った現金対価。未返済債務を含めた全社の取引総額は2億2,300万ドル。対象会社の持分：本件で対象会社の85.5％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2129,7 +2129,7 @@
    ],
    "confidence": "medium",
    "notes": "Announced equity value at $30 per share. Enterprise value including net debt was approximately $1.34 billion. The independent source check could not reproduce full corroboration of the recorded value.",
-   "notes_ja": "1株30ドルでの公表株式価値。純有利子負債込みの企業価値は約13億4,000万ドル。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "notes_ja": "1株30ドルでの公表株式価値。純有利子負債込みの企業価値は約13億4,000万ドル。今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2276,7 +2276,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 47.505,
+   "jp_share_pct": null,
    "jp_value_usd_m": null,
    "announce_date": "2025-09-02",
    "date_precision": "day",
@@ -2367,8 +2367,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "The four-party consortium announced $7.4 billion in equity consideration and $28.2 billion including debt net of cash. Sumitomo Corporation holds 47.505% of voting rights and 37.505% of the economic interest. Ireland-based SMBC Aviation Capital, consolidated by Japan’s Sumitomo Mitsui Finance and Leasing, paid $1.35 billion and holds 4.99% of votes and 24.99% of the economic interest. The combined Japanese-attributable amount has not been established.",
-   "notes_ja": "4社の企業連合は株式取得対価74億ドル、現金控除後の債務を含む取引総額282億ドルと公表した。住友商事の議決権比率は47.505％、経済持分は37.505％。三井住友ファイナンス＆リースの連結子会社でアイルランドに本社を置くSMBC Aviation Capitalは13億5,000万ドルを支払い、議決権4.99％、経済持分24.99％を取得した。日本側に帰属する出資額の合計は確認できていない。",
+   "notes": "The four-party consortium announced $7.4 billion in equity consideration and $28.2 billion including debt net of cash. Sumitomo Corporation holds 47.505% of voting rights and 37.505% of the economic interest. Ireland-based SMBC Aviation Capital, consolidated by Japan’s Sumitomo Mitsui Finance and Leasing, paid $1.35 billion and holds 4.99% of votes and 24.99% of the economic interest. The combined Japanese-attributable amount has not been established. The 47.505% is Sumitomo Corporation's voting stake in the target, not the Japanese share of the event's consideration, so the Japanese share and value are left blank.",
+   "notes_ja": "4社の企業連合は株式取得対価74億ドル、現金控除後の債務を含む取引総額282億ドルと公表した。住友商事の議決権比率は47.505％、経済持分は37.505％。三井住友ファイナンス＆リースの連結子会社でアイルランドに本社を置くSMBC Aviation Capitalは13億5,000万ドルを支払い、議決権4.99％、経済持分24.99％を取得した。日本側に帰属する出資額の合計は確認できていない。47.505％は対象会社に対する住友商事の議決権比率であり、本件の取得対価に占める日本側比率ではないため、日本側比率と日本側金額は空欄とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -2399,7 +2399,7 @@
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": 93,
+   "jp_share_pct": 100,
    "jp_value_usd_m": 883,
    "announce_date": "2025-09-09",
    "date_precision": "day",
@@ -2455,8 +2455,8 @@
     }
    ],
    "confidence": "high",
-   "notes": "The $883 million announced purchase price is for the remaining 93% on a diluted basis. Mitsubishi Electric already held 7%. The percentage is the reported target stake. The recorded price already reflects Japanese consideration for that stake.",
-   "notes_ja": "公表取得額8億8,300万ドルは希薄化後の残り93％に対するもの。三菱電機は取引前に7％を保有。 比率は対象会社に対する持分を示す。計上額は当該持分に対する日本側の取得対価である。",
+   "notes": "The $883 million announced purchase price is for the remaining 93% on a diluted basis. Mitsubishi Electric already held 7%. Ownership of the target: this event bought 93% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
+   "notes_ja": "公表取得額8億8,300万ドルは希薄化後の残り93％に対するもの。三菱電機は取引前に7％を保有。対象会社の持分：本件で対象会社の93％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -3238,8 +3238,8 @@
     }
    ],
    "confidence": "medium",
-   "notes": "SoftBank Group agreed to buy all Berkshire Grey shares not held by SoftBank-managed funds for $1.40 per share in cash, a deal announced as valued at about $375 million; it closed July 20, 2023 and Berkshire Grey became a SoftBank subsidiary. SVF II BG (DE) LLC, a Vision Fund 2 vehicle wholly owned within SoftBank Group, already held 65,567,317 Class A shares (27.7%; about 27.0% of voting power). Under the buyout rule the recorded value is the price for the other shares only: (236,738,639 Class A - 65,567,317 + 5,750,000 Class C) x $1.40 = about $247.7 million, from the proxy's April 10, 2023 share counts. The $375 million headline and the proxy fee-table maximum of $372.9 million include the Vision Fund 2 shares and equity awards. Bedford, Massachusetts was the headquarters. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts.",
-   "notes_ja": "ソフトバンクグループは、同社の運用ファンドが保有していないバークシャー・グレイの全株式を1株1.40ドルの現金で取得することで合意（発表時の取引規模は約3億7,500万ドル）。2023年7月20日に完了し、同社はソフトバンクの子会社となった。ソフトバンク・ビジョン・ファンド2の投資ビークルであるSVF II BG (DE) LLCは既にクラスA株65,567,317株（27.7%、議決権の約27.0%）を保有していたため、残余株式取得の規則に従い、計上額はそれ以外の株式の対価のみとした。委任状説明書の2023年4月10日時点の株式数により（クラスA 236,738,639株－65,567,317株＋クラスC 5,750,000株）×1.40ドル＝約2億4,770万ドル。3億7,500万ドルの公表額と委任状の手数料計算上の上限3億7,290万ドルは、ビジョン・ファンド2保有分と株式報酬を含む。本社はマサチューセッツ州ベッドフォード。 計上した普通株式の取得額は、株数を記載した委任状説明書に基づく試算である。",
+   "notes": "SoftBank Group agreed to buy all Berkshire Grey shares not held by SoftBank-managed funds for $1.40 per share in cash, a deal announced as valued at about $375 million; it closed July 20, 2023 and Berkshire Grey became a SoftBank subsidiary. SVF II BG (DE) LLC, a Vision Fund 2 vehicle wholly owned within SoftBank Group, already held 65,567,317 Class A shares (27.7%; about 27.0% of voting power). Under the buyout rule the recorded value is the price for the other shares only: (236,738,639 Class A - 65,567,317 + 5,750,000 Class C) x $1.40 = about $247.7 million, from the proxy's April 10, 2023 share counts. The $375 million headline and the proxy fee-table maximum of $372.9 million include the Vision Fund 2 shares and equity awards. Bedford, Massachusetts was the headquarters. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts. The recorded value rests on one source (Berkshire Grey, Inc. (SEC filing), 2023-05-02); a second search for an independent source giving the same value found none, so confidence is medium.",
+   "notes_ja": "ソフトバンクグループは、同社の運用ファンドが保有していないバークシャー・グレイの全株式を1株1.40ドルの現金で取得することで合意（発表時の取引規模は約3億7,500万ドル）。2023年7月20日に完了し、同社はソフトバンクの子会社となった。ソフトバンク・ビジョン・ファンド2の投資ビークルであるSVF II BG (DE) LLCは既にクラスA株65,567,317株（27.7%、議決権の約27.0%）を保有していたため、残余株式取得の規則に従い、計上額はそれ以外の株式の対価のみとした。委任状説明書の2023年4月10日時点の株式数により（クラスA 236,738,639株－65,567,317株＋クラスC 5,750,000株）×1.40ドル＝約2億4,770万ドル。3億7,500万ドルの公表額と委任状の手数料計算上の上限3億7,290万ドルは、ビジョン・ファンド2保有分と株式報酬を含む。本社はマサチューセッツ州ベッドフォード。計上した普通株式の取得額は、株数を記載した委任状説明書に基づく試算である。計上額の根拠は1件の資料（Berkshire Grey, Inc. (SEC filing)、2023年5月2日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",

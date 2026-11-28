@@ -397,8 +397,11 @@ def rule_check(rec, errors, warnings, legacy=False):
     missing = sorted(needed - supported)
     if missing:
         add("sources: nothing supports " + ", ".join(missing))
-    if value is not None and len(sources) >= 2 and sum("value" in (s.get("supports") or []) for s in sources) < 2:
-        warnings.append("sources: value is supported by only one source")
+    # METHODOLOGY 4 and 7: a value resting on one source is allowed at medium
+    # confidence (explained in notes), so it is flagged only for high confidence.
+    if (value is not None and len(sources) >= 2 and rec.get("confidence") == "high"
+            and sum("value" in (s.get("supports") or []) for s in sources) < 2):
+        warnings.append("sources: value is supported by only one source (confidence high)")
     below = rec.get("below_threshold")
     if value is not None and below != int(value < THRESHOLD):
         errors.append(f"below_threshold is {below} but value is {value}")
@@ -419,8 +422,9 @@ def rule_check(rec, errors, warnings, legacy=False):
     if kind in COMPANY_KINDS and not rec.get("target") and not legacy:
         warnings.append("target is blank for an acquisition or stake")
     share = rec.get("jp_share_pct")
-    if kind == "minority_stake" and share is not None and not 10 <= share <= 50:
-        warnings.append(f"minority_stake share {share}% is outside 10 to 50")
+    # jp_share_pct is the Japanese share of the event (METHODOLOGY 4), not the
+    # stake bought in the target, so a 100% Japanese-funded minority stake is
+    # valid. The 10% to 50% target stake of a minority_stake is stated in notes.
     if share is not None and share < 10:
         errors.append(f"jp_share_pct {share}% is below the 10% FDI threshold")
     jp_value = rec.get("jp_value_usd_m")
@@ -439,6 +443,10 @@ def rule_check(rec, errors, warnings, legacy=False):
     if rec.get("status") not in (None, "announced") and not rec.get("status_source") and not legacy:
         warnings.append("status_source is blank")
     rid = rec.get("id") or ""
+    # Version 1 ids are kept unchanged so links and citations stay stable
+    # (METHODOLOGY 4, `id`); they are exempt from the pattern and year checks.
+    if not legacy and rid in V1_IDS:
+        return
     if not legacy and not re.fullmatch(r"[a-z]{2}-[a-z0-9]+(-[a-z0-9]+)*-(19|20)[0-9]{2}", rid):
         warnings.append("id does not follow <state>-<parent>-<short>-<year> in lowercase")
     if not legacy and isinstance(rec.get("state_code"), str) and not rid.startswith(rec["state_code"].lower() + "-"):
@@ -446,6 +454,19 @@ def rule_check(rec, errors, warnings, legacy=False):
     if not legacy and year_of(date) and not rid.endswith(str(year_of(date))):
         warnings.append("id year differs from announce_date year")
 
+
+def load_v1_ids():
+    """Ids published in version 1: the `id` column of the version 1 release of
+    data/japan_us_investment_records.csv. The frozen copy in source/v1/ is read
+    first, because scripts/export_dataset.py rewrites data/ with version 2 ids."""
+    for path in (V1_DIR / "records_v1.csv", ROOT / "data" / "japan_us_investment_records.csv"):
+        if path.exists():
+            with path.open(encoding="utf-8-sig", newline="") as handle:
+                return frozenset(row["id"] for row in csv.DictReader(handle) if row.get("id"))
+    return frozenset()
+
+
+V1_IDS = load_v1_ids()
 
 SECTOR_RANGE = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45": "44-45",
                 "48": "48-49", "49": "48-49"}

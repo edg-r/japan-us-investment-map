@@ -508,8 +508,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Initial state disclosure of the capacity expansion. The later $525 million plan supersedes this estimate.",
-      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。",
+      "notes": "Initial state disclosure of the capacity expansion. The later $525 million plan supersedes this estimate. The recorded value rests on one source (Minnesota Governor's Office, 2023-09-12); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。計上額の根拠は1件の資料（Minnesota Governor's Office、2023年9月12日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -540,7 +540,7 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": 70,
+      "jp_share_pct": null,
       "jp_value_usd_m": null,
       "announce_date": "2024-05-13",
       "date_precision": "day",
@@ -641,8 +641,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Sanken directly held 70% as of June 2024, before the associated equity recapitalization. The $525 million reflects the full project estimate across private and public funding sources. The federal award describes more than $525 million. The expansion led to majority U.S. ownership. The contractor documented renovation and equipment installation in October 2026. Full completion of the investment program was not verified.",
-      "notes_ja": "2024年6月時点のサンケンの直接持分比率は70％で、その後に資本再編を実施。5億2,500万ドルは官民の資金を含む総事業費の見積額。連邦政府の発表では同額超。資本再編後は米国側が過半を保有。 施工会社は2026年10月に改修工事と設備導入について報告。投資計画全体の完了は未確認。",
+      "notes": "Sanken directly held 70% as of June 2024, before the associated equity recapitalization. The $525 million reflects the full project estimate across private and public funding sources. The federal award describes more than $525 million. The expansion led to majority U.S. ownership. The contractor documented renovation and equipment installation in October 2026. Full completion of the investment program was not verified. The 70% is Sanken's stake in Polar before the recapitalization; the Japanese share of this event's funding is not disclosed, so the Japanese share and value are left blank.",
+      "notes_ja": "2024年6月時点のサンケンの直接持分比率は70％で、その後に資本再編を実施。5億2,500万ドルは官民の資金を含む総事業費の見積額。連邦政府の発表では同額超。資本再編後は米国側が過半を保有。施工会社は2026年10月に改修工事と設備導入について報告。投資計画全体の完了は未確認。70％は資本再編前のサンケンによるPolar社への持分であり、本件の資金に占める日本側比率は開示されていないため、日本側比率と日本側金額は空欄とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -663,7 +663,7 @@
       "lon": -93.4555,
       "geo_precision": "city",
       "project_en": "Plymouth advanced research and development test laboratory",
-      "project_ja": "プリマスの先端空調研究・試験施設整備",
+      "project_ja": "プリマスの先端空調研究・試験施設の整備",
       "sector_naics2": "54",
       "record_kind": "expansion",
       "value_usd_m": 163,
@@ -948,8 +948,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The initial release projected $39 million and 220–240 jobs. The city recorded a higher bond-financed construction and equipment budget in October 2017. Ajinomoto's retrospective gives approximately $50.1 million spent and production starting in November 2017. The legacy record represents the realized value for this single project, which was below the threshold at its initial announcement.",
-      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。",
+      "notes": "The initial release projected $39 million and 220–240 jobs. The city recorded a higher bond-financed construction and equipment budget in October 2017. Ajinomoto's retrospective gives approximately $50.1 million spent and production starting in November 2017. The legacy record represents the realized value for this single project, which was below the threshold at its initial announcement. The recorded value rests on one source (Ajinomoto); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。計上額の根拠は1件の資料（Ajinomoto）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -984,9 +984,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2019-03-14",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "operating",
+      "status_date": "2026-05-21",
+      "status_source": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1032,11 +1032,24 @@
           ],
           "archived_url": null,
           "language": "en"
+        },
+        {
+          "url": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
+          "title": "Casting Legacy: Toyota Missouri Celebrates 35 Years of Excellence",
+          "publisher": "Toyota Motor North America",
+          "date": "2026-05-21",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
-      "notes": "The Missouri allocation is part of a multi-state Toyota announcement. Completion of this specific increment was not established.",
-      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。",
+      "notes": "The Missouri allocation is part of a multi-state Toyota announcement. Completion of this specific increment was not established. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project.",
+      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1071,9 +1084,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2022-04-19",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "operating",
+      "status_date": "2026-05-21",
+      "status_source": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1120,11 +1133,24 @@
           ],
           "archived_url": null,
           "language": "en"
+        },
+        {
+          "url": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
+          "title": "Casting Legacy: Toyota Missouri Celebrates 35 Years of Excellence",
+          "publisher": "Toyota Motor North America",
+          "date": "2026-05-21",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
-      "notes": "Missouri allocation for new equipment on three production lines.",
-      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。",
+      "notes": "Missouri allocation for new equipment on three production lines. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project.",
+      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1207,8 +1233,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The city approved up to $110 million in bond authority on December 17. The governor disclosed approximately $97 million over three years the next day. The relationship to a $21 million Perryville plan disclosed in January 2024 remains unclear.",
-      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。",
+      "notes": "The city approved up to $110 million in bond authority on December 17. The governor disclosed approximately $97 million over three years the next day. The relationship to a $21 million Perryville plan disclosed in January 2024 remains unclear. The recorded value rests on one source (Missouri Governor's Office, 2024-12-18); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。計上額の根拠は1件の資料（Missouri Governor's Office、2024年12月18日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1344,9 +1370,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2021-07-19",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "operating",
+      "status_date": "2024-02-02",
+      "status_source": "https://www.nebraskalegislature.gov/FloorDocs/108/PDF/Transcripts/Revenue/2024-02-02.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1361,7 +1387,8 @@
           "supports": [
             "value",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
@@ -1393,8 +1420,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The 550 jobs announced in 2021 covered both consumer products and railcars. Subsequent testimony confirmed the project and gave an equipment count but did not establish completion of the full program.",
-      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。",
+      "notes": "The 550 jobs announced in 2021 covered both consumer products and railcars. Subsequent testimony confirmed the project and gave an equipment count but did not establish completion of the full program. Kawasaki's Lincoln plant president testified to the Nebraska Legislature on February 2, 2024 that the expansion had added more than 75 robots, which is the basis for the operating status.",
+      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。カワサキのリンカーン工場社長は2024年2月2日にネブラスカ州議会で、拡張により75台超のロボットを導入したと証言した。稼働状況はこの証言に基づく。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

@@ -422,8 +422,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown.",
-      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。",
+      "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown. The recorded value rests on one source (Los Angeles City Clerk project docket, 2019-06-17); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。計上額の根拠は1件の資料（Los Angeles City Clerk project docket、2019年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -733,7 +733,7 @@
       ],
       "confidence": "medium",
       "notes": "The hotel reopened October 25, 2019. Trade reporting gives $60 million; company releases describe a multimillion-dollar renovation. A 2014 environmental assessment was for an earlier plan reducing the hotel to 126 units. The delivered project opened with 288 rooms and suites. Travel Weekly confirmed the hotel reopened in 2021 after a pandemic closure.",
-      "notes_ja": "2019年10月25日に営業開始。業界紙は改装費を6,000万ドルと報道し、会社資料は数百万ドル規模と記載。2014年の環境評価書は126室に減らす旧計画を対象とし、実際には客室とスイート計288室で開業。 パンデミックに伴う休業後、2021年に営業を再開したことを業界紙で確認。",
+      "notes_ja": "2019年10月25日に営業開始。業界紙は改装費を6,000万ドルと報道し、会社資料は数百万ドル規模と記載。2014年の環境評価書は126室に減らす旧計画を対象とし、実際には客室とスイート計288室で開業。パンデミックに伴う休業後、2021年に営業を再開したことを業界紙で確認。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -859,7 +859,7 @@
     {
       "id": "or-ntt-sunpower-2019",
       "parent_en": "NTT",
-      "parent_ja": "日本電信電話株式会社",
+      "parent_ja": "NTT株式会社（当時 日本電信電話株式会社）",
       "investing_entity": "NTT Global Data Centers HI LLC (RagingWire affiliate)",
       "target": null,
       "partners": null,
@@ -1057,7 +1057,7 @@
     {
       "id": "hi-fpg-queen-kapiolani-2022",
       "parent_en": "Financial Partners Group",
-      "parent_ja": "株式会社ＦＰＧ",
+      "parent_ja": "株式会社FPG",
       "investing_entity": "US Property Investment Fund (HI 1) LP",
       "target": null,
       "partners": null,
@@ -1218,7 +1218,7 @@
       "lon": -122.4077,
       "geo_precision": "city",
       "project_en": "West Coast Innovation Center",
-      "project_ja": "米国西海岸イノベーションセンター新設",
+      "project_ja": "米国西海岸イノベーションセンターの新設",
       "sector_naics2": "54",
       "record_kind": "greenfield",
       "value_usd_m": 90,
@@ -1300,7 +1300,7 @@
       ],
       "confidence": "medium",
       "notes": "The new center at 480 Forbes Boulevard was announced as open in May 2024 at $90 million, revising the original $70 million estimate. This is Astellas’s center within a larger campus.",
-      "notes_ja": "フォーブズ通り480番地の新拠点は2024年5月に開設を発表。公表額は9,000万ドルで、当初見込みの7,000万ドルを改定。対象は大規模キャンパスのうちアステラスの拠点。",
+      "notes_ja": "フォーブズ通り480番地の新拠点の開設は2024年5月に発表された。公表額は9,000万ドルで、当初見込みの7,000万ドルを改定。対象は大規模キャンパスのうちアステラスの拠点。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1402,7 +1402,7 @@
       ],
       "confidence": "high",
       "notes": "Original $230 million announcement, covering a construction project that began in January 2024. The company announced 125 or more long-term jobs. Later filings revise the budget.",
-      "notes_ja": "2024年1月着工の事業について当初公表された2億3,000万ドル。長期雇用を125人以上創出する計画。後続の提出書類で予算を改定。",
+      "notes_ja": "2024年1月に着工した本事業の当初公表額は2億3,000万ドル。長期雇用を125人以上創出する計画。後続の提出書類で予算を改定。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1613,8 +1613,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026.",
-      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。",
+      "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026. The recorded value rests on one source (Takeda, 2025-06-25); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。計上額の根拠は1件の資料（Takeda、2025年6月25日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1624,8 +1624,8 @@
     },
     {
       "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
-      "parent_en": "Mitsubishi Corporation / ENEOS",
-      "parent_ja": "三菱商事株式会社／ENEOS株式会社",
+      "parent_en": "Mitsubishi Corporation / ENEOS Holdings, Inc.",
+      "parent_ja": "三菱商事株式会社／ENEOSホールディングス株式会社",
       "investing_entity": "Alohi Renewable Energy LLC",
       "target": null,
       "partners": "Par Pacific Holdings",
@@ -2066,8 +2066,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar.",
-      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。",
+      "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar. The recorded value rests on one source (Takeda, 2026-06-17); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。計上額の根拠は1件の資料（Takeda、2026年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

@@ -793,7 +793,7 @@
       ],
       "confidence": "high",
       "notes": "Toyota Boshoku America held 50% and AKI USA, the U.S. joint venture of Japan’s Delta Kogyo and Toyo Seat, held 50%. Business Alabama reports the Athens plant was producing Corolla Cross seat components by February 2022. Alabama announced more than $50 million. The joint facility held its grand opening in September 2022. Alabama’s subsequent investment report listed $55 million.",
-      "notes_ja": "トヨタ紡織アメリカが50%、デルタ工業と東洋シートの米国合弁会社AKI USAが50%を出資。Business Alabamaによると、2022年2月までにアセンズ工場でカローラ クロス向けシート部品を生産していた。州発表の投資額は5,000万ドル超。 共同施設は2022年9月に開所式を開いた。州の後の投資報告書では5,500万ドル。",
+      "notes_ja": "トヨタ紡織アメリカが50%、デルタ工業と東洋シートの米国合弁会社AKI USAが50%を出資。Business Alabamaによると、2022年2月までにアセンズ工場でカローラ クロス向けシート部品を生産していた。州発表の投資額は5,000万ドル超。共同施設は2022年9月に開所式を開いた。州が後に公表した投資報告書では5,500万ドル。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -889,7 +889,7 @@
       ],
       "confidence": "low",
       "notes": "Value is 'up to $195 million'; construction was to begin January 2020. Completion not confirmed by a dated source. The disclosed ceiling is excluded from the total.",
-      "notes_ja": "金額は「最大1億9,500万ドル」。2020年1月着工予定。完成は日付入りの資料で未確認。 公表された上限額は合計から除外した。",
+      "notes_ja": "金額は「最大1億9,500万ドル」。2020年1月着工予定。完成は日付入りの資料で未確認。公表された上限額は合計から除外した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2009,7 +2009,7 @@
       ],
       "confidence": "high",
       "notes": "U.S. Steel lists the thread line as completed in August 2026. The approximately $75 million project is separate from the $475 million quench and temper line. The company confirmed completion, and a dated startup or production record was not found.",
-      "notes_ja": "U.S.スチールによると、ねじ切りラインは2026年8月に完成した。約7,500万ドルの本事業は、4億7,500万ドルの焼入れ・焼戻しラインとは別事業。 完成は同社が確認したが、稼働開始や生産を示す日付付き資料は見つかっていない。",
+      "notes_ja": "U.S.スチールによると、ねじ切りラインは2026年8月に完成した。約7,500万ドルの本事業は、4億7,500万ドルの焼入れ・焼戻しラインとは別事業。完成は同社が確認したが、稼働開始や生産を示す日付付き資料は見つかっていない。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2486,7 +2486,7 @@
     {
       "id": "ga-toppan-griffin-2014",
       "parent_en": "TOPPAN Holdings Inc. (then Toppan Printing Co., Ltd.)",
-      "parent_ja": "TOPPANホールディングス株式会社",
+      "parent_ja": "TOPPANホールディングス株式会社（当時 凸版印刷株式会社）",
       "investing_entity": "Toppan USA, Inc.",
       "target": null,
       "partners": null,
@@ -4462,7 +4462,7 @@
       ],
       "confidence": "high",
       "notes": "Additional $2.5 billion announced 31 August 2022, bringing the restated total to about $3.8 billion. Superseded by nc-toyota-liberty-13900. Not counted in totals. The cumulative amount rounds the original $1.29 billion plus the approximately $2.5 billion increment; the release directly quotes the increment.",
-      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。 累計額は当初の12億9,000万ドルに今回発表の約25億ドルを加えた概算値。",
+      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。累計額は当初の12億9,000万ドルに今回発表の約25億ドルを加えた概算値。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4648,6 +4648,21 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.pharmtech.com/view/fujifilm-chooses-north-carolina-for-new-2-billion-cell-culture-facility",
+          "title": "Fujifilm Chooses North Carolina for New $2-Billion Cell Culture Facility",
+          "publisher": "Pharmaceutical Technology",
+          "date": "2021-03-22",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en"
         }
       ],
       "confidence": "high",
@@ -5359,7 +5374,7 @@
       ],
       "confidence": "medium",
       "notes": "State figure $233 million over the project period. DNP's own release covers the land purchase and a first slitting line (Japanese trade press reported about 10 billion yen for that first step); operation targeted for fiscal 2026. Status not confirmed. parent_ja not confirmed on a loaded company page. The subsequent county budget cites $277 million. The state announcement specified $233 million, and the two sources do not reconcile the difference.",
-      "notes_ja": "州発表の2億3,300万ドルを採用。DNPの発表は用地取得と第1段階のスリット加工ライン導入に関するもの（国内報道では約100億円）。2026年度稼働予定。状況は未確認。日本語社名は会社ページで未確認。 後の郡予算書では2億7,700万ドル。州の発表は2億3,300万ドルで、両資料は差額の内訳を説明していない。",
+      "notes_ja": "州発表の2億3,300万ドルを採用。DNPの発表は用地取得と第1段階のスリット加工ライン導入に関するもの（国内報道では約100億円）。2026年度稼働予定。状況は未確認。日本語社名は会社ページで未確認。後の郡予算書では2億7,700万ドル。州の発表は2億3,300万ドルで、両資料は差額の内訳を説明していない。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

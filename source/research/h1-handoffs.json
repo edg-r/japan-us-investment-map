@@ -693,7 +693,7 @@
       "below_threshold": 0,
       "id": "hi-donquijote-panam-2016",
       "parent_en": "Pan Pacific International Holdings Corporation (Don Quijote Holdings at announcement)",
-      "parent_ja": "株式会社パン・パシフィック・インターナショナルホールディングス",
+      "parent_ja": "株式会社パン・パシフィック・インターナショナルホールディングス（当時 株式会社ドンキホーテホールディングス）",
       "investing_entity": "Don Quijote (USA) Co., Ltd.",
       "state_code": "HI",
       "city": "Honolulu",
@@ -869,8 +869,8 @@
           "archived_url": null
         }
       ],
-      "notes": "The June 2026 annual securities report states a $451 million planned budget and $326 million paid as of March 31, 2026. It lists completion in March 2027. The filing is the only independent basis for the revised amount found in this review. The contractor separately identifies the project and site.",
-      "notes_ja": "2026年6月の有価証券報告書による投資予定額は4億5,100万ドル。2026年3月31日時点の支払済額は3億2,600万ドルで、完成予定は2027年3月。改定額を確認できた資料は同報告書のみ。施工会社の資料で事業と所在地を確認した。",
+      "notes": "The June 2026 annual securities report states a $451 million planned budget and $326 million paid as of March 31, 2026. It lists completion in March 2027. The filing is the only independent basis for the revised amount found in this review. The contractor separately identifies the project and site. The recorded value rests on one source (Yakult Honsha, 2026-06-19); a second search for an independent source giving the same value found none, so confidence is medium.",
+      "notes_ja": "2026年6月の有価証券報告書による投資予定額は4億5,100万ドル。2026年3月31日時点の支払済額は3億2,600万ドルで、完成予定は2027年3月。改定額を確認できた資料は同報告書のみ。施工会社の資料で事業と所在地を確認した。計上額の根拠は1件の資料（Yakult Honsha、2026年6月19日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

@@ -23,7 +23,7 @@ Excluded, and logged in `source/exclusions.csv` with the reason: portfolio stake
 ## 4. Variables (see `source/schema.json` for types)
 | Variable | Definition |
 |---|---|
-| `id` | Stable slug: `<state>-<parent>-<short>-<year>` (lowercase). |
+| `id` | Stable slug: `<state>-<parent>-<short>-<year>` (lowercase), where `<year>` is the `announce_date` year. Ids published in version 1 (the `id` column of version 1 `data/japan_us_investment_records.csv`, frozen in `source/v1/records_v1.csv`) never change, so links and citations to them stay valid; they are exempt from the pattern, state-prefix and year checks even when they use uppercase, omit the year or end in a value. New ids that break the pattern are renamed before release, and every `supersedes` reference is updated with them. |
 | `parent_en`, `parent_ja` | Ultimate Japanese parent. `parent_ja` is the official Japanese name from the company's own Japanese site (for example トヨタ自動車). |
 | `investing_entity` | The U.S. or Japanese entity that made the investment. |
 | `target` | Acquired company or business (acquisitions and stakes only). |
@@ -36,7 +36,7 @@ Excluded, and logged in `source/exclusions.csv` with the reason: portfolio stake
 | `value_basis` | `announced_total` (planned project spending), `reported_cost` (spending a source says was made), `transaction_equity` (price paid for equity), `transaction_enterprise` (equity plus assumed debt), `undisclosed`. Use `transaction_equity` when both are given and record the other in `notes`. |
 | `value_qualifier` | `exact`, `at_least`, `about`, `up_to`. |
 | `orig_currency`, `orig_value_m`, `fx_rate`, `fx_date` | When a source reports a currency other than U.S. dollars, convert at the Federal Reserve H.10 noon rate on the announcement date (or the nearest business day) and record all four. |
-| `jp_share_pct`, `jp_value_usd_m` | Japanese ownership share of the event and the implied Japanese value, when disclosed. Blank when unknown; never assumed. |
+| `jp_share_pct`, `jp_value_usd_m` | Japanese ownership share of the event and the implied Japanese value (`jp_value_usd_m` = `value_usd_m` × `jp_share_pct` / 100), when disclosed. The percentage of the target bought in an acquisition or stake is not this share; it goes in `notes`. Both blank when unknown; never assumed. |
 | `announce_date` | First public announcement (YYYY-MM-DD; YYYY-MM or YYYY when that is all the sources give, with `date_precision`). |
 | `status` | `announced`, `under_construction`, `operating` (facility producing or open), `closed_deal` (acquisition or stake completed), `canceled`, `withdrawn` (deal abandoned or blocked), `unconfirmed` (no source establishes status after announcement). |
 | `status_date`, `status_source` | Date and URL of the latest evidence for `status`. |
