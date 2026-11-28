@@ -59,6 +59,10 @@ Excluded, and logged in `source/exclusions.csv` with the reason: portfolio stake
 - Announced totals are planned spending, often over many years and phases. The site always shows `value_basis` next to `status`: a plant can be `operating` while its value is still an `announced_total`.
 - Never use the value of a joint venture as the Japanese share. Record the full value, and record `jp_share_pct` when disclosed.
 - No inflation adjustment in the ledger; the site reports nominal dollars.
+- **Buyouts of remaining shares** (a Japanese parent that already controls a U.S. company buys out the minority): `value_usd_m` is the price paid for the shares acquired in this event, never the whole-company equity value. If only the whole-company value is disclosed, record it in `notes`, compute the acquired share's value when the share is disclosed, and otherwise mark `value_basis = undisclosed`.
+- **Contingent consideration** (milestone or earn-out payments): `value_usd_m` is the upfront consideration plus any guaranteed deferred payments. The maximum contingent amount goes in `notes` ("up to USD X million including milestones"). `value_qualifier = up_to` is not used for totals.
+- **Foreign-domiciled targets:** an acquisition of a company headquartered outside the United States is out of scope, even when it has large U.S. operations, unless the sources state a separately priced U.S. business unit; then that unit is in scope and allocated to the unit's U.S. headquarters state.
+- **Investment funds:** an investment by a fund counts only when the fund itself is at least 10% Japanese-owned (for example, SoftBank Vision Fund 2, wholly owned by SoftBank Group) and the stake reaches 10% of voting equity. Fund commitments without a named U.S. target are excluded.
 
 ## 7. Verification standard
 - **Two independent sources minimum**, from different publishers. A company release and the same release reposted by a wire service count as one source.
