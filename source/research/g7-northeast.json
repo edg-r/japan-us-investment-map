@@ -1,0 +1,3373 @@
+{
+  "shard": "Greenfield, expansion, joint venture and real estate events sited in New York, New Jersey, Pennsylvania, Massachusetts, Connecticut, Rhode Island, Vermont, New Hampshire, Maine, Delaware, Maryland, District of Columbia",
+  "researcher_model": "gpt-6.2-sol",
+  "completed": "2026-11-28T14:04:35Z",
+  "records": [
+    {
+      "id": "ct-indeed-stamford-2017",
+      "parent_en": "Recruit Holdings",
+      "parent_ja": "株式会社リクルートホールディングス",
+      "investing_entity": "Indeed",
+      "target": null,
+      "partners": null,
+      "state_code": "CT",
+      "city": "Stamford",
+      "lat": 41.054,
+      "lon": -73.539,
+      "geo_precision": "city",
+      "project_en": "Stamford office expansion",
+      "project_ja": "スタンフォード拠点の拡張",
+      "sector_naics2": "56",
+      "record_kind": "expansion",
+      "value_usd_m": 26.5,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2017-07-11",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2018-07",
+      "status_source": "https://www.ctpost.com/business/article/State-support-fuels-Indeed-growth-in-Stamford-13110386.php",
+      "jobs_announced": 500,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://portal.ct.gov/malloy-archive/press-room/press-releases/2017/07-2017/gov-malloy-announces-indeed-to-significantly-expand-presence-in-connecticut",
+          "title": "Gov. Malloy Announces Indeed to Significantly Expand Presence in Connecticut",
+          "publisher": "Connecticut Governor’s Office",
+          "date": "2017-07-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ctpublic.org/business/2017-07-12/online-job-search-company-indeed-expands-in-stamford",
+          "title": "Online Job Search Company Indeed Expands in Stamford",
+          "publisher": "Connecticut Public",
+          "date": "2017-07-12",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ctpost.com/business/article/State-support-fuels-Indeed-growth-in-Stamford-13110386.php",
+          "title": "State support fuels Indeed growth in Stamford",
+          "publisher": "Connecticut Post",
+          "date": "2018-07",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://recruit-holdings.com/ja/",
+          "title": "リクルートホールディングス",
+          "publisher": "Recruit Holdings",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://recruit-holdings.com/en/about/company/",
+          "title": "Company Profile",
+          "publisher": "Recruit Holdings",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The figure is the company’s announced capital investment. The state’s lending and tax incentives are outside the figure.",
+      "notes_ja": "金額は同社が発表した設備投資額。州の融資・税制優遇は含まない。"
+    },
+    {
+      "id": "de-fujifilm-inkjet-2022",
+      "parent_en": "FUJIFILM Holdings",
+      "parent_ja": "富士フイルムホールディングス株式会社",
+      "investing_entity": "FUJIFILM Imaging Colorants",
+      "target": null,
+      "partners": null,
+      "state_code": "DE",
+      "city": "New Castle",
+      "lat": 39.662,
+      "lon": -75.566,
+      "geo_precision": "city",
+      "project_en": "Second aqueous inkjet pigment dispersion facility",
+      "project_ja": "水性インクジェット用顔料分散液の第2製造施設",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 28,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-03-28",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2023-05-03",
+      "status_source": "https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://print-us.fujifilm.com/news-updates/fujifilm-invests-28million-rxd-facility/",
+          "title": "Fujifilm Invests $28 Million to Add a New Facility in Delaware for Inkjet Pigment Dispersions",
+          "publisher": "FUJIFILM",
+          "date": "2022-03-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://townsquaredelaware.com/fujifilm-to-spend-another-28-million-on-new-castle-production-site/",
+          "title": "Fujifilm to spend another $28 million on New Castle production site",
+          "publisher": "Town Square Delaware LIVE",
+          "date": "2022-03-28",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+          "title": "FUJIFILM public hearing presentation",
+          "publisher": "Delaware Department of Natural Resources and Environmental Control",
+          "date": "2023-05-03",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://holdings.fujifilm.com/ja",
+          "title": "富士フイルムホールディングス株式会社",
+          "publisher": "FUJIFILM Holdings",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period.",
+      "notes_ja": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。"
+    },
+    {
+      "id": "md-shimadzu-innovation-2015",
+      "parent_en": "Shimadzu Corporation",
+      "parent_ja": "株式会社島津製作所",
+      "investing_entity": "Shimadzu Scientific Instruments",
+      "target": null,
+      "partners": null,
+      "state_code": "MD",
+      "city": "Columbia",
+      "lat": 39.204,
+      "lon": -76.861,
+      "geo_precision": "city",
+      "project_en": "U.S. headquarters expansion and Innovation Center",
+      "project_ja": "米国本社拡張・イノベーションセンター開設",
+      "sector_naics2": "54",
+      "record_kind": "expansion",
+      "value_usd_m": 20,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2015-06-05",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2024-04-18",
+      "status_source": "https://www.ssi.shimadzu.com/news/2024-04-18-shimadzu-scientific-instruments-opens-randd-center.html",
+      "jobs_announced": 25,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://msa.maryland.gov/megafile/msa/speccol/sc5300/sc5339/000113/021600/021647/20170039e.pdf",
+          "title": "Governor Hogan’s 2015 archived releases",
+          "publisher": "Maryland State Archives",
+          "date": "2015-06-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://thedailyrecord.com/2015/06/05/umd-signs-deal-with-chinese-academy-shimadzu-to-grow-in-md/",
+          "title": "UMD signs deal with Chinese academy; Shimadzu to grow in Md.",
+          "publisher": "The Daily Record",
+          "date": "2015-06-05",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ssi.shimadzu.com/news/2024-04-18-shimadzu-scientific-instruments-opens-randd-center.html",
+          "title": "Shimadzu Scientific Instruments Opens R&D Center",
+          "publisher": "Shimadzu Scientific Instruments",
+          "date": "2024-04-18",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimadzu.co.jp/",
+          "title": "島津製作所",
+          "publisher": "Shimadzu Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The 2024 release confirms that the Innovation Center was established in 2015. It also describes a separate, later research center.",
+      "notes_ja": "2024年の発表で、イノベーションセンターの2015年開設を確認。2024年に開設した研究開発施設は別事業。"
+    },
+    {
+      "id": "me-aqua-ventus-2020",
+      "parent_en": "Mitsubishi Corporation",
+      "parent_ja": "三菱商事株式会社",
+      "investing_entity": "Diamond Offshore Wind",
+      "target": null,
+      "partners": "RWE Renewables",
+      "state_code": "ME",
+      "city": "Monhegan",
+      "lat": 43.765,
+      "lon": -69.316,
+      "geo_precision": "city",
+      "project_en": "New England Aqua Ventus floating offshore wind demonstration",
+      "project_ja": "モンヒーガン島沖浮体式洋上風力実証事業",
+      "sector_naics2": "22",
+      "record_kind": "joint_venture",
+      "value_usd_m": 100,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2020-08-05",
+      "date_precision": "day",
+      "status": "unconfirmed",
+      "status_date": null,
+      "status_source": null,
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://composites.umaine.edu/2020/08/05/diamond-offshore-wind-rwe-renewables-join-the-university-of-maine-to-lead-development-of-maine-floating-offshore-wind-demonstration-project/",
+          "title": "Diamond Offshore Wind, RWE Renewables join the University of Maine to lead development of Maine floating offshore wind demonstration project",
+          "publisher": "University of Maine",
+          "date": "2020-08-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mainepublic.org/environment-and-outdoors/2020-08-07/industry-heavyweights-to-invest-in-umaine-offshore-wind-project-near-monhegan-island",
+          "title": "Industry Heavyweights To Invest In UMaine Offshore Wind Project Near Monhegan Island",
+          "publisher": "Maine Public",
+          "date": "2020-08-07",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsubishicorp.com/jp/ja/",
+          "title": "三菱商事",
+          "publisher": "Mitsubishi Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The $100 million is the announced developer partnership commitment. The separately reported $147 million includes federal funds. Japanese equity share was undisclosed. The mapped point is the nearest island, not the offshore turbine site.",
+      "notes_ja": "1億ドルは開発事業者の拠出予定額。別途報じられた1億4,700万ドルには連邦資金を含む。日本側の持分比率は非公表。地図の座標は最寄りの島を示す。"
+    },
+    {
+      "id": "dc-mori-601mass-2022",
+      "parent_en": "Mori Trust",
+      "parent_ja": "森トラスト株式会社",
+      "investing_entity": "MORI America LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "DC",
+      "city": "Washington",
+      "lat": 38.907,
+      "lon": -77.037,
+      "geo_precision": "city",
+      "project_en": "601 Massachusetts Avenue office purchase",
+      "project_ja": "マサチューセッツ通り601番地のオフィスビル取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 531,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-09-06",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2022-08-30",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1037540/000165642322000043/bxp-20220930.htm",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mori-trust.co.jp/english/news/2022/20230312/",
+          "title": "Acquisition of Real Estate in Washington, D.C., U.S.A.",
+          "publisher": "Mori Trust",
+          "date": "2022-09-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642322000043/bxp-20220930.htm",
+          "title": "Boston Properties Quarterly Report for September 30, 2022",
+          "publisher": "Boston Properties",
+          "date": "2022-11-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://commercialobserver.com/2022/09/japanese-firm-buys-dc-office-building-for-531-million-a-2022-record/",
+          "title": "Japanese Firm Buys DC Office Building for $531 Million, a 2022 Record",
+          "publisher": "Commercial Observer",
+          "date": "2022-09-06",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Gross price for the entire property. Boston Properties reports an August 30 closing, which preceded the first public report located.",
+      "notes_ja": "物件全体の売買価格。売主の開示によると、初報に先立つ8月30日に取引が完了。"
+    },
+    {
+      "id": "pa-nippon-mon-valley-2024",
+      "parent_en": "Nippon Steel Corporation",
+      "parent_ja": "日本製鉄株式会社",
+      "investing_entity": "United States Steel Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Braddock",
+      "lat": 40.403,
+      "lon": -79.868,
+      "geo_precision": "city",
+      "project_en": "Initial Mon Valley hot strip mill and related upgrades",
+      "project_ja": "モンバレー製鉄所の熱間圧延設備等更新・当初計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 1000,
+      "value_basis": "announced_total",
+      "value_qualifier": "at_least",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-08-28",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2024-08-29",
+      "status_source": "https://www.nipponsteel.com/en/news/20240829_100.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.nipponsteel.com/en/news/20240829_100.html",
+          "title": "Nippon Steel Announces Transformative Investments at U. S. Steel’s Mon Valley Works and Gary Works",
+          "publisher": "Nippon Steel",
+          "date": "2024-08-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.post-gazette.com/business/powersource/2024/08/28/usw-nippon-steel-us-steel-mon-valley/stories/202408280147",
+          "title": "Nippon Steel says it will spend at least $1 billion fixing up Mon Valley plants",
+          "publisher": "Pittsburgh Post-Gazette",
+          "date": "2024-08-28",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Announced in the U.S. on August 28 and dated August 29 in Japan. The financing and work were conditional on Nippon Steel’s acquisition closing.",
+      "notes_ja": "米国での初報は8月28日、日本の発表資料は8月29日付。実施は日本製鉄によるUSスチール買収の完了が条件。"
+    },
+    {
+      "id": "pa-nippon-mon-valley-2025",
+      "parent_en": "Nippon Steel Corporation",
+      "parent_ja": "日本製鉄株式会社",
+      "investing_entity": "United States Steel Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Braddock",
+      "lat": 40.403,
+      "lon": -79.868,
+      "geo_precision": "city",
+      "project_en": "Expanded Mon Valley Works investment commitment",
+      "project_ja": "モンバレー製鉄所の設備投資拡大計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 2400,
+      "value_basis": "announced_total",
+      "value_qualifier": "at_least",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-05-30",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2026-02-11",
+      "status_source": "https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437",
+      "jobs_announced": null,
+      "supersedes": "pa-nippon-mon-valley-2024",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.ussteel.com/perspective-detail/-/blogs/u-s-steel-powers-pennsylvania-economy-with-jobs-local-investment-and-community-impact",
+          "title": "U. S. Steel Powers Pennsylvania Economy with Jobs, Local Investment, and Community Impact",
+          "publisher": "U. S. Steel",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.axios.com/local/pittsburgh/2025/05/30/trump-pittsburgh-steel-rally-2025",
+          "title": "Why Trump needs Pittsburgh right now",
+          "publisher": "Axios",
+          "date": "2025-05-30",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://apnews.com/article/us-steel-nippon-clairton-coke-explosion-community-6460c3ee39557fad9718d25eb3ed6437",
+          "title": "Six months after explosion, Pennsylvania mill town sees hope but a history of disappointment",
+          "publisher": "Associated Press",
+          "date": "2026-02-11",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Regional commitment first publicly reported in May 2025. The reported package covered the proposed hot strip mill and work elsewhere at Mon Valley, including slag handling. The later board authorization replaces the main mill component of this package. The earlier package is removed from totals to avoid overlap.",
+      "notes_ja": "地域全体への投資方針は2025年5月に初報。熱間圧延設備とスラグ処理などの関連工事を含む。後の取締役会決議で主力設備の計画が更新されたため、重複する旧計画は集計対象外。"
+    },
+    {
+      "id": "pa-nippon-mon-valley-hotstrip-2026",
+      "parent_en": "Nippon Steel Corporation",
+      "parent_ja": "日本製鉄株式会社",
+      "investing_entity": "United States Steel Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Braddock",
+      "lat": 40.403,
+      "lon": -79.868,
+      "geo_precision": "city",
+      "project_en": "Board-approved Mon Valley hot strip mill",
+      "project_ja": "モンバレー製鉄所の新熱間圧延設備",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 3000,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2026-10-22",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2026-11-11",
+      "status_source": "https://www.alleghenyfront.org/u-s-steel-proposed-hot-strip-mill-braddock-air-pollution/",
+      "jobs_announced": null,
+      "supersedes": "pa-nippon-mon-valley-2025",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.nipponsteel.com/newsroom/news/2026/20261023_100.html",
+          "title": "USスチールがモンバレー製鉄所における30億ドルの新熱延設備投資を決定",
+          "publisher": "Nippon Steel",
+          "date": "2026-10-23",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.alleghenyfront.org/u-s-steel-proposed-hot-strip-mill-braddock-air-pollution/",
+          "title": "Public sounds off on U.S. Steel’s proposed hot strip mill in Braddock",
+          "publisher": "The Allegheny Front",
+          "date": "2026-11-11",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/en/newsroom/news/2026/20261023_100.html",
+          "title": "U. S. Steel Board Approves Nearly $3 Billion Investment for New Hot Strip Mill at Mon Valley Works",
+          "publisher": "Nippon Steel",
+          "date": "2026-10-23",
+          "type": "primary",
+          "supports": [
+            "status",
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "U.S. announcement was October 22 local time. Approximately $3 billion is the board-approved hot strip mill budget. November reporting documents public permitting proceedings. Related projects are counted separately only when their cost and scope are identifiable.",
+      "notes_ja": "米国での発表日は現地時間10月22日。約30億ドルは取締役会が承認した熱間圧延設備の予算。11月には環境許認可の公聴会が開かれた。関連事業は金額と工事範囲を特定できる場合に別計上。"
+    },
+    {
+      "id": "ny-sumitomo-tonawanda-2016",
+      "parent_en": "Sumitomo Rubber Industries",
+      "parent_ja": "住友ゴム工業株式会社",
+      "investing_entity": "Sumitomo Rubber USA, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "NY",
+      "city": "Tonawanda",
+      "lat": 42.999,
+      "lon": -78.881,
+      "geo_precision": "city",
+      "project_en": "Tonawanda tire capacity and productivity upgrades",
+      "project_ja": "トナワンダ工場のタイヤ増産・生産性向上投資",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 87,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2016-08-05",
+      "date_precision": "day",
+      "status": "unconfirmed",
+      "status_date": null,
+      "status_source": null,
+      "jobs_announced": 30,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.srigroup.co.jp/english/newsrelease/2016/2016_063.html",
+          "title": "Sumitomo Rubber to Increase Production Capacity at US Tire Factory",
+          "publisher": "Sumitomo Rubber Industries",
+          "date": "2016-08-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://prod-www.nypa.gov/-/media/nypa/documents/document-library/meeting-minutes/2017-05-02trusteesmin.pdf",
+          "title": "Minutes of the Regular Meeting",
+          "publisher": "New York Power Authority",
+          "date": "2017-05-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ecidany.com/documents/2025%20Committee%20Documents/Policy%20Committe%20Package%20April%202025%20Revised.pdf",
+          "title": "Policy Committee Meeting Package",
+          "publisher": "Erie County Industrial Development Agency",
+          "date": "2025-04-03",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Tonawanda tire production ended November 7, 2024. The incentives case relates to the 2017 project. The schema has no shutdown status and the closure does not establish cancellation of the earlier capital spending.",
+      "notes_ja": "トナワンダ工場は2024年11月7日にタイヤ生産を終了。優遇措置の審査資料は2017年の事業に言及。工場閉鎖は当初の設備投資が中止されたことを示すものではない。"
+    },
+    {
+      "id": "ma-olympus-westborough-2021",
+      "parent_en": "Olympus Corporation",
+      "parent_ja": "オリンパス株式会社",
+      "investing_entity": "Olympus Corporation of the Americas",
+      "target": null,
+      "partners": null,
+      "state_code": "MA",
+      "city": "Westborough",
+      "lat": 42.269,
+      "lon": -71.616,
+      "geo_precision": "city",
+      "project_en": "Westborough medical technology facility",
+      "project_ja": "ウェストボロー医療技術拠点",
+      "sector_naics2": "54",
+      "record_kind": "expansion",
+      "value_usd_m": 45,
+      "value_basis": "reported_cost",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2019-01",
+      "date_precision": "month",
+      "status": "operating",
+      "status_date": "2021-04-06",
+      "status_source": "https://www.medical.olympusamerica.com/articles/olympus-westborough-celebrates-virtual-grand-opening",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 1,
+      "sources": [
+        {
+          "url": "https://westboroughma.gov/Archive/ViewFile/Item/115",
+          "title": "Town reports and January 2019 special town meeting documentation",
+          "publisher": "Town of Westborough",
+          "date": "2019",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.medical.olympusamerica.com/articles/olympus-westborough-celebrates-virtual-grand-opening",
+          "title": "Olympus Westborough Celebrates Virtual Grand Opening",
+          "publisher": "Olympus Corporation of the Americas",
+          "date": "2021-04-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.olympus.co.jp/",
+          "title": "オリンパス",
+          "publisher": "Olympus Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million.",
+      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。"
+    },
+    {
+      "id": "md-hitachi-rail-factory-2022",
+      "parent_en": "Hitachi, Ltd.",
+      "parent_ja": "株式会社日立製作所",
+      "investing_entity": "Hitachi Rail",
+      "target": null,
+      "partners": null,
+      "state_code": "MD",
+      "city": "Hagerstown",
+      "lat": 39.642,
+      "lon": -77.72,
+      "geo_precision": "city",
+      "project_en": "Hagerstown railcar factory initial commitment",
+      "project_ja": "ヘイガーズタウン鉄道車両工場の当初計画",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 70,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-03-21",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2025-09-08",
+      "status_source": "https://www.hitachi.com/en/press/articles/2025/09/0909/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2022/03/0321/",
+          "title": "Hitachi Rail announces location for new $70M factory to build railcars for the Washington metro region",
+          "publisher": "Hitachi",
+          "date": "2022-03-21",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.cbsnews.com/baltimore/news/hitachi-rail-bringing-70m-manufacturing-facility-to-hagerstown-officials-say/",
+          "title": "Hitachi Rail Bringing $70M Manufacturing Facility To Hagerstown, Officials Say",
+          "publisher": "CBS Baltimore",
+          "date": "2022-03-21",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2025/09/0909/",
+          "title": "Hitachi Rail opens lighthouse digital factory in the US",
+          "publisher": "Hitachi",
+          "date": "2025-09-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Original facility plan. The opening disclosure reports a cumulative $100 million.",
+      "notes_ja": "工場新設の当初計画。開所時に累計1億ドルの投資額を公表。"
+    },
+    {
+      "id": "md-hitachi-rail-factory-2025",
+      "parent_en": "Hitachi, Ltd.",
+      "parent_ja": "株式会社日立製作所",
+      "investing_entity": "Hitachi Rail",
+      "target": null,
+      "partners": null,
+      "state_code": "MD",
+      "city": "Hagerstown",
+      "lat": 39.642,
+      "lon": -77.72,
+      "geo_precision": "city",
+      "project_en": "Hagerstown digital railcar factory completed investment",
+      "project_ja": "ヘイガーズタウン鉄道車両工場の完成時投資額",
+      "sector_naics2": "33",
+      "record_kind": "greenfield",
+      "value_usd_m": 100,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-09-08",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2025-09-08",
+      "status_source": "https://governor.maryland.gov/news/press-releases/hitachi-rail-digital-rail-factory-grand-opening-create-more-500-direct-advanced-manufacturing-jobs",
+      "jobs_announced": 500,
+      "supersedes": "md-hitachi-rail-factory-2022",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2025/09/0909/",
+          "title": "Hitachi Rail opens lighthouse digital factory in the US",
+          "publisher": "Hitachi",
+          "date": "2025-09-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://governor.maryland.gov/news/press-releases/hitachi-rail-digital-rail-factory-grand-opening-create-more-500-direct-advanced-manufacturing-jobs",
+          "title": "Hitachi Rail Digital Rail Factory Grand Opening to Create More than 500 Direct Advanced Manufacturing Jobs in Maryland",
+          "publisher": "Maryland Governor’s Office",
+          "date": "2025-09-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The completed factory includes more than $30 million in digital enhancements. The $100 million is cumulative and supersedes the $70 million announcement.",
+      "notes_ja": "完成した工場には3,000万ドル超のデジタル設備投資を含む。累計1億ドルは当初発表の7,000万ドルを更新。"
+    },
+    {
+      "id": "pa-mitsubishi-electric-switchgear-2024",
+      "parent_en": "Mitsubishi Electric",
+      "parent_ja": "三菱電機株式会社",
+      "investing_entity": "Mitsubishi Electric Power Products, Inc.",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "New Galilee",
+      "lat": 40.836,
+      "lon": -80.401,
+      "geo_precision": "city",
+      "project_en": "Switchgear factory and power electronics expansion",
+      "project_ja": "開閉装置工場の新設・パワーエレクトロニクス拠点拡張",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 86,
+      "value_basis": "announced_total",
+      "value_qualifier": "at_least",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-10-28",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2026-10-23",
+      "status_source": "https://www.bizjournals.com/pittsburgh/news/2026/10/23/meppi-new-plant-beaver-county-opens.html",
+      "jobs_announced": 200,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://dced.pa.gov/newsroom/shapiro-administration-invests-more-than-6-7-million-to-support-mitsubishi-electric-power-products-inc-s-expansion-in-pennsylvania-creating-200-new-jobs-in-the-pittsburgh-region/",
+          "title": "Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products Expansion",
+          "publisher": "Pennsylvania Department of Community and Economic Development",
+          "date": "2024-10-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://us.mitsubishielectric.com/en/pr/local/2026/pdf/261117-local-en-us.pdf",
+          "title": "Mitsubishi Electric highlights U.S. investment",
+          "publisher": "Mitsubishi Electric US",
+          "date": "2026-11-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.bizjournals.com/pittsburgh/news/2026/10/23/meppi-new-plant-beaver-county-opens.html",
+          "title": "Mitsubishi Electric opens $86M switchgear plant in New Galilee",
+          "publisher": "Pittsburgh Business Times",
+          "date": "2026-10-23",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "State announcement covers the new switchgear factory and expanded power electronics facilities. The announced figure includes both components. The main factory opened in October 2026.",
+      "notes_ja": "州の発表額は開閉装置工場の新設とパワーエレクトロニクス拠点の拡張を含む。主施設は2026年10月に開所。"
+    },
+    {
+      "id": "ny-mitsui-50-hudson-2017",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Mitsui Fudosan America, Inc.",
+      "target": null,
+      "partners": "Related Companies, Oxford Properties Group",
+      "state_code": "NY",
+      "city": "New York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "geo_precision": "city",
+      "project_en": "50 Hudson Yards office tower development",
+      "project_ja": "50ハドソンヤードのオフィスビル開発",
+      "sector_naics2": "53",
+      "record_kind": "joint_venture",
+      "value_usd_m": 3800,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 90,
+      "jp_value_usd_m": 3420,
+      "announce_date": "2017-09-01",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2022-10-20",
+      "status_source": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.hudsonyardsnewyork.com/press-media/press-releases/related-companies-oxford-properties-group-and-mitsui-fudosan-america-inc",
+          "title": "Mitsui Fudosan America Announces $3.8 Billion Capitalization of 50 Hudson Yards",
+          "publisher": "Mitsui Fudosan America",
+          "date": "2017-09-01",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nyc.gov/assets/hyic/downloads/bond-statements/2022/hyic-2022a.pdf",
+          "title": "Hudson Yards Infrastructure Corporation 2022 Series A Official Statement",
+          "publisher": "Hudson Yards Infrastructure Corporation",
+          "date": "2022",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2022/1020/",
+          "title": "ニューヨーク・マンハッタンにおける大規模複合開発「50ハドソンヤード」竣工",
+          "publisher": "Mitsui Fudosan",
+          "date": "2022-10-20",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget.",
+      "notes_ja": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。"
+    },
+    {
+      "id": "ma-mori-back-bay-2016",
+      "parent_en": "Mori Trust",
+      "parent_ja": "森トラスト株式会社",
+      "investing_entity": "MORI America LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "MA",
+      "city": "Boston",
+      "lat": 42.36,
+      "lon": -71.059,
+      "geo_precision": "city",
+      "project_en": "10 St. James Avenue and 75 Arlington Street office purchase",
+      "project_ja": "セント・ジェームズ通り10番地およびアーリントン通り75番地のオフィスビル取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 673,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2016-12-08",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2017-01-05",
+      "status_source": "https://rebusinessonline.com/mori-trust-acquires-10-st-james-and-75-arlington-office-buildings-in-boston-for-673m/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mori-trust.co.jp/english/assets/media/20161208e.pdf",
+          "title": "Mori Trust announces acquisition of two Boston office buildings",
+          "publisher": "Mori Trust",
+          "date": "2016-12-08",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://rebusinessonline.com/mori-trust-acquires-10-st-james-and-75-arlington-office-buildings-in-boston-for-673m/",
+          "title": "Mori Trust Acquires 10 St. James and 75 Arlington Office Buildings in Boston for $673M",
+          "publisher": "REBusinessOnline",
+          "date": "2017-01-12",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The two linked office buildings were purchased in one transaction. The first public release preceded the January 2017 closing.",
+      "notes_ja": "連結する2棟のオフィスビルを一括取得。初回の公表は2017年1月の取引完了に先立つ。"
+    },
+    {
+      "id": "ny-fast-retailing-666-fifth-2024",
+      "parent_en": "Fast Retailing",
+      "parent_ja": "株式会社ファーストリテイリング",
+      "investing_entity": "UNIQLO",
+      "target": null,
+      "partners": null,
+      "state_code": "NY",
+      "city": "New York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "geo_precision": "city",
+      "project_en": "666 Fifth Avenue flagship retail space purchase",
+      "project_ja": "五番街666番地の旗艦店区画取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 350,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-08-05",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2025-01-08",
+      "status_source": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-enters-350-million-transaction-uniqlo",
+          "title": "Vornado’s Retail JV Enters into $350 Million Transaction with UNIQLO",
+          "publisher": "Vornado Realty Trust",
+          "date": "2024-08-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://commercialobserver.com/2024/08/vornado-joint-venture-sells-portion-of-666-fifth-avenue-uniqlo-350m/",
+          "title": "Vornado Joint Venture Sells Portion of 666 Fifth Avenue to Uniqlo for $350M",
+          "publisher": "Commercial Observer",
+          "date": "2024-08-06",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-completes-350-million-transaction-uniqlo",
+          "title": "Vornado’s Retail JV Completes $350 Million Transaction with UNIQLO",
+          "publisher": "Vornado Realty Trust",
+          "date": "2025-01-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.fastretailing.com/jp/",
+          "title": "ファーストリテイリング",
+          "publisher": "Fast Retailing",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Purchase price covers space within the U.S. flagship store. The transaction closed in January 2025.",
+      "notes_ja": "米国旗艦店の一部区画の取得額。取引は2025年1月に完了。"
+    },
+    {
+      "id": "pa-hitachi-energy-switchgear-2024",
+      "parent_en": "Hitachi, Ltd.",
+      "parent_ja": "株式会社日立製作所",
+      "investing_entity": "Hitachi Energy",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Mount Pleasant",
+      "lat": 40.149,
+      "lon": -79.542,
+      "geo_precision": "city",
+      "project_en": "Mount Pleasant switchgear capacity expansion",
+      "project_ja": "マウントプレザント開閉装置工場の増産計画",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 60,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-09-23",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2025-04-08",
+      "status_source": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+      "jobs_announced": 100,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2024/09/0925a/",
+          "title": "Hitachi Energy bolsters manufacturing capacity in North America with additional investments of over $155 million USD",
+          "publisher": "Hitachi",
+          "date": "2024-09-23",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+          "title": "Governor Shapiro Announces Key Investment in Hitachi Energy to Create Jobs and Economic Growth in Westmoreland County",
+          "publisher": "Pennsylvania Governor’s Office",
+          "date": "2025-04-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program.",
+      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。"
+    },
+    {
+      "id": "pa-hitachi-energy-switchgear-2025",
+      "parent_en": "Hitachi, Ltd.",
+      "parent_ja": "株式会社日立製作所",
+      "investing_entity": "Hitachi Energy",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Mount Pleasant",
+      "lat": 40.149,
+      "lon": -79.542,
+      "geo_precision": "city",
+      "project_en": "Westmoreland County high-voltage manufacturing expansion",
+      "project_ja": "ウェストモアランド郡の高電圧機器生産拠点拡張",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 70,
+      "value_basis": "announced_total",
+      "value_qualifier": "at_least",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-04-08",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2025-04-08",
+      "status_source": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+      "jobs_announced": 100,
+      "supersedes": "pa-hitachi-energy-switchgear-2024",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/04/hitachi-energy-boosts-pennsylvania-investments-to-more-than-70-million",
+          "title": "Hitachi Energy boosts Pennsylvania investments to more than $70 million",
+          "publisher": "Hitachi Energy",
+          "date": "2025-04-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
+          "title": "Governor Shapiro Announces Key Investment in Hitachi Energy to Create Jobs and Economic Growth in Westmoreland County",
+          "publisher": "Pennsylvania Governor’s Office",
+          "date": "2025-04-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable.",
+      "notes_ja": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。"
+    },
+    {
+      "id": "ny-mitsui-55-hudson-2015",
+      "parent_en": "Mitsui Fudosan",
+      "parent_ja": "三井不動産株式会社",
+      "investing_entity": "Mitsui Fudosan America, Inc.",
+      "target": null,
+      "partners": "Related Companies, Oxford Properties Group",
+      "state_code": "NY",
+      "city": "New York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "geo_precision": "city",
+      "project_en": "55 Hudson Yards office tower development",
+      "project_ja": "55ハドソンヤードのオフィスビル開発",
+      "sector_naics2": "53",
+      "record_kind": "joint_venture",
+      "value_usd_m": 1400,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 92.09,
+      "jp_value_usd_m": 1289.26,
+      "announce_date": "2015-01-21",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2018-10-19",
+      "status_source": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1019/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.related.com/press-releases/2015-01-21/construction-commences-55-hudson-yards",
+          "title": "Construction commences on 55 Hudson Yards",
+          "publisher": "Related Companies",
+          "date": "2015-01-21",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://therealdeal.com/new-york/2015/01/21/mitsui-fudosan-breaks-ground-at-55-hudson-yards/",
+          "title": "Mitsui Fudosan breaks ground at 55 Hudson Yards",
+          "publisher": "The Real Deal",
+          "date": "2015-01-21",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1019/",
+          "title": "Mitsui Fudosan completes construction of 55 Hudson Yards",
+          "publisher": "Mitsui Fudosan",
+          "date": "2018-10-19",
+          "type": "primary",
+          "supports": [
+            "status",
+            "value",
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nyc.gov/assets/hyic/downloads/bond-statements/2022/hyic-2022a.pdf",
+          "title": "Hudson Yards Infrastructure Corporation 2022 Series A Official Statement",
+          "publisher": "Hudson Yards Infrastructure Corporation",
+          "date": "2022",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "Budget at the public construction launch. The December 2014 purchase of the Japanese interest is part of the same project and is omitted from totals as an overlapping item. The bond disclosure identifies a 92.09% Japanese interest.",
+      "notes_ja": "着工発表時の開発予算。2014年12月の日本側持分取得は同一事業に含まれるため別計上していない。債券開示資料に記載された日本側持分は92.09％。"
+    },
+    {
+      "id": "ma-shimizu-boylston-2022",
+      "parent_en": "Shimizu Corporation",
+      "parent_ja": "清水建設株式会社",
+      "investing_entity": "Shimizu Realty Development (U.S.A.), Inc.",
+      "target": null,
+      "partners": "Capital Security Advisors, Brickman Associates",
+      "state_code": "MA",
+      "city": "Boston",
+      "lat": 42.36,
+      "lon": -71.059,
+      "geo_precision": "city",
+      "project_en": "535–545 Boylston Street office property purchase",
+      "project_ja": "ボイルストン通り535・545番地のオフィスビル取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 148,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2022-02-22",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2022-02-22",
+      "status_source": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.shimz.co.jp/en/company/about/news-release/2022/2021066.html",
+          "title": "Capital Security Advisors, Brickman Associates, and Shimizu Jointly Acquire Two Office Buildings in Boston",
+          "publisher": "Shimizu Corporation",
+          "date": "2022-02-22",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.dlapiper.com/en/news/2022/02/dla-piper-represents-shimizu-realty-development-in-its-us%24148-million-acquisition",
+          "title": "DLA Piper represents Shimizu Realty Development in its US$148 million acquisition of 535–545 Boylston Street",
+          "publisher": "DLA Piper",
+          "date": "2022-02-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimz.co.jp/company/about/news-release/2022/2021066.html",
+          "title": "米国ボストンの賃貸オフィスビル2棟を共同取得",
+          "publisher": "Shimizu Corporation",
+          "date": "2022-02-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Deal counsel gave the precise $148 million purchase price. Shimizu rounded it to $150 million. The planned $8 million upgrade is outside the transaction price. Japanese equity share was undisclosed.",
+      "notes_ja": "取引を担当した法律事務所が売買価格を1億4,800万ドルと公表。清水建設の発表は約1億5,000万ドル。改修予定額800万ドルは取得額に含まない。日本側持分比率は非公表。"
+    },
+    {
+      "id": "ma-mori-15-necco-2023",
+      "parent_en": "Mori Trust",
+      "parent_ja": "森トラスト株式会社",
+      "investing_entity": "MORI America LLC",
+      "target": null,
+      "partners": "Alexandria Real Estate Equities, Inc.",
+      "state_code": "MA",
+      "city": "Boston",
+      "lat": 42.36,
+      "lon": -71.059,
+      "geo_precision": "city",
+      "project_en": "15 Necco Street life science development joint venture",
+      "project_ja": "ネッコ通り15番地のライフサイエンス施設共同開発",
+      "sector_naics2": "53",
+      "record_kind": "joint_venture",
+      "value_usd_m": 567,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 20,
+      "jp_value_usd_m": 113.4,
+      "announce_date": "2023-04-11",
+      "date_precision": "day",
+      "status": "operating",
+      "status_date": "2025-02",
+      "status_source": "https://www.are.com/fs/2024q4.pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mori-trust.co.jp/english/assets/media/20230412.pdf",
+          "title": "Mori Trust acquires partial interest in overseas life science development project for the first time",
+          "publisher": "Mori Trust",
+          "date": "2023-04-12",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.are.com/fs/2023q1.pdf",
+          "title": "First quarter 2023 financial and operating results",
+          "publisher": "Alexandria Real Estate Equities",
+          "date": "2023-04-24",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.are.com/fs/2024q4.pdf",
+          "title": "Fourth quarter 2024 financial and operating results",
+          "publisher": "Alexandria Real Estate Equities",
+          "date": "2025-02",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions.",
+      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。"
+    },
+    {
+      "id": "ma-astellas-westborough-2017",
+      "parent_en": "Astellas Pharma",
+      "parent_ja": "アステラス製薬株式会社",
+      "investing_entity": "Astellas Institute for Regenerative Medicine",
+      "target": null,
+      "partners": null,
+      "state_code": "MA",
+      "city": "Westborough",
+      "lat": 42.269,
+      "lon": -71.616,
+      "geo_precision": "city",
+      "project_en": "Westborough regenerative medicine facility initial redevelopment",
+      "project_ja": "ウェストボロー再生医療研究拠点の当初改修計画",
+      "sector_naics2": "54",
+      "record_kind": "expansion",
+      "value_usd_m": 80,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2017-11-27",
+      "date_precision": "day",
+      "status": "unconfirmed",
+      "status_date": null,
+      "status_source": null,
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.westboroughma.gov/DocumentCenter/View/1792/2017-Special-Town-Meeting-Results---Nov-27th-PDF",
+          "title": "November 27, 2017 special town meeting results",
+          "publisher": "Town of Westborough",
+          "date": "2017-11-27",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://patch.com/massachusetts/westborough/regenerative-medicine-company-moves-headquarters-westborough",
+          "title": "Regenerative Medicine Company Moves Headquarters to Westborough",
+          "publisher": "Patch",
+          "date": "2017-12-11",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://westboroughma.gov/Archive/ViewFile/Item/115",
+          "title": "Westborough town reports",
+          "publisher": "Town of Westborough",
+          "date": "2019",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/",
+          "title": "Astellas Takes AIRM Opening New Regenerative Medicine Institute in Massachusetts",
+          "publisher": "Genetic Engineering & Biotechnology News",
+          "date": "2020-10-21",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hgpauction.com/auctions/307215/airm/",
+          "title": "Astellas Institute for Regenerative Medicine auction",
+          "publisher": "Heritage Global Partners",
+          "date": "2026-11-03",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The town disclosed the project in late 2017. Opening coverage identifies a $120 million completed project. A November 2026 equipment auction at the site prevents confirmation that this facility remained operational at cutoff.",
+      "notes_ja": "2017年末の町の資料で計画を確認。開設時の報道による事業費は1億2,000万ドル。2026年11月に現地で機器の競売が行われ、基準日時点の稼働は未確認。"
+    },
+    {
+      "id": "ma-astellas-westborough-2020",
+      "parent_en": "Astellas Pharma",
+      "parent_ja": "アステラス製薬株式会社",
+      "investing_entity": "Astellas Institute for Regenerative Medicine",
+      "target": null,
+      "partners": null,
+      "state_code": "MA",
+      "city": "Westborough",
+      "lat": 42.269,
+      "lon": -71.616,
+      "geo_precision": "city",
+      "project_en": "Westborough regenerative medicine facility completed redevelopment",
+      "project_ja": "ウェストボロー再生医療研究拠点の完成時投資額",
+      "sector_naics2": "54",
+      "record_kind": "expansion",
+      "value_usd_m": 120,
+      "value_basis": "reported_cost",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2020-10-21",
+      "date_precision": "day",
+      "status": "unconfirmed",
+      "status_date": null,
+      "status_source": null,
+      "jobs_announced": null,
+      "supersedes": "ma-astellas-westborough-2017",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.genengnews.com/gen-edge/astellas-takes-airm-opening-new-regenerative-medicine-institute-in-massachusetts/",
+          "title": "Astellas Takes AIRM Opening New Regenerative Medicine Institute in Massachusetts",
+          "publisher": "Genetic Engineering & Biotechnology News",
+          "date": "2020-10-21",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://newsroom.astellas.com/2018-10-31-Astellas-Announces-Construction-of-New-Research%2C-Development-and-Manufacturing-Facilities-for-Drugs-Using-Innovative-Modalities-Technologies-Including-Antibodies-and-Cell-Therapies",
+          "title": "Astellas announces construction of research, development and manufacturing facilities",
+          "publisher": "Astellas Pharma",
+          "date": "2018-10-31",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hgpauction.com/auctions/307215/airm/",
+          "title": "Astellas Institute for Regenerative Medicine auction",
+          "publisher": "Heritage Global Partners",
+          "date": "2026-11-03",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "The $120 million cost reported at opening replaces the town’s $80 million planning estimate. Site equipment was offered for auction in November 2026. The auction does not establish when production stopped or whether other operations continued.",
+      "notes_ja": "開設時に報じられた1億2,000万ドルは、町の当初計画額8,000万ドルを更新。2026年11月に現地の機器が競売に出されたが、生産停止時期や他業務の継続有無は不明。"
+    },
+    {
+      "id": "ny-mori-245-park-2023",
+      "parent_en": "Mori Trust",
+      "parent_ja": "森トラスト株式会社",
+      "investing_entity": "MORI America LLC",
+      "target": null,
+      "partners": "SL Green Realty Corp.",
+      "state_code": "NY",
+      "city": "New York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "geo_precision": "city",
+      "project_en": "245 Park Avenue interest purchase and announced renovation investment",
+      "project_ja": "パーク街245番地の持分取得・改修投資計画",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 696.6213862765587,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": "JPY",
+      "orig_value_m": 100000,
+      "fx_rate": 143.55,
+      "fx_date": "2023-06-26",
+      "jp_share_pct": 49.9,
+      "jp_value_usd_m": null,
+      "announce_date": "2023-06-26",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2023-06",
+      "status_source": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.mori-trust.co.jp/english/news/2023/20230626/",
+          "title": "Mori Trust Acquires Partial Interest in an Office Building and the Renovation Project in Manhattan",
+          "publisher": "Mori Trust",
+          "date": "2023-06-26",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/R53.htm",
+          "title": "SL Green 2024 Annual Report, investments in unconsolidated joint ventures",
+          "publisher": "SL Green Realty",
+          "date": "2025-02-18",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://commercialobserver.com/2023/06/japanese-firm-mori-trust-buys-minority-stake-in-245-park-as-first-nyc-investment/",
+          "title": "Japanese Firm Mori Trust Buys Minority Stake in 245 Park as First NYC Investment",
+          "publisher": "Commercial Observer",
+          "date": "2023-06-26",
+          "type": "secondary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Mori Trust disclosed a ¥100 billion investment covering its purchase and intended renovations. SL Green’s $2 billion figure is the whole building valuation. The value entered here is the investor’s disclosed property investment program. The Federal Reserve H.10 rate was ¥143.55 per dollar on June 26, 2023. Deal status refers to the purchase.",
+      "notes_ja": "森トラストの取得・改修予定額は1,000億円。SLグリーンの20億ドルは建物全体の評価額であり、ここでは森トラストが公表した投資額を計上。連邦準備制度のH.10による2023年6月26日の為替レートは1ドル143.55円。取引状況は持分取得に関するもの。"
+    },
+    {
+      "id": "pa-nippon-edgar-thomson-slag-2025",
+      "parent_en": "Nippon Steel Corporation",
+      "parent_ja": "日本製鉄株式会社",
+      "investing_entity": "United States Steel Corporation",
+      "target": null,
+      "partners": null,
+      "state_code": "PA",
+      "city": "Braddock",
+      "lat": 40.403,
+      "lon": -79.868,
+      "geo_precision": "city",
+      "project_en": "Edgar Thomson slag handling and recycling equipment",
+      "project_ja": "エドガー・トムソン工場のスラグ処理・再資源化設備",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 100,
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2025-09-24",
+      "date_precision": "day",
+      "status": "announced",
+      "status_date": "2026-02-24",
+      "status_source": "https://www.monvalleyindependent.com/2026/02/24/u-s-steel-secures-permit-to-construct-100m-slag-recycler/",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.nipponsteel.com/en/newsroom/news/2025/20250925_100.html",
+          "title": "U. S. Steel Board Advances Capital Investments, Announces New Projects in Pennsylvania and Indiana",
+          "publisher": "Nippon Steel",
+          "date": "2025-09-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.post-gazette.com/business/powersource/2025/09/24/us-steel-nippon-edgar-thomson-mon-valley/stories/202509240091/",
+          "title": "U.S. Steel announces plans for $100 million upgrade to Edgar Thomson Plant",
+          "publisher": "Pittsburgh Post-Gazette",
+          "date": "2025-09-24",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.monvalleyindependent.com/2026/02/24/u-s-steel-secures-permit-to-construct-100m-slag-recycler/",
+          "title": "U.S. Steel secures permit to construct $100M slag recycler",
+          "publisher": "Mon Valley Independent",
+          "date": "2026-02-24",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "This is the independently budgeted slag recycling project. The $3 billion board-approved hot strip mill budget is for a separate capital project. The February 2026 air permit establishes approval to build.",
+      "notes_ja": "独立した予算があるスラグ再資源化事業。取締役会が承認した30億ドルの熱間圧延設備は別事業。2026年2月の大気関連許可で建設承認を確認。"
+    },
+    {
+      "id": "ny-sumitomo-tonawanda-building-2021",
+      "parent_en": "Sumitomo Rubber Industries",
+      "parent_ja": "住友ゴム工業株式会社",
+      "investing_entity": "Sumitomo Rubber USA, LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "NY",
+      "city": "Tonawanda",
+      "lat": 42.999,
+      "lon": -78.881,
+      "geo_precision": "city",
+      "project_en": "Tonawanda tire plant building and equipment expansion",
+      "project_ja": "トナワンダ工場の建屋・設備増設",
+      "sector_naics2": "32",
+      "record_kind": "expansion",
+      "value_usd_m": 129,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": null,
+      "jp_value_usd_m": null,
+      "announce_date": "2021",
+      "date_precision": "year",
+      "status": "unconfirmed",
+      "status_date": null,
+      "status_source": null,
+      "jobs_announced": 50,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.ecidany.com/documents/2025%20Committee%20Documents/Policy%20Committe%20Package%20April%202025%20Revised.pdf",
+          "title": "Policy Committee Meeting Package",
+          "publisher": "Erie County Industrial Development Agency",
+          "date": "2025-04-03",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.btpm.org/from-wbfo-and-our-partners/2024-11-07/breaking-sumitomo-rubber-announces-immediate-closure-of-tonawanda-plant",
+          "title": "Sumitomo Rubber announces immediate closure of Tonawanda plant",
+          "publisher": "Buffalo Toronto Public Media",
+          "date": "2024-11-07",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.tyrepress.com/2022/07/50-more-tyres-sumitomo-rubber-usa-expanding-plant/",
+          "title": "50% more tyres: Sumitomo Rubber USA expanding plant",
+          "publisher": "Tyrepress",
+          "date": "2022-07",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "County incentive reporting places the project in 2021. The March 2022 groundbreaking was for a new building and equipment. The facility stopped production in November 2024. The share of the $129 million actually spent remains unverified.",
+      "notes_ja": "郡の優遇措置資料によると2021年の事業。2022年3月に建屋・設備の増設に着工し、工場は2024年11月に生産を終了。1億2,900万ドルのうち実際の支出額は未確認。"
+    },
+    {
+      "id": "ny-mori-building-one-vanderbilt-2024",
+      "parent_en": "Mori Building",
+      "parent_ja": "森ビル株式会社",
+      "investing_entity": "Mori Building (U.S.A.) LLC",
+      "target": null,
+      "partners": "SL Green Realty Corp.",
+      "state_code": "NY",
+      "city": "New York",
+      "lat": 40.713,
+      "lon": -74.006,
+      "geo_precision": "city",
+      "project_en": "One Vanderbilt 11% property interest purchase",
+      "project_ja": "ワン・ヴァンダービルトの不動産持分11％取得",
+      "sector_naics2": "53",
+      "record_kind": "real_estate",
+      "value_usd_m": 189.5,
+      "value_basis": "transaction_equity",
+      "value_qualifier": "about",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 11,
+      "jp_value_usd_m": null,
+      "announce_date": "2024-11-21",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2024-11-21",
+      "status_source": "https://slgreen.gcs-web.com/node/30196/pdf",
+      "jobs_announced": null,
+      "supersedes": null,
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://slgreen.gcs-web.com/node/30196/pdf",
+          "title": "SL Green and Mori Building Complete Investment in One Vanderbilt Avenue",
+          "publisher": "SL Green Realty",
+          "date": "2024-11-21",
+          "type": "primary",
+          "supports": [
+            "date",
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mori.co.jp/en/press/release/mori_building_acquires_stake_i/",
+          "title": "Mori Building Acquires Stake in Manhattan Landmark One Vanderbilt Avenue",
+          "publisher": "Mori Building",
+          "date": "2024-11-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1040971/000104097125000010/slg-20241231.htm",
+          "title": "SL Green 2024 Form 10-K",
+          "publisher": "SL Green Realty",
+          "date": "2025-02-18",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property.",
+      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。"
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate": "Toray North Kingstown second cogeneration facility (ri-toray-cogeneration-2014)",
+      "state_code": "RI",
+      "parent_en": "Toray Industries",
+      "value_usd_m": 22.7,
+      "reason": "First disclosed in a March 2013 regulatory filing, outside the announcement window. The October 2014 date was the opening.",
+      "urls": [
+        "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/eventsactions/docket/4397-NGrid-CHPS-Toray%283-5-13%29.pdf",
+        "https://www.toraytpa.com/insights/toray-plastics-america-launches-second-cogeneration-power-facility/"
+      ]
+    },
+    {
+      "candidate": "FUJIFILM Dimatix Lebanon company presence (nh-fujifilm-dimatix-presence)",
+      "state_code": "NH",
+      "parent_en": "FUJIFILM Holdings",
+      "value_usd_m": null,
+      "reason": "Company profile documents existing presence without a separately identified dated investment event.",
+      "urls": [
+        "https://www.fujifilm.com/fdmx/en/about/company-profile"
+      ]
+    },
+    {
+      "candidate": "SCREEN–NY Creates Albany NanoTech research center",
+      "state_code": "NY",
+      "parent_en": "SCREEN Holdings",
+      "value_usd_m": 75,
+      "reason": "The announced amount covers three years of research partnership spending. Qualifying site capital spending was not broken out.",
+      "urls": [
+        "https://www.governor.ny.gov/news/governor-hochul-announces-75-million-strategic-partnership-between-ny-creates-and-screen",
+        "https://www.timesunion.com/business/article/ny-creates-japanese-semiconductor-company-agree-21245749.php"
+      ]
+    },
+    {
+      "candidate": "Japan–U.S. Strategic Investment Initiative semiconductor plants in New York",
+      "state_code": "NY",
+      "parent_en": null,
+      "value_usd_m": 10000,
+      "reason": "Intergovernmental financing announcement names GlobalFoundries as operator. A qualifying Japanese corporate equity investor was not established for the plant.",
+      "urls": [
+        "https://www.mofa.go.jp/press/release/pressite_000001_02741.html"
+      ]
+    },
+    {
+      "candidate": "FUJIFILM Center for Advanced Biological Innovation and Manufacturing Watertown",
+      "state_code": "MA",
+      "parent_en": "FUJIFILM Holdings",
+      "value_usd_m": 76,
+      "reason": "The $76 million includes consortium funding for a nonprofit center. At least 10% Japanese voting equity was not established.",
+      "urls": [
+        "https://www.harvard.edu/media-relations/2021/01/14/cabim-secures-76m-in-funding-for-manufacturing-and-innovation-center/"
+      ]
+    },
+    {
+      "candidate": "Mori Building 346 Madison Avenue joint venture",
+      "state_code": "NY",
+      "parent_en": "Mori Building",
+      "value_usd_m": null,
+      "reason": "A site and partners were announced, but a separately verified development capital total was not located.",
+      "urls": [
+        "https://www.mori.co.jp/en/press/release/20260528_1/",
+        "https://www.bisnow.com/news/new-york/capital-markets/mori-building-346-madison-sl-green-japanese-investment-134761"
+      ]
+    },
+    {
+      "candidate": "Shimizu Albano Building purchase",
+      "state_code": "NY",
+      "parent_en": "Shimizu Corporation",
+      "value_usd_m": null,
+      "reason": "The property purchase is confirmed. The published $84 million figure is financing. A qualifying purchase price was not independently verified.",
+      "urls": [
+        "https://www.shimz.co.jp/en/company/about/news-release/2019/2019030.html",
+        "https://therealdeal.com/new-york/2019/11/20/japanese-firm-lands-84m-financing-for-midtown-east-buy/"
+      ]
+    },
+    {
+      "candidate": "Mitsui Fudosan and Taconic 525 West 52nd Street",
+      "state_code": "NY",
+      "parent_en": "Mitsui Fudosan",
+      "value_usd_m": null,
+      "reason": "The disclosed construction loan and later refinancing establish financing, with no independently verified project budget found.",
+      "urls": [
+        "https://therealdeal.com/new-york/2015/06/08/mitsui-fudosan-buys-majority-stake-in-taconics-hells-kitchen-project/"
+      ]
+    },
+    {
+      "candidate": "Hitachi Energy transformer expansion at South Boston, Virginia",
+      "state_code": "VA",
+      "parent_en": "Hitachi",
+      "value_usd_m": 25,
+      "reason": "Below threshold and outside the geographic shard.",
+      "urls": [
+        "https://www.hitachi.com/en/press/articles/2024/09/0925a/"
+      ]
+    },
+    {
+      "candidate": "Eisai Baltimore manufacturing facility",
+      "state_code": "MD",
+      "parent_en": "Eisai",
+      "value_usd_m": null,
+      "reason": "Opening verified, but qualifying capital amount undisclosed in sources located.",
+      "urls": [
+        "https://us.eisai.com/press-releases/eisai-celebrates-new-state-of-the-art-manufacturing-facility-in-baltimore"
+      ]
+    },
+    {
+      "candidate": "Mitsubishi Chemical Advanced Materials Berks County expansion",
+      "state_code": "PA",
+      "parent_en": "Mitsubishi Chemical Group",
+      "value_usd_m": 20.3,
+      "reason": "Below the USD 50 million threshold.",
+      "urls": [
+        "https://www.pa.gov/governor/newsroom/2026-press-releases/creating-jobs--gov-shapiro-secures--20-3-million-investment-from"
+      ]
+    },
+    {
+      "candidate": "Mitsubishi Estate and Rockefeller Group 600 Fifth Street office redevelopment",
+      "state_code": "DC",
+      "parent_en": "Mitsubishi Estate",
+      "value_usd_m": null,
+      "reason": "The Japanese parent and redevelopment are disclosed, but a qualifying project value was not independently verified.",
+      "urls": [
+        "https://www.mec.co.jp/news/detail/2023/06/14_mec230614_6005th"
+      ]
+    },
+    {
+      "candidate": "Delaware FUJIFILM first aqueous dispersion facility",
+      "state_code": "DE",
+      "parent_en": "FUJIFILM Holdings",
+      "value_usd_m": 19,
+      "reason": "Below the USD 50 million threshold. Separate from the legacy $28 million second facility.",
+      "urls": [
+        "https://www.piworld.com/article/fujifilm-hosts-ribbon-cutting-ceremony-for-19m-aqueous-ink-manufacturing-facility/"
+      ]
+    },
+    {
+      "candidate": "Sumitomo Rubber USA purchase of remaining Goodyear venture interest",
+      "state_code": "NY",
+      "parent_en": "Sumitomo Rubber Industries",
+      "value_usd_m": null,
+      "reason": "Company equity transaction. Acquisition-year owner handles any qualifying U.S. target component.",
+      "urls": [
+        "https://www.srigroup.co.jp/english/newsrelease/2016/2016_063.html"
+      ]
+    },
+    {
+      "candidate": "Shiseido Americas Innovation Center expansion",
+      "state_code": "NJ",
+      "parent_en": "Shiseido Company",
+      "value_usd_m": null,
+      "reason": "The company and township verify expanded facilities. A qualifying capital amount was not found.",
+      "urls": [
+        "https://corp.shiseido.com/en/news/detail.html?n=00000000001922",
+        "https://www.east-windsor.nj.us/news/post/712/"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "candidate": "Otsuka acquisition of Jnana Therapeutics",
+      "state_code": "MA",
+      "record_kind": "acquisition",
+      "url": "https://www.otsuka.co.jp/company/newsreleases/assets/pdf/20240924_1_3.pdf"
+    },
+    {
+      "candidate": "Astellas acquisition of Iveric Bio",
+      "state_code": "NJ",
+      "record_kind": "acquisition",
+      "url": "https://newsroom.astellas.com/2023-04-30-Astellas-Enters-into-Definitive-Agreement-to-Acquire-Iveric-Bio"
+    },
+    {
+      "candidate": "Omron agreement to acquire OnLogic and Interlogic",
+      "state_code": "VT",
+      "record_kind": "acquisition",
+      "url": "https://www.omron.com/global/en/news/2026/10/c1013.html"
+    },
+    {
+      "candidate": "Nippon Steel acquisition of United States Steel",
+      "state_code": "PA",
+      "record_kind": "acquisition",
+      "url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+    },
+    {
+      "candidate": "FUJIFILM purchase of Entegris electronic chemicals business",
+      "state_code": "CT",
+      "record_kind": "acquisition",
+      "url": "https://www.everycrsreport.com/files/2023-04-19_R47508_75f471ca8669816886ef7f732a2db33480aa487c.html"
+    },
+    {
+      "candidate": "Fujifilm Holly Springs biopharmaceutical manufacturing expansion",
+      "state_code": "NC",
+      "record_kind": "expansion",
+      "url": "https://apnews.com/article/39d1c875a158dae9c45688eb2b6c4e22"
+    },
+    {
+      "candidate": "Nippon Steel Gary Works blast furnace reline",
+      "state_code": "IN",
+      "record_kind": "expansion",
+      "url": "https://www.nipponsteel.com/en/news/20240829_100.html"
+    },
+    {
+      "candidate": "Nissin Foods Greenville plant",
+      "state_code": "SC",
+      "record_kind": "greenfield",
+      "url": "https://www.nissin.com/en_jp/news/12026/"
+    }
+  ],
+  "search_log": [
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "\"New England Aqua Ventus\" \"100 million\" Monhegan Diamond August 2020",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "\"New England Aqua Ventus I\" DOE terminated award RWE Mitsubishi Monhegan 2025 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "\"28 million\" Fujifilm Delaware March 28 2022 pigment Printing Impressions Ink World",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Olympus Westborough EDIP 2019 $45 million project 136 Maynard groundbreaking",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Sumitomo Tonawanda \"$129 million\" March 2022 expansion 2016 87 project announcement governor 2021",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Mori Trust Boston January 2017 10 St James 75 Arlington official press release 2017 2025 ownership",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "UNIQLO Vornado 350 million 666 Fifth October 2024 New York Commercial Observer",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 24,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Toray 22.7 million 2013 second 2014 cogeneration North Kingstown plan announced",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Daiichi Sankyo New Jersey $ million manufacturing plant expansion investment Basking Ridge New Jersey Japanese Eisai",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 24,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Takeda Massachusetts investment expansion production facility $100 million Lexington Cambridge Shire 2019 2020 2021 2022 2023 2024 2025 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 22,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Candidate and status verification",
+      "query_or_url": "Japanese company Massachusetts facility grant Japanese $ million expansion Fuji Fujifilm Takeda Boston Hitachi Thermo Astellas Sekisui",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 22,
+      "notes": "Screened returned results for project-specific value, first disclosure or subsequent status."
+    },
+    {
+      "avenue": "Federal Reserve H.10 currency conversion",
+      "query_or_url": "https://fraser.stlouisfed.org/docs/releases/h10/h10_20230703.pdf",
+      "date_range": "2023-06-26",
+      "result_count": 1,
+      "notes": "Official July 3 release gives June 26 rate of 143.55 Japanese yen per U.S. dollar."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 15,
+      "notes": "NY. Returned search results often ignored the annual date bounds. Sample titles: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | Governor Hochul Celebrates Official Opening of Major New R&D Center at NY Creates’ Albany Nanotech Complex | Governor Kathy Hochul | New York State | Governor Hochul Announces New Semiconductor R&D and Workforce Development Agreement With Government of Hokkaido, Japan | Governor Kathy Hochul | New York State. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 15,
+      "notes": "NY. Returned search results often ignored the annual date bounds. Sample titles: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | Governor Hochul Celebrates Official Opening of Major New R&D Center at NY Creates’ Albany Nanotech Complex | Governor Kathy Hochul | New York State | Governor Hochul Announces New Semiconductor R&D and Workforce Development Agreement With Government of Hokkaido, Japan | Governor Kathy Hochul | New York State. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 13,
+      "notes": "NY. Returned search results often ignored the annual date bounds. Sample titles: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | Governor Hochul Announces New Semiconductor R&D and Workforce Development Agreement With Government of Hokkaido, Japan | Governor Kathy Hochul | New York State | From Promise to Progress: Governor Hochul Celebrates Groundbreaking of Micron’s Semiconductor Manufacturing Facility in Central New York | Governor Kathy Hochul | New York State. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 12,
+      "notes": "NY. Returned search results often ignored the annual date bounds. Sample titles: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | Governor Hochul Celebrates Official Opening of Major New R&D Center at NY Creates’ Albany Nanotech Complex | Governor Kathy Hochul | New York State | Governor Hochul Announces New Semiconductor R&D and Workforce Development Agreement With Government of Hokkaido, Japan | Governor Kathy Hochul | New York State. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:governor.ny.gov OR site:esd.ny.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 12,
+      "notes": "NY. Returned search results often ignored the annual date bounds. Sample titles: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | Governor Hochul Celebrates Official Opening of Major New R&D Center at NY Creates’ Albany Nanotech Complex | Governor Kathy Hochul | New York State | Governor Hochul Announces New Semiconductor R&D and Workforce Development Agreement With Government of Hokkaido, Japan | Governor Kathy Hochul | New York State. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 18,
+      "notes": "NJ. Returned search results often ignored the annual date bounds. Sample titles: NJBPU | Division of Investment - Proxy Vote - International Trailing Year to Date 2026 | Division of Investment - Proxy Vote - International Trailing Year to Date 2025. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 17,
+      "notes": "NJ. Returned search results often ignored the annual date bounds. Sample titles: NJBPU | Division of Investment - Proxy Vote - International Trailing Year to Date 2026 | Division of Investment - Proxy Vote - International Trailing Year to Date 2025. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 17,
+      "notes": "NJ. Returned search results often ignored the annual date bounds. Sample titles: NJBPU | Division of Investment - Proxy Vote - International Trailing Year to Date 2026 | Division of Investment - Proxy Vote - International Trailing Year to Date 2025. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 17,
+      "notes": "NJ. Returned search results often ignored the annual date bounds. Sample titles: NJBPU | Division of Investment - Proxy Vote - International Trailing Year to Date 2026 | Division of Investment - Proxy Vote - International Trailing Year to Date 2025. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nj.gov OR site:njeda.gov OR site:choosenj.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 17,
+      "notes": "NJ. Returned search results often ignored the annual date bounds. Sample titles: NJBPU | Division of Investment - Proxy Vote - International Trailing Year to Date 2026 | New Jersey Division of Investment. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 16,
+      "notes": "PA. Returned search results often ignored the annual date bounds. Sample titles: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | COMMONWEALTH OF PENNSYLVANIA | Investment in Pennsylvania. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 14,
+      "notes": "PA. Returned search results often ignored the annual date bounds. Sample titles: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | Investment in Pennsylvania | COMMONWEALTH OF PENNSYLVANIA. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 14,
+      "notes": "PA. Returned search results often ignored the annual date bounds. Sample titles: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | <visual_element id=\"e1\"> | Investment in Pennsylvania. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 12,
+      "notes": "PA. Returned search results often ignored the annual date bounds. Sample titles: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | Investment in Pennsylvania | | Identifier | ISIN | Company name | Value |. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:pa.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 12,
+      "notes": "PA. Returned search results often ignored the annual date bounds. Sample titles: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | | Identifier | ISIN | Company name | Value | | Creating Jobs in Berks County: Governor Shapiro Secures $20.3 Million Investment from Mitsubishi Chemical Advanced Materials to Expand Operations, Creating 42 New Jobs - PA Department of Community & Economic Development. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 18,
+      "notes": "MA. Returned search results often ignored the annual date bounds. Sample titles: International Agreements | Mass.gov | Governor Healey Welcomes Consul General of Japan Seiichiro Takahashi to Massachusetts | Mass.gov | Governor Healey Welcomes Delegation from Hokkaido, Japan on 35th Anniversary of Hokkaido-Massachusetts Sister State Agreement | Mass.gov. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 18,
+      "notes": "MA. Returned search results often ignored the annual date bounds. Sample titles: International Agreements | Mass.gov | Governor Healey Welcomes Consul General of Japan Seiichiro Takahashi to Massachusetts | Mass.gov | Case Studies - Success Promoting Business in MA |MassEcon. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 18,
+      "notes": "MA. Returned search results often ignored the annual date bounds. Sample titles: International Agreements | Mass.gov | Governor Healey Welcomes Consul General of Japan Seiichiro Takahashi to Massachusetts | Mass.gov | Governor Healey Welcomes Delegation from Hokkaido, Japan on 35th Anniversary of Hokkaido-Massachusetts Sister State Agreement | Mass.gov. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 18,
+      "notes": "MA. Returned search results often ignored the annual date bounds. Sample titles: International Agreements | Mass.gov | Governor Healey Welcomes Consul General of Japan Seiichiro Takahashi to Massachusetts | Mass.gov | Governor Healey Welcomes Delegation from Hokkaido, Japan on 35th Anniversary of Hokkaido-Massachusetts Sister State Agreement | Mass.gov. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:mass.gov OR site:massecon.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 18,
+      "notes": "MA. Returned search results often ignored the annual date bounds. Sample titles: International Agreements | Mass.gov | Governor Healey Welcomes Consul General of Japan Seiichiro Takahashi to Massachusetts | Mass.gov | <table id=\"e1\">. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 14,
+      "notes": "CT. Returned search results often ignored the annual date bounds. Sample titles: <table id=\"e1\"> | # Disclaimer | 2002 SCHOOL BUILDING PROJECT PRIORITY CA. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 14,
+      "notes": "CT. Returned search results often ignored the annual date bounds. Sample titles: <table id=\"e1\"> | 2002 SCHOOL BUILDING PROJECT PRIORITY CA | # Disclaimer. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 16,
+      "notes": "CT. Returned search results often ignored the annual date bounds. Sample titles: ## Case Study: Canadian Solar Infrastructure Fund | <table id=\"e1\"> | ProxyVotingReportIssuername. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 14,
+      "notes": "CT. Returned search results often ignored the annual date bounds. Sample titles: ProxyVotingReportIssuername | ## Case Study: Canadian Solar Infrastructure Fund | <table id=\"e1\">. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:portal.ct.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 13,
+      "notes": "CT. Returned search results often ignored the annual date bounds. Sample titles: ProxyVotingReportIssuername | ## Case Study: Canadian Solar Infrastructure Fund | <table id=\"e1\">. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 17,
+      "notes": "RI. Returned search results often ignored the annual date bounds. Sample titles: # Important notice | RI.gov: Rhode Island Government | The Narragansett Electric Company. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 17,
+      "notes": "RI. Returned search results often ignored the annual date bounds. Sample titles: # Important notice | RI.gov: Rhode Island Government | The Narragansett Electric Company. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 17,
+      "notes": "RI. Returned search results often ignored the annual date bounds. Sample titles: 39950 METROPOLITAN GENERAL INSURANCE COMPANY PrintBooks Naic  Statement | # Important notice | Microsoft Word - BPEA IX_DRAFT. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 17,
+      "notes": "RI. Returned search results often ignored the annual date bounds. Sample titles: 39950 METROPOLITAN GENERAL INSURANCE COMPANY PrintBooks Naic  Statement | 39950 METROPOLITAN GENERAL INSURANCE COMPANY PrintBooks Naic  Statement | Microsoft Word - BPEA IX_DRAFT. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:ri.gov OR site:commerceri.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 15,
+      "notes": "RI. Returned search results often ignored the annual date bounds. Sample titles: 39950 METROPOLITAN GENERAL INSURANCE COMPANY PrintBooks Naic  Statement | 39950 METROPOLITAN GENERAL INSURANCE COMPANY PrintBooks Naic  Statement | SUPPLEMENT FOR THE YEAR 2025 OF THE RHODE ISLAND JOINT REINSURANCE ASSOCIATION. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 8,
+      "notes": "VT. Returned search results often ignored the annual date bounds. Sample titles: NEPC-Vertical-Template 2018 | **Socially re | SECTION I: EXECUTIVE SUMMARY. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 8,
+      "notes": "VT. Returned search results often ignored the annual date bounds. Sample titles: Vermont Pension Investment Commission | NEPC-Vertical-Template 2018 | # Capital Group. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 7,
+      "notes": "VT. Returned search results often ignored the annual date bounds. Sample titles: Vermont Pension Investment Commission | Vermont Pension Investment Commission | Vermont Pension Investment Commission. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 7,
+      "notes": "VT. Returned search results often ignored the annual date bounds. Sample titles: Vermont Pension Investment Commission | Vermont Pension Investment Commission | Vote Summary Report. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:vermont.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 7,
+      "notes": "VT. Returned search results often ignored the annual date bounds. Sample titles: Vermont Pension Investment Commission | Vermont Pension Investment Commission | Vermont Pension Investment Commission. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 10,
+      "notes": "NH. Returned search results often ignored the annual date bounds. Sample titles: 2024 - ACFR | State of New Hampshire – Broadband Action Plan | Management’s Discussion of Fund Performance (Unaudited). Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 11,
+      "notes": "NH. Returned search results often ignored the annual date bounds. Sample titles: 2024 - ACFR | State of New Hampshire – Broadband Action Plan | 70 • NEW HAMPSHIRE. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 12,
+      "notes": "NH. Returned search results often ignored the annual date bounds. Sample titles: 2024 - ACFR | State of New Hampshire – Broadband Action Plan | 70 • NEW HAMPSHIRE. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 11,
+      "notes": "NH. Returned search results often ignored the annual date bounds. Sample titles: 2024 - ACFR | State of New Hampshire – Broadband Action Plan | Management’s Discussion of Fund Performance (Unaudited). Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:nh.gov OR site:nheconomy.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 12,
+      "notes": "NH. Returned search results often ignored the annual date bounds. Sample titles: State of New Hampshire – Broadband Action Plan | Management’s Discussion of Fund Performance (Unaudited) | 70 • NEW HAMPSHIRE. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 14,
+      "notes": "ME. Returned search results often ignored the annual date bounds. Sample titles: PowerPoint Presentation | Inside U.S. Trade - 09/27/2019 | Anti-TPP Campaign Ad in Washington Post Befuddles U.S. Audience - Japan Real Time .... Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 15,
+      "notes": "ME. Returned search results often ignored the annual date bounds. Sample titles: PowerPoint Presentation | Repeatedly referring to Trump by his first name, Abe promised to contribute Japanese investment and know-how to the administration’s infrastructure development goals. He said that could include investments in high-speed rail and maglev technology, quipping that the president could depart Washington and reach Trump Tower in New York City within an hour. | Anti-TPP Campaign Ad in Washington Post Befuddles U.S. Audience - Japan Real Time .... Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 15,
+      "notes": "ME. Returned search results often ignored the annual date bounds. Sample titles: # Testimony in Support of LD 1336 | PowerPoint Presentation | ## 2. Investment-oriented Owners of Forestland. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 15,
+      "notes": "ME. Returned search results often ignored the annual date bounds. Sample titles: PowerPoint Presentation | # Testimony in Support of LD 1336 | 62235 UNUM LIFE INSURANCE COMPANY OF AMERICA Original Filing Naic March Original Filing. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maine.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 16,
+      "notes": "ME. Returned search results often ignored the annual date bounds. Sample titles: # Testimony in Support of LD 1336 | Weekly Radio Address: Newsroom: Office of Governor Paul R. LePage | My father’s contributions to our local economy go far beyond this restaurant alone. He first moved to the United States in 1972 to help open a restaurant in San Jose. He later moved to Omaha, Nebraska to open a secondary restaurant of the same name. In the late 1980’s, he moved to Maine where he helped his cousin, Yoshi Hayashi, open Sapporo Restaurant in Portland. The general manager of the restaurant in Nebraska followed him to Maine, eventually opening his own seafood business, called ISF Trading. ISF Trading has become a destination for many in the Asian-American community throughout New England, as well as an important vendor for many restaurants in Maine.. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 12,
+      "notes": "DE. Returned search results often ignored the annual date bounds. Sample titles: DocuSign Envelope ID: D1BC10B4-5584-430D-8086-134726591636 | Plaintiff’s primary claim in this case is that he is owed money pursuant to a limited liability company agreement. From around 2002 to 2006, plaintiff served as an investment adviser for a group of entities that invested in publicly traded Japanese corporations. As part of this arrangement, plaintiff entered into various agreements with defendants, including the limited liability company agreement at issue in this case. Plaintiff alleges that he did not receive the payments to which he was entitled under this agreement and that he was assigned excess income for tax purposes in violation of the agreement. Plaintiff also seeks a declaration of his right under the agreement to receive certain payments in the future and a declaration that his formation of an investment fund did not violate the terms of the agreement. In addition, plaintiff brings claims for tortious interference with contract, tortious interference with prospective economic advantage, breach of the implied covenant of good faith and fair dealing, conversion, unjust enrichment, and civil conspiracy. | record as an activist shareholder in the United States, and Niedermeyer had successfully invested in Japanese companies for many years.. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 12,
+      "notes": "DE. Returned search results often ignored the annual date bounds. Sample titles: record as an activist shareholder in the United States, and Niedermeyer had successfully invested in Japanese companies for many years. | DocuSign Envelope ID: D1BC10B4-5584-430D-8086-134726591636 | Plaintiff’s primary claim in this case is that he is owed money pursuant to a limited liability company agreement. From around 2002 to 2006, plaintiff served as an investment adviser for a group of entities that invested in publicly traded Japanese corporations. As part of this arrangement, plaintiff entered into various agreements with defendants, including the limited liability company agreement at issue in this case. Plaintiff alleges that he did not receive the payments to which he was entitled under this agreement and that he was assigned excess income for tax purposes in violation of the agreement. Plaintiff also seeks a declaration of his right under the agreement to receive certain payments in the future and a declaration that his formation of an investment fund did not violate the terms of the agreement. In addition, plaintiff brings claims for tortious interference with contract, tortious interference with prospective economic advantage, breach of the implied covenant of good faith and fair dealing, conversion, unjust enrichment, and civil conspiracy.. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 10,
+      "notes": "DE. Returned search results often ignored the annual date bounds. Sample titles: DocuSign Envelope ID: D1BC10B4-5584-430D-8086-134726591636 | record as an activist shareholder in the United States, and Niedermeyer had successfully invested in Japanese companies for many years. | Plaintiff’s primary claim in this case is that he is owed money pursuant to a limited liability company agreement. From around 2002 to 2006, plaintiff served as an investment adviser for a group of entities that invested in publicly traded Japanese corporations. As part of this arrangement, plaintiff entered into various agreements with defendants, including the limited liability company agreement at issue in this case. Plaintiff alleges that he did not receive the payments to which he was entitled under this agreement and that he was assigned excess income for tax purposes in violation of the agreement. Plaintiff also seeks a declaration of his right under the agreement to receive certain payments in the future and a declaration that his formation of an investment fund did not violate the terms of the agreement. In addition, plaintiff brings claims for tortious interference with contract, tortious interference with prospective economic advantage, breach of the implied covenant of good faith and fair dealing, conversion, unjust enrichment, and civil conspiracy.. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 11,
+      "notes": "DE. Returned search results often ignored the annual date bounds. Sample titles: DocuSign Envelope ID: D1BC10B4-5584-430D-8086-134726591636 | Plaintiff’s primary claim in this case is that he is owed money pursuant to a limited liability company agreement. From around 2002 to 2006, plaintiff served as an investment adviser for a group of entities that invested in publicly traded Japanese corporations. As part of this arrangement, plaintiff entered into various agreements with defendants, including the limited liability company agreement at issue in this case. Plaintiff alleges that he did not receive the payments to which he was entitled under this agreement and that he was assigned excess income for tax purposes in violation of the agreement. Plaintiff also seeks a declaration of his right under the agreement to receive certain payments in the future and a declaration that his formation of an investment fund did not violate the terms of the agreement. In addition, plaintiff brings claims for tortious interference with contract, tortious interference with prospective economic advantage, breach of the implied covenant of good faith and fair dealing, conversion, unjust enrichment, and civil conspiracy. | record as an activist shareholder in the United States, and Niedermeyer had successfully invested in Japanese companies for many years.. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:delaware.gov OR site:choosedelaware.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 12,
+      "notes": "DE. Returned search results often ignored the annual date bounds. Sample titles: record as an activist shareholder in the United States, and Niedermeyer had successfully invested in Japanese companies for many years. | Plaintiff’s primary claim in this case is that he is owed money pursuant to a limited liability company agreement. From around 2002 to 2006, plaintiff served as an investment adviser for a group of entities that invested in publicly traded Japanese corporations. As part of this arrangement, plaintiff entered into various agreements with defendants, including the limited liability company agreement at issue in this case. Plaintiff alleges that he did not receive the payments to which he was entitled under this agreement and that he was assigned excess income for tax purposes in violation of the agreement. Plaintiff also seeks a declaration of his right under the agreement to receive certain payments in the future and a declaration that his formation of an investment fund did not violate the terms of the agreement. In addition, plaintiff brings claims for tortious interference with contract, tortious interference with prospective economic advantage, breach of the implied covenant of good faith and fair dealing, conversion, unjust enrichment, and civil conspiracy. | ### A. The Formation Of Paradigm. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 18,
+      "notes": "MD. Returned search results often ignored the annual date bounds. Sample titles: Samsung Biologics | Maryland Department of Commerce | 6. Department of Commerce staff attended the Shimadzu Scientific Instruments ribbon cutting for their new R&D Center. This is a foreign direct investment from Japan. | News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 18,
+      "notes": "MD. Returned search results often ignored the annual date bounds. Sample titles: Samsung Biologics | Maryland Department of Commerce | News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland | MMP Mtg Minutes June 11, 2024. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 18,
+      "notes": "MD. Returned search results often ignored the annual date bounds. Sample titles: Samsung Biologics | Maryland Department of Commerce | 6. Department of Commerce staff attended the Shimadzu Scientific Instruments ribbon cutting for their new R&D Center. This is a foreign direct investment from Japan. | News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 18,
+      "notes": "MD. Returned search results often ignored the annual date bounds. Sample titles: Samsung Biologics | Maryland Department of Commerce | 6. Department of Commerce staff attended the Shimadzu Scientific Instruments ribbon cutting for their new R&D Center. This is a foreign direct investment from Japan. | News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:maryland.gov) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 18,
+      "notes": "MD. Returned search results often ignored the annual date bounds. Sample titles: Samsung Biologics | Maryland Department of Commerce | MMP Mtg Minutes June 11, 2024 | News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2013-12-31 before:2015-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2014-12-31 before:2016-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2015-12-31 before:2017-01-01",
+      "date_range": "2014–2016",
+      "result_count": 10,
+      "notes": "DC. Returned search results often ignored the annual date bounds. Sample titles: GOVERNMENT OF THE DISTRICT OF COLUMBIA | ALCOHOLIC BEVERAGE REGULATION ADMINISTRATION | # LICENSING ADMINISTRATIVE DOCKET. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2016-12-31 before:2018-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2017-12-31 before:2019-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2018-12-31 before:2020-01-01",
+      "date_range": "2017–2019",
+      "result_count": 10,
+      "notes": "DC. Returned search results often ignored the annual date bounds. Sample titles: GOVERNMENT OF THE DISTRICT OF COLUMBIA | ALCOHOLIC BEVERAGE REGULATION ADMINISTRATION | # LICENSING ADMINISTRATIVE DOCKET. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2019-12-31 before:2021-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2020-12-31 before:2022-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2021-12-31 before:2023-01-01",
+      "date_range": "2020–2022",
+      "result_count": 10,
+      "notes": "DC. Returned search results often ignored the annual date bounds. Sample titles: GOVERNMENT OF THE DISTRICT OF COLUMBIA | ALCOHOLIC BEVERAGE REGULATION ADMINISTRATION | # LICENSING ADMINISTRATIVE DOCKET. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2022-12-31 before:2024-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2023-12-31 before:2025-01-01\n(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2024-12-31 before:2026-01-01",
+      "date_range": "2023–2025",
+      "result_count": 9,
+      "notes": "DC. Returned search results often ignored the annual date bounds. Sample titles: GOVERNMENT OF THE DISTRICT OF COLUMBIA | Extended Hours Eligible Establishments | ALCOHOL LICENSE ROSTER | NOVEMBER 2026. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Annual state archive query batch",
+      "query_or_url": "(site:dc.gov OR site:wdcep.com) (\"Japanese\" OR \"Japan\") (\"investment\" OR \"expand\" OR \"new facility\") after:2025-12-31 before:2026-11-28",
+      "date_range": "2026–2026",
+      "result_count": 8,
+      "notes": "DC. Returned search results often ignored the annual date bounds. Sample titles: GOVERNMENT OF THE DISTRICT OF COLUMBIA | 2025 ANNUAL REPORT Government of the District of Columbia 401(a) & 457(b) | ALCOHOL LICENSE ROSTER | NOVEMBER 2026. Direct archive enumeration remains unverified."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "55 Hudson Yards Mitsui December 2014 92.09 stake announced $1.4 billion 2014 Real Deal January 2015",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: $454,140,000 Hudson Yards Infrastructure Corporation, Hudson Yards Revenue Bonds, Fiscal 2022 Series A (Green Bonds) | Mitsui Fudosan America | 55 Hudson Yards New York | 55 Hudson Yards NYC | Mitsui Fudosan Hudson Yards."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Japan factory NY investment Japanese millions site:esd.ny.gov OR site:governor.ny.gov Japan Japanese Sumitomo Asahi Toppan Canon Hamamatsu 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 12,
+      "notes": "Leading results: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and SCREEN to Strengthen U.S. and Japan Semiconductor R&D Collaboration | Governor Kathy Hochul | New York State | END OF SESSION REPORT | Governor Hochul Celebrates Official Opening of Major New R&D Center at NY Creates’ Albany Nanotech Complex | Governor Kathy Hochul | New York State."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "New York japanese company expansion $ million Japanese parent plant New York 2014..2026 Tonawanda Toppan Asahi Ajinomoto Marubeni",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Leading results: About Us | TOPPAN USA Inc. | Governor Hochul Celebrates Groundbreaking for IMA Life North America, Inc’s $30 Million Expansion Project in Tonawanda | Governor Kathy Hochul | New York State | Consulate-General of Japan in Atlanta."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:pa.gov Japanese Japan million Japanese investment steel facility factory 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 15,
+      "notes": "Leading results: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | Creating Jobs: Gov Shapiro Secures $20.3 Million Investment from Mitsubishi | Commonwealth of Pennsylvania | Creating Jobs in Berks County: Governor Shapiro Secures $20.3 Million Investment from Mitsubishi Chemical Advanced Materials to Expand Operations, Creating 42 New Jobs - PA Department of Community & Economic Development."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:mass.gov Japan Japanese million investment Japanese facility Boston 2014..2026 Olympus Takeda Fujifilm",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: EDIP Funds Awarded in 2019 | Mass.gov | EDIP Incentives Awarded in 2026 | Mass.gov | Medical Device Company to Pay Massachusetts $1.9 Million Over Claims of Illegal Kickbacks to Health Care Providers | Mass.gov."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:njeda.gov OR site:nj.gov Japanese Japan investment million facility company 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: APPENDIX A (CONTINUED) | Proposed add-on Investment in Asian Century Quest Fund (QP), LP Fund | Oncology Therapies Manufacturer Approved for NJEDA Next New Jersey Manufacturing Award - NJEDA."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:portal.ct.gov Japan Japanese investment millions facility factory 2014..2026 Japan",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: FY 2023 Economic Report of the Governor | Economic Report of the Governor | Gov. Malloy: New Distribution Center in Windsor will Create 200 Jobs."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:commerceri.com OR site:ri.gov Japan Japanese invest Toray million expansion 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Microsoft Word - 2014 Year-End Text FINAL (PUC 5-1-15).docx | Rhode Island PUC | # Profile of Toray."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:vermont.gov Japan Japanese million investment company manufacturing Vermont 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: # VERMONT EMPLOYMENT GROWTH INCENTIVE | Economic Impact-Vermont Brewers Association-112415 | <visual_element id=\"e1\">."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:nh.gov OR site:nheconomy.com Japan Japanese million factory manufacturing expansion 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: # The impact on GDP from the hiring of Advanced Manufacturing workers in the Lakes Region | NH Welcomes Vicor Corporation, Strengthening Advanced Manufacturing - NH Economy | Outbound Advanced Manufacturing FDI from the US, 2018-2023, by Region."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:maine.gov Japan Japanese million investment factory offshore wind Diamond 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Leading results: FY25-26 Multimodal Project Discretionary Grant Program | November 18, 2021 | RFP PROCEDURES MANUAL – EXHIBIT 7."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:delaware.gov OR site:choosedelaware.com Japan Japanese investment million Fujifilm factory 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: CDF Minutes | Coastal Zone Act Permit: FujiFilm - DNREC | FujiFilm CZA-441M-1."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:maryland.gov Japan Japanese investment million factory Maryland 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 15,
+      "notes": "Leading results: News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland | Maryland and Japan renew economic partnership | Maryland, and how the Moore-Miller administration will continue to support the relationship between Maryland and Japanese businesses.."
+    },
+    {
+      "avenue": "State archive discovery",
+      "query_or_url": "site:dc.gov Japan Japanese investment million real estate Washington 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Washington, DC Development Report | Washington, DC: | Washington, DC:."
+    },
+    {
+      "avenue": "Japanese-language disclosures and press",
+      "query_or_url": "米国 新工場 出資 設備投資 ペンシルベニア ニューヨーク ニュージャージー マサチューセッツ 適時開示",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 11,
+      "notes": "Leading results: USスチールがモンバレー製鉄所における30億ドルの新熱延設備投資を決定 | 日本製鉄株式会社 | 日本企業が関わるエネルギー関連プロジェクト(76) | 日立エナジー、米国での変圧器生産強化に向けて5億2,800万米ドルを投じ、ミシシッピ州に新工場を建設：日立."
+    },
+    {
+      "avenue": "Japanese-language disclosures and press",
+      "query_or_url": "米国 新工場 出資 設備投資 コネチカット ロードアイランド デラウェア メリーランド メイン バーモント ニューハンプシャー 買収 適時開示",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 10,
+      "notes": "Leading results: 持分 | 戦略（2） 海外事業の深化・拡充　U.S. Steel買収 | 日立レール、米メリーランド州に新工場開設、500人超の雇用創出(米国) | ビジネス短信 ―ジェトロの海外ニュース - ジェトロ."
+    },
+    {
+      "avenue": "JETRO announcements",
+      "query_or_url": "site:jetro.go.jp 米国 ニューヨーク ペンシルベニア マサチューセッツ 日系 投資 新工場",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 11,
+      "notes": "Leading results: 米国の貿易投資年報 | 米国 - 北米 - 国・地域別に見る - ジェトロ | 米国の貿易投資年報 | 米国 - 北米 - 国・地域別に見る - ジェトロ | ジェトロ、ライフサイエンス分野特化のビジネスミッションを米ペンシルベニア州に派遣(日本、米国) | ビジネス短信 ―ジェトロの海外ニュース - ジェトロ."
+    },
+    {
+      "avenue": "SelectUSA announcements and state fact sheets",
+      "query_or_url": "site:trade.gov SelectUSA Japanese investment New York Pennsylvania Massachusetts Connecticut Rhode Island Delaware Maryland",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Foreign Direct Investments (FDI): Japan | SelectUSA State Fact Sheets | Foreign Direct Investments (FDI): Delaware."
+    },
+    {
+      "avenue": "Japan and Tokyo state investment offices",
+      "query_or_url": "New York Pennsylvania Massachusetts New Jersey Maryland Japan Tokyo office investment Japanese companies state economic development",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Investment in Pennsylvania | Investment in Pennsylvania | Japan and PA Connections  |."
+    },
+    {
+      "avenue": "Wire and financial press",
+      "query_or_url": "Reuters Bloomberg Nikkei Asia AP Japanese investment Massachusetts New York New Jersey Pennsylvania factory real estate investment",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: US, Japan eye $13 billion Japan Display plant as part of investment package, Nikkei Asia reports By Reuters | Japan to invest up to $21 billion in two U.S. chip factories to be run by GlobalFoundries - The Japan Times | US, Japan eye $13 billion Japan Display plant as part of investment package, Nikkei Asia reports | MarketScreener."
+    },
+    {
+      "avenue": "Trade and site-selection press",
+      "query_or_url": "Area Development Site Selection Japanese investment New York Pennsylvania Massachusetts Maryland New Jersey Rhode Island facility expansion",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: 2023 SelectUSA Investor Guide | # SITE SELECTION | # SITE SELECTION."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Hitachi Rail Hagerstown $70 million first announcement March 2022 Maryland 2025 opens 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 23,
+      "notes": "Leading results: Hitachi Rail | Maryland Department of Commerce | Hitachi Rail announces location for new $70M factory to build railcars for the Washington metro region : Hitachi Global | Hitachi Rail announces location for new $70M factory to build railcars for the Washington metro region: Hitachi Global."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsubishi Electric Power Products Pennsylvania $86 million 2024 switchgear New Galilee groundbreaking 2025 opens 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 22,
+      "notes": "Leading results: Shapiro Administration Invests More Than $6.7 Million to Support Mitsubishi Electric Power Products, Inc.’s Expansion in Pennsylvania, Creating 200 New Jobs in the Pittsburgh Region - PA Department of Community & Economic Development | <visual_element id=\"e1\"> | Creating Jobs and Economic Growth: Shapiro Administration Invests in New Mitsubishi Electric Power Products Factory in Beaver County to Expand Energy Manufacturing Sector - PA Department of Community & Economic Development."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "NY Creates SCREEN $75 million strategic partnership 2026 joint company Japanese investment split official independent Reuters",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: Governor Hochul Announces $75 Million Strategic Partnership Between NY Creates and Screen to Strengthen u.s. And Japan Semiconductor R&D Collaboration – NY Creates | NY Creates, Japanese semiconductor company agree to $75 million deal | Semiconductor Manufacturing Project to be Implemented under the Japan-U.S. Strategic Investment Initiative | Ministry of Foreign Affairs of Japan."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsui Fudosan 55 Hudson Yards \"$1.4 billion\" 92 completion 2018",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 20,
+      "notes": "Leading results:  |  | ."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Fujifilm $76 million CABIM Waltham Watertown Boston 2021 equity stake funding fifth company facility 2022",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 21,
+      "notes": "Leading results: Fujifilm and the Center for Advanced Biological Innovation and Manufacturing Announce $76M in Funding for Manufacturing and Innovation Center - FUJIFILM Biotechnologies | CABIM secures $76M in funding for manufacturing and innovation center - Media Relations | Fujifilm Biotech Arm Ups Investment in Boston Area – ISPE Boston."
+    },
+    {
+      "avenue": "Japanese-language real estate disclosures",
+      "query_or_url": "site:mitsuifudosan.co.jp OR site:mec.co.jp OR site:sumitomocorp.com ニューヨーク ボストン ニュージャージー 米国 共同事業 不動産 総事業費",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: 2025年度第1四半期決算 IR Data Book | 2026年度第2四半期決算 IR Data Book | 三井不動産 | ニューヨーク・マンハッタンにおける大規模複合開発「50ハドソンヤード」竣工."
+    },
+    {
+      "avenue": "SEC EDGAR filings",
+      "query_or_url": "site:sec.gov/Archives/edgar/data (DEFM14A OR 8-K) Nippon Steel Otsuka Jnana Astellas Iveric OnLogic Japan",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Leading results: DEFM14A | EDGAR Filing Documents for 0001193125-25-242494 | DEFM14A."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "FRED DEXJPUS 2023-06-26 exchange rate June 26 2023 143. dollar Japan H.10 Mori",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: DEXJPUS: Historical Observations, Page 9 - Equibles | Foreign Exchange Rates - H.10 | Foreign Exchange Rates - H.10."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "site:ussteel.com $2.4 billion Mon Valley 2025 November Pennsylvania commitment slag recycler $100 million",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 16,
+      "notes": "Leading results: U. S. Steel Q2 2026 Earnings Presentation | Progress Overview - www.ussteel.com | U. S. Steel Q4 and FY 2025 Earnings Presentation."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Nippon Steel August 29 2024 $1 billion Mon Valley Reuters Pittsburgh original commitment",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 30,
+      "notes": "Leading results: Nippon Steel Announces Transformative Investments at U. S. Steel’s Mon Valley Works and Gary Works | Nippon Steel makes $1 billion commitment to Mon Valley plants; USW unswayed | Pittsburgh Post-Gazette | USS_MonValleyWorks_Pennsylvania_V1.6_06052026."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "November 2026 U.S. Steel Braddock new hot strip mill land clearing Nippon steel construction November 19",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 28,
+      "notes": "Leading results: # Overseas Steel Business | Q3 2026 Earnings Presentation | U. S. Steel Board Approves Nearly $3 Billion Investment for New Hot Strip Mill at Mon Valley Works | Nippon Steel Corporation."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Hitachi Rail opens Hagerstown factory September 2025 official Hitachi $100 million 2025 grand opening",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 23,
+      "notes": "Leading results: Hitachi Rail opens lighthouse digital factory in the US : Hitachi Global | Hitachi Rail opens lighthouse digital factory in the US | Hitachi Rail Digital Rail Factory Grand Opening to Create More than 500 Direct Advanced Manufacturing Jobs in Maryland | The Office of Governor Wes Moore."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsubishi Rockefeller 600 Fifth Washington DC 600 5th project cost $ million 2023 2026 MetLife",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: <visual_element id=\"e1\"> | Page shows | District of Columbia Annual Comprehensive Financial Report 2025."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsubishi Estate Rockefeller Group New York New Jersey Pennsylvania $ million development affordable warehouse 2014..2026 project",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 28,
+      "notes": "Leading results: Rockefeller Group and MBK Real Estate to Develop 2 Million-SF Logistics Park in Central Pennsylvania - Rockefeller Group | New York Life Real Estate Investors Provides Loan for Rockefeller Group/PCCP Industrial Project in Philadelphia - Rockefeller Group | U.S. Business | Mitsubishi Estate."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mori Building One Vanderbilt 11 percent 2024 4.7 billion purchase $300 million sec 2024 Mori 346 Madison",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results:  |  | # Highlights from 2024."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Pennsylvania Japanese investment Itochu Mitsubishi Westinghouse Hitachi Daikin Komatsu SMC $ million factory Pennsylvania 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 25,
+      "notes": "Leading results: Investment in Pennsylvania | Investment in Pennsylvania | Hitachi Energy boosts Pennsylvania investments to more than $70 million."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Maryland Japanese invest Otsuka Eisai United Foods Hitachi Fuji $ million manufacturing factory expansion Maryland 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: News, Events & Documents Governor Larry Hogan Announces Shimadzu Corp. To Open Innovation Center In Maryland | United Foods International | Maryland Department of Commerce | Full Remarks: Governor Larry Hogan Announces Cancer Diagnosis."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "New York Japanese invest factory $ million manufacturing New York Japanese Canon Nikon Fujifilm Denso 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 24,
+      "notes": "Leading results: Camera rumors in 2026: What cameras are coming, officially and otherwise! | Capital Expenditure | M&A/Capital Expenditure | Performance/Financial Information | Investor Relations | FUJIFILM Holdings | Crossing the globe for sure growth | The Japan Times."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "New Hampshire Japan investment factory $ million Hitachi Fujifilm Freudenberg 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 26,
+      "notes": "Leading results: # Key Topics for Q2 FY2026 | Capital Expenditure | M&A/Capital Expenditure | Performance/Financial Information | Investor Relations | FUJIFILM Holdings | Outbound Advanced Manufacturing investments from New Hampshire companies to eight foreign countries totaled $81.9 million from January 2018 through August 2023. This was slightly higher than FDI into New Hampshire, and it created an estimated 458 jobs in the receiving countries.."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Astellas Westborough 80 million Institute regenerative medicine 9 Technology Drive announced 2017 2018 opens status closed 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 16,
+      "notes": "Leading results: Director of the Massachusetts Office of Business Development | EDIP Funds Awarded in 2017 | Mass.gov | KM_654e-20171115133707."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mori Trust Alexandria Watertown 2023 2024 $ million laboratory joint venture 421 Arsenal",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: April 12, 2023 | Mori Trust Acquires Partial Interest in Overseas Life Science Development Project for the First Time 15 Necco Street, Boston, Massachusetts | MORI TRUST｜Create the Future | Document."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Hitachi Energy Mount Pleasant Pennsylvania 60 million 2024 70 million 2025 groundbreaking expansion 2026 site",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 23,
+      "notes": "Leading results: Hitachi Energy boosts Pennsylvania investments to more than $70 million | Hitachi Energy bolsters manufacturing capacity in North America with additional investments of over $155 million USD [Hitachi Energy Ltd.] : Hitachi Global | Hitachi Energy bolsters manufacturing capacity in North America with additional investments of over $155 million USD."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Fujifilm New Castle second RxD facility 2023 Delaware hearing officer 28 million commissioned operations second site",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Leading results: # HEARING OFFICER’S REPORT | **STATE OF DELAWARE** | EHS Committee Meeting."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsubishi Electric opens New Galilee plant October 2026 Mitsubishi press release",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 19,
+      "notes": "Leading results: Mitsubishi Electric opens $86M switchgear plant in New Galilee - Pittsburgh Business Times | Mitsubishi Electric Power Products, Inc. Celebrates Opening of Advanced Switchgear Factory in Western Pennsylvania | Nasdaq | Mitsubishi Electric Power Products (MEPPI) in New Galilee, Pennsylvania: 200 jobs, status and timeline | Groundwork."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "site:ussteel.com \"new era of steelmaking\" \"slag\" Mon Valley 2025 press release",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 3,
+      "notes": "Leading results: U. S. STEEL UNVEILS NEW ERA OF GROWTH - www.ussteel.com | Progress Overview - www.ussteel.com | Progress Overview - www.ussteel.com."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Astellas Westborough $80 million facility 2017 December Astellas Institute 9 Technology AIRM auction closes 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 15,
+      "notes": "Leading results: Director of the Massachusetts Office of Business Development | EDIP Funds Awarded in 2017 | Mass.gov | AIRM Auction | Heritage Global Partners."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "15 Necco Mori 2023 Alexandria 49.9 percent $ million 2024 opens Boston SEC gross valuation 2023",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: 1Q23 EX 99.1 SUPP | 2023 PERFORMANCE | Alexandria Real Estate Equities, Inc. Reports:."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsui Fudosan Mitsubishi Estate U.S. New York Boston real estate Japanese $ million project 2014..2026 527 Madison 2 Grand Central 1251 Avenue",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 21,
+      "notes": "Leading results: MITSUI FUDOSAN | MAJOR PROPERTIES | Mitsui Fudosan | Our Business | Neighborhood Creation | Outside Japan | Western."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Japan Orix Tokyo Tatemono Sumitomo Mitsui Nomura Daiwa House real estate $ million New York Jersey Boston acquisition logistics 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 20,
+      "notes": "Leading results: ORIX JREIT Inc. | ORIX JREIT Inc. | The Asian Real Estate Market 2015."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Hitachi Energy Mount Pleasant $70 million high voltage facility status 2026 opens 2026 2025 expansion Pittsburgh",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 22,
+      "notes": "Leading results: Hitachi Energy boosts Pennsylvania investments to more than $70 million | Gov Shapiro Investment Hitachi Energy Create Jobs Econ Growth Westmoreland Co | Commonwealth of Pennsylvania | Governor Shapiro Announces Key Investment in Hitachi Energy to Create Jobs and Economic Growth in Westmoreland County - PA Department of Community & Economic Development."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsubishi RWE Aqua Ventus \"paused\" 2025 2026 Monhegan permit termination power contract September 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 17,
+      "notes": "Leading results: Global Offshore Wind Project Tracker | Docket No. 2022-00100 | EA-2049: University of Maine’s New England Aqua Ventus I, An Offshore Wind Advanced Technology Demonstration Project, Offshore Monhegan Island in the Gulf of Maine | Department of Energy."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "New Jersey Japanese investment \"$\" million \"investment\" manufacturing factory Japan Takasago Kose Nichirei Ajinomoto Morinaga Daiichi Sankyo New Jersey 2014..2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "No source-bearing results returned."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Eisai Baltimore 2025 40,080 manufacturing facility \"$\" million cost project",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "No source-bearing results returned."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Japan GlobalFoundries 11.5 billion New York 2026 investment loans equity Japan Commerce October 15",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 27,
+      "notes": "Leading results: GlobalFoundries selected to operate two new semiconductor fabs in New York under landmark U.S.-Japan initiative | GlobalFoundries | Japan to invest up to $21 billion in two GlobalFoundries chip factories in New York By Reuters | Form 6-K for Globalfoundries INC filed 10/14/2026."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "\"129 million\" Sumitomo Rubber Tonawanda \"2022\" 2017 2021 Erie county phase II 129.6",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 21,
+      "notes": "Leading results: Sumitomo Rubber announces immediate closure of Tonawanda plant | Buffalo Toronto Public Media | Sumitomo Rubber closing western New York tire plant and cutting 1,550 jobs | $1 Million in Energy Efficiency Incentives Provided to Tonawanda Tire Manufacturer | National Grid."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "site:astellas.com Westborough Astellas Institute regenerative medicine facility opening 2020 move 2018 closed 2026",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Press Release | PROGRESS IN | Press Release."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mori Building 346 Madison 2026 49.9 million press SL Green amount equity acquisition",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 23,
+      "notes": "Leading results: SL Green and Mori Building Co., Ltd. Form Joint Venture for New Development at 346 Madison Avenue | SL Green Realty Corp. | Mori Building Announces First U.S. Development Project, Partners with SL Green on 346 Madison Avenue in New York City | News Releases | Press Room | Mori Building Co., Ltd. | Form 10-Q for SL Green Realty Corp filed 11/05/2026."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "\"600 Fifth\" Rockefeller Washington \"$\" million renovation project government building 600 5th street MetLife 2023",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "No source-bearing results returned."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Shimizu 535 545 Boylston 148 million January 2022 DLA Piper CoStar 535 Boylston",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: DLA Piper represents Shimizu Realty Development (U.S.A.), Inc. in its US$148 million acquisition of 535-545 Boylston Street in Boston’s Back Bay neighborhood | DLA Piper | Capital Security Advisors, Brickman Associates, and Shimizu Jointly Acquire Two Office Buildings in Boston | Company Information | Shimizu Corporation | 米国ボストンの賃貸オフィスビル2棟を共同取得 | 企業情報 | 清水建設."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Mitsui Fudosan New York $ million 2014 2015 2016 2017 2018 2019 2020 2021 2022 residential 527 Madison 160 Madison 525 W 52 50th",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: <4D6963726F736F667420506F776572506F696E74202D20819A31363032938A8E9189C690E096BE8E9197BF28826429> | <4D6963726F736F667420506F776572506F696E74202D2031363035938A8E9189C690E096BE8E9197BF288264295B93C782DD8EE682E890EA97705D> | Mitsui Fudosan | Corporate Information | News Releases."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Japanese property buy development investment 50 million Connecticut Delaware Japanese company real estate Mitsui Mori Marubeni Mitsubishi",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 18,
+      "notes": "Leading results: Restrictions on foreign investment in Japan - DLA Piper REALWORLD | Overseas Real Estate | Business Details | MORI TRUST | Create the Future | About | Mitsui Fudosan America."
+    },
+    {
+      "avenue": "Candidate or industry search",
+      "query_or_url": "Toray Plastics Rhode Island \"$\" investment new line project North Kingstown Toray Plastics film expansion value site:toraytpa.com OR site:pbn.com",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 0,
+      "notes": "No source-bearing results returned."
+    },
+    {
+      "avenue": "Cutoff status follow-up",
+      "query_or_url": "Aqua Ventus Monhegan Maine power purchase agreement and federal environmental assessment; Fujifilm Delaware Project Maxwell construction and commissioning",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": null,
+      "notes": "Delaware permit materials and contractor describe the named expansion. No confirmed commissioning date was found. Search also located offshore trackers and alternative Maine research array material without a dated cutoff status for the Monhegan demonstrator."
+    },
+    {
+      "avenue": "HTTP verification",
+      "query_or_url": "Direct GET on 76 distinct ledger sources",
+      "date_range": "2014-01-01 to 2026-11-27",
+      "result_count": 76,
+      "notes": "Direct requests returned successful status for 62 URLs. The remaining requests were refused or timed out in the direct client; indexed web copies were used when they loaded. Refused requests included the SEC and investor relations hosts."
+    }
+  ],
+  "open_questions": [
+    "Archive completeness. Year-bounded search queries often returned the same results across date ranges. Manual traversal of historical governor, economic-development and Japan office archives is still needed. New Jersey commercial property and private investment near the threshold are particularly likely coverage gaps.",
+    "Mon Valley allocation. The 2024 $1 billion pledge, 2025 $2.4 billion regional commitment, 2026 modeling range of $2–$2.5 billion and latest near-$3 billion hot strip mill approval overlap. The separately budgeted $100 million slag project is counted alongside the latest hot strip mill. Spend and any other components of the broad commitment remain unverified.",
+    "Cutoff status and spend. Maine Aqua Ventus’s current implementation and Delaware FUJIFILM’s second plant commissioning lack conclusive dated evidence. Tonawanda and Astellas equipment investments have later shutdown or auction evidence and remain in historical totals. Do not infer amount spent from announced budgets.",
+    "Real estate. Some sources provide gross property valuation and debt or net proceeds without gross equity consideration. The 245 Park amount is the Japanese investor’s disclosed purchase-and-renovation program. One Vanderbilt uses net transaction proceeds as a proxy. Additional records could emerge from reviewing local deeds and securities filings.",
+    "Sources. Some state pages redirect to generic press rooms; official archive and alternative reports are used where available. The original Portland Press Herald Aqua Ventus report returned HTTP 403, and The Japan Times October 2026 report returned HTTP 402. Pennsylvania permitting and first disclosure of several private transactions could be verified more deeply."
+  ]
+}
