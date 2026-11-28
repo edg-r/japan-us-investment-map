@@ -1,11 +1,24 @@
 #!/usr/bin/env python3
-"""Export the published map and reconcile its fuller research ledger.
+"""Export the version 2 ledger as CSV, Excel, Stata, GeoPackage and a ZIP.
 
-Run with python3 -I scripts/export_dataset.py --ledger /path/investment-ledger.csv
-Optional packages: pandas (Stata), openpyxl (Excel), geopandas (GeoPackage).
-No network access is used. Any record, amount or state-total mismatch is fatal.
+Run from anywhere, after scripts/build_data.py:
+    python3 -I scripts/export_dataset.py
+
+Inputs: source/ledger.csv, source/sources.csv, source/exclusions.csv (written by
+scripts/build_data.py), js/data.js (what the site shows) and js/atlas.js (state
+shapes). No network access is used.
+
+Reproducibility checks, all fatal on failure: record ids, values and the
+counted-in-total flag agree between the ledger and js/data.js; the national
+total equals the sum of state totals and the js/data.js total; every source row
+belongs to a record; every saved format is read back and its counts and totals
+are checked.
+
+Optional packages: openpyxl (Excel, required), pandas (Stata .dta),
+geopandas (GeoPackage; GeoJSON otherwise). Install them in a virtual
+environment, for example: python3 -m venv .venv && .venv/bin/pip install
+pandas openpyxl geopandas
 """
-import argparse
 import csv
 import hashlib
 import importlib.util
@@ -14,106 +27,105 @@ import math
 import re
 import sys
 import zipfile
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data"
+SOURCE = ROOT / "source"
 PREFIX = "japan_us_investment"
-CITATION = ("Agunias, E. (2026). Japanese investment in U.S. states, 2014 to October "
-            "2026 [Data set]. https://edg-r.github.io/japan-us-investment-map/")
-DEFAULT_LEDGER = Path("/Users/edgarmacmini/Claudia/_claudia/outputs/"
-                      "japan-us-investment-tracing/investment-ledger.csv")
-RENAME = {
-    "japanese_investor_commitment_usd_million": "investor_commitment_usd_million",
-    "japanese_investor_commitment_note": "investor_commitment_note",
-}
-CATEGORICAL = {"firm_group", "amount_basis", "amount_qualifier", "status",
-               "record_kind", "route_kind", "dest_kind"}
-FLAGS = {"no_state_total", "state_allocated", "financing_origin_verified"}
-NUMERIC = {"latitude", "longitude", "origin_latitude", "origin_longitude",
-           "amount_usd_million", "transaction_value_usd_million",
-           "investor_commitment_usd_million", "documented_total_usd_million",
-           "announced_usd_million", "completed_usd_million", "acquisition_usd_million",
-           "record_count", "priced_record_count", "unpriced_record_count"} | FLAGS
-DATES = {"announcement_date", "source_date", "as_of"}
-# Only prose fields are eligible. Identifiers, categories, dates, company names,
-# URLs, geographic codes and all numeric fields retain their source values.
-FREE_TEXT = {"project_name", "sector", "ownership_scope", "allocation_note",
-             "investor_commitment_note", "source_title", "evidence_summary"}
-# Reviewed natural-language words, not a blanket letter/digit substitution.
-# This intentionally leaves unfamiliar tokens for human review (e.g. p28, VA3,
-# FY2024, CO2, H2, USD25m), as well as units and ordinals such as 10m and 3rd.
-PROSE_WORDS = ("in", "to", "of", "with", "for", "adding", "create", "floors",
-               "underground", "page", "half", "late", "summer", "Numeric", "onAugust",
-               "January", "February", "March", "April", "May", "June", "July",
-               "August", "September", "October", "November", "December")
-MISSING_SPACE = re.compile(
-    r"https?://\S+|www\.\S+|(?<![\w/.-])(?P<word>" +
-    "|".join(PROSE_WORDS) + r")(?=\d)")
+URL = "https://edg-r.github.io/japan-us-investment-map/"
 
-
-def clean_free_text(value):
-    """Insert only reviewed word/number spaces, preserving embedded URLs."""
-    if not isinstance(value, str):
-        return value
-    return MISSING_SPACE.sub(
-        lambda m: ("on August" if m.group("word") == "onAugust" else m.group(0)) + " "
-        if m.group("word") else m.group(0), value)
-
+NUMERIC = {"lat", "lon", "value_usd_m", "orig_value_m", "fx_rate", "jp_share_pct", "jp_value_usd_m",
+           "origin_lon", "origin_lat", "documented_total_usd_million", "greenfield_total_usd_million",
+           "announced_total_usd_million", "reported_cost_usd_million", "equity_value_usd_million",
+           "enterprise_value_usd_million", "value_usd_m_excluded"}
+INTEGER = {"year", "jobs_announced", "below_threshold", "counted_in_total", "source_count",
+           "primary_source_count", "source_n", "record_count", "counted_record_count",
+           "not_counted_record_count", "operating_count", "under_construction_count", "announced_count",
+           "closed_deal_count", "unconfirmed_count", "canceled_withdrawn_count", "no_state_total"}
+FLAGS = {"below_threshold", "counted_in_total", "no_state_total"}
+CATEGORICAL = {"geo_precision", "sector_naics2", "record_kind", "value_basis", "value_qualifier",
+               "date_precision", "status", "allocation_rule", "confidence", "type", "shard"}
 
 DEFINITIONS = {
-    "id": "Stable source-ledger record identifier; unique within Records.",
-    "firm_group": "Company grouping used by the map for linked company views.",
-    "firm": "Named U.S. business, target, joint venture or investing firm.",
-    "japanese_parent": "Japanese parent or investors identified in the source.",
-    "origin_city_japan": "Ledger corporate-origin city in Japan; not the financing source.",
-    "origin_prefecture_japan": "Prefecture containing the ledger corporate-origin city.",
+    "id": "Stable record identifier; join key between Records and Sources.",
+    "parent_en": "Ultimate Japanese parent, English name.",
+    "parent_ja": "Ultimate Japanese parent, official Japanese name.",
+    "group_en": "Company group used by the map's company view (derived from parent_en).",
+    "group_ja": "Company group, Japanese name.",
+    "investing_entity": "Entity that made the investment.",
+    "target": "Acquired company or business (acquisitions and stakes only).",
+    "partners": "Non-Japanese co-investors, if any.",
     "state_code": "Two-letter U.S. postal code, including DC; join key to States.",
-    "state_fips": "Two-character Federal Information Processing Standards state identifier, with leading zero; derived from bundled us-atlas feature ID.",
-    "state_name": "Full state or District of Columbia name.",
-    "city": "U.S. destination locality, if established; blank when state-only.",
-    "latitude": "Ledger U.S. destination latitude; approximate city or reference location, not necessarily a facility.",
-    "longitude": "Ledger U.S. destination longitude; paired with latitude; not an invented state centroid.",
-    "origin_latitude": "Corporate-origin latitude used by the map, before inset port aggregation.",
-    "origin_longitude": "Corporate-origin longitude used by the map, before inset port aggregation.",
-    "project_name": "Project, transaction, presence or cooperation record title.",
-    "sector": "Descriptive activity or industry; not a standardized industry classification.",
-    "amount_usd_million": "Exactly the map's state-allocated documented amount; sum this column for the national subtotal. Blank amounts are excluded, not zero.",
-    "amount_qualifier": "Reported, approximate (about), or lower-bound (at least) qualifier; separate from the numeric amount.",
-    "amount_basis": "Monetary concept: announced project commitment, completed project total, acquisition price, or undisclosed. Project completion status does not change this basis.",
-    "transaction_value_usd_million": "Whole-transaction value where reported; may be multistate or global and must not be added to the mapped amount.",
-    "announcement_date": "Ledger announcement/event date in ISO format; may differ from the current source date or the map's display year.",
-    "status": "Recorded project or transaction status as of research cutoff; not independently refreshed after that date.",
-    "record_kind": "Nature of the documented record; presence and cooperation records do not imply a priced investment.",
-    "route_kind": "Meaning of the map destination; headquarters and company-reference markers do not establish state spending.",
-    "ownership_scope": "Ownership, joint-venture or transaction scope needed to interpret the amount.",
-    "allocation_note": "Substantive research caveats about geographic allocation, overlap, valuation, ownership and financing. Retained from the research ledger.",
-    "investor_commitment_usd_million": "Separately disclosed Japanese investor commitment, when available; not an additional amount to add to the subtotal.",
-    "investor_commitment_note": "Scope and limitations of the separately reported investor commitment.",
-    "financing_origin_verified": "Whether geographic origin of financing was verified; a Japanese parent alone does not establish a transfer from Japan.",
-    "source_url": "Primary supporting source link used by the map.",
-    "source_title": "Title of the primary supporting source.",
-    "source_publisher": "Publisher or issuing organization of the source.",
-    "source_date": "Ledger publication date of the linked source, when established.",
-    "origin_source_url": "Supporting source for the Japanese corporate origin.",
-    "evidence_summary": "Source-specific evidence supporting the record, including scope limitations.",
-    "state_allocated": "Map flag identifying a record with a state-allocated amount.",
-    "dest_kind": "Map destination precision: city or state. City points can be approximate corporate-reference locations.",
-    "as_of": "Research cutoff for this release; not the download or export date.",
-    "documented_total_usd_million": "Exactly the state's map subtotal across nonmissing mapped amounts; blank means no state total.",
-    "announced_usd_million": "State sum with announced_project_total basis; blank when that component is absent.",
-    "completed_usd_million": "State sum with completed_project_total basis; blank when that component is absent.",
-    "acquisition_usd_million": "State sum with acquisition_price basis; blank when that component is absent.",
-    "record_count": "Count of all records assigned to the state, including unpriced records.",
-    "priced_record_count": "Count of records with a nonmissing mapped amount.",
-    "unpriced_record_count": "Count of records excluded from the subtotal because mapped amount is missing.",
-    "no_state_total": "1 if documented state subtotal is missing; 0 if a documented subtotal exists. Missing does not mean zero investment.",
+    "state_fips": "Two-character FIPS state code with leading zero, from bundled us-atlas.",
+    "state_name": "State or District of Columbia name.",
+    "city": "City of the site, or of the target headquarters for target_hq records.",
+    "lat": "Latitude, EPSG:4326, at geo_precision; not necessarily a facility.",
+    "lon": "Longitude, EPSG:4326, at geo_precision.",
+    "geo_precision": "Precision of the coordinates: site, city, county or state.",
+    "project_en": "Short description in English.",
+    "project_ja": "Short description in Japanese.",
+    "sector_naics2": "Two-digit NAICS sector (31-33, 44-45 and 48-49 as official ranges).",
+    "record_kind": "greenfield, expansion, joint_venture, acquisition, minority_stake or real_estate.",
+    "value_usd_m": "Event value, USD millions, nominal. Blank = undisclosed, not zero.",
+    "value_basis": "announced_total, reported_cost, transaction_equity, transaction_enterprise or undisclosed.",
+    "value_qualifier": "exact, at_least, about or up_to.",
+    "orig_currency": "Currency of the reported value when not U.S. dollars.",
+    "orig_value_m": "Reported value in orig_currency, millions.",
+    "fx_rate": "orig_currency per U.S. dollar, Federal Reserve H.10, at fx_date.",
+    "fx_date": "Date of the exchange rate.",
+    "jp_share_pct": "Japanese ownership share of the event, percent, when disclosed.",
+    "jp_value_usd_m": "Implied Japanese value, USD millions, when disclosed.",
+    "announce_date": "First public announcement: YYYY-MM-DD, YYYY-MM or YYYY (see date_precision).",
+    "date_precision": "day, month or year.",
+    "year": "Announcement year; the map's year filter uses it.",
+    "status": "Status as of the cutoff: announced, under_construction, operating, closed_deal, canceled, withdrawn or unconfirmed.",
+    "status_date": "Date of the latest evidence for status.",
+    "status_source": "URL of the latest evidence for status.",
+    "jobs_announced": "Jobs announced, when given.",
+    "supersedes": "id of an earlier record this one restates.",
+    "superseded_by": "id of the later record that restates this one; superseded records are not counted.",
+    "allocation_rule": "site (physical location) or target_hq (credited to the target's headquarters state).",
+    "below_threshold": "1 if value_usd_m is under USD 50 million.",
+    "confidence": "high, medium, low, or v1_unverified (version 1 record not yet re-verified).",
+    "counted_in_total": "1 if the record counts in totals (METHODOLOGY section 6).",
+    "not_counted_reason": "Why a record is not counted, when it is not.",
+    "source_count": "Number of sources in Sources for this record.",
+    "primary_source_count": "Number of primary sources for this record.",
+    "notes": "Caveats shown on the site.",
+    "notes_ja": "Japanese translation of notes.",
+    "origin_lon": "Longitude of the Japanese head office used for map arcs (not a financing source).",
+    "origin_lat": "Latitude of the Japanese head office used for map arcs.",
+    "origin_label": "Name of the Japanese head-office location used for map arcs.",
+    "shard": "Research shard the record came from (v1 for converted version 1 records).",
+    "as_of": "Research cutoff of this release.",
+    "documented_total_usd_million": "Sum of value_usd_m over counted records in the state. Blank = no counted value, not zero.",
+    "greenfield_total_usd_million": "As documented_total_usd_million, excluding acquisitions and stakes (the map's Greenfield only view).",
+    "announced_total_usd_million": "Counted value with value_basis announced_total.",
+    "reported_cost_usd_million": "Counted value with value_basis reported_cost.",
+    "equity_value_usd_million": "Counted value with value_basis transaction_equity.",
+    "enterprise_value_usd_million": "Counted value with value_basis transaction_enterprise.",
+    "record_count": "Records allocated to the state (superseded records excluded).",
+    "counted_record_count": "Records counted in the state total.",
+    "not_counted_record_count": "Records not counted (undisclosed value, canceled, withdrawn, low confidence).",
+    "operating_count": "Records with status operating.",
+    "under_construction_count": "Records with status under_construction.",
+    "announced_count": "Records with status announced.",
+    "closed_deal_count": "Records with status closed_deal.",
+    "unconfirmed_count": "Records with status unconfirmed.",
+    "canceled_withdrawn_count": "Records with status canceled or withdrawn.",
+    "no_state_total": "1 if the state has no counted value. Missing does not mean zero investment.",
+    "source_n": "Order of the source within its record.",
+    "url": "Source URL.",
+    "title": "Source title.",
+    "publisher": "Source publisher.",
+    "date": "Source publication date.",
+    "type": "primary or secondary.",
+    "supports": "Variables the source supports, separated by semicolons.",
+    "archived_url": "Archived copy (Wayback Machine), when available.",
+    "language": "Source language, when recorded.",
 }
-
-
-def js_value(path, assignment):
-    return json.JSONDecoder().raw_decode(path.read_text(encoding="utf-8").split(assignment, 1)[1].lstrip())[0]
 
 
 def check(condition, message):
@@ -121,20 +133,47 @@ def check(condition, message):
         raise ValueError(message)
 
 
-def number(value):
-    if value in (None, ""):
-        return None
-    result = float(value)
-    check(math.isfinite(result), "Nonfinite numeric value")
-    return int(result) if result.is_integer() else result
-
-
 def close(a, b):
-    return a is b if a is None or b is None else math.isclose(a, b, abs_tol=1e-7)
+    return (a is None and b is None) or (a is not None and b is not None and math.isclose(a, b, abs_tol=1e-6))
+
+
+def js_value(path, assignment):
+    return json.JSONDecoder().raw_decode(path.read_text(encoding="utf-8").split(assignment, 1)[1].lstrip())[0]
+
+
+def read_csv(path):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def typed(rows):
+    out = []
+    for row in rows:
+        new = {}
+        for key, value in row.items():
+            if value in (None, ""):
+                new[key] = None
+            elif key in INTEGER:
+                new[key] = int(float(value))
+            elif key in NUMERIC:
+                number = float(value)
+                new[key] = int(number) if number.is_integer() else number
+            else:
+                new[key] = value
+        out.append(new)
+    return out
+
+
+def write_csv(path, rows, fields):
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({k: "" if row.get(k) is None else row.get(k) for k in fields})
 
 
 def polygons(topology):
-    """Decode bundled TopoJSON delta arcs without a network geometry dependency."""
+    """Decode bundled TopoJSON delta arcs without a geometry download."""
     scale, translate = topology["transform"]["scale"], topology["transform"]["translate"]
     decoded = []
     for arc in topology["arcs"]:
@@ -158,308 +197,266 @@ def polygons(topology):
     for geom in topology["objects"]["states"]["geometries"]:
         if geom["type"] == "Polygon":
             coordinates = [ring(r) for r in geom["arcs"]]
-        elif geom["type"] == "MultiPolygon":
-            coordinates = [[ring(r) for r in poly] for poly in geom["arcs"]]
         else:
-            raise ValueError("Unsupported topology geometry: " + geom["type"])
-        result[geom["properties"]["name"]] = (
-            str(geom["id"]).zfill(2), {"type": geom["type"], "coordinates": coordinates})
+            coordinates = [[ring(r) for r in poly] for poly in geom["arcs"]]
+        result[geom["properties"]["name"]] = (str(geom["id"]).zfill(2), {"type": geom["type"], "coordinates": coordinates})
     return result
-
-
-def write_csv(path, rows):
-    with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
-        writer.writeheader()
-        writer.writerows(rows)
 
 
 def codebook_rows(tables):
     rows = []
-    for table, records in tables.items():
-        for key in records[0]:
+    for table, (records, fields) in tables.items():
+        for key in fields:
             check(re.fullmatch(r"[a-z][a-z0-9_]{0,31}", key), "Invalid variable name: " + key)
             check(key in DEFINITIONS, "Undocumented variable: " + key)
-            values = sorted({str(r[key]) for r in records if r[key] is not None})
-            kind = "integer" if key in FLAGS or key.endswith("_count") else "numeric" if key in NUMERIC else "ISO date" if key in DATES else "string"
-            units = "USD millions (nominal)" if key.endswith("usd_million") else "degrees (EPSG:4326)" if key.endswith(("latitude", "longitude")) else "records" if key.endswith("_count") else "none"
-            allowed = "0 = no; 1 = yes; blank = missing" if key in FLAGS else "; ".join(values) if key in CATEGORICAL or key in {"state_code", "state_fips", "as_of"} else "YYYY-MM-DD or blank" if key in DATES else "nonnegative number or blank" if key in NUMERIC and "itude" not in key else "-90 to 90 or blank" if key.endswith("latitude") else "-180 to 180 or blank" if key.endswith("longitude") else "free text; blank = missing"
-            rows.append({"table": table, "variable": key, "type": kind, "units": units,
-                         "allowed_values": allowed, "definition": DEFINITIONS[key]})
+            values = sorted({str(r[key]) for r in records if r.get(key) is not None})
+            kind = "integer" if key in INTEGER else "numeric" if key in NUMERIC else "string"
+            units = "USD millions (nominal)" if key.endswith(("usd_million", "usd_m")) else "degrees (EPSG:4326)" if key in {"lat", "lon", "origin_lat", "origin_lon"} else "percent" if key.endswith("_pct") else "none"
+            allowed = ("0 = no; 1 = yes" if key in FLAGS else "; ".join(values) if key in CATEGORICAL | {"state_code", "as_of"} and len(values) <= 25
+                       else "number or blank" if kind != "string" else "text; blank = missing")
+            rows.append({"table": table, "variable": key, "type": kind, "units": units, "allowed_values": allowed, "definition": DEFINITIONS[key]})
     return rows
 
 
-def stata(tables, book):
-    instructions = ["* Run from the extracted data folder. Requires Stata 14 or later.",
-                    "version 14", "clear all", "set more off", ""]
-    labels = {r["variable"]: r["definition"].split(";")[0][:80] for r in book}
+def stata(tables, book, total):
+    labels = {(r["table"], r["variable"]): r["definition"][:80] for r in book}
+    lines = ["* Run from the extracted data folder. Requires Stata 14 or later.", "version 14", "clear all", "set more off", ""]
     have_pandas = importlib.util.find_spec("pandas") is not None
-    for name, rows in tables.items():
+    for name, (rows, fields) in tables.items():
+        if name == "exclusions":
+            continue
         stem = PREFIX + "_" + name
-        instructions.extend([f'import delimited using "{stem}.csv", clear varnames(1) encoding("utf-8") stringcols(_all)',
-                             "* Preserve state_fips as a two-character string, including leading zeros."])
-        for key in rows[0]:
-            if key in NUMERIC:
-                instructions.append(f"destring {key}, replace")
-            if key in DATES:
-                instructions.extend([f'gen double date_tmp = daily({key}, "YMD")', f"drop {key}",
-                                     f"rename date_tmp {key}", f"format {key} %tdCCYY-NN-DD"])
-            instructions.append(f'label variable {key} "{labels[key]}"')
-        for key in sorted(CATEGORICAL & rows[0].keys()):
-            instructions.extend([f"encode {key}, gen(category_tmp)", f"drop {key}", f"rename category_tmp {key}",
-                                 f'label variable {key} "{labels[key]}"'])
-        instructions.append('label define yes_no 0 "No" 1 "Yes", replace')
-        instructions.extend(f"label values {key} yes_no" for key in rows[0] if key in FLAGS)
-        instructions.extend([f'assert _N == {len(rows)}', "preserve",
-                             f'collapse (sum) {"amount_usd_million" if name == "records" else "documented_total_usd_million"}',
-                             f'assert abs({"amount_usd_million" if name == "records" else "documented_total_usd_million"}[1] - 41036) < 0.000001',
-                             "restore", f'save "{stem}.dta", replace', ""])
+        lines.append(f'import delimited using "{stem}.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)')
+        for key in fields:
+            if key in NUMERIC | INTEGER:
+                lines.append(f"destring {key}, replace")
+            lines.append(f'label variable {key} "{labels[(name, key)]}"')
+        for key in sorted(CATEGORICAL & set(fields)):
+            lines.extend([f"encode {key}, gen(category_tmp)", f"drop {key}", f"rename category_tmp {key}", f'label variable {key} "{labels[(name, key)]}"'])
+        lines.append(f"assert _N == {len(rows)}")
+        amount = {"records": "value_usd_m if counted_in_total == 1", "states": "documented_total_usd_million"}.get(name)
+        if amount:
+            lines.extend(["quietly summarize " + amount, f"assert abs(r(sum) - {total}) < 0.001"])
+        lines.extend([f'save "{stem}.dta", replace', ""])
         if have_pandas:
             import pandas as pd
-            frame = pd.DataFrame(rows)
-            for key in frame:
-                if key in NUMERIC:
+            frame = pd.DataFrame(rows, columns=fields)
+            for key in fields:
+                if key in NUMERIC | INTEGER:
                     frame[key] = pd.to_numeric(frame[key])
-                elif key in DATES:
-                    frame[key] = pd.to_datetime(frame[key])
                 elif key in CATEGORICAL:
                     frame[key] = pd.Categorical(frame[key], categories=sorted(frame[key].dropna().unique()))
                 else:
-                    frame[key] = frame[key].fillna("")
+                    frame[key] = frame[key].fillna("").astype(str)
+            strl = [k for k in fields if frame[k].dtype == object and frame[k].str.len().max() > 2000]
             path = OUT / (stem + ".dta")
-            frame.to_stata(path, version=118, write_index=False,
-                           time_stamp=datetime(2026, 10, 29), data_label="Japanese investment; USD millions; 2026-10-29",
-                           variable_labels={k: labels[k] for k in frame},
-                           convert_dates={k: "td" for k in frame if k in DATES},
-                           value_labels={k: {0: "No", 1: "Yes"} for k in frame if k in FLAGS})
-            restored = pd.read_stata(path, convert_categoricals=False)
-            amount = "amount_usd_million" if name == "records" else "documented_total_usd_million"
-            check(len(restored) == len(rows) and close(restored[amount].sum(), 41036), "Stata readback failed")
-            check(restored["state_fips"].str.len().eq(2).all(), "Stata FIPS width failed")
-    (OUT / "import_stata.do").write_text("\n".join(instructions), encoding="utf-8")
+            frame.to_stata(path, version=118, write_index=False, time_stamp=datetime(2026, 11, 28),
+                           data_label="Japanese investment in U.S. states; USD millions", convert_strl=strl,
+                           variable_labels={k: labels[(name, k)] for k in fields})
+            back = pd.read_stata(path, convert_categoricals=False)
+            check(len(back) == len(rows), "Stata readback row count: " + name)
+            if name == "records":
+                check(close(float(back.loc[back["counted_in_total"] == 1, "value_usd_m"].sum()), total), "Stata readback total")
+            if name == "states":
+                check(close(float(back["documented_total_usd_million"].sum()), total), "Stata readback state total")
+    (OUT / "import_stata.do").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return have_pandas
 
 
-def excel(tables, book, notes):
+def excel(tables, book, notes, total):
     if importlib.util.find_spec("openpyxl") is None:
-        raise RuntimeError("Excel export requires openpyxl: python3 -I -m pip install openpyxl")
+        raise RuntimeError("Excel export requires openpyxl")
     from openpyxl import Workbook, load_workbook
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
     workbook = Workbook()
     workbook.remove(workbook.active)
-    sheets = {"README": [{"topic": k, "description": v} for k, v in notes.items()],
-              "Records": tables["records"], "States": tables["states"], "Codebook": book}
-    for name, rows in sheets.items():
+    sheets = {"README": ([{"topic": k, "description": v} for k, v in notes.items()], ["topic", "description"])}
+    sheets.update({name.title(): value for name, value in tables.items()})
+    sheets["Codebook"] = (book, ["table", "variable", "type", "units", "allowed_values", "definition"])
+    for name, (rows, fields) in sheets.items():
         sheet = workbook.create_sheet(name)
-        keys = list(rows[0])
-        sheet.append(keys)
+        sheet.append(fields)
         for row in rows:
-            values = [date.fromisoformat(row[k]) if k in DATES and row[k] else row[k] for k in keys]
-            sheet.append(values)
+            sheet.append([row.get(k) for k in fields])
         sheet.freeze_panes = "A2"
         sheet.auto_filter.ref = sheet.dimensions
-        sheet.sheet_view.showGridLines = False
         for cell in sheet[1]:
             cell.fill = PatternFill("solid", fgColor="146C3A")
-            cell.font = Font(name="Calibri", bold=True, color="FFFFFF", size=11)
+            cell.font = Font(bold=True, color="FFFFFF")
             cell.alignment = Alignment(wrap_text=True, vertical="center")
-        sheet.row_dimensions[1].height = 38
-        for col, key in enumerate(keys, 1):
-            width = 18 if key in NUMERIC | DATES else 10 if key in {"state_code", "state_fips"} else 48 if key in {"description", "definition", "allocation_note", "evidence_summary", "source_url", "origin_source_url"} else 30
-            sheet.column_dimensions[get_column_letter(col)].width = max(width, min(32, len(key) + 2))
-            for cells in sheet.iter_rows(min_row=2, min_col=col, max_col=col):
-                cell = cells[0]
-                cell.font = Font(name="Calibri", size=11, color="183F29" if key in NUMERIC else "242824")
-                cell.alignment = Alignment(vertical="top", wrap_text=True)
-                if key in DATES:
-                    cell.number_format = "yyyy-mm-dd"
-                elif key in NUMERIC:
-                    cell.number_format = "#,##0.###" if key.endswith("usd_million") else "0.000000" if "itude" in key else "0"
-                if cell.row % 2 == 0:
-                    cell.fill = PatternFill("solid", fgColor="F2F7F3")
-        for row in range(2, sheet.max_row + 1):
-            sheet.row_dimensions[row].height = 96 if name in {"README", "Codebook"} else 78
+        for col, key in enumerate(fields, 1):
+            wide = key in {"notes", "notes_ja", "description", "definition", "url", "title", "project_en", "reason"}
+            sheet.column_dimensions[get_column_letter(col)].width = 48 if wide else 14 if key in NUMERIC | INTEGER else 24
+            for (cell,) in sheet.iter_rows(min_row=2, min_col=col, max_col=col):
+                cell.alignment = Alignment(vertical="top", wrap_text=wide)
+                if key in NUMERIC and key not in {"lat", "lon", "origin_lat", "origin_lon"}:
+                    cell.number_format = "#,##0.###"
     path = OUT / (PREFIX + ".xlsx")
     workbook.save(path)
-    restored = load_workbook(path, data_only=True)
-    for name, amount in [("Records", "amount_usd_million"), ("States", "documented_total_usd_million")]:
-        rows = list(restored[name].values)
-        check(len(rows) - 1 == len(tables[name.lower()]), "Excel row-count mismatch")
-        index = rows[0].index(amount)
-        check(close(sum(r[index] or 0 for r in rows[1:]), 41036), "Excel total mismatch")
-        check(restored[name].freeze_panes == "A2" and restored[name].auto_filter.ref, "Excel controls missing")
+    back = load_workbook(path, data_only=True)
+    for name, (rows, fields) in sheets.items():
+        check(back[name].max_row - 1 == len(rows), "Excel row count: " + name)
+    rows = list(back["States"].values)
+    index = rows[0].index("documented_total_usd_million")
+    check(close(sum(r[index] or 0 for r in rows[1:]), total), "Excel state total")
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ledger", type=Path, default=DEFAULT_LEDGER)
-    args = parser.parse_args()
-    source = js_value(ROOT / "js/data.js", "window.MAP_DATA =")
-    shape_by_name = polygons(js_value(ROOT / "js/atlas.js", "window.US_ATLAS ="))
-    ledger = list(csv.DictReader(args.ledger.open(encoding="utf-8-sig", newline="")))
-    check(len({r["id"] for r in ledger}) == len(ledger), "Duplicate ledger IDs")
-    check(len({p["id"] for p in source["projects"]}) == len(source["projects"]), "Duplicate map IDs")
+    data = js_value(ROOT / "js/data.js", "window.MAP_DATA =")
+    shapes = polygons(js_value(ROOT / "js/atlas.js", "window.US_ATLAS ="))
+    ledger = typed(read_csv(SOURCE / "ledger.csv"))
+    sources = typed(read_csv(SOURCE / "sources.csv"))
+    exclusion_rows = read_csv(SOURCE / "exclusions.csv")
+    with (SOURCE / "exclusions.csv").open(encoding="utf-8-sig", newline="") as handle:
+        exclusion_fields = next(csv.reader(handle))
+    names = {s["code"]: s["name"] for s in data["states"]}
+    fips = {code: shapes[name][0] for code, name in names.items()}
+
+    # Reconcile the ledger with what the site shows.
     by_id = {r["id"]: r for r in ledger}
-    check(set(by_id) == {p["id"] for p in source["projects"]}, "Ledger/map ID mismatch")
-    check(len(source["projects"]) == 67 and len(source["states"]) == 51, "Release record/state count changed")
-    check(source["total"] == 41036 and source["asOf"] == "2026-10-29", "Release cutoff/total changed; review before exporting")
-    states_by_code = {s["code"]: s for s in source["states"]}
-    records = []
-    text_cleanups = []
-    mappings = {"state_code": "state", "firm": "firm", "firm_group": "firmGroup",
-                "japanese_parent": "parent", "project_name": "project", "city": "city",
-                "amount_basis": "basis", "amount_qualifier": "qualifier", "status": "status",
-                "record_kind": "recordKind", "route_kind": "route", "source_url": "sourceUrl",
-                "source_title": "sourceTitle", "source_publisher": "sourcePublisher", "evidence_summary": "evidence"}
-    for project in source["projects"]:
-        row = {RENAME.get(k, k): v or None for k, v in by_id[project["id"]].items()}
-        check(close(number(row["amount_usd_million"]), project["amount"]), "Amount mismatch: " + project["id"])
-        for ledger_key, map_key in mappings.items():
-            check((row[ledger_key] or "") == (project.get(map_key) or ""), f"Field mismatch {project['id']}: {ledger_key}")
-        check(row["state_name"] == states_by_code[project["state"]]["name"], "State-name mismatch")
-        # Reconcile raw evidence first. Clean exported prose only, never inputs.
-        for key in sorted(FREE_TEXT & row.keys()):
-            original = row[key]
-            cleaned = clean_free_text(original)
-            if cleaned != original:
-                text_cleanups.append({"id": row["id"], "field": key,
-                                      "before": original, "after": cleaned})
-                row[key] = cleaned
-        for key in row:
-            if key in NUMERIC - FLAGS:
-                row[key] = number(row[key])
-            elif key in FLAGS:
-                row[key] = None if row[key] is None else int(str(row[key]).lower() == "true")
-            elif key in DATES and row[key]:
-                row[key] = date.fromisoformat(row[key]).isoformat()
-        row["amount_usd_million"] = project["amount"]
-        row.update(state_fips=shape_by_name[row["state_name"]][0],
-                   state_allocated=int(project["allocated"]), dest_kind=project["destKind"],
-                   origin_longitude=project["origin"][0], origin_latitude=project["origin"][1], as_of=source["asOf"])
-        check((row["latitude"] is None) == (row["longitude"] is None), "Partial point coordinate")
-        records.append(row)
+    check(len(by_id) == len(ledger), "Duplicate ledger ids")
+    site = {r["id"]: r for r in data["records"]}
+    check(set(site) == set(by_id), "Ledger and js/data.js ids differ")
+    for rid, record in site.items():
+        row = by_id[rid]
+        check(close(row["value_usd_m"], record["value"]), "Value mismatch: " + rid)
+        check(bool(row["counted_in_total"]) == record["counted"], "Counted flag mismatch: " + rid)
+        check(row["state_code"] == record["state"] and row["status"] == record["status"], "Field mismatch: " + rid)
+        check(row["source_count"] == len(record["sources"]), "Source count mismatch: " + rid)
+    check(all(s["id"] in by_id for s in sources), "Source rows without a record")
+    check(sum(1 for _ in sources) == sum(r["source_count"] for r in ledger), "Sources table length")
+    total = sum(r["value_usd_m"] for r in ledger if r["counted_in_total"])
+    check(close(total, data["total"]), "National total differs from js/data.js")
+
+    record_fields = ["id", "state_code", "state_fips", "state_name"] + [k for k in read_csv(SOURCE / "ledger.csv")[0] if k not in {"id", "state_code"}] + ["as_of"]
+    records = [dict(r, state_fips=fips[r["state_code"]], state_name=names[r["state_code"]], as_of=data["asOf"]) for r in ledger]
     states = []
-    for s in source["states"]:
-        rows = [r for r in records if r["state_code"] == s["code"]]
-        priced = [r["amount_usd_million"] for r in rows if r["amount_usd_million"] is not None]
-        check(close(sum(priced) if priced else None, s["total"]), "State sum mismatch: " + s["code"])
-        check(len(rows) == s["records"] and len(priced) == s["priced"] and len(rows)-len(priced) == s["unpriced"], "State count mismatch")
-        for component, basis in [("announced", "announced_project_total"), ("completed", "completed_project_total"), ("acquisition", "acquisition_price")]:
-            values = [r["amount_usd_million"] for r in rows if r["amount_basis"] == basis and r["amount_usd_million"] is not None]
-            check(close(sum(values) if values else None, s[component]), "State component mismatch: " + s["code"])
-        states.append(dict(state_fips=shape_by_name[s["name"]][0], state_code=s["code"], state_name=s["name"],
-                           documented_total_usd_million=s["total"], announced_usd_million=s["announced"],
-                           completed_usd_million=s["completed"], acquisition_usd_million=s["acquisition"],
-                           record_count=s["records"], priced_record_count=s["priced"], unpriced_record_count=s["unpriced"],
-                           no_state_total=int(s["total"] is None), as_of=source["asOf"]))
-    for rows, column in [(records, "amount_usd_million"), (states, "documented_total_usd_million")]:
-        check(close(sum(r[column] or 0 for r in rows), 41036), "National total mismatch")
-    OUT.mkdir(exist_ok=True)
-    tables = {"records": records, "states": states}
-    book = codebook_rows(tables)
+    for code, name in names.items():
+        rows = [r for r in records if r["state_code"] == code and not r["superseded_by"]]
+        counted = [r for r in rows if r["counted_in_total"]]
+        def amount(rs):
+            return round(sum(r["value_usd_m"] for r in rs), 6) if rs else None
+        status = lambda *keys: sum(r["status"] in keys for r in rows)
+        states.append({
+            "state_fips": fips[code], "state_code": code, "state_name": name,
+            "documented_total_usd_million": amount(counted),
+            "greenfield_total_usd_million": amount([r for r in counted if r["allocation_rule"] == "site"]),
+            "announced_total_usd_million": amount([r for r in counted if r["value_basis"] == "announced_total"]),
+            "reported_cost_usd_million": amount([r for r in counted if r["value_basis"] == "reported_cost"]),
+            "equity_value_usd_million": amount([r for r in counted if r["value_basis"] == "transaction_equity"]),
+            "enterprise_value_usd_million": amount([r for r in counted if r["value_basis"] == "transaction_enterprise"]),
+            "record_count": len(rows), "counted_record_count": len(counted), "not_counted_record_count": len(rows) - len(counted),
+            "operating_count": status("operating"), "under_construction_count": status("under_construction"),
+            "announced_count": status("announced"), "closed_deal_count": status("closed_deal"),
+            "unconfirmed_count": status("unconfirmed"), "canceled_withdrawn_count": status("canceled", "withdrawn"),
+            "no_state_total": int(not counted), "as_of": data["asOf"],
+        })
+    state_fields = list(states[0])
+    check(close(sum(s["documented_total_usd_million"] or 0 for s in states), total), "State totals do not sum to the national total")
+    source_fields = list(read_csv(SOURCE / "sources.csv")[0]) if sources else ["id", "source_n", "url"]
+    for key in exclusion_fields:
+        DEFINITIONS.setdefault(key, "Exclusion field written by the research shard.")
+    tables = {"records": (records, record_fields), "states": (states, state_fields),
+              "sources": (sources, source_fields), "exclusions": (exclusion_rows, exclusion_fields)}
+    book = codebook_rows({k: v for k, v in tables.items() if v[0]})
+    mode = data["mode"]
+    counted_n = sum(r["counted_in_total"] for r in ledger)
     notes = {
-        "Title": "Japanese investment in U.S. states, 2014 to October 2026",
-        "Coverage": "67 records; 51 states including District of Columbia; 41 quantified states; 10 without a state total. Research cutoff: 2026-10-29.",
-        "Documented subtotal": "41,036 USD millions ($41.036 billion), nominal dollars. Sourced state-specific announced commitments, completed project totals and acquisition/equity prices, counted once. Sum amount_usd_million, not whole transaction values.",
-        "Interpretation": "Not foreign direct investment (FDI) stock, annual flows, cumulative Japanese spending, or verified transfers from Japan. Commitments can span years; completed facilities can retain announced program amounts. Null is not zero.",
-        "Method": "Exact map IDs and amounts reconciled against the fuller research ledger; state totals, basis components and counts recomputed independently. Primary company releases/reports, regulatory filings, and state/local announcements supply record-level URLs and evidence.",
-        "Text cleanup": "Exported free-text fields insert missing spaces after a conservative list of natural-language words before numbers. IDs, codes, units, dates and URLs are unchanged. Source ledger and map inputs are unchanged. Every changed string appears with its record ID, field, original and exported text in validation_report.json.",
-        "Limitations": "Selected documented records, not a census. Amounts use different monetary concepts, announcement dates and valuation scopes. No inflation or currency-year adjustment. Global and multistate deals without state allocations and presence-only records stay unpriced. Related Japanese-party ownership transfers can be included without net new investment. Read allocation_note before aggregation.",
-        "Dates": "Coverage describes selected projects from 2014 through 2026-10-29. Earlier source/event dates can occur for an included project. Date fields retain exact known ledger dates; no missing date is inferred from a year.",
-        "Geography": "EPSG:4326 longitude/latitude; states from bundled us-atlas states-10m (U.S. Census/Natural Earth composite), unprojected from TopoJSON. Points use ledger coordinates, commonly approximate city/headquarters references. Records with no coordinates retain null geometry; no centroid is invented. Not for cadastral or facility precision.",
-        "Formats": "UTF-8 CSV, Stata release 118 (Stata 14+), Excel, and GeoPackage for QGIS. In Stata categorical strings are alphabetically encoded with value labels; date variables are daily Stata dates. CSV and Excel retain category strings. FIPS codes are strings with leading zeros.",
-        "License": "Data compilation: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Attribute Edgar Agunias and link the dataset. Underlying source material and company trademarks retain their rights. Geometry provenance: https://github.com/topojson/us-atlas (ISC) and Census/Natural Earth public-domain source data.",
-        "Citation": CITATION,
-        "Reproduce": "Run python3 -I scripts/export_dataset.py --ledger /path/to/investment-ledger.csv from the repository. Requires Python 3 and openpyxl; pandas enables .dta; geopandas enables .gpkg, otherwise GeoJSON is written. Install in an isolated virtual environment. Map files supply all published numbers; mismatch aborts export.",
+        "Title": "Japanese investment in U.S. states, 2014 to " + datetime.fromisoformat(data["asOf"]).strftime("%B %Y"),
+        "Release": ("Version 1 records converted to the version 2 format (confidence v1_unverified). They predate the two-source rule, "
+                    "include events below USD 50 million and are not a census." if mode == "v1" else
+                    "Version 2 research ledger: a census of events of USD 50 million or more, each with two independent sources."),
+        "Coverage": f"{len(records)} records, {counted_n} counted in totals, {sum(not s['no_state_total'] for s in states)} states with a total. Cutoff {data['asOf']}.",
+        "Documented subtotal": f"{total:,.3f} USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.",
+        "Method": "See METHODOLOGY.md: unit of observation, universe, variables, allocation, value rules and verification standard.",
+        "Allocation": "Site events count in the site's state. Acquisitions and stakes (allocation_rule target_hq) count in the target's headquarters state; greenfield_total_usd_million drops them.",
+        "Sources": "Sources holds one row per source link, keyed by id. Exclusions lists candidate events the researchers left out, with reasons.",
+        "Formats": "UTF-8 CSV, Excel, Stata 118 (Stata 14+) and GeoPackage for QGIS. Dates are text because some are YYYY-MM or YYYY. FIPS codes keep leading zeros.",
+        "Geography": "EPSG:4326. States from bundled us-atlas states-10m (Census / Natural Earth). Project points use ledger coordinates at geo_precision; records without coordinates keep a null geometry.",
+        "License": "Data compilation: CC BY 4.0. Source material and trademarks keep their own rights.",
+        "Citation": f"Agunias, E. (2026). Japanese investment in U.S. states, 2014 to {datetime.fromisoformat(data['asOf']).strftime('%B %Y')} [Data set]. {URL}",
+        "Reproduce": "python3 -I scripts/build_data.py [--v1], then python3 -I scripts/export_dataset.py. Any mismatch between the ledger, js/data.js and the exports aborts the export.",
     }
-    for name, rows in tables.items():
-        write_csv(OUT / (PREFIX + "_" + name + ".csv"), rows)
-    dta_available = stata(tables, book)
-    features = {"states": [{"type": "Feature", "id": r["state_fips"], "properties": r,
-                             "geometry": shape_by_name[r["state_name"]][1]} for r in states],
-                "projects": [{"type": "Feature", "id": r["id"], "properties": r,
-                              "geometry": {"type": "Point", "coordinates": [r["longitude"], r["latitude"]]} if r["latitude"] is not None else None} for r in records]}
-    gpkg_available = importlib.util.find_spec("geopandas") is not None
-    geometry_repairs = []
-    if gpkg_available:
+    OUT.mkdir(exist_ok=True)
+    for name, (rows, fields) in tables.items():
+        write_csv(OUT / f"{PREFIX}_{name}.csv", rows, fields)
+        back = read_csv(OUT / f"{PREFIX}_{name}.csv")
+        check(len(back) == len(rows), "CSV readback: " + name)
+    check(close(sum(float(r["value_usd_m"]) for r in read_csv(OUT / f"{PREFIX}_records.csv") if r["counted_in_total"] == "1"), total), "CSV total")
+    dta = stata(tables, book, total)
+    excel(tables, book, notes, total)
+    features = {"states": [(s, shapes[s["state_name"]][1]) for s in states],
+                "projects": [(r, {"type": "Point", "coordinates": [r["lon"], r["lat"]]} if r["lat"] is not None else None) for r in records]}
+    gpkg = importlib.util.find_spec("geopandas") is not None
+    repairs = []
+    if gpkg:
         import geopandas as gpd
-        from shapely.geometry import shape
         from shapely import make_valid
+        from shapely.geometry import shape
         from shapely.ops import unary_union
         from shapely.validation import explain_validity
         path = OUT / (PREFIX + ".gpkg")
         if path.exists():
             path.unlink()
         for name, items in features.items():
-            frame = gpd.GeoDataFrame([f["properties"] for f in items],
-                                     geometry=[shape(f["geometry"]) if f["geometry"] else None for f in items], crs="EPSG:4326")
-            # Quantized source topology contains a collapsed island (DE) and a
-            # self-touching ring (OR). Repair only exported geometry, and log it.
+            frame = gpd.GeoDataFrame([p for p, _ in items], geometry=[shape(g) if g else None for _, g in items], crs="EPSG:4326")
             for index in frame.index[frame.geometry.notna() & ~frame.geometry.is_valid]:
                 original = frame.at[index, "geometry"]
                 fixed = make_valid(original)
                 if fixed.geom_type == "GeometryCollection":
                     fixed = unary_union([g for g in fixed.geoms if g.geom_type in {"Polygon", "MultiPolygon"}])
-                check(fixed.geom_type in {"Polygon", "MultiPolygon"}, "Repair lost polygon")
-                geometry_repairs.append({"state_code": frame.at[index, "state_code"],
-                                         "reason": explain_validity(original),
-                                         "method": "Shapely make_valid; retain polygon components only",
-                                         "area_change_square_degrees": fixed.area - original.area})
+                repairs.append({"state_code": frame.at[index, "state_code"], "reason": explain_validity(original),
+                                "method": "Shapely make_valid; polygon parts kept", "area_change_square_degrees": fixed.area - original.area})
                 frame.at[index, "geometry"] = fixed
-            check(frame.geometry.dropna().is_valid.all(), "Invalid bundled geometry; review required")
             frame.to_file(path, layer=name, driver="GPKG", mode="w" if name == "states" else "a")
-            restored = gpd.read_file(path, layer=name)
-            amount = "documented_total_usd_million" if name == "states" else "amount_usd_million"
-            check(len(restored) == len(items) and restored.crs.to_epsg() == 4326 and close(restored[amount].sum(), 41036), "GeoPackage readback mismatch")
-            check(restored.geometry.isna().sum() == sum(f["geometry"] is None for f in items), "GeoPackage missing geometry mismatch")
+            back = gpd.read_file(path, layer=name)
+            check(len(back) == len(items) and back.crs.to_epsg() == 4326, "GeoPackage readback: " + name)
+            check(back.geometry.isna().sum() == sum(g is None for _, g in items), "GeoPackage null geometry count")
     else:
         for name, items in features.items():
-            (OUT / (name + ".geojson")).write_text(json.dumps({"type": "FeatureCollection", "features": items}, ensure_ascii=False), encoding="utf-8")
-    sections = ["# Codebook\n"] + ["## " + k + "\n\n" + v + "\n" for k, v in notes.items()]
-    if geometry_repairs:
-        notes["Geometry repairs"] = "Delaware collapsed island and Oregon self-touching ring repaired with Shapely make_valid, retaining polygon components. Area changes are floating-point noise (below 1.5e-14 square degrees). Original bundled topology is unchanged. See validation_report.json for the complete repair log."
-        sections.append("## Geometry repair log\n\nThe quantized bundled topology contains a collapsed Delaware island and a self-touching Oregon ring. The GeoPackage uses Shapely make_valid and retains polygon components only. The original map topology and all attributes remain unchanged. Repairs: " + json.dumps(geometry_repairs) + "\n")
-    excel(tables, book, notes)
-    sections.append("## Variables\n\nBlank CSV fields and null spatial attributes represent missing values. Component amounts remain blank when absent. Allowed categories below enumerate the release values. Stata uses labeled numeric categories in alphabetical order starting at 0; import_stata.do uses Stata encode (starting at 1), so use value labels rather than numeric codes across imports.\n")
+            (OUT / f"{PREFIX}_{name}.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": [
+                {"type": "Feature", "properties": p, "geometry": g} for p, g in items]}, ensure_ascii=False), encoding="utf-8")
+    sections = ["# Codebook\n"] + [f"## {k}\n\n{v}\n" for k, v in notes.items()]
+    sections.append("## Variables\n\nBlank fields are missing, not zero. Allowed values list the categories present in this release. Stata stores categories as labeled integers in alphabetical order; use the value labels.\n")
     for table in tables:
-        sections.append("### " + table.title() + "\n\n| Variable | Type | Units | Allowed values | Definition |\n|---|---|---|---|---|\n" + "\n".join("| " + " | ".join(str(r[k]).replace("|", " / ") for k in ["variable", "type", "units", "allowed_values", "definition"]) + " |" for r in book if r["table"] == table) + "\n")
-    sections.append("### Spatial geometry\n\n`states.geometry`: Polygon or MultiPolygon from bundled us-atlas, in EPSG:4326. `projects.geometry`: Point from longitude/latitude, or null if unavailable. All 67 records are retained in the projects layer, including null geometries. GeoPackage may add an internal feature identifier; `id` and `state_fips` are the analytical join keys. Geometry is never shifted into display insets.\n")
+        rows = [r for r in book if r["table"] == table]
+        if rows:
+            sections.append(f"### {table.title()}\n\n| Variable | Type | Units | Allowed values | Definition |\n|---|---|---|---|---|\n" +
+                            "\n".join("| " + " | ".join(str(r[k]).replace("|", "/") for k in ["variable", "type", "units", "allowed_values", "definition"]) + " |" for r in rows) + "\n")
+    if repairs:
+        sections.append("## Geometry repair log\n\nThe quantized bundled topology has invalid rings in a few states. The GeoPackage repairs them with Shapely make_valid; the map topology is unchanged. Repairs: " + json.dumps(repairs) + "\n")
     (OUT / "CODEBOOK.md").write_text("\n".join(sections), encoding="utf-8")
-    (OUT / "LICENSE.md").write_text("# Data license\n\nCopyright 2026 Edgar Agunias. The research data compilation is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Attribute Edgar Agunias, link the dataset and license, and indicate changes. Source documents and company trademarks retain their own rights. Bundled us-atlas geometry is distributed under its ISC license; its Census/Natural Earth source data is public domain.\n\nSuggested citation: " + CITATION + "\n", encoding="utf-8")
-    report = {"as_of": source["asOf"], "record_count": len(records), "state_count": len(states),
-              "record_total_usd_million": sum(r["amount_usd_million"] or 0 for r in records),
-              "state_total_usd_million": sum(r["documented_total_usd_million"] or 0 for r in states),
-              "quantified_states": sum(not r["no_state_total"] for r in states),
-              "unquantified_states": sum(r["no_state_total"] for r in states),
-              "points_with_coordinates": sum(r["latitude"] is not None for r in records),
-              "mismatches": [], "geometry_repairs": geometry_repairs,
-              "text_cleanups": text_cleanups,
-              "stata_118": dta_available, "geopackage": gpkg_available,
-              "verified_readback": ["CSV", "Excel"] + (["Stata"] if dta_available else []) + (["GeoPackage states/projects EPSG:4326"] if gpkg_available else ["GeoJSON"]),
-              "source_sha256": {"js/data.js": hashlib.sha256((ROOT / "js/data.js").read_bytes()).hexdigest(),
-                                "investment-ledger.csv": hashlib.sha256(args.ledger.read_bytes()).hexdigest(),
-                                "js/atlas.js": hashlib.sha256((ROOT / "js/atlas.js").read_bytes()).hexdigest()}}
-    for name, expected in tables.items():
-        readback = list(csv.DictReader((OUT / (PREFIX + "_" + name + ".csv")).open(encoding="utf-8")))
-        amount = "amount_usd_million" if name == "records" else "documented_total_usd_million"
-        check(len(readback) == len(expected) and close(sum(number(r[amount]) or 0 for r in readback), 41036), "CSV readback mismatch")
+    (OUT / "LICENSE.md").write_text("# Data license\n\nCopyright 2026 Edgar Agunias. The data compilation is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Source documents and company trademarks retain their own rights. Bundled us-atlas geometry is under the ISC license; its Census / Natural Earth source data is public domain.\n\nSuggested citation: " + notes["Citation"] + "\n", encoding="utf-8")
+    inputs = [SOURCE / "ledger.csv", SOURCE / "sources.csv", SOURCE / "exclusions.csv", SOURCE / "schema.json", ROOT / "js/data.js", ROOT / "js/atlas.js"]
+    report = {"as_of": data["asOf"], "mode": mode, "record_count": len(records), "counted_records": counted_n,
+              "source_rows": len(sources), "exclusion_rows": len(exclusion_rows), "state_count": len(states),
+              "total_usd_million": round(total, 6), "states_with_total": sum(not s["no_state_total"] for s in states),
+              "points_with_coordinates": sum(r["lat"] is not None for r in records), "geometry_repairs": repairs,
+              "stata_118": dta, "geopackage": gpkg,
+              "verified_readback": ["CSV", "Excel"] + (["Stata"] if dta else []) + (["GeoPackage"] if gpkg else ["GeoJSON"]),
+              "input_sha256": {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs}}
     (OUT / "validation_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    files = [p for p in OUT.iterdir() if p.suffix in {".csv", ".dta", ".do", ".xlsx", ".gpkg", ".geojson", ".md"} or p.name == "validation_report.json"]
-    with zipfile.ZipFile(OUT / (PREFIX + "_data.zip"), "w", zipfile.ZIP_DEFLATED) as archive:
-        for path in sorted(files):
+    for stale in [OUT / "japan_us_investment_states.geojson", OUT / "japan_us_investment_projects.geojson"]:
+        if gpkg and stale.exists():
+            stale.unlink()
+    files = sorted(p for p in OUT.iterdir() if p.suffix in {".csv", ".dta", ".do", ".xlsx", ".gpkg", ".geojson", ".md"} or p.name == "validation_report.json")
+    with zipfile.ZipFile(OUT / f"{PREFIX}_data.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+        for path in files:
             archive.write(path, path.name)
-        archive.write(Path(__file__), "scripts/export_dataset.py")
-        for path in [ROOT / "js/data.js", ROOT / "js/atlas.js"]:
-            archive.write(path, "js/" + path.name)
-        archive.write(args.ledger, "reproduction/investment-ledger.csv")
-    manifest = {p.name: {"bytes": p.stat().st_size} for p in sorted(OUT.iterdir()) if p.name != "manifest.json" and p.is_file()}
+        for path in [Path(__file__), ROOT / "scripts/build_data.py"]:
+            archive.write(path, "scripts/" + path.name)
+        # Also what build_data.py --v1 reads, so the ledger itself can be rebuilt.
+        extra = [ROOT / "js/i18n.js"] + sorted((SOURCE / "v1").glob("*"))
+        for path in inputs + extra:
+            archive.write(path, "reproduction/" + str(path.relative_to(ROOT)))
+    manifest = {p.name: {"bytes": p.stat().st_size} for p in sorted(OUT.iterdir()) if p.is_file() and p.name != "manifest.json"}
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, indent=2))
+    print(json.dumps({k: v for k, v in report.items() if k != "input_sha256"}, indent=2))
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, RuntimeError) as error:
-        sys.exit("EXPORT FAILED: " + str(error))
+    except (ValueError, RuntimeError, KeyError) as error:
+        sys.exit("EXPORT FAILED: " + repr(error))

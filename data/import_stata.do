@@ -3,136 +3,176 @@ version 14
 clear all
 set more off
 
-import delimited using "japan_us_investment_records.csv", clear varnames(1) encoding("utf-8") stringcols(_all)
-* Preserve state_fips as a two-character string, including leading zeros.
-label variable id "Stable source-ledger record identifier"
-label variable firm_group "Company grouping used by the map for linked company views."
-label variable firm "Named U.S. business, target, joint venture or investing firm."
-label variable japanese_parent "Japanese parent or investors identified in the source."
-label variable origin_city_japan "Ledger corporate-origin city in Japan"
-label variable origin_prefecture_japan "Prefecture containing the ledger corporate-origin city."
-label variable state_code "Two-letter U.S. postal code, including DC"
-label variable state_name "Full state or District of Columbia name."
-label variable city "U.S. destination locality, if established"
-destring latitude, replace
-label variable latitude "Ledger U.S. destination latitude"
-destring longitude, replace
-label variable longitude "Ledger U.S. destination longitude"
-label variable project_name "Project, transaction, presence or cooperation record title."
-label variable sector "Descriptive activity or industry"
-destring amount_usd_million, replace
-label variable amount_usd_million "Exactly the map's state-allocated documented amount"
-label variable amount_qualifier "Reported, approximate (about), or lower-bound (at least) qualifier"
-label variable amount_basis "Monetary concept: announced project commitment, completed project total, acquisi"
-destring transaction_value_usd_million, replace
-label variable transaction_value_usd_million "Whole-transaction value where reported"
-gen double date_tmp = daily(announcement_date, "YMD")
-drop announcement_date
-rename date_tmp announcement_date
-format announcement_date %tdCCYY-NN-DD
-label variable announcement_date "Ledger announcement/event date in ISO format"
-label variable status "Recorded project or transaction status as of research cutoff"
-label variable record_kind "Nature of the documented record"
-label variable route_kind "Meaning of the map destination"
-label variable ownership_scope "Ownership, joint-venture or transaction scope needed to interpret the amount."
-label variable allocation_note "Substantive research caveats about geographic allocation, overlap, valuation, ow"
-destring investor_commitment_usd_million, replace
-label variable investor_commitment_usd_million "Separately disclosed Japanese investor commitment, when available"
-label variable investor_commitment_note "Scope and limitations of the separately reported investor commitment."
-destring financing_origin_verified, replace
-label variable financing_origin_verified "Whether geographic origin of financing was verified"
-label variable source_url "Primary supporting source link used by the map."
-label variable source_title "Title of the primary supporting source."
-label variable source_publisher "Publisher or issuing organization of the source."
-gen double date_tmp = daily(source_date, "YMD")
-drop source_date
-rename date_tmp source_date
-format source_date %tdCCYY-NN-DD
-label variable source_date "Ledger publication date of the linked source, when established."
-label variable origin_source_url "Supporting source for the Japanese corporate origin."
-label variable evidence_summary "Source-specific evidence supporting the record, including scope limitations."
-label variable state_fips "Two-character Federal Information Processing Standards state identifier, with le"
-destring state_allocated, replace
-label variable state_allocated "Map flag identifying a record with a state-allocated amount."
-label variable dest_kind "Map destination precision: city or state. City points can be approximate corpora"
-destring origin_longitude, replace
-label variable origin_longitude "Corporate-origin longitude used by the map, before inset port aggregation."
-destring origin_latitude, replace
-label variable origin_latitude "Corporate-origin latitude used by the map, before inset port aggregation."
-gen double date_tmp = daily(as_of, "YMD")
-drop as_of
-rename date_tmp as_of
-format as_of %tdCCYY-NN-DD
-label variable as_of "Research cutoff for this release"
-encode amount_basis, gen(category_tmp)
-drop amount_basis
-rename category_tmp amount_basis
-label variable amount_basis "Monetary concept: announced project commitment, completed project total, acquisi"
-encode amount_qualifier, gen(category_tmp)
-drop amount_qualifier
-rename category_tmp amount_qualifier
-label variable amount_qualifier "Reported, approximate (about), or lower-bound (at least) qualifier"
-encode dest_kind, gen(category_tmp)
-drop dest_kind
-rename category_tmp dest_kind
-label variable dest_kind "Map destination precision: city or state. City points can be approximate corpora"
-encode firm_group, gen(category_tmp)
-drop firm_group
-rename category_tmp firm_group
-label variable firm_group "Company grouping used by the map for linked company views."
+import delimited using "japan_us_investment_records.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)
+label variable id "Stable record identifier; join key between Records and Sources."
+label variable state_code "Two-letter U.S. postal code, including DC; join key to States."
+label variable state_fips "Two-character FIPS state code with leading zero, from bundled us-atlas."
+label variable state_name "State or District of Columbia name."
+label variable parent_en "Ultimate Japanese parent, English name."
+label variable parent_ja "Ultimate Japanese parent, official Japanese name."
+label variable group_en "Company group used by the map's company view (derived from parent_en)."
+label variable group_ja "Company group, Japanese name."
+label variable investing_entity "Entity that made the investment."
+label variable target "Acquired company or business (acquisitions and stakes only)."
+label variable partners "Non-Japanese co-investors, if any."
+label variable city "City of the site, or of the target headquarters for target_hq records."
+destring lat, replace
+label variable lat "Latitude, EPSG:4326, at geo_precision; not necessarily a facility."
+destring lon, replace
+label variable lon "Longitude, EPSG:4326, at geo_precision."
+label variable geo_precision "Precision of the coordinates: site, city, county or state."
+label variable project_en "Short description in English."
+label variable project_ja "Short description in Japanese."
+label variable sector_naics2 "Two-digit NAICS sector (31-33, 44-45 and 48-49 as official ranges)."
+label variable record_kind "greenfield, expansion, joint_venture, acquisition, minority_stake or real_estate"
+destring value_usd_m, replace
+label variable value_usd_m "Event value, USD millions, nominal. Blank = undisclosed, not zero."
+label variable value_basis "announced_total, reported_cost, transaction_equity, transaction_enterprise or un"
+label variable value_qualifier "exact, at_least, about or up_to."
+label variable orig_currency "Currency of the reported value when not U.S. dollars."
+destring orig_value_m, replace
+label variable orig_value_m "Reported value in orig_currency, millions."
+destring fx_rate, replace
+label variable fx_rate "orig_currency per U.S. dollar, Federal Reserve H.10, at fx_date."
+label variable fx_date "Date of the exchange rate."
+destring jp_share_pct, replace
+label variable jp_share_pct "Japanese ownership share of the event, percent, when disclosed."
+destring jp_value_usd_m, replace
+label variable jp_value_usd_m "Implied Japanese value, USD millions, when disclosed."
+label variable announce_date "First public announcement: YYYY-MM-DD, YYYY-MM or YYYY (see date_precision)."
+label variable date_precision "day, month or year."
+destring year, replace
+label variable year "Announcement year; the map's year filter uses it."
+label variable status "Status as of the cutoff: announced, under_construction, operating, closed_deal, "
+label variable status_date "Date of the latest evidence for status."
+label variable status_source "URL of the latest evidence for status."
+destring jobs_announced, replace
+label variable jobs_announced "Jobs announced, when given."
+label variable supersedes "id of an earlier record this one restates."
+label variable superseded_by "id of the later record that restates this one; superseded records are not counte"
+label variable allocation_rule "site (physical location) or target_hq (credited to the target's headquarters sta"
+destring below_threshold, replace
+label variable below_threshold "1 if value_usd_m is under USD 50 million."
+label variable confidence "high, medium, low, or v1_unverified (version 1 record not yet re-verified)."
+destring counted_in_total, replace
+label variable counted_in_total "1 if the record counts in totals (METHODOLOGY section 6)."
+label variable not_counted_reason "Why a record is not counted, when it is not."
+destring source_count, replace
+label variable source_count "Number of sources in Sources for this record."
+destring primary_source_count, replace
+label variable primary_source_count "Number of primary sources for this record."
+label variable notes "Caveats shown on the site."
+label variable notes_ja "Japanese translation of notes."
+destring origin_lon, replace
+label variable origin_lon "Longitude of the Japanese head office used for map arcs (not a financing source)"
+destring origin_lat, replace
+label variable origin_lat "Latitude of the Japanese head office used for map arcs."
+label variable origin_label "Name of the Japanese head-office location used for map arcs."
+label variable shard "Research shard the record came from (v1 for converted version 1 records)."
+label variable as_of "Research cutoff of this release."
+encode allocation_rule, gen(category_tmp)
+drop allocation_rule
+rename category_tmp allocation_rule
+label variable allocation_rule "site (physical location) or target_hq (credited to the target's headquarters sta"
+encode confidence, gen(category_tmp)
+drop confidence
+rename category_tmp confidence
+label variable confidence "high, medium, low, or v1_unverified (version 1 record not yet re-verified)."
+encode date_precision, gen(category_tmp)
+drop date_precision
+rename category_tmp date_precision
+label variable date_precision "day, month or year."
+encode geo_precision, gen(category_tmp)
+drop geo_precision
+rename category_tmp geo_precision
+label variable geo_precision "Precision of the coordinates: site, city, county or state."
 encode record_kind, gen(category_tmp)
 drop record_kind
 rename category_tmp record_kind
-label variable record_kind "Nature of the documented record"
-encode route_kind, gen(category_tmp)
-drop route_kind
-rename category_tmp route_kind
-label variable route_kind "Meaning of the map destination"
+label variable record_kind "greenfield, expansion, joint_venture, acquisition, minority_stake or real_estate"
+encode sector_naics2, gen(category_tmp)
+drop sector_naics2
+rename category_tmp sector_naics2
+label variable sector_naics2 "Two-digit NAICS sector (31-33, 44-45 and 48-49 as official ranges)."
+encode shard, gen(category_tmp)
+drop shard
+rename category_tmp shard
+label variable shard "Research shard the record came from (v1 for converted version 1 records)."
 encode status, gen(category_tmp)
 drop status
 rename category_tmp status
-label variable status "Recorded project or transaction status as of research cutoff"
-label define yes_no 0 "No" 1 "Yes", replace
-label values financing_origin_verified yes_no
-label values state_allocated yes_no
+label variable status "Status as of the cutoff: announced, under_construction, operating, closed_deal, "
+encode value_basis, gen(category_tmp)
+drop value_basis
+rename category_tmp value_basis
+label variable value_basis "announced_total, reported_cost, transaction_equity, transaction_enterprise or un"
+encode value_qualifier, gen(category_tmp)
+drop value_qualifier
+rename category_tmp value_qualifier
+label variable value_qualifier "exact, at_least, about or up_to."
 assert _N == 67
-preserve
-collapse (sum) amount_usd_million
-assert abs(amount_usd_million[1] - 41036) < 0.000001
-restore
+quietly summarize value_usd_m if counted_in_total == 1
+assert abs(r(sum) - 41036.0) < 0.001
 save "japan_us_investment_records.dta", replace
 
-import delimited using "japan_us_investment_states.csv", clear varnames(1) encoding("utf-8") stringcols(_all)
-* Preserve state_fips as a two-character string, including leading zeros.
-label variable state_fips "Two-character Federal Information Processing Standards state identifier, with le"
-label variable state_code "Two-letter U.S. postal code, including DC"
-label variable state_name "Full state or District of Columbia name."
+import delimited using "japan_us_investment_states.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)
+label variable state_fips "Two-character FIPS state code with leading zero, from bundled us-atlas."
+label variable state_code "Two-letter U.S. postal code, including DC; join key to States."
+label variable state_name "State or District of Columbia name."
 destring documented_total_usd_million, replace
-label variable documented_total_usd_million "Exactly the state's map subtotal across nonmissing mapped amounts"
-destring announced_usd_million, replace
-label variable announced_usd_million "State sum with announced_project_total basis"
-destring completed_usd_million, replace
-label variable completed_usd_million "State sum with completed_project_total basis"
-destring acquisition_usd_million, replace
-label variable acquisition_usd_million "State sum with acquisition_price basis"
+label variable documented_total_usd_million "Sum of value_usd_m over counted records in the state. Blank = no counted value, "
+destring greenfield_total_usd_million, replace
+label variable greenfield_total_usd_million "As documented_total_usd_million, excluding acquisitions and stakes (the map's Gr"
+destring announced_total_usd_million, replace
+label variable announced_total_usd_million "Counted value with value_basis announced_total."
+destring reported_cost_usd_million, replace
+label variable reported_cost_usd_million "Counted value with value_basis reported_cost."
+destring equity_value_usd_million, replace
+label variable equity_value_usd_million "Counted value with value_basis transaction_equity."
+destring enterprise_value_usd_million, replace
+label variable enterprise_value_usd_million "Counted value with value_basis transaction_enterprise."
 destring record_count, replace
-label variable record_count "Count of all records assigned to the state, including unpriced records."
-destring priced_record_count, replace
-label variable priced_record_count "Count of records with a nonmissing mapped amount."
-destring unpriced_record_count, replace
-label variable unpriced_record_count "Count of records excluded from the subtotal because mapped amount is missing."
+label variable record_count "Records allocated to the state (superseded records excluded)."
+destring counted_record_count, replace
+label variable counted_record_count "Records counted in the state total."
+destring not_counted_record_count, replace
+label variable not_counted_record_count "Records not counted (undisclosed value, canceled, withdrawn, low confidence)."
+destring operating_count, replace
+label variable operating_count "Records with status operating."
+destring under_construction_count, replace
+label variable under_construction_count "Records with status under_construction."
+destring announced_count, replace
+label variable announced_count "Records with status announced."
+destring closed_deal_count, replace
+label variable closed_deal_count "Records with status closed_deal."
+destring unconfirmed_count, replace
+label variable unconfirmed_count "Records with status unconfirmed."
+destring canceled_withdrawn_count, replace
+label variable canceled_withdrawn_count "Records with status canceled or withdrawn."
 destring no_state_total, replace
-label variable no_state_total "1 if documented state subtotal is missing"
-gen double date_tmp = daily(as_of, "YMD")
-drop as_of
-rename date_tmp as_of
-format as_of %tdCCYY-NN-DD
-label variable as_of "Research cutoff for this release"
-label define yes_no 0 "No" 1 "Yes", replace
-label values no_state_total yes_no
+label variable no_state_total "1 if the state has no counted value. Missing does not mean zero investment."
+label variable as_of "Research cutoff of this release."
 assert _N == 51
-preserve
-collapse (sum) documented_total_usd_million
-assert abs(documented_total_usd_million[1] - 41036) < 0.000001
-restore
+quietly summarize documented_total_usd_million
+assert abs(r(sum) - 41036.0) < 0.001
 save "japan_us_investment_states.dta", replace
+
+import delimited using "japan_us_investment_sources.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)
+label variable id "Stable record identifier; join key between Records and Sources."
+destring source_n, replace
+label variable source_n "Order of the source within its record."
+label variable url "Source URL."
+label variable title "Source title."
+label variable publisher "Source publisher."
+label variable date "Source publication date."
+label variable type "primary or secondary."
+label variable supports "Variables the source supports, separated by semicolons."
+label variable archived_url "Archived copy (Wayback Machine), when available."
+label variable language "Source language, when recorded."
+encode type, gen(category_tmp)
+drop type
+rename category_tmp type
+label variable type "primary or secondary."
+assert _N == 153
+save "japan_us_investment_sources.dta", replace
+

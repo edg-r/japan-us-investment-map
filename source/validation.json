@@ -14,7 +14,7 @@
       "search_log": 13,
       "open_questions": 8,
       "messages": [],
-      "completed": "2026-11-28T09:11:52+00:00",
+      "completed": "2026-11-28T13:54:05+00:00",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in Alabama, Georgia, Florida, South Carolina, North Carolina",
       "records_with_errors": 2
     },
@@ -35,14 +35,14 @@
     {
       "file": "source/research/g3-great-lakes.json",
       "status": "ok",
-      "records": 36,
-      "valid_records": 35,
-      "exclusions": 17,
+      "records": 39,
+      "valid_records": 38,
+      "exclusions": 20,
       "handoffs": 8,
-      "search_log": 16,
-      "open_questions": 6,
+      "search_log": 18,
+      "open_questions": 7,
       "messages": [],
-      "completed": "2026-11-28T09:10:11+00:00",
+      "completed": "2026-11-28T13:51:43+00:00",
       "shard": "Greenfield, expansion, joint venture and real estate events sited in Ohio, Indiana, Michigan, Illinois",
       "records_with_errors": 1
     },
@@ -75,13 +75,27 @@
       "records_with_errors": 0
     },
     {
+      "file": "source/research/g6-pacific.json",
+      "status": "ok",
+      "records": 12,
+      "valid_records": 12,
+      "exclusions": 2,
+      "handoffs": 2,
+      "search_log": 5,
+      "open_questions": 0,
+      "messages": [],
+      "completed": null,
+      "shard": "Greenfield, expansion, joint venture and real estate events sited in California, Oregon, Washington, Alaska, Hawaii",
+      "records_with_errors": 0
+    },
+    {
       "file": "source/research/g7-northeast.json",
       "status": "ok",
-      "records": 0,
-      "valid_records": 0,
-      "exclusions": 0,
-      "handoffs": 0,
-      "search_log": 0,
+      "records": 5,
+      "valid_records": 5,
+      "exclusions": 2,
+      "handoffs": 3,
+      "search_log": 11,
       "open_questions": 0,
       "messages": [],
       "completed": null,
@@ -91,11 +105,11 @@
     {
       "file": "source/research/m1-acquisitions-2014-2017.json",
       "status": "ok",
-      "records": 0,
-      "valid_records": 0,
-      "exclusions": 0,
-      "handoffs": 0,
-      "search_log": 0,
+      "records": 17,
+      "valid_records": 17,
+      "exclusions": 1,
+      "handoffs": 1,
+      "search_log": 10,
       "open_questions": 1,
       "messages": [],
       "completed": null,
@@ -562,6 +576,56 @@
       ]
     },
     {
+      "shard": "g6-pacific",
+      "id": "hi-mitsui-halepuna-2019",
+      "messages": [
+        "sources: value is supported by only one source",
+        "id year differs from announce_date year"
+      ]
+    },
+    {
+      "shard": "g6-pacific",
+      "id": "ak-unisea-dock-2015",
+      "messages": [
+        "sources: value is supported by only one source"
+      ]
+    },
+    {
+      "shard": "g6-pacific",
+      "id": "wa-takenaka-tilt49-2017",
+      "messages": [
+        "sources: value is supported by only one source"
+      ]
+    },
+    {
+      "shard": "g6-pacific",
+      "id": "hi-fpg-queen-kapiolani-2022",
+      "messages": [
+        "sources: value is supported by only one source"
+      ]
+    },
+    {
+      "shard": "g6-pacific",
+      "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
+      "messages": [
+        "sources: value is supported by only one source"
+      ]
+    },
+    {
+      "shard": "g7-northeast",
+      "id": "md-shimadzu-innovation-2015",
+      "messages": [
+        "sources: value is supported by only one source"
+      ]
+    },
+    {
+      "shard": "g7-northeast",
+      "id": "me-aqua-ventus-2020",
+      "messages": [
+        "status_source is blank"
+      ]
+    },
+    {
       "shard": "m3-acquisitions-2022-2026",
       "id": "tx-murata-resonant-2022",
       "messages": [
@@ -1013,11 +1077,7 @@
     },
     {
       "shard": "g1-southeast-a",
-      "question": "Statuses marked 'unconfirmed' (19 records) need dated opening evidence, especially DaikyoNishikawa, YKTA, Vuteq, Toyota Boshoku (2021 Mazda Toyota suppliers), Daikin Decatur, Denkai Augusta, Nissin Greenville and Yakult Bartow."
-    },
-    {
-      "shard": "g1-southeast-a",
-      "question": "parent_ja was not confirmed on a loaded company page for: MHI, Yakult Honsha, Nippon Light Metal Holdings, Toyo Tire, Nippon Denkai, J.S.T. Mfg., Kyowa Kirin, DNP, SMFG, Hisamitsu, and the three YKTA parents; Vuteq left blank."
+      "question": "Statuses marked 'unconfirmed' (24 records) need dated opening evidence, especially DaikyoNishikawa, YKTA, Vuteq, Toyota Boshoku (2021 Mazda Toyota suppliers), Daikin Decatur, Denkai Augusta, Nissin Greenville and Yakult Bartow."
     },
     {
       "shard": "g1-southeast-a",
@@ -1026,6 +1086,10 @@
     {
       "shard": "g1-southeast-a",
       "question": "Kubota Gainesville loader plant: announced $140M but opening coverage reports $190M; a company restatement would supersede the record."
+    },
+    {
+      "shard": "g1-southeast-a",
+      "question": "parent_ja was confirmed on a loaded Japanese company page for Toyota, Mazda, Yorozu, Toyota Boshoku, Daikin, Furukawa Electric, Sumitomo Corporation, Kasumigaseki Capital, Toray, Bridgestone, Morinaga and Toyota Industries. For the other parents the official names (for example 本田技研工業株式会社, 日本製鉄株式会社, 株式会社クボタ) are standard forms but their outline pages had moved (404) or were blocked at check time; Vuteq left blank."
     },
     {
       "shard": "g2-southeast-b",
@@ -1038,6 +1102,10 @@
     {
       "shard": "g2-southeast-b",
       "question": "Revisions and scope boundaries still need follow-up. UBE posted a $700 million estimate and the Clarksville development agency reported $85 million for Kewpie. Independent confirmation of those revisions was unavailable. Planned expenditure, opening-day spending reports and program-wide totals have different scopes."
+    },
+    {
+      "shard": "g3-great-lakes",
+      "question": "Honda Indiana Auto Plant (Greensburg) has had Accord production moved from Ohio as part of the EV Hub plan; no Indiana-specific amount was found."
     },
     {
       "shard": "g3-great-lakes",
@@ -1057,7 +1125,7 @@
     },
     {
       "shard": "g3-great-lakes",
-      "question": "Honda Ohio investments 2014-2021 beyond those recorded (for example the Honda wind tunnel at East Liberty/Transportation Research Center, Honda R&D Raymond, Transmission Plant Russells Point stand-alone projects, Honda Indiana Auto Plant Greensburg programs) were not fully searched."
+      "question": "Honda Ohio investments 2014-2021 beyond those recorded (for example Honda R&D Raymond, Transmission Plant Russells Point stand-alone projects, other Honda Indiana Auto Plant programs) were not fully searched."
     },
     {
       "shard": "g3-great-lakes",
@@ -1465,6 +1533,60 @@
       }
     },
     {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Hitachi acquisition of GlobalLogic (CA-hitachi-globallogic-2021-unallocated)",
+        "state_code": "CA",
+        "record_kind": "acquisition",
+        "url": "https://www.hitachi.com/New/cnews/month/2021/06/210608/20210608_01_it_presentation_en.pdf"
+      }
+    },
+    {
+      "shard": "g6-pacific",
+      "handoff": {
+        "candidate": "Sekisui Chemical acquisition of AIM Aerospace (wa-sekisui-aim-2019)",
+        "state_code": "WA",
+        "record_kind": "acquisition",
+        "url": "https://www.sekisuichemical.com/news/2019/__icsFiles/afieldfile/2019/06/17/190617_en1.pdf"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Otsuka acquisition of Jnana Therapeutics",
+        "state_code": "MA",
+        "record_kind": "acquisition",
+        "url": "https://www.otsuka.co.jp/company/newsreleases/assets/pdf/20240924_1_3.pdf"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Astellas acquisition of Iveric Bio",
+        "state_code": "NJ",
+        "record_kind": "acquisition",
+        "url": "https://newsroom.astellas.com/2023-04-30-Astellas-Enters-into-Definitive-Agreement-to-Acquire-Iveric-Bio"
+      }
+    },
+    {
+      "shard": "g7-northeast",
+      "handoff": {
+        "candidate": "Omron agreement to acquire OnLogic and Interlogic",
+        "state_code": "VT",
+        "record_kind": "acquisition",
+        "url": "https://www.omron.com/global/en/news/2026/10/c1013.html"
+      }
+    },
+    {
+      "shard": "m1-acquisitions-2014-2017",
+      "handoff": {
+        "candidate": "hi-resorttrust-kahala-2014 — Resorttrust purchases The Kahala Hotel & Resort real property, announced July 31, 2014 for $300 million",
+        "state_code": "HI",
+        "record_kind": "real_estate",
+        "url": "https://www.resorttrust.co.jp/ps/qn3x/guest/news/dldata.cgi?CCODE=30&NCODE=59"
+      }
+    },
+    {
       "shard": "m3-acquisitions-2022-2026",
       "handoff": {
         "candidate": "601 Massachusetts Avenue office purchase (v1 dc-mori-601mass-2022)",
@@ -1525,16 +1647,16 @@
     "states_with_records": 51,
     "states_with_total": 41,
     "below_threshold_records": 13,
-    "exclusions": 109,
-    "research_candidates": 213,
-    "research_valid": 209,
+    "exclusions": 117,
+    "research_candidates": 250,
+    "research_valid": 246,
     "error_records": 4,
-    "warning_records": 114
+    "warning_records": 121
   },
   "outputs": {
     "source/ledger.csv": "324de9d1192a1aba85f7f3e427aaeb306cce1957db792591c48522f2e2da2c71",
     "source/sources.csv": "f121e535d6c1769d4b5c6b3095e738e3c2bfd6ce99b031c86524386a2fb0d700",
-    "source/exclusions.csv": "6a526f638be980a274c3df3bd1d063779d2e1a1818b2aa62547615106a8164da",
+    "source/exclusions.csv": "e5acb420355733ccd0c75affdb57df26d3deec9f7f71d46a3a365ad48b921c3a",
     "js/data.js": "e79df05b9bacc66661854ff551aede698211734c999806614903a0c17d57cbb5"
   }
 }
