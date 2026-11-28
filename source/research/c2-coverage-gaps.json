@@ -1,0 +1,2024 @@
+{
+ "shard": "Coverage gaps, pass 2 (greenfield, expansion, joint venture, real estate; any state)",
+ "researcher_model": "claude-opus-5-5 (medium)",
+ "completed": "2026-11-28T23:48:32+00:00",
+ "records": [
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 300,
+   "status_date": "2016",
+   "status_source": "https://pressroom.toyota.com/toyota-indiana-300-jobs-highlander-aug22/",
+   "id": "in-toyota-princeton-highlander-2014",
+   "parent_en": "Toyota Motor Corporation",
+   "parent_ja": "トヨタ自動車株式会社",
+   "investing_entity": "Toyota Motor Manufacturing, Indiana, Inc.",
+   "state_code": "IN",
+   "city": "Princeton",
+   "lat": 38.3553,
+   "lon": -87.5675,
+   "project_en": "Highlander production added to the Princeton East Plant (up to 30,000 more units a year)",
+   "project_ja": "プリンストン工場東棟へのハイランダー生産追加（年最大3万台増）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 100,
+   "announce_date": "2014-08-22",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://pressroom.toyota.com/toyota-indiana-300-jobs-highlander-aug22/",
+     "title": "Toyota Indiana Adding 300 Jobs to Build More Highlanders",
+     "publisher": "Toyota Motor North America (pressroom)",
+     "date": "2014-08-22",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/8-22-2014/toyota-indiana-operations-campus-expansion-princeton-indiana389294.shtml",
+     "title": "Toyota Indiana Invests $100 Million To Expand Its Princeton, Indiana, Manufacturing Campus",
+     "publisher": "Area Development",
+     "date": "2014-08-22",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/75b4473ea527e411aa09005056b30271",
+     "title": "IEDC Transparency Portal incentive contract record: Toyota Motor Manufacturing, Indiana, Inc. (SEF, contract date 2015-11-02; expected investment USD 100.0 million; 300 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2015-11-02",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Toyota announced USD 100 million and 300 jobs to add Highlander assembly to the East Plant by summer 2016, bringing the plant total to USD 4 billion. The state incentive contract records the same USD 100 million and 300 jobs. Status \"operating\" rests on the release's 2016 target and later Toyota statements that both Princeton plants build the Highlander line; no dated completion notice was found.",
+   "notes_ja": "トヨタは2016年夏までに東棟にハイランダー組立を追加し、1億ドルを投じて300人を雇用すると発表（同工場の累計投資は40億ドル）。州のインセンティブ契約記録も同額・同雇用数。稼働は発表の2016年目標とその後の生産実績に基づくもので、完了を示す日付入り資料は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 72.1,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 220,
+   "status_date": null,
+   "status_source": null,
+   "id": "in-toa-mooresville-2014",
+   "parent_en": "TOA Industries Co., Ltd.",
+   "parent_ja": "東亜工業株式会社",
+   "investing_entity": "TOA (USA), LLC",
+   "state_code": "IN",
+   "city": "Mooresville",
+   "lat": 39.6128,
+   "lon": -86.3741,
+   "project_en": "Mooresville suspension and stamping plant expansion (360,000 square feet in three phases)",
+   "project_ja": "ムーアズビル工場の拡張（サスペンション・プレス部品、3期で36万平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 72.1,
+   "announce_date": "2014-04-29",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-suspension-parts-manufacturer-adding-jobs-in-morgan-county",
+     "title": "[IEDC] Japan-Based Suspension Parts Manufacturer Adding Jobs in Morgan County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2014-04-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/e5594ce4c6c4e3119887005056b30271",
+     "title": "IEDC Transparency Portal incentive contract record: TOA (USA), LLC (IDGF, contract date 2014-07-23; expected investment USD 72.13 million; 220 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2014-07-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsItems/5-1-2014/toa-operations-expansion-mooresville-indiana378923.shtml",
+     "title": "Japan-Based TOA (USA) LLC Invests $72.1 Million To Expand Its Mooresville, Indiana, Manufacturing Center",
+     "publisher": "Area Development",
+     "date": "2014-05-01",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "TOA (USA), a subsidiary of TOA Industries of Ota, Gunma, announced USD 72.1 million and up to 220 jobs for 360,000 square feet of added space, with phase one operational by end-2014. The g3 shard logged this as a single-source exclusion; the IEDC release (events.in.gov) and the IEDC incentive contract (USD 72.13 million, 220 jobs) now supply primary evidence. Completion of all three phases was not confirmed.",
+   "notes_ja": "群馬県太田市の東亜工業の子会社TOA (USA)が、7,210万ドルを投じて36万平方フィートを増設し最大220人を雇用すると発表（第1期は2014年末稼働予定）。g3では単一資料として除外されていたが、州経済開発公社の発表と同公社のインセンティブ契約記録（7,213万ドル、220人）で一次資料を確認。全3期の完了は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 56.1,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "jobs_announced": 300,
+   "status_date": "2015-06-15",
+   "status_source": "https://www.areadevelopment.com/newsItems/6-15-2015/chiyoda-operations-center-expansion-corporation-greencastle-indiana127834.shtml",
+   "id": "in-chiyoda-greencastle-2015",
+   "parent_en": "Chiyoda Manufacturing Corporation",
+   "parent_ja": "千代田工業株式会社",
+   "investing_entity": "Chiyoda USA Corporation",
+   "state_code": "IN",
+   "city": "Greencastle",
+   "lat": 39.6445,
+   "lon": -86.8647,
+   "project_en": "Greencastle 90,000-square-foot paint-line building and added equipment",
+   "project_ja": "グリーンキャッスル拠点の塗装ライン棟（9万平方フィート）新設と設備増強",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 56.1,
+   "announce_date": "2015-06-15",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://events.in.gov/event/iedc-japan-based-automotive-manufacturer-expanding-creating-300-jobs-in-putnam-county",
+     "title": "[IEDC] Japan-Based Automotive Manufacturer Expanding, Creating 300 Jobs in Putnam County",
+     "publisher": "Indiana Economic Development Corporation",
+     "date": "2015-06-15",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/e9df9aad3a05e51180db005056b34823",
+     "title": "IEDC Transparency Portal incentive contract record: Chiyoda USA Corporation (SEF, contract date 2015-11-06; expected investment USD 56.1 million; 300 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2015-11-06",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/53616-auto-parts-maker-expanding-hiring-in-greencastle",
+     "title": "Auto parts maker expanding, hiring in Greencastle",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2015-06-15",
+     "type": "secondary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsItems/6-15-2015/chiyoda-operations-center-expansion-corporation-greencastle-indiana127834.shtml",
+     "title": "Japan-Based Chiyoda USA Corporation Plans Expansion Of Greencastle, Indiana, Manufacturing Center",
+     "publisher": "Area Development",
+     "date": "2015-06-15",
+     "type": "secondary",
+     "supports": [
+      "date",
+      "location",
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Chiyoda USA (owned by Chiyoda Manufacturing of Ota, Gunma) announced a 90,000-square-foot paint-line building and equipment for Subaru work, with up to 300 jobs by 2017. The announcement gave no amount; the USD 56.1 million value comes only from the IEDC incentive contracts (SEF and EDGE), so confidence is medium. Status: later Banner-Graphic coverage of further Chiyoda abatements implies the building operates, but no dated opening was opened; status_date is the construction start reported in June 2015. parent_ja is the Ota company name on cydnet.com; that site does not itself list the U.S. subsidiary.",
+   "notes_ja": "群馬県太田市の千代田工業が所有するChiyoda USAが、スバル向けに9万平方フィートの塗装ライン棟と設備を整備し、2017年までに最大300人を雇用すると発表。発表に金額はなく、5,610万ドルは州経済開発公社のインセンティブ契約記録のみによるため信頼度は中。稼働開始日は未確認。親会社名は同社サイトによるが、同サイトに米国子会社の記載はない。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 67.8,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 92,
+   "status_date": "2019-05",
+   "status_source": "https://www.insideindianabusiness.com/?p=130209",
+   "id": "in-smc-noblesville-warehouse-2018",
+   "parent_en": "SMC Corporation",
+   "parent_ja": "SMC株式会社",
+   "investing_entity": "SMC Corporation of America",
+   "state_code": "IN",
+   "city": "Noblesville",
+   "lat": 40.0456,
+   "lon": -86.0086,
+   "project_en": "One-million-square-foot warehouse and equipment at the Noblesville North American headquarters",
+   "project_ja": "ノーブルズビル北米本社の100万平方フィート倉庫新設と設備投資",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 67.8,
+   "announce_date": "2018-05-23",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.pr.com/press-release/754338",
+     "title": "SMC to Build a 1 Million Square-Foot New Facility at Its North American Headquarters",
+     "publisher": "SMC Corporation of America (via PR.com)",
+     "date": "2018-05-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.wishtv.com/?p=138735",
+     "title": "Noblesville manufacturer, distributor plans $67M expansion",
+     "publisher": "WISH-TV (Inside Indiana Business)",
+     "date": "2018-05",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/e2048a9f6e0be81181231458d04dc8c8",
+     "title": "IEDC Transparency Portal incentive contract record: SMC Corporation of America (EDGE, contract date 2019-01-18; expected investment USD 61.0 million; 250 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2019-01-18",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.insideindianabusiness.com/?p=130209",
+     "title": "Manufacturer seeks incentives for $30M expansion",
+     "publisher": "Inside Indiana Business",
+     "date": "2022-12-06",
+     "type": "secondary",
+     "supports": [
+      "status",
+      "value"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "SMC Corporation of America, a subsidiary of SMC Corporation of Japan, estimated USD 67.8 million (about USD 50 million building, USD 18 million equipment) for a 1.0 million square-foot warehouse, with 92 jobs over five years. The IEDC contract records USD 61.0 million and 250 jobs over a longer horizon. Inside Indiana Business (6 December 2022) reported that SMC spent nearly USD 50 million on the building, which opened in May 2019, plus USD 18 million of equipment.",
+   "notes_ja": "SMC株式会社の米国子会社が、100万平方フィートの倉庫新設に約6,780万ドル（建物約5,000万ドル、設備約1,800万ドル）を投じ、5年で92人を雇用すると発表。州の契約記録は6,100万ドル・250人。2022年12月の報道によれば、建物（約5,000万ドル）は2019年5月に開設し、設備に1,800万ドルを投じた。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 225,
+   "status_date": "2024-05-04",
+   "status_source": "https://www.businesswire.com/news/hk-en/20240504849162/en/Teijin-Automotive-Technologies-Celebrates-Opening-of-Huntington-Indiana-Facility-Expansion",
+   "id": "in-teijin-huntington-2022",
+   "parent_en": "Teijin Limited",
+   "parent_ja": "帝人株式会社",
+   "investing_entity": "Teijin Automotive Technologies, Inc.",
+   "state_code": "IN",
+   "city": "Huntington",
+   "lat": 40.8831,
+   "lon": -85.4975,
+   "project_en": "Huntington top-coat and assembly plant (164,000 square feet) for painted composite roofs",
+   "project_ja": "ハンティントンにおける上塗り・組立工場（16万4,000平方フィート）の新設",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 100,
+   "announce_date": "2022-05-11",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20220512005875/en",
+     "title": "Teijin Automotive Technologies Breaks Ground for Huntington, Indiana, Facility Expansion",
+     "publisher": "Teijin Automotive Technologies (via Business Wire; live page blocks automated access, text read on the Textile World reprint)",
+     "date": "2022-05-12",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": "http://web.archive.org/web/20220615103214/https://www.businesswire.com/news/home/20220512005875/en/"
+    },
+    {
+     "url": "https://www.insideindianabusiness.com/articles/auto-supplier-growing-in-huntington-2",
+     "title": "Auto Supplier Growing in Huntington",
+     "publisher": "Inside Indiana Business",
+     "date": "2022-05-11",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/2da6f0268bbdeb118236001dd804b842",
+     "title": "IEDC Transparency Portal incentive contract record: Teijin Automotive Technologies, Inc. (EDGE, contract date 2024-11-27; expected investment USD 94.0 million; 244 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2024-11-27",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Teijin Automotive Technologies (formerly Continental Structural Plastics, wholly owned by Teijin) broke ground on a 164,400-square-foot top-coat and assembly building across Highway 9 from its existing plant, investing more than USD 100 million including land, building and equipment. Inside Indiana Business reported USD 110 million and up to 225 jobs; the IEDC contract lists USD 94.0 million and 244 jobs. The company announced the opening in May 2024 (Ford Bronco painted roof program).",
+   "notes_ja": "帝人の完全子会社Teijin Automotive Technologies（旧CSP）が、既存工場の向かいに16万4,400平方フィートの上塗り・組立棟を着工。土地・建物・設備を含め1億ドル超を投資。地元報道は1億1,000万ドル・最大225人、州契約記録は9,400万ドル・244人。2024年5月に開所を発表。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 65.76,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "jobs_announced": 72,
+   "status_date": null,
+   "status_source": null,
+   "id": "in-nsk-franklin-2023",
+   "parent_en": "NSK Ltd.",
+   "parent_ja": "日本精工株式会社",
+   "investing_entity": "NSK Precision America, Inc.",
+   "state_code": "IN",
+   "city": "Franklin",
+   "lat": 39.4806,
+   "lon": -86.055,
+   "project_en": "Franklin precision bearing plant expansion",
+   "project_ja": "フランクリン精密軸受工場の拡張",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 65.76,
+   "announce_date": "2023-04-28",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/395c635393cfec11a7b4001dd830a7c2",
+     "title": "IEDC Transparency Portal incentive contract record: NSK Precision America, Inc. (EDGE, contract date 2023-03-20; expected investment USD 65.76 million; 72 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2023-03-20",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://insideindianabusiness.com/?p=142041",
+     "title": "Automotive bearings maker planning Franklin expansion",
+     "publisher": "Inside Indiana Business",
+     "date": "2023-04-28",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "NSK Precision America, a subsidiary of NSK of Japan, filed with the IEDC for a nearly USD 66 million expansion of its Franklin plant with 72 jobs by end-2026; the IEDC contract (March 2023) records USD 65.76 million. Neither company nor state issued a release, so the date is the first press report. A separate USD 39 million Franklin project (May 2022, local abatement) is below threshold and may overlap. Medium confidence because both sources rest on the same IEDC filing.",
+   "notes_ja": "日本精工の米国子会社NSK Precision Americaが、フランクリン工場に約6,600万ドルを投じ2026年末までに72人を雇用する拡張を州に申請（2023年3月の契約記録は6,576万ドル）。公式発表はなく、日付は初報による。2022年5月の3,900万ドル案件（閾値未満）と重複する可能性がある。両資料が同じ州申請に依拠するため信頼度は中。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 130.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 250,
+   "status_date": "2024-07-15",
+   "status_source": "http://web.archive.org/web/20240805104328/https://www.bastiansolutions.com/news/bastian-solutions-breaks-ground-on-new-manufacturing-and-corporate-headquarters-campus-in-noblesville-indiana/",
+   "id": "in-bastian-noblesville-campus-2023",
+   "parent_en": "Toyota Industries Corporation",
+   "parent_ja": "株式会社豊田自動織機",
+   "investing_entity": "Bastian Solutions, LLC (Toyota Advanced Logistics)",
+   "state_code": "IN",
+   "city": "Noblesville",
+   "lat": 40.0456,
+   "lon": -86.0086,
+   "project_en": "Noblesville corporate headquarters and advanced manufacturing campus (initial plan)",
+   "project_ja": "ノーブルズビル本社・先進製造キャンパスの新設（当初計画）",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 130,
+   "announce_date": "2023-01-24",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://www.bastiansolutions.com/news/bastian-solutions-unveils-plans-for-new-corporate-campus-in-noblesville-indiana/",
+     "title": "Bastian Solutions Unveils Plans for New Corporate Campus in Noblesville, Indiana",
+     "publisher": "Bastian Solutions",
+     "date": "2023-01-24",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": "http://web.archive.org/web/20230204113356/https://www.bastiansolutions.com/news/bastian-solutions-unveils-plans-for-new-corporate-campus-in-noblesville-indiana/"
+    },
+    {
+     "url": "https://www.ibj.com/articles/bastian-solutions-to-build-new-130m-headquarters-in-noblesville",
+     "title": "Bastian Solutions to build $130M corporate HQ, manufacturing campus in Noblesville",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2023-01-24",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://readthereporter.com/?p=92097",
+     "title": "Bastian Solutions unveils plans for new corporate campus in Noblesville",
+     "publisher": "The Reporter (Hamilton County)",
+     "date": "2023-01-25",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Bastian Solutions, acquired in 2017 by Toyota Advanced Logistics (Toyota Industries), announced a 162-acre headquarters and manufacturing campus; press reports put it at USD 130 million with 250 new jobs (the company release gives no amount). Superseded by the July 2024 groundbreaking restatement at USD 165 million.",
+   "notes_ja": "2017年に豊田自動織機傘下となったBastian Solutionsが、162エーカーの本社・製造キャンパス計画を発表。報道では1億3,000万ドル・新規250人（会社発表に金額なし）。2024年7月の起工時に1億6,500万ドルへ改定され、その記録に置き換えられる。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 165.0,
+   "supersedes": "in-bastian-noblesville-campus-2023",
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 255,
+   "status_date": "2024-07-15",
+   "status_source": "http://web.archive.org/web/20240805104328/https://www.bastiansolutions.com/news/bastian-solutions-breaks-ground-on-new-manufacturing-and-corporate-headquarters-campus-in-noblesville-indiana/",
+   "id": "in-bastian-noblesville-campus-2024",
+   "parent_en": "Toyota Industries Corporation",
+   "parent_ja": "株式会社豊田自動織機",
+   "investing_entity": "Bastian Solutions, LLC (Toyota Automated Logistics)",
+   "state_code": "IN",
+   "city": "Noblesville",
+   "lat": 40.0456,
+   "lon": -86.0086,
+   "project_en": "Noblesville corporate headquarters and manufacturing campus (435,000 square feet), groundbreaking",
+   "project_ja": "ノーブルズビル本社・製造キャンパス（43万5,000平方フィート）の起工",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 165,
+   "announce_date": "2024-07-15",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://www.bastiansolutions.com/news/bastian-solutions-breaks-ground-on-new-manufacturing-and-corporate-headquarters-campus-in-noblesville-indiana/",
+     "title": "Bastian Solutions Breaks Ground on New Manufacturing and Corporate Headquarters Campus in Noblesville, Indiana",
+     "publisher": "Bastian Solutions",
+     "date": "2024-07-15",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": "http://web.archive.org/web/20240805104328/https://www.bastiansolutions.com/news/bastian-solutions-breaks-ground-on-new-manufacturing-and-corporate-headquarters-campus-in-noblesville-indiana/"
+    },
+    {
+     "url": "https://plantservices.com/industry-news/news/55128951/bastian-solutions-breaks-ground-on-165-million-corporate-and-manufacturing-facility-in-indiana",
+     "title": "Bastian Solutions breaks ground on $165 million corporate and manufacturing facility in Indiana",
+     "publisher": "Plant Services",
+     "date": "2024-07-26",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/fc5f3352cf77ed1181ab001dd806af48",
+     "title": "IEDC Transparency Portal incentive contract record: Bastian Solutions, LLC (EDGE, contract date 2024-01-31; expected investment USD 164.0 million; 255 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2024-01-31",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "At the 15 July 2024 groundbreaking, Bastian said parent Toyota Industries is allocating USD 165 million for the 435,000-square-foot campus (and separately nearly USD 100 million for Toyota Material Handling in Columbus, already recorded in c1 as in-toyota-industries-tmhna-columbus-2024). The IEDC contract (January 2024) records USD 164 million and 255 jobs. No completion notice was found by the cutoff; the bastiansolutions.com pages now redirect, so archived copies are given.",
+   "notes_ja": "2024年7月15日の起工式で、親会社の豊田自動織機が43万5,000平方フィートのキャンパスに1億6,500万ドルを充てると発表（コロンバスのトヨタL&F向け約1億ドルは別記録）。州契約記録は1億6,400万ドル・255人。基準日までに完成の発表は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 64.56,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": "2026-02-03",
+   "status_source": "https://media.subaru.com/pressrelease/2419/subaru-indiana-automotive-begins-hybrid-production",
+   "id": "in-subaru-lafayette-hybrid-2024",
+   "parent_en": "Subaru Corporation",
+   "parent_ja": "株式会社SUBARU",
+   "investing_entity": "Subaru of Indiana Automotive, Inc.",
+   "state_code": "IN",
+   "city": "Lafayette",
+   "lat": 40.4167,
+   "lon": -86.8753,
+   "project_en": "Lafayette strong-hybrid Forester production line (equipment and building modifications)",
+   "project_ja": "ラファイエット工場におけるフォレスター・ストロングハイブリッド生産ライン整備",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 64.56,
+   "announce_date": "2024-06-04",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/5cdb3f42a3beed1183ff001dd806ae75",
+     "title": "IEDC Transparency Portal incentive contract record: Subaru of Indiana Automotive, Inc. (EDGE, contract date 2024-11-21; expected investment USD 64.56 million; 100 committed new jobs)",
+     "publisher": "Indiana Economic Development Corporation (Transparency Portal)",
+     "date": "2024-11-21",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.aol.com/lafayette-city-council-approves-tax-141239985.html",
+     "title": "Lafayette City Council approves tax abatements for SIA for hybrid production",
+     "publisher": "Lafayette Journal & Courier (Gannett, via AOL)",
+     "date": "2024-06-04",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": "http://web.archive.org/web/20240725065715/https://www.aol.com/lafayette-city-council-approves-tax-141239985.html"
+    },
+    {
+     "url": "https://media.subaru.com/pressrelease/2419/subaru-indiana-automotive-begins-hybrid-production",
+     "title": "Subaru of Indiana Automotive Begins Hybrid Production",
+     "publisher": "Subaru of America (media.subaru.com)",
+     "date": "2026-02-03",
+     "type": "primary",
+     "supports": [
+      "location",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Lafayette approved abatements on USD 5 million of real property and USD 59.56 million of personal property (together USD 64.56 million) for a strong-hybrid Forester line with 100 new jobs; the IEDC contract records the same USD 64.56 million and 100 jobs. The company filing with the Redevelopment Commission in May 2024 came first; the council approval report (4 June 2024) is the earliest dated source opened. Subaru began Forester Hybrid production on 3 February 2026.",
+   "notes_ja": "ラファイエット市は、フォレスター・ストロングハイブリッド生産ライン（新規100人）のため、不動産500万ドル・動産5,956万ドル（計6,456万ドル）の税減免を承認。州契約記録も同額・100人。2026年2月3日にハイブリッド生産を開始。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 146.3,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 109,
+   "status_date": null,
+   "status_source": null,
+   "id": "ky-housefoods-louisville-2021",
+   "parent_en": "House Foods Group Inc.",
+   "parent_ja": "ハウス食品グループ本社株式会社",
+   "investing_entity": "House Foods America Corporation",
+   "state_code": "KY",
+   "city": "Louisville (Riverport, Jefferson County)",
+   "lat": 38.1437,
+   "lon": -85.8597,
+   "project_en": "First Kentucky tofu plant (350,000 square feet) at Louisville Riverport",
+   "project_ja": "ルイビル・リバーポートにおける州内初の豆腐工場（35万平方フィート）の新設",
+   "sector_naics2": "31",
+   "record_kind": "greenfield",
+   "value_usd_m": 146.3,
+   "announce_date": "2021-04-29",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20210429_House_Foods",
+     "title": "House Foods to Create 109 Well-Paying Jobs with First Kentucky Operation in Louisville",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2021-04-29",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/5-3-2021/house-foods-america-louisville-kentucky.shtml",
+     "title": "Japan-Based House Foods America Plans Louisville, Kentucky, Production Facility",
+     "publisher": "Area Development",
+     "date": "2021-05-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://locationexpansionsearch.ced.ky.gov/",
+     "title": "Kentucky Location and Expansion Search Database: House Foods America Corporation, Jefferson County, 2021/04, new, USD 146,300,000, 109 jobs (search: foreign country Japan, 2014-01-01 to 2026-11-27, run 2026-11-28)",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2026-11-26",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "House Foods America, a subsidiary of House Foods Group, announced a USD 146.3 million, 350,000-square-foot tofu plant on 30 acres at Riverport Phase 5, with work to begin in 2022 and completion by 2025. No construction or opening report was found by the cutoff, so status is unconfirmed.",
+   "notes_ja": "ハウス食品グループの米国子会社が、リバーポート第5期の30エーカーに1億4,630万ドルを投じて35万平方フィートの豆腐工場を建設し、109人を雇用すると発表（2022年着工、2025年完成予定）。基準日までに着工・稼働の報道は確認できず。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 50.89,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 250,
+   "status_date": null,
+   "status_source": null,
+   "id": "ky-bridgestone-firestone-williamsburg-2021",
+   "parent_en": "Bridgestone Corporation",
+   "parent_ja": "株式会社ブリヂストン",
+   "investing_entity": "Firestone Industrial Products Company, LLC (Bridgestone Americas)",
+   "state_code": "KY",
+   "city": "Williamsburg",
+   "lat": 36.7434,
+   "lon": -84.1597,
+   "project_en": "Williamsburg air-spring plant expansion (68,000 square feet) for electric-vehicle demand",
+   "project_ja": "ウィリアムズバーグのエアスプリング工場拡張（6万8,000平方フィート、EV需要対応）",
+   "sector_naics2": "32",
+   "record_kind": "expansion",
+   "value_usd_m": 50.89,
+   "announce_date": "2021-05-27",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20210527_Firestone_Industrial_Products",
+     "title": "Firestone Industrial Products to Expand Whitley County Facility, Create 250 Jobs",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2021-05-27",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.bridgestoneamericas.com/en/newsroom/press-releases/2021/bridgestone-announces-firestone-industrial-products-plant-expansion-kentucky",
+     "title": "Bridgestone Announces Firestone Industrial Products Plant Expansion in Kentucky",
+     "publisher": "Bridgestone Americas",
+     "date": "2021-05-27",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/6-1-2021/firestone-industrial-products-williamsburg-kentucky.shtml",
+     "title": "Firestone Industrial Products Expands Williamsburg, Kentucky, Plant",
+     "publisher": "Area Development",
+     "date": "2021-06-01",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Firestone Industrial Products, then a subsidiary of Bridgestone Americas, announced a 68,000-square-foot expansion with 250 jobs. The state release says USD 50 million and its incentive paragraph USD 50.89 million (used); Bridgestone said USD 51 million. Ground was broken on 2 August 2021 with completion expected by December 2022; no completion notice was found.",
+   "notes_ja": "ブリヂストン・アメリカスの子会社（当時）Firestone Industrial Productsが、6万8,000平方フィートの増築と250人の雇用を発表。州発表は5,000万ドル、インセンティブ記載は5,089万ドル（採用）、ブリヂストン発表は5,100万ドル。2021年8月2日着工、2022年12月完了予定。完了の発表は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 111.9,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 145,
+   "status_date": "2021-11-01",
+   "status_source": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/2021111_CMWA",
+   "id": "ky-cmwa-paris-2019",
+   "parent_en": "Central Motor Wheel Co., Ltd.; Toyota Tsusho Corporation",
+   "parent_ja": "中央精機株式会社・豊田通商株式会社",
+   "investing_entity": "Central Motor Wheel of America, Inc. (CMWA)",
+   "state_code": "KY",
+   "city": "Paris",
+   "lat": 38.2098,
+   "lon": -84.253,
+   "project_en": "Paris aluminum-wheel plant expansion (PROACE plant, 270,000 square feet)",
+   "project_ja": "パリス（ケンタッキー州）のアルミホイール工場拡張（PROACE工場、27万平方フィート）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 111.9,
+   "announce_date": "2019-06-27",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/06272019_Central_Motor_Wheel",
+     "title": "Central Motor Wheel of America to Add 145 Full-Time Jobs, Nearly Double its Paris Facility Size",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2019-06-27",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/6-28-2019/central-motor-wheel-of-america-paris-kentucky.shtml",
+     "title": "Central Motor Wheel of America Expands Paris, Kentucky, Manufacturing Plant",
+     "publisher": "Area Development",
+     "date": "2019-06-28",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/2021111_CMWA",
+     "title": "Central Motor Wheel of America Opens 145-Job Expansion in Paris",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2021-11-01",
+     "type": "primary",
+     "supports": [
+      "status"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "CMWA, a joint venture of Central Motor Wheel Co. (Chuo Seiki) and Toyota Tsusho (both Japanese, so the Japanese share is 100%), enlarged a late-2015 USD 45.5 million, 85-job project (below threshold, not in the ledger) to USD 111.9 million and 145 jobs, adding 270,000 square feet. The 275,000-square-foot PROACE plant opened in October 2021. The USD 111.9 million includes the earlier USD 45.5 million.",
+   "notes_ja": "中央精機と豊田通商の合弁CMWA（日本側100%）が、2015年末発表の4,550万ドル・85人の計画（閾値未満）を1億1,190万ドル・145人に拡大し、27万平方フィートを増設。PROACE工場は2021年10月に生産開始。1億1,190万ドルには当初の4,550万ドルを含む。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 104.4,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 141,
+   "status_date": null,
+   "status_source": null,
+   "id": "ky-artience-liochem-franklin-2023",
+   "parent_en": "artience Co., Ltd. (formerly Toyo Ink SC Holdings Co., Ltd.); Inabata & Co., Ltd.",
+   "parent_ja": "artience株式会社・稲畑産業株式会社",
+   "investing_entity": "LioChem e-Materials LLC",
+   "state_code": "KY",
+   "city": "Franklin",
+   "lat": 36.7223,
+   "lon": -86.5772,
+   "project_en": "Franklin carbon-nanotube dispersion plant for lithium-ion battery cathodes",
+   "project_ja": "フランクリンにおけるリチウムイオン電池用CNT分散体工場の新設",
+   "sector_naics2": "32",
+   "record_kind": "greenfield",
+   "value_usd_m": 104.4,
+   "announce_date": "2023-01-26",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20220126_LioChem",
+     "title": "LioChem e-Materials LLC To Invest Over $104 Million, Create 141 Full-Time Jobs With New Facility in Simpson County",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2023-01-26",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.artiencegroup.com/en/news/2023/23021301.html",
+     "title": "Toyo Ink establishes second U.S. production site for Li-ion battery materials",
+     "publisher": "artience Co., Ltd. (Toyo Ink SC Holdings)",
+     "date": "2023-02-13",
+     "type": "primary",
+     "supports": [
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/1-27-2023/liochem-e-materials-simpson-county-kentucky.shtml",
+     "title": "LioChem e-Materials Establishes Simpson County, Kentucky, Manufacturing Plant",
+     "publisher": "Area Development",
+     "date": "2023-01-27",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "LioChem e-Materials, established in January 2023 as a joint venture of Toyo Ink SC Holdings (now artience) with Inabata & Co. as minority holder (both Japanese; exact shares undisclosed), will make carbon-nanotube dispersions in a renovated building at 310 Ronnie Clark Drive, Franklin, with USD 104.4 million and 141 jobs; start-up was planned for 2025. Some trade reports wrongly say Toyo Ink is the minority holder; the artience release says Inabata holds the minority interest. The state release URL carries a 2022 slug but is dated 26 January 2023. No start-up report was found.",
+   "notes_ja": "東洋インキSCホールディングス（現artience）と稲畑産業（少数株主、いずれも日本企業、出資比率非開示）の合弁LioChem e-Materialsが、フランクリンの既存建物を改修し1億440万ドル・141人でCNT分散体を生産する計画（2025年稼働予定）。稼働開始の報道は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 94.8,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "jobs_announced": 200,
+   "status_date": "2023-07-11",
+   "status_source": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20230711_Hitachi",
+   "id": "ky-hitachi-berea-ev-motors-2021",
+   "parent_en": "Hitachi, Ltd. (through Hitachi Astemo, now Astemo, Ltd.)",
+   "parent_ja": "Astemo株式会社",
+   "investing_entity": "Hitachi Automotive Electric Motor Systems America, Inc.",
+   "state_code": "KY",
+   "city": "Berea",
+   "lat": 37.5687,
+   "lon": -84.2963,
+   "project_en": "Berea electric-vehicle motor operation in part of the existing Hitachi plant (200 jobs)",
+   "project_ja": "ベリア既存工場内でのEV用モーター生産拠点の新設（200人）",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 94.8,
+   "announce_date": "2021-01-14",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/20210114_hitachi",
+     "title": "Hitachi Creating 200 Jobs in Berea with New Operation to Manufacture Electric Vehicle Motors",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2021-01-14",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://locationexpansionsearch.ced.ky.gov/",
+     "title": "Kentucky Location and Expansion Search Database: Astemo, Madison County (Berea), 2020/06, new, USD 94,800,000, 162 jobs, electric vehicle motors (search: foreign country Japan, 2014-01-01 to 2026-11-27, run 2026-11-28)",
+     "publisher": "Kentucky Cabinet for Economic Development",
+     "date": "2026-11-26",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsItems/1-18-2021/hitachi-automotive-electric-motor-systems-berea-kentucky.shtml",
+     "title": "Hitachi Automotive Electric Motor Systems America Plans Electric Motor Plant in Berea, Kentucky",
+     "publisher": "Area Development",
+     "date": "2021-01-18",
+     "type": "secondary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "A new Hitachi subsidiary, set up in March 2020 and part of Hitachi Astemo from January 2021 (Hitachi about two-thirds, Honda one-third), announced a 200-job EV motor operation supplying Honda in part of the Hitachi Berea plant. The release gives no amount; USD 94.8 million (162 jobs, dated 2020/06) comes only from the state project database, so confidence is medium. The July 2023 USD 153 million expansion (g2 record ky-astemo-berea-2023) describes this operation as producing, so status is operating. This is a separate, earlier event from the 2023 and 2026 Berea records.",
+   "notes_ja": "2020年3月設立の日立の新子会社（2021年1月から日立Astemo傘下、日立約3分の2・ホンダ約3分の1）が、ベリア工場の一部でホンダ向けEVモーターを生産する200人規模の拠点を発表。発表に金額はなく、9,480万ドルは州のプロジェクトデータベースのみによるため信頼度は中。2023年の拡張発表で稼働が確認できる。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": "JPY",
+   "orig_value_m": 6000,
+   "fx_rate": 114.66,
+   "fx_date": "2017-03-15",
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 52.33,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 85,
+   "status_date": "2017-11",
+   "status_source": "https://www.jobsohio.com/newsroom/news-press/automotive-supplier-topre-goes-big-on-second-expansion",
+   "id": "oh-topre-springfield-2017",
+   "parent_en": "Topre Corporation",
+   "parent_ja": "東プレ株式会社",
+   "investing_entity": "Topre America Corporation",
+   "state_code": "OH",
+   "city": "Springfield",
+   "lat": 39.9242,
+   "lon": -83.8088,
+   "project_en": "New Springfield stamping plant on the former International Harvester site",
+   "project_ja": "スプリングフィールド（旧インターナショナル・ハーベスター跡地）におけるプレス部品新工場の設立",
+   "sector_naics2": "33",
+   "record_kind": "greenfield",
+   "value_usd_m": 52.33,
+   "announce_date": "2017-03-15",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www2.jpx.co.jp/disc/59750/140120170310417251.pdf",
+     "title": "アメリカ子会社における追加設備投資に関するお知らせ (Notice of additional capital investment at U.S. subsidiary)",
+     "publisher": "Topre Corporation (TSE timely disclosure)",
+     "date": "2017-03-15",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsItems/4-3-2017/topre-manufacturing-plant-springfield-ohio.shtml",
+     "title": "Topre Plans Springfield, Ohio, Manufacturing Plant",
+     "publisher": "Area Development",
+     "date": "2017-04-03",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.bricker.com/DevelopOhio/55M-Springfield-project-adds-to-growing-international-investments-in-Ohio",
+     "title": "$55M Springfield project adds to growing international investments in Ohio",
+     "publisher": "Bricker Graydon (DevelopOhio), citing Springfield News-Sun",
+     "date": "2017-06-12",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.jobsohio.com/newsroom/news-press/automotive-supplier-topre-goes-big-on-second-expansion",
+     "title": "Automotive Supplier Topre Goes Big on Second Expansion",
+     "publisher": "JobsOhio",
+     "date": "2018",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Topre disclosed on 15 March 2017 that wholly owned Topre America would build a new Springfield plant (about 15,000 square metres on 109,000 square metres of land, large presses) for about JPY 6 billion, start-up October 2018. Converted at the H.10 rate of 114.66 yen per dollar, that is about USD 52.3 million; U.S. reports gave USD 55 million or USD 60 million, and 85 jobs. The plan grew from a USD 10 million, 20-job plant decided in late 2016. JobsOhio says the 174,000-square-foot plant opened in November 2017. The same disclosure added about JPY 4 billion at Smyrna, Tennessee (below threshold; c1 exclusion).",
+   "notes_ja": "東プレは2017年3月15日、完全子会社Topre Americaがスプリングフィールドに新工場（建屋約1万5,000㎡、土地約10万9,000㎡、大型プレス機）を約60億円で設立し、2018年10月に稼働すると開示。H.10レート（1ドル＝114.66円）で約5,230万ドル。米国報道では5,500万～6,000万ドル、雇用85人。JobsOhioによれば17万4,000平方フィートの工場は2017年11月に開所。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 73.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "medium",
+   "jobs_announced": 204,
+   "status_date": null,
+   "status_source": null,
+   "id": "oh-topre-springfield-expansion-2018",
+   "parent_en": "Topre Corporation",
+   "parent_ja": "東プレ株式会社",
+   "investing_entity": "Topre America Corporation",
+   "state_code": "OH",
+   "city": "Springfield",
+   "lat": 39.9242,
+   "lon": -83.8088,
+   "project_en": "Second Springfield expansion: 138,000-square-foot stamping building",
+   "project_ja": "スプリングフィールド工場の第2次拡張（13万8,000平方フィートのプレス棟）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 73,
+   "announce_date": "2018-03-19",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://www.areadevelopment.com/newsitems/3-19-2018/topre-america-stamping-facility-springfield-ohio.shtml",
+     "title": "Topre America Plans Additional Expansion at Springfield, Ohio, Campus",
+     "publisher": "Area Development",
+     "date": "2018-03-19",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.bricker.com/DevelopOhio/Auto-supplier-plans-additional-73M-investment-204-jobs-in-Springfield",
+     "title": "Auto supplier plans additional $73M investment, 204 jobs in Springfield",
+     "publisher": "Bricker Graydon (DevelopOhio), citing Dayton Business Journal of 19 March 2018",
+     "date": "2018-04-23",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.jobsohio.com/newsroom/news-press/automotive-supplier-topre-goes-big-on-second-expansion",
+     "title": "Automotive Supplier Topre Goes Big on Second Expansion",
+     "publisher": "JobsOhio",
+     "date": "2018",
+     "type": "primary",
+     "supports": [
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Topre America announced a 138,000-square-foot stamping building beside the 177,000-square-foot plant, with 204 jobs and USD 73 million, contingent on state and local incentives (Chamber of Greater Springfield figures). JobsOhio describes the second expansion (315,000 square feet, 289 employees, total investment around USD 130 million) but does not state the increment. Medium confidence: the USD 73 million is reported only by secondary sources; no Topre disclosure for 2018 was found.",
+   "notes_ja": "Topre Americaは、17万7,000平方フィートの工場に隣接して13万8,000平方フィートのプレス棟を増設し、204人を雇用、7,300万ドルを投資すると発表（州・地元のインセンティブ承認が条件）。JobsOhioは第2次拡張後の総投資を約1億3,000万ドルとするが増分は示していない。金額は二次資料のみのため信頼度は中。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 140.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": null,
+   "status_date": "2023-12-14",
+   "status_source": "https://www2.jpx.co.jp/disc/59750/140120231212501948.pdf",
+   "id": "oh-topre-ohio-tennessee-ev-2023",
+   "parent_en": "Topre Corporation",
+   "parent_ja": "東プレ株式会社",
+   "investing_entity": "Topre America Corporation",
+   "state_code": "OH",
+   "city": "Springfield",
+   "lat": 39.9242,
+   "lon": -83.8088,
+   "project_en": "Building extensions and added press lines at the Ohio and Tennessee plants for EV body parts",
+   "project_ja": "オハイオ工場およびテネシー工場における建屋拡張とプレスライン増設（EV向け）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 140,
+   "announce_date": "2023-12-14",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://www2.jpx.co.jp/disc/59750/140120231212501948.pdf",
+     "title": "海外子会社である Topre America Corporation における設備投資について (Capital investment at overseas subsidiary Topre America Corporation)",
+     "publisher": "Topre Corporation (TSE timely disclosure)",
+     "date": "2023-12-14",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.marklines.com/en/news/300039",
+     "title": "Topre to invest USD 140 million in North American subsidiary for vehicle electrification",
+     "publisher": "MarkLines",
+     "date": "2023-12-21",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Topre's board approved about USD 140 million for building extensions and added presses at Topre America's Ohio (Springfield) and Tennessee (Smyrna) plants, start-up in the second half of fiscal 2025 to fiscal 2026. No per-state split was given, so the full value is allocated to the first-named site, Ohio. This resolves the location conflict in c1's Topre exclusion (the primary disclosure names Ohio and Tennessee, not Alabama). A separate USD 140 million Alabama and Tennessee program reported in November 2026 is a different event (see exclusions). Status is the planned schedule; no completion report was found.",
+   "notes_ja": "東プレ取締役会は、Topre Americaのオハイオ工場（スプリングフィールド）およびテネシー工場（スマーナ）の建屋拡張とプレス機増設に総額約1億4,000万ドルを決議（稼働は2025年度下期～2026年度予定）。州別内訳がないため、最初に記載されたオハイオに全額を計上。2026年11月報道のアラバマ・テネシー向け1億4,000万ドルは別案件。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 100.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": null,
+   "status_source": null,
+   "id": "ga-hitachi-monroe-2019",
+   "parent_en": "Hitachi, Ltd.",
+   "parent_ja": "株式会社日立製作所",
+   "investing_entity": "Hitachi Automotive Systems Americas, Inc. (now Astemo Americas)",
+   "state_code": "GA",
+   "city": "Monroe (Walton County)",
+   "lat": 33.7948,
+   "lon": -83.7132,
+   "project_en": "Monroe automotive components plant expansion",
+   "project_ja": "モンロー（ウォルトン郡）自動車部品工場の拡張",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 100,
+   "announce_date": "2019-05-17",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://gov.georgia.gov/press-releases/2019-05-17/hitachi-automotive-systems-america-expand-walton-county",
+     "title": "Hitachi Automotive Systems Americas to expand in Walton County",
+     "publisher": "Office of the Governor of Georgia",
+     "date": "2019-05-17",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.fox5atlanta.com/news/auto-components-maker-plans-100m-expansion-in-georgia",
+     "title": "Auto components maker plans $100M expansion in Georgia",
+     "publisher": "FOX 5 Atlanta (Associated Press)",
+     "date": "2019-05-18",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/5-20-2019/hitachi-automotive-systems-americas-monroe-georgia.shtml",
+     "title": "Hitachi Automotive Systems Americas Expands Monroe, Georgia, Manufacturing Plant",
+     "publisher": "Area Development",
+     "date": "2019-05-20",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Hitachi Automotive Systems Americas, then a group company of wholly owned Hitachi Automotive Systems (Tokyo), planned to invest at least USD 100 million, potentially up to USD 330 million, and add 100 jobs at its Monroe plant (opened 1997 as Unisia of Georgia). The at-least figure is recorded. Since January 2021 the plant belongs to Hitachi Astemo (now Astemo). No completion report was found. Separate from a 2013 USD 80 million Monroe expansion (outside the window).",
+   "notes_ja": "日立オートモティブシステムズ（当時日立の完全子会社）の米国グループ会社が、モンロー工場に少なくとも1億ドル（最大3億3,000万ドル）を投じ100人を雇用すると発表。下限額を計上。2021年1月以降、同工場は日立Astemo（現Astemo）の所属。完了の報告は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 300.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "about",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 150,
+   "status_date": "2022-10-25",
+   "status_source": "https://fujifilmbiotechnologies.fujifilm.com/?p=14090",
+   "id": "tx-fujifilm-college-station-2021",
+   "parent_en": "FUJIFILM Holdings Corporation",
+   "parent_ja": "富士フイルムホールディングス株式会社",
+   "investing_entity": "FUJIFILM Diosynth Biotechnologies Texas, LLC (now FUJIFILM Biotechnologies)",
+   "state_code": "TX",
+   "city": "College Station",
+   "lat": 30.628,
+   "lon": -96.3344,
+   "project_en": "Additional commercial cGMP biologics manufacturing facility on the College Station campus",
+   "project_ja": "カレッジステーション拠点における商業用cGMPバイオ医薬品製造棟の増設",
+   "sector_naics2": "32",
+   "record_kind": "expansion",
+   "value_usd_m": 300,
+   "announce_date": "2021-12-14",
+   "status": "under_construction",
+   "sources": [
+    {
+     "url": "https://gov.texas.gov/news/post/governor-abbott-announces-additional-fujifilm-diosynth-biotechnologies-facility-in-college-station-bryan",
+     "title": "Governor Abbott Announces Additional FUJIFILM Diosynth Biotechnologies Facility In College Station-Bryan",
+     "publisher": "Office of the Texas Governor",
+     "date": "2021-12-14",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://fujifilmbiotechnologies.fujifilm.com/?p=14090",
+     "title": "FUJIFILM Biotechnologies Held Groundbreaking Celebration for Expansion of its Single-Use Manufacturing Campus in Texas",
+     "publisher": "FUJIFILM Biotechnologies",
+     "date": "2022-10-25",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/12-17-2021/fujifilm_diosynth_biotechnologiescollege_station-bryan_texas.shtml",
+     "title": "FUJIFILM Diosynth Biotechnologies Plans College Station-Bryan, Texas, Manufacturing Facility",
+     "publisher": "Area Development",
+     "date": "2021-12-17",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "The governor announced about USD 300 million and 150 jobs for an additional commercial manufacturing facility, with a USD 1.5 million Texas Enterprise Fund grant (TEF award listing, 12/2021). FUJIFILM Diosynth Biotechnologies was then described as a partnership of FUJIFILM Corporation and Mitsubishi Corporation (both Japanese, so the Japanese share is 100%). Ground was broken on 25 October 2022 with operation targeted for 2024; no completion notice was found by the cutoff.",
+   "notes_ja": "テキサス州知事が、カレッジステーション拠点に約3億ドル・150人の商業製造棟を増設すると発表（テキサス企業基金150万ドル）。当時の同社は富士フイルムと三菱商事の共同事業（いずれも日本企業）。2022年10月25日起工、2024年稼働予定。完了の発表は未確認。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 126.0,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "exact",
+   "date_precision": "day",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 85,
+   "status_date": "2017",
+   "status_source": "https://pressroom.toyota.com/?p=22157",
+   "id": "mi-toyota-ttc-ann-arbor-york-2014",
+   "parent_en": "Toyota Motor Corporation",
+   "parent_ja": "トヨタ自動車株式会社",
+   "investing_entity": "Toyota Technical Center (Toyota Motor Engineering & Manufacturing North America)",
+   "state_code": "MI",
+   "city": "Ann Arbor Charter Township and York Township (Washtenaw County)",
+   "lat": 42.3139,
+   "lon": -83.7016,
+   "project_en": "Powertrain R&D expansion at Ann Arbor and new vehicle development facility at York Township",
+   "project_ja": "アナーバーのパワートレイン研究開発拡張とヨーク郡区の車両開発施設新設",
+   "sector_naics2": "54",
+   "record_kind": "expansion",
+   "value_usd_m": 126,
+   "announce_date": "2014-12-18",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://pressroom.toyota.com/toyota-ttc-expansion-announcement-dec-2014/",
+     "title": "Toyota Technical Center to consolidate development operations (More Toyota in the Motor City)",
+     "publisher": "Toyota Motor North America (pressroom)",
+     "date": "2014-12-18",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.michiganbusiness.org/press-releases/2015/01/new-business-expansions-community-improvement-project-gain-state-approval/",
+     "title": "New business expansions, community improvement project gain state approval",
+     "publisher": "Michigan Economic Development Corporation",
+     "date": "2015-01",
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/12-18-2014/toyolta-campus-expansions-southeast-michigan902903.shtml",
+     "title": "Toyota Plans Expansion Of Its Southeast Michigan Operations Centers",
+     "publisher": "Area Development",
+     "date": "2014-12-18",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "date",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "Toyota announced USD 126 million to expand powertrain operations on its Ann Arbor campus and consolidate vehicle development in a new York Township facility, relocating about 85 jobs from California by end-2016. The Michigan Strategic Fund approval (January 2015) cites USD 75.15 million and 85 jobs for the Ann Arbor Charter Township part. Both sites are in Washtenaw County, so one record. Facilities were due to open in late 2016 or early 2017 (groundbreaking 11 June 2015); status \"operating\" rests on that schedule and the later York Township campus records, not on a dated opening notice. Separate from the 2023 York Township battery lab (g3 record MI-toyota-battery-lab-2023).",
+   "notes_ja": "トヨタは、アナーバー拠点のパワートレイン部門拡張とヨーク郡区の新施設への車両開発集約に1億2,600万ドルを投じ、2016年末までにカリフォルニアから約85人を移すと発表。州承認（2015年1月）はアナーバー郡区分を7,515万ドル・85人とする。両拠点ともウォッシュテノー郡のため1件として計上。稼働は2016年末～2017年初の予定に基づく。"
+  },
+  {
+   "target": null,
+   "partners": null,
+   "orig_currency": null,
+   "orig_value_m": null,
+   "fx_rate": null,
+   "fx_date": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 53.6,
+   "supersedes": null,
+   "below_threshold": 0,
+   "geo_precision": "city",
+   "value_basis": "announced_total",
+   "value_qualifier": "at_least",
+   "date_precision": "month",
+   "allocation_rule": "site",
+   "confidence": "high",
+   "jobs_announced": 100,
+   "status_date": null,
+   "status_source": null,
+   "id": "mi-denso-battle-creek-2015",
+   "parent_en": "DENSO Corporation",
+   "parent_ja": "株式会社デンソー",
+   "investing_entity": "DENSO Manufacturing Michigan, Inc.",
+   "state_code": "MI",
+   "city": "Battle Creek",
+   "lat": 42.3212,
+   "lon": -85.1797,
+   "project_en": "Battle Creek thermal systems plant expansion (new lines, labs and two added buildings)",
+   "project_ja": "バトルクリーク熱システム工場の拡張（新ライン、試験設備、建屋2棟取得）",
+   "sector_naics2": "33",
+   "record_kind": "expansion",
+   "value_usd_m": 53.6,
+   "announce_date": "2015-03",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "url": "https://prnewswire.com/news-releases/denso-battle-creek-mich-facility-expansion-536-million-invested-100-jobs-added-300052704.html",
+     "title": "DENSO Battle Creek, Mich. Facility Expansion: $53.6 Million Invested, 100 Jobs Added",
+     "publisher": "DENSO International America (via PR Newswire)",
+     "date": "2015-03",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.michiganbusiness.org/press-releases/2015/03/business-expansions-community-revitalization-projects-win-state-approval/",
+     "title": "Business expansions, community revitalization projects win state approval",
+     "publisher": "Michigan Economic Development Corporation",
+     "date": "2015-03",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.areadevelopment.com/newsitems/3-19-2015/michigan-business-development-program-expansions789347.shtml",
+     "title": "Firms In Michigan Awarded State Business Development Program Grants To Assist With Expansion",
+     "publisher": "Area Development",
+     "date": "2015-03-19",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location"
+     ],
+     "archived_url": null
+    }
+   ],
+   "notes": "DENSO Manufacturing Michigan, a DENSO subsidiary, planned to invest more than USD 53.6 million and create 100 jobs at Battle Creek (new advanced thermal lines, test labs, expanded logistics and two purchased buildings in Fort Custer Industrial Park), with a USD 640,000 MBDP grant; Michigan beat sites in Arkansas, Ontario and Mexico. The day of announcement was not confirmed (MEDC and DENSO releases of March 2015; Area Development item 19 March 2015), so the date is given to the month. A 2016 USD 37 million automation project and the 2023 USD 63 million retooling (g3 record) are separate.",
+   "notes_ja": "デンソーの子会社DENSO Manufacturing Michiganが、バトルクリークに5,360万ドル超を投じ100人を雇用する拡張（熱システム新ライン、試験設備、物流拡張、建屋2棟取得）を計画し、州補助金64万ドルを獲得。2016年の3,700万ドル自動化投資、2023年の6,300万ドル改装（g3記録）とは別。"
+  }
+ ],
+ "exclusions": [
+  {
+   "candidate": "Austin Tri-Hawk Automotive, Austin IN, expansion (IEDC contracts 2015, USD 85.0 million, 100 jobs)",
+   "state_code": "IN",
+   "parent_en": "Kikuchi Press Industries (Kikuchi Co., Ltd.)",
+   "value_usd_m": 85.0,
+   "reason": "single source: only the IEDC incentive contracts (IDGF, HBI, EDGE, SEF, 2015) carry the project; no release, press report or company disclosure of a 2015 Austin Tri-Hawk expansion was found.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/44f94f9e2275e2118635005056b30271",
+    "https://www.industrialinfo.com/news/article/japanese-automotive-tier-supplier-invests-256-million-to-expand-indiana-operations--37535"
+   ]
+  },
+  {
+   "candidate": "Astemo Indiana (former Keihin) Greenfield IN investment (IEDC contracts 2021-10 SEF and 2024-10 EDGE, USD 211.63 million, 196 jobs)",
+   "state_code": "IN",
+   "parent_en": "Astemo, Ltd. (Hitachi, Ltd. and Honda Motor Co., Ltd.)",
+   "value_usd_m": 211.63,
+   "reason": "single source: no state release, company release or press report of a USD 211.6 million Greenfield project was found; IBJ reports only that the Greenfield plant launched an EV inverter for Honda in September 2022. Follow up with Astemo Americas or Hancock County abatement records.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/21dbac663554eb11a812001dd830487f",
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/9bdd82b56915ec11b6e6001dd804c8cc",
+    "https://www.ibj.com/articles/made-in-indiana-inverters-for-electric-vehicles-by-hitachi-astemo-indiana-inc"
+   ]
+  },
+  {
+   "candidate": "Aisin USA Mfg. Seymour IN expansion (IEDC EDGE contract 2023-10-13, USD 84.52 million, 100 jobs)",
+   "state_code": "IN",
+   "parent_en": "Aisin Corporation",
+   "value_usd_m": 84.52,
+   "reason": "single source: the only public 2023 Seymour item found is a Jackson County IDC notice of a USD 23 million Aisin investment (July 2023); no source gives USD 84.5 million.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/5c7198e1b0d5eb11bacc001dd804a6d2",
+    "https://jcidc.com/?p=13058"
+   ]
+  },
+  {
+   "candidate": "NTN Driveshaft Anderson heat-treatment expansion (February 2020, USD 58 million, 140 jobs)",
+   "state_code": "IN",
+   "parent_en": "NTN Corporation",
+   "value_usd_m": 58,
+   "reason": "no primary source: reported by Inside Indiana Business (from a City of Anderson release that could not be located), Thomasnet and Design Development Today. An IEDC EDGE contract for NTN Driveshaft Anderson dated 2019-08-09 (USD 59.06 million, 119 jobs) may be the same project but cannot be matched with confidence.",
+   "urls": [
+    "https://insideindianabusiness.com/?p=66862",
+    "https://www.thomasnet.com/insights/auto-parts-maker-announces-58-million-indiana-expansion/",
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/817952770886e911a988001dd83080ab"
+   ]
+  },
+  {
+   "candidate": "NTN Driveshaft Anderson IEDC contracts 2016-07 (USD 127.85 million, 510 jobs)",
+   "state_code": "IN",
+   "parent_en": "NTN Corporation",
+   "value_usd_m": 127.85,
+   "reason": "restatement of the 2015 Anderson plant (g3 record in-ntn-anderson-plant-2015, USD 87 million, 510 jobs); IIB also reported the project at USD 130 million. Not a separate event; flagged so g3 can decide whether to restate the value.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/c9fbda3ed074e411931c005056b30271",
+    "https://www.insideindianabusiness.com/?p=23216"
+   ]
+  },
+  {
+   "candidate": "Subaru of Indiana Automotive Impreza line, Lafayette (USD 400-450 million; IEDC contracts 2013-08 at USD 450 million and 2014-09 at USD 422 million)",
+   "state_code": "IN",
+   "parent_en": "Subaru Corporation",
+   "value_usd_m": 422,
+   "reason": "outside window: first announced in May 2013 (Area Development, USD 400 million); the 2014 contract and Lafayette abatement (USD 422 million) restate a pre-2014 event.",
+   "urls": [
+    "https://www.areadevelopment.com/newsitems/5-9-2013/subaru-increases-workforce-lafayette-indiana349023.shtml",
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/d5051f9436b1e311b8fd005056b30271"
+   ]
+  },
+  {
+   "candidate": "American Fuji Seal Jeffersonville IN (IEDC contract 2013-08, USD 72.77 million) and Tsuda USA Greenfield IN (USD 56.2 million, announced October 2012)",
+   "state_code": "IN",
+   "parent_en": "Fuji Seal International, Inc.; Tsuda Industries Co., Ltd.",
+   "value_usd_m": 72.77,
+   "reason": "outside window: contracts and announcements dated 2012-2013, before 2014-01-01.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/2433e89f263be2119c16005056b301a1",
+    "https://www.areadevelopment.com/newsItems/10-14-2012/tsuda-indiana-production-facility-investment-2626272.shtml"
+   ]
+  },
+  {
+   "candidate": "IEDC contracts that restate existing records: Subaru Lafayette 2016-04 (USD 140.2 million = in-subaru-lafayette-capacity-2015), 2018-12 (USD 141.3 million = in-subaru-lafayette-ascent-2017), 2020-12 (USD 158 million = in-subaru-lafayette-diversification-2020); Toyota Princeton 2020-04 (USD 1,015 million) and 2022-11 (USD 803.1 million); Toyota Material Handling Columbus 2025-09 (USD 98.67 million = in-toyota-industries-tmhna-columbus-2024); Aisin Crothersville 2022-02 (USD 55 million = in-aisin-crothersville-electrification-2021)",
+   "state_code": "IN",
+   "parent_en": "Subaru; Toyota Motor; Toyota Industries; Aisin",
+   "value_usd_m": null,
+   "reason": "duplicate: incentive contracts for events already in the ledger. The Toyota 2020-04 contract (USD 1,015 million) exceeds the 2020 announcement (USD 700 million); g3 may want to note it.",
+   "urls": [
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/4a353ea6c63ae51180de005056b34823",
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/b9063d19d3dfe911a997001dd830812f",
+    "https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/3cdc842b45e1ee11904d001dd8306c1e"
+   ]
+  },
+  {
+   "candidate": "GT Industries of Indiana, North Vernon (USD 72.4 million, 2017); TLHUS, Inc., Lafayette (2014-2020); JWA Co. Kokomo (USD 308 million, 2024); SH America Roanoke (USD 79.5 million, 2025)",
+   "state_code": "IN",
+   "parent_en": null,
+   "value_usd_m": null,
+   "reason": "not Japanese-parented: GT Industries is a Midway Products Group (Michigan) subsidiary; JWA is Korea-based Jaewon Industrial; SH America describes itself as part of a global battery-components group with no Japanese parent found; TLHUS could not be tied to a Japanese parent.",
+   "urls": [
+    "https://www.insideindianabusiness.com/?p=192346",
+    "https://iedc.in.gov/events/news/details/2023/04/26/korean-supplier-joins-indiana-s-growing-electric-vehicle-ecosystem-chooses-kokomo-for-first-us-investment"
+   ]
+  },
+  {
+   "candidate": "Beam Suntory Kentucky projects in the state database only: Global Innovation Center, Clermont (2018/01, USD 585 million, 5 jobs); Maker's Mark, Loretto (2018/06, USD 463.8 million); Booker Noe, Boston (2018/08, USD 63.1 million); Clermont stillhouse (2018/08, USD 101.7 million)",
+   "state_code": "KY",
+   "parent_en": "Suntory Holdings Limited",
+   "value_usd_m": 1213.6,
+   "reason": "single source: these appear in the Kentucky Location and Expansion Search Database (state, primary) but no release, company statement or press report was found; Good Jobs First's subsidy tracker repeats the USD 101.7 million Clermont KEIA approval (2018), which derives from the same state data. Follow up with KEDFA minutes for 2018. Large values; priority follow-up.",
+   "urls": [
+    "https://locationexpansionsearch.ced.ky.gov/",
+    "https://subsidytracker.goodjobsfirst.org/subsidy-tracker/ky-jim-beam-brands-co-9"
+   ]
+  },
+  {
+   "candidate": "Maker's Mark Distillery Loretto expansion, February 2014 (USD 67.8 million)",
+   "state_code": "KY",
+   "parent_en": "Suntory Holdings Limited",
+   "value_usd_m": 67.8,
+   "reason": "Japanese parent not yet in control: announced 27 February 2014 by Beam Inc., while Suntory's acquisition of Beam (announced 13 January 2014, m1 record il-suntory-beam-2014) did not close until 30 April 2014.",
+   "urls": [
+    "https://www.areadevelopment.com/newsitems/2-27-2014/makers-mark-distillery-operations-expansion-loretto-kentucky238922.shtml",
+    "https://locationexpansionsearch.ced.ky.gov/"
+   ]
+  },
+  {
+   "candidate": "Toyota Motor Manufacturing Kentucky, Georgetown: state database entries 2015/08 (USD 124 million, 50 jobs) and 2017/09 (USD 120.9 million)",
+   "state_code": "KY",
+   "parent_en": "Toyota Motor Corporation",
+   "value_usd_m": 244.9,
+   "reason": "single source: no matching release found. The August 2015 entry may be the Production Engineering and Manufacturing Center (groundbreaking 18 August 2015; opened October 2017 at USD 80 million), which would then be a different value; not resolved.",
+   "urls": [
+    "https://locationexpansionsearch.ced.ky.gov/",
+    "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/10302017_Toyota",
+    "https://pressroom.toyota.com/?p=22008"
+   ]
+  },
+  {
+   "candidate": "Toyotetsu America Somerset expansion (state database 2016/09, USD 62.96 million, 100 jobs) and Toyotomi America Springfield (2023/12, USD 50.93 million, 35 jobs)",
+   "state_code": "KY",
+   "parent_en": "Toyoda Iron Works Co., Ltd.; Toyotomi (parent not identified)",
+   "value_usd_m": 113.9,
+   "reason": "single source: only the Kentucky state database; no release or press report found.",
+   "urls": [
+    "https://locationexpansionsearch.ced.ky.gov/"
+   ]
+  },
+  {
+   "candidate": "AESC (Envision AESC) Bowling Green battery gigafactory (2022/04, USD 2 billion), listed as Japan-owned in the Kentucky database",
+   "state_code": "KY",
+   "parent_en": "Envision Group (Nissan formerly a minority holder)",
+   "value_usd_m": 2000,
+   "reason": "investor not shown to be at least 10 percent Japanese-owned at announcement, consistent with g1's exclusion of the Envision AESC South Carolina plant; the state database tags it Japan because of AESC's Japanese origin.",
+   "urls": [
+    "https://locationexpansionsearch.ced.ky.gov/"
+   ]
+  },
+  {
+   "candidate": "Pacific Manufacturing Ohio, Fairfield OH, building purchase and addition (Ohio TCA job creation tax credit, December 2024; about USD 70 million, 96 jobs)",
+   "state_code": "OH",
+   "parent_en": "Pacific Industrial Co., Ltd.",
+   "value_usd_m": 70,
+   "reason": "single source on value: only the Journal-News reports USD 70 million (page returned HTTP 429 and could not be opened); the Ohio House release (Rep. Jennifer Gross, 16 December 2024) and REBusiness confirm the project and 96 jobs but give no amount. Follow up with the TCA meeting materials or the company release of December 2024.",
+   "urls": [
+    "https://www.journal-news.com/news/ohio-awards-tax-credit-to-pacific-manufacturing-ohio-in-fairfield/MTRZJT5MX5FD3OUENUNVQA4KAA",
+    "https://www.ohiohouse.gov/news/republican/more-economic-development-projects-approved-in-butler-county-125325",
+    "https://rebusinessonline.com/pacific-manufacturing-expands-footprint-in-fairfield-ohio-to-1-msf/"
+   ]
+  },
+  {
+   "candidate": "Topre America USD 140 million Alabama (new Cullman plant) and Tennessee (Smyrna presses) program, reported November 2026",
+   "state_code": "AL",
+   "parent_en": "Topre Corporation",
+   "value_usd_m": 140,
+   "reason": "no primary source located: reported by MarkLines (13 November 2026) and Just Auto (16 November 2026, page returned 403); the matching Topre timely disclosure was not found. Distinct from the December 2023 Ohio-Tennessee program recorded here as oh-topre-ohio-tennessee-ev-2023.",
+   "urls": [
+    "https://www.marklines.com/en/news/354205",
+    "https://www.just-auto.com/newsletters/topre-corp-to-invest-140m-to-expand-us-parts-production"
+   ]
+  },
+  {
+   "candidate": "Topre America Cullman AL expansion, February 2018 (USD 80 million)",
+   "state_code": "AL",
+   "parent_en": "Topre Corporation",
+   "value_usd_m": 80,
+   "reason": "single source checked: S&P AutoTechInsight citing Area Development (12 February 2018); not otherwise verified in this pass and not in any shard. Follow up with madeinalabama.com and Topre disclosures.",
+   "urls": [
+    "https://autotechinsight.spglobal.com/news/5243954/japanese-metal-stamping-parts-supplier-topre-plans-to-expand-us-plant-"
+   ]
+  },
+  {
+   "candidate": "JTEKT Corporation Koyo bearing plant, Richland County SC (USD 130 million, 175 jobs) and JTEKT Automotive South Carolina, Piedmont SC (USD 102 million, 80 jobs)",
+   "state_code": "SC",
+   "parent_en": "JTEKT Corporation",
+   "value_usd_m": 232,
+   "reason": "outside window: both announced in 2012 (November 2012 for Richland; the Piedmont release cites 2011 state totals); the 2014 items are completion notices.",
+   "urls": [
+    "https://www.sccommerce.com/newsroom/jtekt-corporation-expanding-manufacturing-facility-richland-county",
+    "https://www.sccommerce.com/newsroom/jtekt-automotive-expanding-greenville-county",
+    "https://www.areadevelopment.com/newsitems/11-21-2012/jtekt-expands-manufacturing-orangeburg-south-carolina017892.shtml"
+   ]
+  },
+  {
+   "candidate": "Japanese power-plant equity purchases without a disclosed price (asset purchases): JERA Americas 100% of Canal 1-3 (Sandwich MA) and Bucksport (ME) from Stonepeak, May 2022; Diamond Generating (Mitsubishi Corporation) 50% and J-POWER 25% of Tenaska Westmoreland Generating Station (PA), 2016; Osaka Gas USA 24.3% of Kleen Energy (CT) and 49.5% of Towantic (CT); Diamond Generating USD 130 million commitment across three Tenaska projects",
+   "state_code": "MA",
+   "parent_en": "JERA Co., Inc.; Mitsubishi Corporation; Electric Power Development Co., Ltd.; Osaka Gas Co., Ltd.",
+   "value_usd_m": null,
+   "reason": "asset purchase, value undisclosed: no purchase price or project value is disclosed for any of these stakes, so they cannot be counted (they would be record_kind acquisition, allocated by asset site). None is covered by an m* shard. Located by web search; pages were not individually opened. The Diamond Generating USD 130 million is a multi-project commitment without a per-project split.",
+   "urls": [
+    "https://hartenergy.com/exclusives/japans-jera-buy-two-us-thermal-power-stations-stonepeak-200201",
+    "https://www.mitsubishicorp.com/jp/en/news/release/2016/0000030074.html",
+    "https://www.power-eng.com/gas/j-power-purchases-stake-in-pennsylvania-gas-plant/",
+    "https://naturalgasworld.com/osaka-gas-buys-stake-in-us-ccgt-66796",
+    "https://achrnews.com/articles/88104-omaha-incorporation-receives-130-million-investment"
+   ]
+  }
+ ],
+ "handoffs": [],
+ "search_log": [
+  {
+   "avenue": "Cross-shard duplicate check",
+   "query_or_url": "All 12 source/research/*.json files (records, exclusions, handoffs; including c1-coverage-gaps.json) indexed by parent, state, value, project and city",
+   "date_range": "2014-2026",
+   "result_count": null,
+   "notes": "Every candidate below was checked against the index before it was added or excluded."
+  },
+  {
+   "avenue": "Indiana IEDC news archive (iedc.in.gov, Sitefinity)",
+   "query_or_url": "POST https://iedc.in.gov/events/news/Paging/ page=0..43, then each https://iedc.in.gov/events/news/details/YYYY/MM/DD/<slug> page",
+   "date_range": "2019-01 to 2026-11",
+   "result_count": 432,
+   "notes": "The listing only exposes 432 releases (2019: 23, 2020: 21, 2021: 27, 2022: 65, 2023: 76, 2024: 75, 2025: 14, 2026: 131), so it is incomplete, especially 2025. No /wp-json, /feed, sitemap or robots.txt exists (404). 22 releases mention Japan; all Japanese projects of USD 50 million or more in them were already records (Toyota, Subaru, TMHNA, Sustainea, Nippon Steel, Aisin Crothersville). The 2023 year-end summary named Bastian Solutions (Japan), which led to the Bastian records."
+  },
+  {
+   "avenue": "Indiana IEDC Transparency Portal JSON API (new data feed)",
+   "query_or_url": "POST https://transparencyportal.iedc.in.gov/iedc-transparency-api/api/contract/search {yearStart:Y, yearEnd:Y, pageNumber, pageSize:500} for Y=2012..2026; detail GET .../api/contract/<id>",
+   "date_range": "2012-2026",
+   "result_count": 6002,
+   "notes": "Every IEDC tax credit, grant and loan contract with company, city, contract date, expected investment and committed jobs. 345 distinct contracts at USD 45 million or more since 2013 were screened for Japanese parents. Added Toyota Princeton 2014, TOA Mooresville 2014, Chiyoda Greencastle 2015, SMC Noblesville 2018, Teijin Huntington 2022, NSK Franklin 2023, Bastian Noblesville 2023/2024 and Subaru hybrid line 2024. Single-source or out-of-window contracts are in exclusions. Contract dates usually trail the public announcement by weeks to months. The portal is the best route for any remaining Indiana gaps."
+  },
+  {
+   "avenue": "Indiana releases via events.in.gov Localist API (follow-up)",
+   "query_or_url": "https://events.in.gov/api/2/events/search?search={TOA,Chiyoda,SMC,NSK,Teijin,Tri-Hawk,Astemo,Aisin,Bastian,Subaru,Fuji Seal,Tsuda}&start=YYYY-01-01&end=YYYY-12-31 (the API returns nothing for multi-year ranges; query one year at a time)",
+   "date_range": "2014-2026",
+   "result_count": 14,
+   "notes": "Found the IEDC releases for TOA (2014-04-29) and Chiyoda (2015-06-15); no IEDC release for SMC 2018, NSK 2023, Teijin 2022 or Astemo."
+  },
+  {
+   "avenue": "Wayback Machine CDX for iedc.in.gov/events/news/details/*",
+   "query_or_url": "https://web.archive.org/cdx/search/cdx?url=iedc.in.gov/events/news/details*&fl=original&collapse=urlkey",
+   "date_range": "2019-2026",
+   "result_count": 0,
+   "notes": "Timed out or returned empty three times; not usable this session."
+  },
+  {
+   "avenue": "Web search follow-up of Indiana portal candidates",
+   "query_or_url": "Austin Tri-Hawk; Chiyoda USA Greencastle; GT Industries North Vernon; SMC Noblesville 2018; NSK Franklin 2023; Teijin Huntington; Aisin Seymour 2023; Hitachi Astemo Greenfield; Subaru 2014 USD 422 million; Subaru hybrid abatement 2024; NTN Anderson 2019/2020; TLHUS; JWA Kokomo; Heibar; Buffers USA; SH America; Toyota Princeton 2014/2015",
+   "date_range": "2013-2026",
+   "result_count": 17,
+   "notes": "See records and exclusions. Heibar Manufacturing (Morristown, USD 66.5 million, 2022) and Buffers USA (Mooresville, USD 82.6 million, 2025) could not be identified; logged as open questions, not as exclusions, because ownership is unknown."
+  },
+  {
+   "avenue": "Kentucky Location and Expansion Search Database (state data feed)",
+   "query_or_url": "POST https://locationexpansionsearch.ced.ky.gov/SearchCriteria with ForeignOwnedCountry=Japan, AnnouncementDateFrom=2014-01-01, AnnouncementDateTo=2026-11-27, all 120 counties (form needs the anti-forgery token and county list); results at /SearchResult",
+   "date_range": "2014-01 to 2026-11",
+   "result_count": 258,
+   "notes": "258 Japan-owned announcements, USD 12.92 billion, 13,220 jobs (database refreshed 2026-11-26). 35 entries at USD 45 million or more were checked: 20 match existing records; added House Foods 2021, Firestone/Bridgestone 2021, CMWA 2019, LioChem 2023 and Hitachi Berea 2021; the rest are exclusions (single source, pre-acquisition or not Japanese). This is the state's 'new and expanded industry' data; the annual PDF reports were not found on ced.ky.gov."
+  },
+  {
+   "avenue": "Kentucky CED newsroom listing",
+   "query_or_url": "https://newkentuckyhome.ky.gov/NewsRoom/News_Releases/?p=0..139 (all pages), titles grepped for Japanese company names",
+   "date_range": "2015-2026",
+   "result_count": 1278,
+   "notes": "Pageable HTML listing (no wp-json or RSS found). 45 titles matched Japanese names; releases opened for House Foods, Firestone (two), CMWA (two), LioChem, Hitachi 2021, Toyota PEMC 2017 and Astemo 2026. Pre-2017 coverage is thin (release slugs MMDDYYYY)."
+  },
+  {
+   "avenue": "Web search follow-up of Kentucky database entries",
+   "query_or_url": "Toyota Georgetown 2015 USD 124 million; Toyotetsu Somerset 2016; Beam Suntory 2018 KEDFA; Maker's Mark 2018; Toyotomi America Springfield; Hitachi Berea 2021 value; House Foods status; LioChem status and ownership",
+   "date_range": "2014-2026",
+   "result_count": 12,
+   "notes": "No public source found for the 2018 Beam Suntory entries, Toyota 2015/2017 entries, Toyotetsu 2016 or Toyotomi 2023; no opening reports for House Foods or LioChem."
+  },
+  {
+   "avenue": "WordPress and RSS endpoint probes (Ohio, South Carolina, Georgia, Michigan, Texas)",
+   "query_or_url": "jobsohio.com/wp-json/wp/v2/posts?search=Japan (404); sccommerce.com/wp-json/... and /news/feed, /rss.xml (404); georgia.org/wp-json/... (403 Cloudflare); michiganbusiness.org/wp-json/... (404); gov.texas.gov/wp-json/... (404); development.ohio.gov/wp-json/wp/v2/posts (HTML, not an API)",
+   "date_range": "2014-2026",
+   "result_count": 0,
+   "notes": "None of these sites runs a public WordPress API or feed. Pageable HTML listings were used instead (below)."
+  },
+  {
+   "avenue": "Ohio Tax Credit Authority minutes and JobsOhio",
+   "query_or_url": "dam.assets.ohio.gov TCA minutes (sample 09252023-TCA-Meeting-Minutes.pdf); development.ohio.gov TCA pages (IBM portal, no PDF links in static HTML); web search 'Japan-based' Ohio TCA; Topre Springfield; Pacific Manufacturing Ohio",
+   "date_range": "2014-2026",
+   "result_count": 6,
+   "notes": "TCA minutes give jobs and payroll only, no investment amounts, so they cannot supply values; older minutes are not online. Added Topre Springfield 2017 (Topre TDnet disclosure), 2018 expansion and the December 2023 Ohio-Tennessee USD 140 million program. Pacific Manufacturing Ohio is a single-source exclusion. Ohio remains the least covered state for mid-size Japanese suppliers."
+  },
+  {
+   "avenue": "Topre Corporation timely disclosures (TDnet via www2.jpx.co.jp)",
+   "query_or_url": "https://www2.jpx.co.jp/disc/59750/140120170310417251.pdf ; https://www2.jpx.co.jp/disc/59750/140120231212501948.pdf ; 東プレ 米国 オハイオ 新工場 (web search)",
+   "date_range": "2017-2026",
+   "result_count": 2,
+   "notes": "Both disclosures opened and read. topre.co.jp loads news by script (eir-parts.net), so the archive was not browsable."
+  },
+  {
+   "avenue": "South Carolina Department of Commerce newsroom",
+   "query_or_url": "https://www.sccommerce.com/newsroom/all?page=0..399 (2,210 release slugs) and /newsroom/international?page=0..119; slugs grepped for about 150 Japanese company names; 23 releases opened",
+   "date_range": "2011-2026",
+   "result_count": 23,
+   "notes": "Japanese projects of USD 50 million or more are already records (Teijin, Toray, Mitsubishi Chemical, Nissin) or pre-2014 (JTEKT Richland and Piedmont, Bridgestone Aiken 2011, Showa Denko 2011). No additions."
+  },
+  {
+   "avenue": "Georgia governor press releases (Kemp administration)",
+   "query_or_url": "https://gov.georgia.gov/press-releases/{2019..2026}?page=0..44 (1,471 releases); titles grepped for Japanese names; 9 releases opened",
+   "date_range": "2019-2026",
+   "result_count": 11,
+   "notes": "Added Hitachi Automotive Systems Monroe 2019 (USD 100 million). Others already records (NLM, YKK AP, Yakult, Toyota Industries, MHI Pooler) or below threshold. The Deal-era archive (nathandeal.georgia.gov, 2014-2018) was not crawled; georgia.org blocks automated access."
+  },
+  {
+   "avenue": "Michigan Economic Development Corporation press releases (includes Michigan Strategic Fund approvals)",
+   "query_or_url": "https://www.michiganbusiness.org/press-releases/?page=1..187 (1,856 releases, 2014-2026); every release body fetched and searched for 'Japan' and about 110 Japanese company names with nearby dollar amounts",
+   "date_range": "2014-2026",
+   "result_count": 54,
+   "notes": "Added Toyota Technical Center Ann Arbor/York Township 2014 (USD 126 million) and DENSO Battle Creek 2015 (USD 53.6 million). Others already records (DENSO 2023, JR Automation 2025, Astemo Wixom 2025, Toyota battery lab 2023, FANUC) or below threshold."
+  },
+  {
+   "avenue": "Texas Enterprise Fund award listing",
+   "query_or_url": "https://gov.texas.gov/uploads/files/business/TEF_Award_Listing_Data.pdf (as of 31 October 2026), grepped for Japanese names",
+   "date_range": "2004-2026",
+   "result_count": 7,
+   "notes": "Japanese TEF awards: JTEKT Ennis 2005, Kuraray Pasadena 2012/2015, Toyota Plano 2014, Kubota Grapevine 2015, OKI Data 2016, NTT Data, Fujifilm Diosynth College Station 2021 and Toyota San Antonio (USD 2 billion capital, 2026). Added Fujifilm College Station 2021 (USD 300 million). The governor's news archive was not crawled year by year."
+  },
+  {
+   "avenue": "Japanese energy stakes with disclosed values",
+   "query_or_url": "web search: JERA Americas acquires stake power plant price; Diamond Generating acquires interest price; Kansai Electric / Osaka Gas USA / Tokyo Gas America acquires interest US power plant",
+   "date_range": "2014-2026",
+   "result_count": 3,
+   "notes": "No disclosed price found for any Japanese purchase of an operating or developing U.S. power plant (JERA Canal and Bucksport 2022, Westmoreland 2016, Kleen, Towantic, Three Rivers, Birdsboro, Empire). Logged as asset-purchase exclusions; none is covered by m* shards. Marubeni and Mitsui & Co. power purchases were not separately found."
+  }
+ ],
+ "open_questions": [
+  "Indiana: Heibar Manufacturing, Inc. (Morristown, IEDC 2022, USD 66.5 million, 514 jobs) and Buffers USA, Inc. (Mooresville, IEDC 2025, USD 82.6 million) could not be tied to any parent; check the Indiana Secretary of State filings.",
+  "g3 exclusion 'TOA (USA) LLC Mooresville plant expansion (2014)' (single source) is resolved by in-toa-mooresville-2014 here; g3 should drop or annotate its exclusion so the build does not show both.",
+  "Kentucky g2 record ky-toyota-bev-2024 is dated 2023-05-31 at USD 1,300 million, but the state database and releases show USD 591.5 million on 31 May 2023, raised by USD 709 million to USD 1.3 billion on 6 February 2024 (release 20240206_ToyotaBEV). g2 should split it into a 2023 record superseded by a 2024 record.",
+  "Kentucky c1 record ky-astemo-berea-2026 (USD 112 million first phase) is correct as announced; the release adds a potential total of USD 379 million and 282 jobs, which the state database records. Keep 112 unless the later phases are confirmed.",
+  "Beam Suntory 2018 Kentucky entries (USD 1.21 billion in total) exist only in the state database; KEDFA meeting minutes for 2018 would confirm or rule them out.",
+  "Ohio is the largest remaining gap: no data feed gives investment amounts (TCA minutes list jobs and payroll only). The Ohio Department of Development's monthly TCA press releases (which do give investment) and JobsOhio's news archive should be paged by month next.",
+  "Georgia 2014-2018 (Deal administration, nathandeal.georgia.gov/press-releases) and the Texas governor's news archive (gov.texas.gov/news) were not crawled; both are pageable HTML.",
+  "Indiana: the iedc.in.gov news listing exposes only 432 releases (just 14 for 2025); the IEDC Transparency Portal API is the better route and was fully screened at USD 45 million and above, but small Japanese-owned firms with unfamiliar names may have been missed.",
+  "Kentucky state database values (Hitachi Berea 2021 USD 94.8 million) and IEDC contract values (Chiyoda 2015 USD 56.1 million) are single-source on value and carry medium confidence.",
+  "The Texas Enterprise Fund lists Toyota Motor Manufacturing Texas at USD 2 billion capital investment (announced 2026); g5 records the July 2026 second assembly line at USD 3.6 billion. g5 should confirm the TEF figure refers to the same event.",
+  "parent_ja checks: confirmed on the company's own Japanese site for TOA (toaweb.co.jp), Chiyoda (cydnet.com), SMC, Teijin, NSK, Toyota Industries (toyota-shokki.co.jp), Subaru, House Foods Group, Bridgestone, Chuo Seiki (chuoseiki.co.jp), artience, Inabata, Topre, Fujifilm and Hitachi. Toyota Motor, Toyota Tsusho, DENSO and Astemo names were taken from existing shard records (the Astemo and DENSO Japanese pages did not return a title to curl)."
+ ]
+}
