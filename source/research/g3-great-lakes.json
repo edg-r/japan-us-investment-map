@@ -83,17 +83,47 @@
           "title": "L-H Battery Company begins mass production of ESS battery cells in Fayette County, Ohio",
           "publisher": "WG Yates & Sons Construction (design-builder)",
           "date": "2026-07-01",
-          "type": "secondary",
+          "type": "primary",
           "supports": [
             "status",
             "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.axios.com/local/columbus/2022/10/12/honda-35-billion-ev-battery-plant-ohio",
+          "title": "Honda to build $3.5 billion EV battery plant in Ohio",
+          "publisher": "Axios",
+          "date": "2022-10-12",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Full joint-venture value recorded; Honda holds 49% and LG Energy Solution 51% (Honda release, 13 Jan 2023). The companies committed USD 3.5 billion and projected total JV investment of USD 4.4 billion; the firm commitment is recorded as a lower bound. Ohio's combined USD 4.2 billion figure adds Honda's separate USD 700 million plant retooling (recorded separately). Mass production began in July 2026, initially of energy-storage (ESS) cells rather than EV cells.",
-      "notes_ja": "合弁事業の総額を計上。出資比率は本田技研工業49%、LGエナジーソリューション51%（2023年1月13日付ホンダ発表）。両社は35億ドルの投資を決定し、合弁関連の総投資額は44億ドルに達する見込みとしたため、確定額を下限値として計上した。オハイオ州発表の総額42億ドルにはホンダ既存工場の改修費7億ドル（別レコード）が含まれる。2026年7月に量産を開始し、当初はEV用ではなく定置用蓄電池（ESS）セルを生産。"
+      "notes_ja": "合弁事業の総額を計上。出資比率は本田技研工業49%、LGエナジーソリューション51%（2023年1月13日付ホンダ発表）。両社は35億ドルの投資を決定し、合弁関連の総投資額は44億ドルに達する見込みとしたため、確定額を下限値として計上した。オハイオ州発表の総額42億ドルにはホンダ既存工場の改修費7億ドル（別レコード）が含まれる。2026年7月に量産を開始し、当初はEV用ではなく定置用蓄電池（ESS）セルを生産。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "oh-honda-ev-hub-retooling-2022",
@@ -157,11 +187,28 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Superseded by the February 2025 restatement of the same retooling program at over USD 1 billion (oh-honda-ev-hub-retooling-2025). Kept for history; not counted in totals.",
-      "notes_ja": "同一の改修計画を2025年2月に10億ドル超へ上方修正した記録（oh-honda-ev-hub-retooling-2025）により置き換えられた。履歴として保持し、合計には算入しない。"
+      "notes_ja": "同一の改修計画を2025年2月に10億ドル超へ上方修正した記録（oh-honda-ev-hub-retooling-2025）により置き換えられた。履歴として保持し、合計には算入しない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "OH-honda-ev-hub-retooling-2025",
@@ -235,11 +282,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "v1 record re-verified. Honda said the retooling investment 'will reach over USD 1 billion' across three Ohio plants, restating the October 2022 USD 700 million plan (superseded record). Marysville is a representative point. On 12 March 2026 Honda canceled the three EV models planned for North American production; the flexible lines also build gasoline and hybrid models, so completion and final spending are unconfirmed.",
-      "notes_ja": "v1レコードを再検証。ホンダはオハイオ州3工場の改修投資が「10億ドル超に達する」とし、2022年10月の7億ドル計画（置換済みレコード）を修正した。メアリーズビルは代表地点。2026年3月12日、ホンダは北米で生産予定だったEV3車種の開発・発売中止を決定。改修ラインはガソリン車・ハイブリッド車も生産可能なため、完了状況と最終支出額は未確認。"
+      "notes_ja": "v1レコードを再検証。ホンダはオハイオ州3工場の改修投資が「10億ドル超に達する」とし、2022年10月の7億ドル計画（置換済みレコード）を修正した。メアリーズビルは代表地点。2026年3月12日、ホンダは北米で生産予定だったEV3車種の開発・発売中止を決定。改修ラインはガソリン車・ハイブリッド車も生産可能なため、完了状況と最終支出額は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "oh-honda-hybrid-auto-plant-2026",
@@ -371,26 +435,12 @@
       "date_precision": "day",
       "status": "unconfirmed",
       "status_date": "2015-09-25",
-      "status_source": "http://web.archive.org/web/2024/https://ohio.honda.com/article/hondas-new-210-million-vehicle-paint-system-will-significantly-reduce-envir",
+      "status_source": "https://hondanews.com/en-US/releases/honda-s-new-210-million-vehicle-paint-system-will-significantly-reduce-environmental-impacts",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://ohio.honda.com/article/hondas-new-210-million-vehicle-paint-system-will-significantly-reduce-envir",
-          "title": "Honda's New $210 Million Vehicle Paint System Will Significantly Reduce Environmental Impacts",
-          "publisher": "Honda of America Mfg., Inc.",
-          "date": "2015-09-25",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": "http://web.archive.org/web/2024/https://ohio.honda.com/article/hondas-new-210-million-vehicle-paint-system-will-significantly-reduce-envir"
-        },
         {
           "url": "https://thenewswheel.com/honda-announces-210-million-eco-friendly-vehicle-paint-system/",
           "title": "Honda Announces $210 Million Eco-Friendly Vehicle Paint System",
@@ -402,11 +452,55 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/honda-s-new-210-million-vehicle-paint-system-will-significantly-reduce-environmental-impacts",
+          "title": "Honda’s New $210 Million Vehicle Paint System Will Significantly Reduce Environmental Impacts",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2015-09-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.taikisha-group.com/common/mtimg/20160209e.pdf",
+          "title": "Order for New Paint Line at Honda Marysville Auto Plant",
+          "publisher": "Taikisha Ltd.",
+          "date": "2016-02-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Construction was to start December 2015 with the line opening in December 2017; no dated source confirming opening was found.",
-      "notes_ja": "2015年12月着工、2017年12月稼働予定とされたが、稼働を確認できる日付入り資料は見つからなかった。"
+      "notes_ja": "2015年12月着工、2017年12月稼働予定とされたが、稼働を確認できる日付入り資料は見つからなかった。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "oh-honda-east-liberty-mdx-2015",
@@ -433,30 +527,16 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2015-02",
-      "date_precision": "month",
+      "announce_date": "2015-02-12",
+      "date_precision": "day",
       "status": "operating",
-      "status_date": "2017-06-01",
-      "status_source": "http://web.archive.org/web/2024/https://ohio.honda.com/article/acura-mdx-production-begins-at-east-liberty-auto-plant",
+      "status_date": "2017-05-31",
+      "status_source": "https://hondanews.com/en-US/releases/acura-mdx-production-begins-at-second-facility-in-the-u-s",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://ohio.honda.com/article/acura-mdx-production-begins-at-east-liberty-auto-plant",
-          "title": "Acura MDX Production Begins at East Liberty Auto Plant",
-          "publisher": "Honda of America Mfg., Inc.",
-          "date": "2017-06-01",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": "http://web.archive.org/web/2024/https://ohio.honda.com/article/acura-mdx-production-begins-at-east-liberty-auto-plant"
-        },
         {
           "url": "https://www.gardnerweb.com/news/honda-adds-crossover-capacity-in-ohio",
           "title": "Honda Adds Crossover Capacity in Ohio",
@@ -469,11 +549,42 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/acura-mdx-production-begins-at-second-facility-in-the-u-s",
+          "title": "Acura MDX Production Begins at Second Facility in the U.S.",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2017-05-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Announced in February 2015 (exact day not confirmed from a primary source; trade press dated 12 February 2015). MDX production began 31 May 2017.",
-      "notes_ja": "2015年2月に発表（正確な日付は一次資料で未確認、業界紙は2015年2月12日付）。MDXの生産は2017年5月31日に開始。"
+      "confidence": "medium",
+      "notes": "Trade reporting on February 12, 2015 is the earliest source located for the $85 million project. Honda confirmed that Acura MDX production began on May 31, 2017.",
+      "notes_ja": "8,500万ドルの投資を確認できる最も早い資料は2015年2月12日付の業界報道。ホンダによると、アキュラMDXの生産は2017年5月31日に始まった。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated announce_date, date_precision, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "oh-honda-accord-2017",
@@ -500,31 +611,16 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2017-09-19",
+      "announce_date": "2017-09-18",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2017-09-19",
-      "status_source": "http://web.archive.org/web/20241213173956/https://ohio.honda.com/article/mass-production-of-the-all-new-2018-honda-accord-begins",
+      "status_date": "2017-09-18",
+      "status_source": "https://hondanews.com/en-US/releases/honda-to-add-300-new-jobs-invest-267-million-to-support-increased-auto-manufacturing-in-ohio",
       "jobs_announced": 300,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://ohio.honda.com/article/mass-production-of-the-all-new-2018-honda-accord-begins",
-          "title": "Mass production of the all-new 2018 Honda Accord begins",
-          "publisher": "Honda of America Mfg., Inc.",
-          "date": "2017-09-19",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": "http://web.archive.org/web/20241213173956/https://ohio.honda.com/article/mass-production-of-the-all-new-2018-honda-accord-begins"
-        },
         {
           "url": "https://japantimes.co.jp/news/2017/09/19/business/corporate-business/honda-invests-267-million-adds-300-jobs-ohio-produce-new-turbocharged-accord",
           "title": "Honda invests $267 million, adds 300 jobs in Ohio to produce new turbocharged Accord",
@@ -533,15 +629,46 @@
           "type": "secondary",
           "supports": [
             "value",
-            "date",
             "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/honda-to-add-300-new-jobs-invest-267-million-to-support-increased-auto-manufacturing-in-ohio",
+          "title": "Honda to add 300 new jobs, invest $267 million to support increased auto manufacturing in Ohio",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2017-09-18",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "USD 220 million at Marysville (including a USD 165 million weld department) and USD 47 million at Anna. A separate USD 149 million for 10-speed transmissions at Russells Point, Ohio and Tallapoosa, Georgia had no per-state split and is not included here.",
-      "notes_ja": "メアリーズビル工場2.2億ドル（溶接工程1.65億ドルを含む）、アンナ工場4,700万ドル。オハイオ州ラッセルズポイントとジョージア州タラプーサの10速変速機向け1.49億ドルは州別内訳がなく、本レコードに含めない。"
+      "confidence": "medium",
+      "notes": "Honda reported $220 million already invested in Marysville and $47 million in Anna for the Accord. A separate $149 million investment in Ohio and Georgia transmission plants was previously announced and is excluded from this figure.",
+      "notes_ja": "ホンダはアコードの生産に向け、メアリーズビルで2億2,000万ドル、アンナで4,700万ドルを投じたと発表した。先に公表したオハイオ州とジョージア州の変速機工場への1億4,900万ドルは含まない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated announce_date, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-toyota-princeton-highlander-2017",
@@ -579,20 +706,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://pressroom.toyota.com/toyota-indiana-tmmi-jobs-jan24/",
-          "title": "Toyota Indiana Plant Rings in 2017 with New Jobs",
-          "publisher": "Toyota Motor North America",
-          "date": "2017-01-24",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://wfyi.org/news/articles/toyota-to-invest-600-million-add-400-jobs-at-indiana-plant",
           "title": "Toyota to invest $600 million, add 400 jobs at Indiana plant",
           "publisher": "WFYI Public Media",
@@ -604,11 +717,56 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://events.in.gov/event/iedc-toyota-announces-another-multi-million-dollar-investment-more-jobs-in-indiana",
+          "title": "Toyota Announces Another Multi-Million Dollar Investment, More Jobs in Indiana",
+          "publisher": "Indiana Economic Development Corporation",
+          "date": "2020-01-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=16815",
+          "title": "Toyota Indiana Plant Rings in 2017 with New Jobs",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2017-01-24",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "First phase of a plant modernization program; the January 2020 USD 700 million announcement is an additional investment that completed the program (separate record), not a restatement.",
-      "notes_ja": "工場近代化計画の第1段階。2020年1月の7億ドルは同計画を完了させる追加投資（別レコード）であり、修正発表ではない。"
+      "notes_ja": "工場近代化計画の第1段階。2020年1月の7億ドルは同計画を完了させる追加投資（別レコード）であり、修正発表ではない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-toyota-princeton-modernization-2020",
@@ -638,8 +796,8 @@
       "announce_date": "2020-01-17",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2021-04-28",
-      "status_source": "https://pressroom.toyota.com/toyota-indiana-welcomes-two-all-new-vehicles-to-line-up/",
+      "status_date": "2020-01-17",
+      "status_source": "https://events.in.gov/event/iedc-toyota-announces-another-multi-million-dollar-investment-more-jobs-in-indiana",
       "jobs_announced": 150,
       "supersedes": null,
       "allocation_rule": "site",
@@ -670,11 +828,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Additional to the 2017 USD 600 million (the state cites USD 1.3 billion combined). Status inferred from Toyota's 2021 release describing continuing operations; completion date not separately reported.",
-      "notes_ja": "2017年の6億ドルに対する追加投資（州は合計13億ドルと説明）。状況は2021年のトヨタ発表で操業継続が確認できることによる推定で、完了日は個別に報告されていない。"
+      "notes": "The $700 million is additional to $600 million announced in 2017. Indiana announced the investment at the production launch of the 2020 Highlander and said it completed the modernization program.",
+      "notes_ja": "2017年発表の6億ドルに加え、7億ドルを追加投資。州は2020年型ハイランダーの生産開始を記念する式典で発表し、近代化計画の最終段階に当たると説明した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date, status_source, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-toyota-princeton-three-row-suvs-2021",
@@ -705,26 +880,12 @@
       "date_precision": "day",
       "status": "operating",
       "status_date": "2026-03-23",
-      "status_source": "https://pressroom.toyota.com/driven-by-people-powering-the-future/",
+      "status_source": "https://pressroom.toyota.com/?generate_pdf=113224",
       "jobs_announced": 1400,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://pressroom.toyota.com/toyota-indiana-welcomes-two-all-new-vehicles-to-line-up/",
-          "title": "Princeton Plant Will Invest $803 Million, Add 1,400 Jobs and Drive Toward Electrified Future",
-          "publisher": "Toyota Motor North America",
-          "date": "2021-04-28",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://iedc.in.gov/events/news/details/2021/04/28/_toyota_third_multi-million_dollar_investment",
           "title": "Toyota third multi-million dollar investment",
@@ -750,11 +911,55 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=65869",
+          "title": "Toyota Indiana Welcomes Two, All-New Vehicles to Line-Up",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2021-04-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20250514141254/https://pressroom.toyota.com/?generate_pdf=65869"
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=113224",
+          "title": "Driven by People, Powering the Future",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-03-23",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20260716235056/https://pressroom.toyota.com/?generate_pdf=113224"
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Both vehicles (Grand Highlander and Lexus TX) are in production at Princeton per Toyota's March 2026 release.",
-      "notes_ja": "2026年3月のトヨタ発表によれば、両車種（グランドハイランダー、レクサスTX）はプリンストン工場で生産中。"
+      "notes_ja": "2026年3月のトヨタ発表によれば、両車種（グランドハイランダー、レクサスTX）はプリンストン工場で生産中。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "IN-toyota-princeton-bev-2024",
@@ -806,20 +1011,6 @@
           "archived_url": null
         },
         {
-          "url": "https://pressroom.toyota.com/toyota-charges-up-investment-and-jobs-in-u-s-manufacturing/",
-          "title": "Toyota Charges Up Investment and Jobs in U.S. Manufacturing",
-          "publisher": "Toyota Motor North America",
-          "date": "2024-04-25",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.ttnews.com/articles/toyota-delay-ev-gas-suv",
           "title": "Toyota Postpones EV Plans to Boost Gas-Fueled SUV Production",
           "publisher": "Transport Topics (Bloomberg)",
@@ -829,11 +1020,42 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=93114",
+          "title": "Toyota Charges Up Investment and Jobs in U.S. Manufacturing",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2024-04-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20240903132100/https://pressroom.toyota.com/?generate_pdf=93114"
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "v1 record re-verified; status corrected from 'announced' to 'canceled'. In mid-2025 Toyota moved the planned three-row BEV from Princeton to Georgetown, Kentucky (production from 2028) and used Princeton capacity for more Grand Highlanders. No source says how much of the USD 1.4 billion (including the battery-pack line) was spent in Indiana; treated as canceled for Indiana totals. Do not add the release's USD 8 billion cumulative figure.",
-      "notes_ja": "v1レコードを再検証し、状況を「発表」から「中止」に修正。2025年半ば、トヨタは予定していた3列シートBEVの生産をプリンストンからケンタッキー州ジョージタウン（2028年生産開始）へ移し、プリンストンの能力はグランドハイランダー増産に充てた。14億ドル（電池パックラインを含む）のうちインディアナ州で支出された額を示す資料はなく、同州の合計では中止扱いとする。発表中の累計80億ドルは加算しない。"
+      "notes_ja": "v1レコードを再検証し、状況を「発表」から「中止」に修正。2025年半ば、トヨタは予定していた3列シートBEVの生産をプリンストンからケンタッキー州ジョージタウン（2028年生産開始）へ移し、プリンストンの能力はグランドハイランダー増産に充てた。14億ドル（電池パックラインを含む）のうちインディアナ州で支出された額を示す資料はなく、同州の合計では中止扱いとする。発表中の累計80億ドルは加算しない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-toyota-princeton-grand-highlander-2026",
@@ -864,26 +1086,12 @@
       "date_precision": "day",
       "status": "announced",
       "status_date": "2026-03-23",
-      "status_source": "https://pressroom.toyota.com/driven-by-people-powering-the-future/",
+      "status_source": "https://pressroom.toyota.com/?generate_pdf=113224",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://pressroom.toyota.com/driven-by-people-powering-the-future/",
-          "title": "Toyota Kicks Off a Milestone Year with a $1 Billion Investment in Kentucky and Indiana",
-          "publisher": "Toyota Motor North America",
-          "date": "2026-03-23",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://duboiscountyfreepress.com/toyota-celebrates-30-years-in-princeton-with-200m-investment-as-part-of-1b-commitment-across-u-s-operations/",
           "title": "Toyota celebrates 30 Years in Princeton with $200M investment as part of $1B commitment across U.S. operations",
@@ -895,11 +1103,55 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/en/newsroom/corporate/44129928.html",
+          "title": "Toyota Announces $1 Billion Investment in Kentucky and Indiana Plants",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-03-24",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=113224",
+          "title": "Driven by People, Powering the Future",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-03-23",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20260716235056/https://pressroom.toyota.com/?generate_pdf=113224"
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Per-state split stated by Toyota: USD 800 million Kentucky (outside this shard), USD 200 million Indiana. A further USD 34 million Princeton expansion announced 10 November 2026 is below threshold and is logged in exclusions.",
-      "notes_ja": "トヨタが州別内訳を明示：ケンタッキー州8億ドル（本シャード対象外）、インディアナ州2億ドル。2026年11月10日発表のプリンストン工場3,400万ドルの追加投資は基準額未満のため除外リストに記録。"
+      "notes_ja": "トヨタが州別内訳を明示：ケンタッキー州8億ドル（本シャード対象外）、インディアナ州2億ドル。2026年11月10日発表のプリンストン工場3,400万ドルの追加投資は基準額未満のため除外リストに記録。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-subaru-lafayette-capacity-2015",
@@ -951,21 +1203,52 @@
           "archived_url": "http://web.archive.org/web/20210228133744/https://iedc.in.gov/news/details/2015/09/21/subaru"
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/9-22-2015/subaru-of-indiana-automotive-expansion-lafayette-765423.shtml",
-          "title": "Subaru of Indiana Automotive Plans Major Expansion at Its Lafayette, Indiana, Manufacturing Campus",
-          "publisher": "Area Development",
-          "date": "2015-09-22",
+          "url": "https://media.subaru.com/pressrelease/1276/subaru-ascent-production-begins-subaru-indiana-automotive",
+          "title": "Subaru Ascent Production Begins at Subaru of Indiana Automotive",
+          "publisher": "Subaru of America",
+          "date": "2018-05-08",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ibj.com/articles/54954-subaru-plans-1200-jobs-as-part-of-140m-expansion",
+          "title": "Subaru plans 1,200 jobs as part of $140M expansion",
+          "publisher": "Indianapolis Business Journal",
+          "date": "2015-09-21",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.subaru.co.jp/outline/profile.html",
+          "title": "会社概要",
+          "publisher": "Subaru Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Original IEDC page now returns 404; archived copy used. Subaru's 2018 release confirms the plant's expanded output including Impreza production moved from Japan.",
-      "notes_ja": "IEDCの元ページは現在404のため、アーカイブ版を使用。2018年のスバル発表により、日本から移管されたインプレッサを含む増産体制が確認できる。"
+      "notes_ja": "IEDCの元ページは現在404のため、アーカイブ版を使用。2018年のスバル発表により、日本から移管されたインプレッサを含む増産体制が確認できる。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-subaru-lafayette-ascent-2017",
@@ -1028,11 +1311,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.subaru.co.jp/outline/profile.html",
+          "title": "会社概要",
+          "publisher": "Subaru Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Announced at the plant's Ascent unveiling (trade press dated 1 December 2017); the state later described it as USD 140 million. Separate from the 2015 capacity investment.",
-      "notes_ja": "工場でのアセント披露式で発表（業界紙は2017年12月1日付）。州は後に1.4億ドルと説明。2015年の能力増強投資とは別。"
+      "notes_ja": "工場でのアセント披露式で発表（業界紙は2017年12月1日付）。州は後に1.4億ドルと説明。2015年の能力増強投資とは別。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-subaru-lafayette-diversification-2020",
@@ -1084,21 +1384,39 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/2-27-2020/subaru-of-indiana-automotive-lafayette-indiana.shtml",
-          "title": "Japan-Based Subaru of Indiana Automotive Expands Lafayette, Indiana, Plant Operations",
-          "publisher": "Area Development",
-          "date": "2020-02-27",
+          "url": "https://www.ibj.com/articles/subaru-proceeding-with-plans-for-158m-expansion-in-lafayette",
+          "title": "Subaru pressing ahead with plans for $158M expansion in Lafayette",
+          "publisher": "Indianapolis Business Journal",
+          "date": "2020-07-20",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.subaru.co.jp/outline/profile.html",
+          "title": "会社概要",
+          "publisher": "Subaru Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Completion not confirmed by a dated source.",
-      "notes_ja": "完了を確認できる日付入り資料はない。"
+      "notes_ja": "完了を確認できる日付入り資料はない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "in-sojitz-braskem-sustainea-lafayette-2024",
@@ -1118,18 +1436,18 @@
       "record_kind": "joint_venture",
       "value_usd_m": 400,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": "USD",
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2024-10-10",
+      "jp_share_pct": 50,
+      "jp_value_usd_m": 200,
+      "announce_date": "2024-10-07",
       "date_precision": "day",
       "status": "announced",
-      "status_date": "2025-09-13",
-      "status_source": "https://www.agrinews-pubs.com/business/2025/09/13/progress-being-made-on-400-million-facility-in-lafayette/",
+      "status_date": "2026-04",
+      "status_source": "https://www.lafayette.in.gov/AgendaCenter/ViewFile/Item/24937?fileID=88811",
       "jobs_announced": 191,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1143,7 +1461,6 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
           ],
@@ -1160,11 +1477,76 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1071438/000129281423001738/bakform20f_2022.htm",
+          "title": "Braskem 2022 Form 20-F",
+          "publisher": "Braskem S.A.",
+          "date": "2023",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://lda.gov/filings/public/filing/31245a5c-7a75-46f0-bac1-218251c43d2c/print/",
+          "title": "Sustainea lobbying disclosure",
+          "publisher": "U.S. lobbying disclosure registry",
+          "date": "2025-10-20",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://primient.com/news/article/2024/10/sustainea-and-primient-join-forces-to-establish-largest-u-s-bio-meg-facility-in-lafayette-indiana",
+          "title": "Sustainea and Primient Join Forces to Establish Largest U.S. Bio-MEG Facility in Lafayette, Indiana",
+          "publisher": "Primient",
+          "date": "2024-10-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.lafayette.in.gov/AgendaCenter/ViewFile/Item/24937?fileID=88811",
+          "title": "Lafayette Redevelopment Commission minutes",
+          "publisher": "City of Lafayette",
+          "date": "2026-04",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sojitz.com/jp/corporate/profile/",
+          "title": "会社概要",
+          "publisher": "Sojitz Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "Full JV value recorded. Sojitz's percentage in Sustainea is not disclosed in the sources found, so the 10% investor test is assumed but not documented. Production was targeted for 2028; no final investment decision or groundbreaking found as of the cutoff.",
-      "notes_ja": "合弁事業の総額を計上。サステニアにおける双日の出資比率は確認した資料で開示されておらず、10%基準は推定で、資料による裏付けはない。2028年の生産開始を目標とするが、基準日時点で最終投資決定や起工は確認できない。"
+      "notes": "The partners announced about $400 million on October 7, 2024. A federal lobbying disclosure identifies Sojitz and Braskem as 50% owners. The Lafayette redevelopment commission approved project incentives in 2026. Construction and final investment approval were not verified. Later local reporting cited an estimated $430 million.",
+      "notes_ja": "両社は2024年10月7日に約4億ドルの投資計画を発表。米国のロビー活動開示資料によると、双日とブラスケムの持分は各50%。ラファイエット市の再開発委員会は2026年に優遇措置を承認した。着工や最終投資決定は確認できていない。後の地元報道では投資予定額は約4億3,000万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, jp_share_pct, jp_value_usd_m, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-ntn-anderson-plant-2015",
@@ -1227,11 +1609,40 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://events.in.gov/event/iedc-japan-based-automotive-supplier-details-major-expansion-in-bartholomew-county",
+          "title": "Japan-Based Automotive Supplier Details Major Expansion in Bartholomew County",
+          "publisher": "Indiana Economic Development Corporation",
+          "date": "2018-10-16",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ntn.co.jp/japan/corporate/outline/index.html",
+          "title": "会社概要",
+          "publisher": "NTN Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Announced value 'more than USD 87 million'; later local reports cited USD 130 million to over USD 140 million including equipment, which are not recorded as a separate event. Status is inferred: the Anderson plant was operating by 2017-2018 per later reporting; no single dated opening release was opened.",
-      "notes_ja": "発表額は「8,700万ドル超」。その後の地元報道では設備を含め1.3億～1.4億ドル超とされたが、別の事象としては計上しない。状況は推定で、後年の報道によればアンダーソン工場は2017～2018年までに稼働していたが、日付入りの開所発表は確認していない。"
+      "notes_ja": "発表額は「8,700万ドル超」。その後の地元報道では設備を含め1.3億～1.4億ドル超とされたが、別の事象としては計上しない。状況は推定で、後年の報道によればアンダーソン工場は2017～2018年までに稼働していたが、日付入りの開所発表は確認していない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-ntn-columbus-forging-2018",
@@ -1293,11 +1704,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.ntn.co.jp/japan/corporate/outline/index.html",
+          "title": "会社概要",
+          "publisher": "NTN Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The state gives USD 90 million; the company CEO said 'nearly USD 100 million over the next three years'. The state figure is recorded.",
-      "notes_ja": "州は9,000万ドルとし、同社CEOは「今後3年間で約1億ドル」と述べた。州の数値を計上。"
+      "notes_ja": "州は9,000万ドルとし、同社CEOは「今後3年間で約1億ドル」と述べた。州の数値を計上。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "in-fukai-toyotetsu-jamestown-plant-2014",
@@ -1458,11 +1886,40 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2060001019107",
+          "title": "株式会社深井製作所",
+          "publisher": "Ministry of Economy, Trade and Industry",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.tiw.co.jp/en/network/foreign/ftic",
+          "title": "Fukai Toyotetsu Indiana Corp. (FTIC)",
+          "publisher": "Toyoda Iron Works",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Trade and Industry Development's headline says USD 59.9 million but its body text and the state release say USD 56.9 million.",
-      "notes_ja": "Trade and Industry Development誌の見出しは5,990万ドルだが、本文と州発表は5,690万ドル。"
+      "notes_ja": "Trade and Industry Development誌の見出しは5,990万ドルだが、本文と州発表は5,690万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "in-aisin-crothersville-electrification-2021",
@@ -1514,21 +1971,39 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/9-13-2021/aisin-drivetrain-crothersville-indiana.shtml",
-          "title": "Japan-Based Aisin Drivetrain Expands Crothersville, Indiana, Plant",
-          "publisher": "Area Development",
-          "date": "2021-09-13",
+          "url": "https://crothersvilletimes.com/crothersvilles-aisin-drivetrain-to-invest-over-55-million-add-141-jobs/",
+          "title": "Crothersville’s Aisin Drivetrain To Invest Over $55 Million, Add 141 Jobs",
+          "publisher": "The Crothersville Times",
+          "date": "2021-09",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20241227094557/https://crothersvilletimes.com/crothersvilles-aisin-drivetrain-to-invest-over-55-million-add-141-jobs/"
+        },
+        {
+          "url": "https://www.aisin.com/jp/profile/outline/?columnid=2316&media=26459",
+          "title": "会社概要",
+          "publisher": "Aisin Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "The same release appears on iedc.in.gov under a 1 July 2022 URL; the events.in.gov copy is dated 10 September 2021, which is used.",
-      "notes_ja": "同じ発表がiedc.in.govでは2022年7月1日付のURLで掲載されているが、events.in.gov版の2021年9月10日付を採用。"
+      "notes_ja": "同じ発表がiedc.in.govでは2022年7月1日付のURLで掲載されているが、events.in.gov版の2021年9月10日付を採用。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "mi-gm-honda-fcsm-brownstown-2017",
@@ -1558,8 +2033,8 @@
       "announce_date": "2017-01-30",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2026-01-21",
-      "status_source": "https://www.wardsauto.com/news/honda-ending-fuel-cell-system-production-under-gm-joint-venture-2026/810276/",
+      "status_date": "2026-01-20",
+      "status_source": "https://global.honda/jp/news/2026/c260120b.html",
       "jobs_announced": 100,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1593,20 +2068,39 @@
           "archived_url": null
         },
         {
-          "url": "https://www.wardsauto.com/news/honda-ending-fuel-cell-system-production-under-gm-joint-venture-2026/810276/",
-          "title": "Honda ending fuel cell system production under GM joint venture",
-          "publisher": "WardsAuto",
-          "date": "2026-01-21",
-          "type": "secondary",
+          "url": "https://global.honda/jp/news/2026/c260120b.html",
+          "title": "Fuel Cell System Manufacturing LLCにおける燃料電池システム生産の終了について",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2026-01-20",
+          "type": "primary",
           "supports": [
-            "status"
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Equal 50/50 investment totaling USD 85 million (full JV value recorded). Volume production began January 2024. On 21 January 2026 Honda said it would end production at FCSM before the end of 2026, so the plant is operating but winding down at the cutoff.",
-      "notes_ja": "両社折半で総額8,500万ドル（合弁総額を計上）。2024年1月に量産開始。2026年1月21日、ホンダは2026年末までにFCSMでの生産を終了すると発表しており、基準日時点では稼働中だが終了に向かっている。"
+      "notes": "Honda and GM each held 50% of the $85 million joint venture. Commercial production started in January 2024. Honda said in January 2026 that the partners would end production by year-end. The effective shutdown date was not verified by the cutoff.",
+      "notes_ja": "8,500万ドルの合弁事業でホンダとGMがそれぞれ50%を出資。2024年1月に商業生産を開始。ホンダは2026年1月、同年中に生産を終了すると発表した。基準日までに実際の終了日は確認できていない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-denso-battle-creek-retool-2023",
@@ -1668,11 +2162,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/corporate-info/profile?media=26459",
+          "title": "会社概要",
+          "publisher": "DENSO Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Investing entity name inferred from DENSO's Battle Creek operation; the release says 'DENSO' only.",
-      "notes_ja": "投資主体名はデンソーのバトルクリーク拠点から推定（発表文は「DENSO」とのみ記載）。"
+      "notes_ja": "投資主体名はデンソーのバトルクリーク拠点から推定（発表文は「DENSO」とのみ記載）。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "mi-astemo-wixom-hq-2025",
@@ -1724,21 +2235,39 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/9-7-2025/astemo-americas-wixom-michigan.shtml",
-          "title": "Japan-Based Astemo Americas Plans Wixom, Michigan, Regional Headquarters Operations",
-          "publisher": "Area Development",
-          "date": "2025-09-07",
-          "type": "secondary",
+          "url": "https://www.astemo.com/en/news/20250904-01/",
+          "title": "Astemo opens new regional headquarters in Michigan",
+          "publisher": "Astemo, Ltd.",
+          "date": "2025-09-04",
+          "type": "primary",
           "supports": [
             "value",
-            "location"
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.astemo.com/jp/corporate/outline/",
+          "title": "会社概要",
+          "publisher": "Astemo, Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Astemo is Japanese-owned (shareholders reported as Honda, Hitachi and Japan Industrial Partners-related funds; exact shares not checked here). Operations planned from fall 2027.",
-      "notes_ja": "Astemoは日本資本（株主はホンダ、日立および日本産業パートナーズ関連ファンドと報じられているが、比率は本調査で未確認）。2027年秋の稼働予定。"
+      "notes_ja": "Astemoは日本資本（株主はホンダ、日立および日本産業パートナーズ関連ファンドと報じられているが、比率は本調査で未確認）。2027年秋の稼働予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-hitachi-jr-automation-zeeland-hq-2025",
@@ -1767,9 +2296,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2025-09-03",
       "date_precision": "day",
-      "status": "announced",
-      "status_date": "2025-09-03",
-      "status_source": "https://www.michigan.gov/whitmer/news/press-releases/2025/09/03/whitmer-announces-new-headquarters-of-jr-automation-coming-to-zeeland",
+      "status": "under_construction",
+      "status_date": "2026-04-06",
+      "status_source": "https://www.cityofzeeland.com/wp-content/uploads/2026/04/00-Council-Packet-4-6-26.pdf",
       "jobs_announced": 150,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1800,11 +2329,55 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.cityofzeeland.com/wp-content/uploads/2026/04/00-Council-Packet-4-6-26.pdf",
+          "title": "Zeeland City Council packet and 800 E. Riley Street brownfield plan",
+          "publisher": "City of Zeeland",
+          "date": "2026-04-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.wgvunews.org/news/2025-09-18/jr-automation-breaks-ground-on-world-headquarters-in-zeeland",
+          "title": "JR Automation breaks ground on world headquarters in Zeeland",
+          "publisher": "WGVU",
+          "date": "2025-09-18",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hitachi.com/ja-jp/about/hitachi/?columnid=1794&media=24598",
+          "title": "会社概要",
+          "publisher": "Hitachi, Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "JR Automation has been a Hitachi group company since Hitachi acquired it in 2019 (acquisition is a separate event for the acquisition shards).",
-      "notes_ja": "JRオートメーションは2019年の日立による買収以降、日立グループ企業（買収は買収担当シャードの別事象）。"
+      "notes": "JR Automation broke ground in September 2025. The city’s April 2026 brownfield packet identifies the site as 800 E. Riley Street and confirms development work started in late 2025. Hitachi acquired JR Automation in 2019.",
+      "notes_ja": "JRオートメーションは2025年9月に起工した。市の2026年4月の資料は、所在地をイースト・ライリー通り800番地とし、2025年末に開発作業が始まったことを確認している。日立製作所は2019年に同社を買収した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-fanuc-auburn-hills-north-campus-2018",
@@ -1866,11 +2439,40 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://fanucamerica.com/news-resources/fanuc-america-press-releases/2024/07/10/fanuc-america-unveils-new-robotics-and-automation-campus",
+          "title": "FANUC America Unveils New $110 Million Robotics and Automation Campus",
+          "publisher": "FANUC America Corporation",
+          "date": "2024-07-10",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.fanuc.co.jp/ja/profile/outline.html",
+          "title": "会社概要",
+          "publisher": "FANUC Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The North Campus opened in 2019 (FANUC's 2024 release refers to it as opened in 2019).",
-      "notes_ja": "ノースキャンパスは2019年に開設（2024年のファナック発表で言及）。"
+      "notes_ja": "ノースキャンパスは2019年に開設（2024年のファナック発表で言及）。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-fanuc-auburn-hills-west-campus-2022",
@@ -1945,11 +2547,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.fanuc.co.jp/ja/profile/outline.html",
+          "title": "会社概要",
+          "publisher": "FANUC Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Announced July 2022 without a dollar figure; the USD 110 million value was disclosed at the July 2024 opening, so value_basis is reported_cost.",
-      "notes_ja": "2022年7月に金額非公表で発表。1.1億ドルは2024年7月の開所時に公表されたため、value_basisはreported_cost。"
+      "notes_ja": "2022年7月に金額非公表で発表。1.1億ドルは2024年7月の開所時に公表されたため、value_basisはreported_cost。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-fanuc-robot-manufacturing-site-2026",
@@ -1959,9 +2578,9 @@
       "target": null,
       "partners": null,
       "state_code": "MI",
-      "city": "Auburn Hills",
-      "lat": 42.6875,
-      "lon": -83.2341,
+      "city": "Pontiac",
+      "lat": 42.6492283,
+      "lon": -83.2873632,
       "geo_precision": "city",
       "project_en": "New 840,000-square-foot production-ready robot manufacturing site",
       "project_ja": "84万平方フィートのロボット生産用新拠点",
@@ -1976,11 +2595,11 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2026-03-24",
+      "announce_date": "2026-03-20",
       "date_precision": "day",
       "status": "announced",
-      "status_date": "2026-03-24",
-      "status_source": "https://www.fanucamerica.com/press-releases/fanuc-america-announces-90-million-investment-to-create-production-ready-capacity-for-robot-manufacturing-in-the-us",
+      "status_date": "2026-07-28",
+      "status_source": "https://www.michigan.gov/whitmer/news/press-releases/2026/07/28/whitmer-announces-over-550-jobs-coming-to-oakland-and-macomb-counties-small-business-support-hubs",
       "jobs_announced": 225,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1994,21 +2613,8 @@
           "type": "primary",
           "supports": [
             "value",
-            "date",
             "location",
             "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.areadevelopment.com/newsItems/4-13-2026/fanuc-america-auburn-hills-michigan.shtml",
-          "title": "Japan-Based FANUC America Expands Auburn Hills, Michigan, Manufacturing Operations",
-          "publisher": "Area Development",
-          "date": "2026-04-13",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location"
           ],
           "archived_url": null
         },
@@ -2023,11 +2629,67 @@
             "date"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/07/28/whitmer-announces-over-550-jobs-coming-to-oakland-and-macomb-counties-small-business-support-hubs",
+          "title": "Gov. Whitmer Announces Over 550 New Jobs Coming to Oakland and Macomb Counties",
+          "publisher": "Office of the Governor of Michigan",
+          "date": "2026-07-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_incplace_2025_bas25_mi.html",
+          "title": "Michigan Incorporated Places",
+          "publisher": "U.S. Census Bureau",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://hoodline.com/2026/03/robot-powerhouse-drops-90-million-bet-on-metro-detroit-jobs/",
+          "title": "Robot Powerhouse Drops $90 Million Bet On Metro Detroit Jobs",
+          "publisher": "Hoodline",
+          "date": "2026-03-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "date",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.fanuc.co.jp/ja/profile/outline.html",
+          "title": "会社概要",
+          "publisher": "FANUC Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Includes property acquisition and construction; production planned for late 2027. Area Development places it in Auburn Hills.",
-      "notes_ja": "用地取得と建設を含み、2027年後半の生産開始予定。Area Developmentは所在地をオーバーンヒルズとしている。"
+      "notes": "The Michigan governor’s office confirmed Pontiac as the location of the production-ready facility in July 2026. FANUC’s separate training academy is in Auburn Hills. Trade reporting on the new manufacturing site preceded FANUC’s March 24 release.",
+      "notes_ja": "ミシガン州知事室は2026年7月、ロボット製造に対応する新施設の建設地をポンティアックと確認した。別事業の研修施設はオーバーンヒルズにある。新工場計画は、ファナックの3月24日付発表に先立ち報じられた。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated city, lat, lon, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "IL-ntt-itasca-2020",
@@ -2102,11 +2764,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://group.ntt/jp/corporate/overview/index.html",
+          "title": "会社概要",
+          "publisher": "NTT",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "v1 record re-verified. The USD 276 million is a program-year 2020 investment commitment in the state's certification table (USD 151.2 million reported spent by 31 May 2022; not additive). Under program rules the commitment may include eligible tenants' spending. No second source gives a dollar value; NTT has not published a campus cost. The CH1 building opened in March 2021; the campus is planned for over 200 MW. Tokyo Century's 2024 equity stake in the campus is a minority-stake event for the acquisition shards (handoff).",
-      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。"
+      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "MI-toyota-battery-lab-2023",
@@ -2181,11 +2860,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "v1 record re-verified; below the USD 50 million threshold (kept with below_threshold = 1). Toyota rounded the figure to nearly USD 50 million. Opened 1 October 2026.",
-      "notes_ja": "v1レコードを再検証。5,000万ドルの基準額未満（below_threshold=1で保持）。トヨタは約5,000万ドルと概算表示。2026年10月1日開所。"
+      "notes_ja": "v1レコードを再検証。5,000万ドルの基準額未満（below_threshold=1で保持）。トヨタは約5,000万ドルと概算表示。2026年10月1日開所。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-nipponsteel-gary-bf14-reline-2024",
@@ -2247,11 +2943,40 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.steelmarketupdate.com/2026/09/03/u-s-steel-restarts-gary-works-no-14-furnace-after-350m-reline-upgrades/",
+          "title": "U.S. Steel restarts Gary Works No. 14 furnace after $350M reline, upgrades",
+          "publisher": "Steel Market Update",
+          "date": "2026-09-03",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Pledged before Nippon Steel completed its acquisition of U.S. Steel (June 2025). Superseded by the December 2025 full funding approval at USD 350 million; not counted in totals.",
-      "notes_ja": "日本製鉄によるUSスチール買収完了（2025年6月）前の表明。2025年12月の3.5億ドルの全額承認により置き換えられ、合計には算入しない。"
+      "notes_ja": "日本製鉄によるUSスチール買収完了（2025年6月）前の表明。2025年12月の3.5億ドルの全額承認により置き換えられ、合計には算入しない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-nipponsteel-gary-bf14-reline-2025",
@@ -2326,11 +3051,28 @@
             "value"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Part of Nippon Steel's USD 11 billion U.S. Steel commitment through 2028, of which USD 3.1 billion is earmarked for Gary (the earmark is not recorded as an event). The furnace returned to service on 3 September 2026. It is a reline of an existing furnace, recorded as an expansion/modernization.",
-      "notes_ja": "日本製鉄による2028年までのUSスチール向け110億ドル投資計画の一部（うちゲーリー向け31億ドルの配分枠は事象として計上しない）。2026年9月3日に高炉が再稼働。既存高炉の改修であり、拡張・近代化として計上。"
+      "notes_ja": "日本製鉄による2028年までのUSスチール向け110億ドル投資計画の一部（うちゲーリー向け31億ドルの配分枠は事象として計上しない）。2026年9月3日に高炉が再稼働。既存高炉の改修であり、拡張・近代化として計上。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-nipponsteel-gary-hot-strip-mill-2025",
@@ -2388,6 +3130,7 @@
           "date": "2025-09-25",
           "type": "secondary",
           "supports": [
+            "value",
             "date",
             "location",
             "parent"
@@ -2405,11 +3148,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Approximately USD 200 million approved by the U.S. Steel board in September 2025; in January 2026 U.S. Steel said the project was advancing and permits would be sought.",
-      "notes_ja": "2025年9月にUSスチール取締役会が約2億ドルを承認。2026年1月、同社は計画が進行中で許認可を申請すると説明。"
+      "notes_ja": "2025年9月にUSスチール取締役会が約2億ドルを承認。2026年1月、同社は計画が進行中で許認可を申請すると説明。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "oh-softbank-lordstown-plant-purchase-2025",
@@ -2507,74 +3267,6 @@
         "result": "corrected",
         "changes": "Found the issuer’s securities prospectus documenting the asset disposal to Crescent Dune. Retained low confidence pending primary verification of the buyer’s ownership."
       }
-    },
-    {
-      "id": "oh-sbenergy-portsmouth-gas-plant-2026",
-      "parent_en": "SoftBank Group Corp.",
-      "parent_ja": "ソフトバンクグループ株式会社",
-      "investing_entity": "SB Energy (operator); financing under the U.S.-Japan strategic investment framework",
-      "target": null,
-      "partners": null,
-      "state_code": "OH",
-      "city": "Piketon (Portsmouth Site, Pike County)",
-      "lat": 39.0067,
-      "lon": -83.0063,
-      "geo_precision": "county",
-      "project_en": "Portsmouth Powered Land Project: proposed 9.2 GW natural-gas power complex serving a planned data-center campus",
-      "project_ja": "ポーツマス・パワード・ランド計画：データセンター向け920万kW級天然ガス火力発電所群（計画）",
-      "sector_naics2": "22",
-      "record_kind": "greenfield",
-      "value_usd_m": 33000,
-      "value_basis": "announced_total",
-      "value_qualifier": "about",
-      "orig_currency": "USD",
-      "orig_value_m": null,
-      "fx_rate": null,
-      "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2026-02-17",
-      "date_precision": "day",
-      "status": "announced",
-      "status_date": "2026-03",
-      "status_source": "https://www.powermag.com/sb-energy-tapped-for-proposed-9-2%E2%80%91gw-ohio-gas-power-plant-in-first-tranche-of-550b-u-s-japan-deal-what-we-know/",
-      "jobs_announced": null,
-      "supersedes": null,
-      "allocation_rule": "site",
-      "below_threshold": 0,
-      "sources": [
-        {
-          "url": "https://www.commerce.gov/node/7255",
-          "title": "U.S. Department of Commerce fact sheet on first U.S.-Japan strategic investment projects",
-          "publisher": "U.S. Department of Commerce",
-          "date": "2026-02-17",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.powermag.com/sb-energy-tapped-for-proposed-9-2%E2%80%91gw-ohio-gas-power-plant-in-first-tranche-of-550b-u-s-japan-deal-what-we-know/",
-          "title": "SB Energy Tapped for Proposed 9.2-GW Ohio Gas Power Plant in First Tranche of $550B U.S.-Japan Deal: What We Know",
-          "publisher": "POWER Magazine",
-          "date": "2026-02-19",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        }
-      ],
-      "confidence": "low",
-      "notes": "Announced by the U.S. government as the first project under the USD 550 billion U.S.-Japan investment framework, with an estimated cost of about USD 33 billion (Commerce later cited USD 33.3 billion of Japanese funding for the 9.2 GW of gas generation). Who holds the equity, and how much is Japanese equity versus state-backed loans or guarantees (JBIC, NEXI), was not disclosed; SB Energy is named as operator. The Commerce page could not be opened (HTTP 403) and was read through POWER's report. Kept at low confidence and excluded from totals until ownership and financing are documented.",
-      "notes_ja": "米政府が5,500億ドルの日米投資枠組みの第1号案件として発表。推定事業費は約330億ドル（商務省は後に920万kWのガス火力に対する日本側資金を333億ドルと説明）。出資者、及び日本側出資と政府系金融機関（国際協力銀行、日本貿易保険）の融資・保証との内訳は非開示で、SBエナジーが運営者とされる。商務省のページは閲覧できず（HTTP 403）、POWER誌の報道で内容を確認した。所有と資金構成が判明するまで信頼度は低とし、合計から除外。"
     },
     {
       "id": "oh-toagosei-west-jefferson-polymer-2024",
@@ -2710,18 +3402,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/4-27-2017/honda-transportation-research-center-east-liberty-ohio.shtml",
-          "title": "Honda Invests $124 Million In Aeroacoustic Wind Tunnel Facility In East Liberty, Ohio",
-          "publisher": "Area Development",
-          "date": "2017-04-27",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://spectrumnews1.com/oh/columbus/news/2022/03/18/inside-honda-s--124-million-wind-tunnel-research-lab",
           "title": "Inside Honda's $124 million wind tunnel research lab",
           "publisher": "Spectrum News 1",
@@ -2732,11 +3412,42 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/honda-invests-124-million-for-advanced-wind-tunnel-facility-in-ohio?downloadUrl=%2Fen-US%2Freleases%2Frelease-e0aacc07590749e8a5d4b3bcbc9a50ef%2Fdownload&la=1",
+          "title": "Honda Invests $124 Million for Advanced Wind Tunnel Facility in Ohio",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2017-04-20",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Honda's own April 2017 release could not be opened (hondainamerica.com blocks automated access); the Ohio State University release reproduces it. Opened in 2022 as Honda Automotive Laboratories of Ohio.",
-      "notes_ja": "ホンダの2017年4月の発表原文は閲覧できず（自動アクセス遮断）、オハイオ州立大学の発表が同内容を掲載。2022年にHonda Automotive Laboratories of Ohioとして開所。"
+      "notes": "Honda announced $124 million on April 20, 2017. The HALO wind tunnel opened in March 2022.",
+      "notes_ja": "ホンダは2017年4月20日に1億2,400万ドルの投資を発表した。HALO風洞は2022年3月に開所した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "in-honda-greensburg-civic-hatchback-2021",
@@ -2763,7 +3474,7 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2021-09-20",
+      "announce_date": "2021-04-28",
       "date_precision": "day",
       "status": "operating",
       "status_date": "2021-09-20",
@@ -2799,11 +3510,41 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/all-new-11th-generation-civic-sedan-fully-revealed-in-production-form-with-sporty-design-advanced-technology-cutting-edge-safety-features-301279705.html",
+          "title": "All-New 11th Generation Civic Sedan Fully Revealed in Production Form",
+          "publisher": "American Honda Motor Co., Inc.",
+          "date": "2021-04-28",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Disclosed at the start of production (reported spending), just above the threshold. IBJ rounds to USD 50 million.",
-      "notes_ja": "生産開始時に公表された支出額で、基準額をわずかに上回る。IBJは5,000万ドルと概数表示。"
+      "notes": "Disclosed at the start of production (reported spending), just above the threshold. IBJ rounds to USD 50 million. Honda publicly identified Greensburg as the production site in April 2021, before disclosing the cost at launch.",
+      "notes_ja": "生産開始時に公表された支出額で、基準額をわずかに上回る。IBJは5,000万ドルと概数表示。 ホンダは2021年4月にグリーンズバーグでの生産を公表し、生産開始時に投資額を明らかにした。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "mi-hemlock-semiconductor-thomas-twp-2022",
@@ -3103,6 +3844,27 @@
       "urls": [
         "https://www.areadevelopment.com/newsItems/9-12-2019/jefferson-industries-corporation-west-jefferson-ohio.shtml"
       ]
+    },
+    {
+      "id": "oh-sbenergy-portsmouth-gas-plant-2026",
+      "candidate": "Portsmouth Powered Land Project: proposed 9.2 GW natural-gas power complex serving a planned data-center campus",
+      "state_code": "OH",
+      "parent_en": "SoftBank Group Corp.",
+      "value_usd_m": 33000,
+      "reason": "Investor test not established. SB Energy’s November 19 registration statement says it does not expect to own or operate the gas facilities. The planned owner is a joint U.S.–Japan government investment vehicle with no verified Japanese voting percentage. The disclosed JBIC commitment is a loan. The separate data center and transmission work are distinct projects.",
+      "urls": [
+        "https://www.commerce.gov/node/7255",
+        "https://www.powermag.com/sb-energy-tapped-for-proposed-9-2%E2%80%91gw-ohio-gas-power-plant-in-first-tranche-of-550b-u-s-japan-deal-what-we-know/",
+        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+        "https://portscampus.com/faqs/",
+        "https://www.sec.gov/Archives/edgar/data/1551322/000119312526407114/d139751d424b5.htm"
+      ],
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "excluded",
+        "changes": "Investor test not established. SB Energy’s November 19 registration statement says it does not expect to own or operate the gas facilities. The planned owner is a joint U.S.–Japan government investment vehicle with no verified Japanese voting percentage. The disclosed JBIC commitment is a loan. The separate data center and transmission work are distinct projects."
+      }
     }
   ],
   "handoffs": [

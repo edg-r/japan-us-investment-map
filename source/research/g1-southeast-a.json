@@ -21,7 +21,7 @@
       "record_kind": "joint_venture",
       "value_usd_m": 1600,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -87,11 +87,29 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://mazdatoyota.com/wp-content/uploads/2022/04/DiscoveryMilestoneEventReleaseMTM.pdf",
+          "title": "Discovery Milestone Event Release",
+          "publisher": "Mazda Toyota Manufacturing",
+          "date": "2022-01-26",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Superseded by al-mazda-toyota-huntsville-2311 (August 2020 restatement to $2.311 billion). Not counted in totals. The two Japanese parents fund the joint venture equally.",
-      "notes_ja": "2020年8月の総額23億1,100万ドルへの上方修正（al-mazda-toyota-huntsville-2311）により置き換え済み。合計には含めない。日本の親会社2社が折半出資。"
+      "notes_ja": "2020年8月の総額23億1,100万ドルへの上方修正（al-mazda-toyota-huntsville-2311）により置き換え済み。合計には含めない。日本の親会社2社が折半出資。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, sources."
+      }
     },
     {
       "id": "al-mazda-toyota-huntsville-2311",
@@ -287,7 +305,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20241011051707/https://www.areadevelopment.com/newsitems/10-14-2015/yorozu-stamping-facility-jasper-alabama189034.shtml"
         },
         {
           "url": "https://www.madeinalabama.com/2018/03/yorozu/",
@@ -311,7 +329,7 @@
             "status",
             "value"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260217211306/https://www.areadevelopment.com/newsitems/3-29-2018/yorozu-manufacturing-plant-jasper-alabama.shtml"
         },
         {
           "url": "https://www.yorozu-corp.co.jp/company/outline/",
@@ -327,7 +345,13 @@
       ],
       "confidence": "high",
       "notes": "Announced as 'more than $100 million'. Opening coverage in March 2018 reported $110 million; the announced figure is kept.",
-      "notes_ja": "発表時の金額は「1億ドル超」。2018年3月の開所時の報道では1億1,000万ドルとされたが、発表時の金額を採用。"
+      "notes_ja": "発表時の金額は「1億ドル超」。2018年3月の開所時の報道では1億1,000万ドルとされたが、発表時の金額を採用。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "al-daikyonishikawa-huntsville-2019",
@@ -347,7 +371,7 @@
       "record_kind": "greenfield",
       "value_usd_m": 110,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -356,9 +380,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2019-05-14",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2019-05-14",
-      "status_source": "https://governor.alabama.gov/press-releases/gov-ivey-announces-auto-supplier-daikyonishikawa-to-locate-first-u-s-facility-in-alabama-creating-380-jobs/",
+      "status": "operating",
+      "status_date": "2022-09",
+      "status_source": "https://www.daikyonishikawa.co.jp/Portals/0/news/jp/2022/20220921142615549s.pdf",
       "jobs_announced": 380,
       "supersedes": null,
       "allocation_rule": "site",
@@ -379,22 +403,68 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/5-15-2019/daikyonishikawa-manufacturing-huntsville-alabama.shtml",
-          "title": "Japan-based DaikyoNishikawa Plans Huntsville, Alabama, Assembly Plant",
-          "publisher": "Area Development",
-          "date": "2019-05-15",
-          "type": "secondary",
+          "url": "https://governor.alabama.gov/newsroom/2019/08/gov-ivey-marks-construction-start-on-auto-supplier-daikyonishikawas-110-million-alabama-plant/",
+          "title": "Gov. Ivey Marks Construction Start on Auto Supplier DaikyoNishikawa’s $110 Million Alabama Plant",
+          "publisher": "Office of the Governor of Alabama",
+          "date": "2019-08-22",
+          "type": "primary",
           "supports": [
             "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.shimz-global.com/us/jp/works/detail/index.html?id=954",
+          "title": "DaikyoNishikawa New Factory",
+          "publisher": "Shimizu Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.daikyonishikawa.co.jp/Portals/0/news/jp/2019/20190514_%E5%8C%97%E7%B1%B3%E6%96%B0%E5%B7%A5%E5%A0%B4News%20Release.pdf",
+          "title": "北米新工場建設のお知らせ",
+          "publisher": "DaikyoNishikawa Corporation",
+          "date": "2019-05-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.daikyonishikawa.co.jp/Portals/0/news/jp/2022/20220921142615549s.pdf",
+          "title": "DNCレポート2022",
+          "publisher": "DaikyoNishikawa Corporation",
+          "date": "2022-09",
+          "type": "primary",
+          "supports": [
+            "status",
             "location",
             "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Production was planned to start with the Mazda Toyota plant in 2021; no dated source opened for this record confirms operation.",
-      "notes_ja": "マツダ・トヨタ合弁工場と同時の2021年生産開始が計画されていたが、稼働を確認できる日付入りの資料は未確認。"
+      "confidence": "medium",
+      "notes": "DaikyoNishikawa reported that the Alabama plant began operating in 2021. The parent described the announced value as approximately $110 million.",
+      "notes_ja": "ダイキョーニシカワによると、アラバマ工場は2021年に稼働を開始した。発表時の予定投資額は約1億1,000万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated value_qualifier, status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated status_date, status_source, sources."
+      }
     },
     {
       "id": "al-ykta-huntsville-2019",
@@ -602,7 +672,7 @@
       "id": "al-toyota-boshoku-athens-2019",
       "parent_en": "Toyota Boshoku Corporation",
       "parent_ja": "トヨタ紡織株式会社",
-      "investing_entity": "Toyota Boshoku America, Inc.",
+      "investing_entity": "Toyota Boshoku AKI USA, LLC",
       "target": null,
       "partners": null,
       "state_code": "AL",
@@ -613,7 +683,7 @@
       "project_en": "Athens automotive seat systems plant",
       "project_ja": "アセンズ自動車用シートシステム工場の新設",
       "sector_naics2": "33",
-      "record_kind": "greenfield",
+      "record_kind": "joint_venture",
       "value_usd_m": 50,
       "value_basis": "announced_total",
       "value_qualifier": "at_least",
@@ -621,13 +691,13 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 50,
       "announce_date": "2019-04-10",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2019-04-10",
-      "status_source": "https://governor.alabama.gov/newsroom/2019/04/gov-ivey-supplier-toyota-boshoku-to-build-athens-manufacturing-facility-creating-400-jobs/",
+      "status": "operating",
+      "status_date": "2022-09-12",
+      "status_source": "https://www.waff.com/2022/09/12/alabama-gov-kay-ivey-attends-ribbon-cutting-ceremony-athens/",
       "jobs_announced": 400,
       "supersedes": null,
       "allocation_rule": "site",
@@ -657,7 +727,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20250917115323/https://www.areadevelopment.com/newsitems/4-11-2019/toyota-boshoku-america-manufacturing-athens-alabama.shtml"
         },
         {
           "url": "https://www.toyota-boshoku.com/jp/company/outline/",
@@ -669,11 +739,67 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.toyota-boshoku.com/jp/news/9062.php",
+          "title": "トヨタ紡織、デルタ工業、東洋シートが、米国における自動車用シート生産の合弁会社を設立",
+          "publisher": "Toyota Boshoku Corporation",
+          "date": "2019-09-03",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://businessalabama.com/mazda-toyota-attracts-new-cluster-of-suppliers/",
+          "title": "Mazda Toyota attracts new cluster of suppliers",
+          "publisher": "Business Alabama",
+          "date": "2022-02",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.waff.com/2022/09/12/alabama-gov-kay-ivey-attends-ribbon-cutting-ceremony-athens/",
+          "title": "Alabama Gov. Kay Ivey attends ribbon-cutting ceremony in Athens",
+          "publisher": "WAFF",
+          "date": "2022-09-12",
+          "type": "secondary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://governor.alabama.gov/wp-content/uploads/2020/04/DCOM-0440-2020_New_and_Expanding_Business_Report-FINAL.pdf",
+          "title": "2019 New and Expanding Business Report",
+          "publisher": "Alabama Department of Commerce",
+          "date": "2020",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Announced as 'over $50 million'. A later local report (not opened) gave $55 million.",
-      "notes_ja": "発表時の金額は「5,000万ドル超」。後の地元報道（未閲覧）では5,500万ドル。"
+      "notes": "Toyota Boshoku America held 50% and AKI USA, the U.S. joint venture of Japan’s Delta Kogyo and Toyo Seat, held 50%. Business Alabama reports the Athens plant was producing Corolla Cross seat components by February 2022. Alabama announced more than $50 million. The joint facility held its grand opening in September 2022. Alabama’s subsequent investment report listed $55 million.",
+      "notes_ja": "トヨタ紡織アメリカが50%、デルタ工業と東洋シートの米国合弁会社AKI USAが50%を出資。Business Alabamaによると、2022年2月までにアセンズ工場でカローラ クロス向けシート部品を生産していた。州発表の投資額は5,000万ドル超。 共同施設は2022年9月に開所式を開いた。州の後の投資報告書では5,500万ドル。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated investing_entity, record_kind, jp_share_pct, jp_value_usd_m, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "al-daikin-decatur-2019",
@@ -894,9 +1020,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2017-09-26",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2017-09-26",
-      "status_source": "https://www.huntsvilleal.gov/?p=36205",
+      "status": "operating",
+      "status_date": "2019-03-14",
+      "status_source": "https://www.madeinalabama.com/2019/03/toyota-to-add-450-workers-with-288m-alabama-engine-plant-expansion/",
       "jobs_announced": 50,
       "supersedes": null,
       "allocation_rule": "site",
@@ -917,19 +1043,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.huntsvilleal.gov/?p=36205",
-          "title": "Toyota announces $106 million investment in Huntsville engine plant",
-          "publisher": "City of Huntsville",
-          "date": "2017-09-26",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://global.toyota/jp/company/profile/overview/",
           "title": "会社概要",
           "publisher": "トヨタ自動車",
@@ -939,11 +1052,59 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.madeinalabama.com/2019/03/toyota-to-add-450-workers-with-288m-alabama-engine-plant-expansion/",
+          "title": "Toyota to add 450 workers with $288M Alabama engine plant expansion",
+          "publisher": "Alabama Department of Commerce (Made in Alabama)",
+          "date": "2019-03-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.huntsvilleal.gov/toyota-announces-106-million-investment-huntsville-engine-plant/",
+          "title": "Toyota announces $106 million investment in Huntsville engine plant",
+          "publisher": "City of Huntsville",
+          "date": "2017-09-26",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.wardsauto.com/news/archive-wards-toyota-localizing-hybrid-transaxle-production-in-u-s-/791129/",
+          "title": "Toyota Localizing Hybrid Transaxle Production in U.S.",
+          "publisher": "WardsAuto",
+          "date": "2017-09-26",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Search coverage indicates the line opened in 2018, but no dated status source was opened.",
-      "notes_ja": "2018年にライン稼働との検索結果があるが、日付入りの状況資料は未確認。"
+      "confidence": "medium",
+      "notes": "Alabama reports that the new four-cylinder engine line opened in September 2018.",
+      "notes_ja": "アラバマ州によると、新しい4気筒エンジンの生産ラインは2018年9月に稼働した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-toyota-huntsville-engine-2019",
@@ -1004,7 +1165,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260516052949/https://www.areadevelopment.com/newsitems/3-15-2019/toyota-assembly-plant-huntsville-alabama.shtml"
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -1016,11 +1177,43 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://kitchener.citynews.ca/2019/03/14/toyota-investing-750m-at-5-us-plants-creating-600-jobs/",
+          "title": "Toyota investing $750M at 5 US plants, creating 600 jobs",
+          "publisher": "Associated Press",
+          "date": "2019-03-14",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.madeinalabama.com/2021/10/toyota-alabama-adds-new-v-6-engine-line-after-288-million-expansion/",
+          "title": "Toyota Alabama adds new V-6 engine line after $288 million expansion",
+          "publisher": "Alabama Department of Commerce",
+          "date": "2021-10-18",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Completion of the project was marked in October 2021.",
-      "notes_ja": "2021年10月に事業完了。"
+      "notes_ja": "2021年10月に事業完了。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "al-toyota-huntsville-engine-2022",
@@ -1081,7 +1274,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20221203151310/https://www.areadevelopment.com/Print/newsitems/4-25-2022/toyota-huntsville-alabama.shtml"
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -1093,11 +1286,29 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.madeinalabama.com/2024/02/toyota-alabama-kicks-off-production-on-new-engine-line-after-222-million-project/",
+          "title": "Toyota Alabama kicks off production on new engine line after $222 million project",
+          "publisher": "Alabama Department of Commerce",
+          "date": "2024-02-21",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Alabama share of a $383 million four-plant Toyota program; the per-state amount is stated in the sources. Production on the new line began in February 2024.",
-      "notes_ja": "トヨタの4工場・総額3億8,300万ドルの計画のうちアラバマ分（州別金額は資料に明記）。新ラインは2024年2月に生産開始。"
+      "notes_ja": "トヨタの4工場・総額3億8,300万ドルの計画のうちアラバマ分（州別金額は資料に明記）。新ラインは2024年2月に生産開始。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "al-toyota-huntsville-powertrain-2024",
@@ -1126,28 +1337,14 @@
       "jp_value_usd_m": null,
       "announce_date": "2024-06-05",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2024-06-05",
-      "status_source": "https://pressroom.toyota.com/toyota-alabama-expands-production-with-350-new-jobs/",
+      "status": "operating",
+      "status_date": "2026-06-11",
+      "status_source": "https://pressroom.toyota.com/?generate_pdf=115162",
       "jobs_announced": 350,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://pressroom.toyota.com/toyota-alabama-expands-production-with-350-new-jobs/",
-          "title": "Toyota Alabama Expands Production with 350 New Jobs",
-          "publisher": "Toyota Motor North America",
-          "date": "2024-06-05",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://governor.alabama.gov/newsroom/2024/06/governor-ivey-announces-toyota-alabama-to-expand-production-creating-350-new-jobs/",
           "title": "Governor Ivey Announces Toyota Alabama to Expand Production, Creating 350 New Jobs",
@@ -1171,11 +1368,45 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=93719",
+          "title": "Toyota Alabama Expands Production with 350 New Jobs",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2024-06-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=115162",
+          "title": "Celebrating 25 Years of Sweet Home Toyota Alabama",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-06-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "status",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20260720080052/https://pressroom.toyota.com/?generate_pdf=115162"
         }
       ],
       "confidence": "high",
-      "notes": "Completion not confirmed by a dated source.",
-      "notes_ja": "完成は日付入りの資料で未確認。"
+      "notes": "Toyota confirmed in June 2026 that the $282 million project added three differential production lines in 2025.",
+      "notes_ja": "トヨタは2026年6月、2億8,200万ドルの投資により、2025年にディファレンシャルの生産ライン3本を増設したと発表した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-honda-lincoln-2017",
@@ -1250,11 +1481,28 @@
             "value"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "First phase of a multi-phase project. New logistics buildings opened 2 August 2018.",
-      "notes_ja": "複数期計画の第1期。2018年8月2日に新物流棟が開所。"
+      "notes_ja": "複数期計画の第1期。2018年8月2日に新物流棟が開所。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-honda-lincoln-2018",
@@ -1315,12 +1563,29 @@
             "value",
             "location"
           ],
+          "archived_url": "http://web.archive.org/web/20250716152431/https://www.areadevelopment.com/newsitems/7-25-2018/honda-manufacturing-of-alabama-lincoln-assembly-plant.shtml"
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Completion was expected in early 2021; not confirmed by a dated source.",
-      "notes_ja": "2021年初めの完成予定。日付入りの資料で完成は未確認。"
+      "notes_ja": "2021年初めの完成予定。日付入りの資料で完成は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "al-honda-lincoln-2026",
@@ -1382,11 +1647,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Announced ten days before the cutoff. Models and start date for the hybrid engine line were not disclosed.",
-      "notes_ja": "基準日の10日前に発表。ハイブリッドエンジンラインの対象車種と稼働時期は非公表。"
+      "notes_ja": "基準日の10日前に発表。ハイブリッドエンジンラインの対象車種と稼働時期は非公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-amns-calvert-eaf-2020",
@@ -1444,8 +1726,8 @@
           "type": "secondary",
           "supports": [
             "value",
-            "date",
-            "location"
+            "location",
+            "parent"
           ],
           "archived_url": null
         },
@@ -1467,7 +1749,41 @@
           "date": "2025-06",
           "type": "secondary",
           "supports": [
-            "status",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-intention-to-build-an-eaf-at-amns-calvert",
+          "title": "ArcelorMittal announces intention to build an EAF at AM/NS Calvert",
+          "publisher": "ArcelorMittal",
+          "date": "2020-08-12",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "archived_url": "http://web.archive.org/web/20260412190512/https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-intention-to-build-an-eaf-at-amns-calvert"
+        },
+        {
+          "url": "https://corporate-arcelormittal.com/media/3z1ozw5h/arcelor-mittal-fact-book-2021.pdf",
+          "title": "Fact Book 2021",
+          "publisher": "ArcelorMittal",
+          "date": "2022",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -1475,7 +1791,13 @@
       ],
       "confidence": "high",
       "notes": "ArcelorMittal first announced the plan on 12 August 2020; the definitive agreement with Nippon Steel was signed 22 December 2020. Full value is the joint venture's; Nippon Steel held 50% at announcement. A secondary source (Global Energy Monitor, not counted) reports the cost rose to about $1 billion. Nippon Steel sold its 50% stake to ArcelorMittal in June 2025, the month the furnace made its first heat, so the plant is no longer Japanese-owned.",
-      "notes_ja": "アルセロール・ミタルが2020年8月12日に計画を初公表し、同年12月22日に日本製鉄と正式契約を締結。金額は合弁事業全体の額で、発表時の日本製鉄の持分は50%。二次資料（Global Energy Monitor、根拠には不採用）では総工費が約10億ドルに増加。日本製鉄は電気炉の初出鋼と同じ2025年6月に持分50%をアルセロール・ミタルへ売却しており、現在は日本資本ではない。"
+      "notes_ja": "アルセロール・ミタルが2020年8月12日に計画を初公表し、同年12月22日に日本製鉄と正式契約を締結。金額は合弁事業全体の額で、発表時の日本製鉄の持分は50%。二次資料（Global Energy Monitor、根拠には不採用）では総工費が約10億ドルに増加。日本製鉄は電気炉の初出鋼と同じ2025年6月に持分50%をアルセロール・ミタルへ売却しており、現在は日本資本ではない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-ussteel-fairfield-qt-2026",
@@ -1563,11 +1885,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "U.S. Steel has been a wholly owned subsidiary of Nippon Steel since June 2025, so its post-acquisition projects are Japanese-parented. Full production is planned for the second quarter of 2029.",
-      "notes_ja": "U.S.スチールは2025年6月から日本製鉄の完全子会社であり、買収後の投資は日本企業による投資として扱う。2029年第2四半期に本格稼働予定。"
+      "notes_ja": "U.S.スチールは2025年6月から日本製鉄の完全子会社であり、買収後の投資は日本企業による投資として扱う。2029年第2四半期に本格稼働予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "al-ussteel-fairfield-thread-2025",
@@ -1587,7 +1926,7 @@
       "record_kind": "expansion",
       "value_usd_m": 75,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -1597,8 +1936,8 @@
       "announce_date": "2025-11-03",
       "date_precision": "day",
       "status": "unconfirmed",
-      "status_date": "2026-09-16",
-      "status_source": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-marks-progress-of-construction-for-state-of-the-art-quench-and-tempering-facility-at-fairfield-tubular-operations-1",
+      "status_date": "2026-08",
+      "status_source": "https://www.ussteel.com/forging-our-future/progress-overview/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1629,11 +1968,54 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.ussteel.com/forging-our-future/progress-overview/",
+          "title": "Progress Overview",
+          "publisher": "United States Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-marks-progress-of-construction-for-state-of-the-art-quench-and-tempering-facility-at-fairfield-tubular-operations-1",
+          "title": "U. S. Steel Marks Progress of Construction for State-of-the-Art Quench and Tempering Facility at Fairfield Tubular Operations",
+          "publisher": "United States Steel Corporation",
+          "date": "2026-09-16",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/company/about/index.html",
+          "title": "会社概要",
+          "publisher": "Nippon Steel Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Separate from the $475 million quench and temper line; a September 2026 U.S. Steel release mentions both. The secondary source is a library entry pointing to a Business Alabama article, which was not opened directly.",
-      "notes_ja": "4億7,500万ドルの焼入れ・焼戻しラインとは別事業（2026年9月のU.S.スチール発表で両方に言及）。二次資料はBusiness Alabama記事への索引ページで、元記事は未閲覧。"
+      "notes": "U.S. Steel lists the thread line as completed in August 2026. The approximately $75 million project is separate from the $475 million quench and temper line. The company confirmed completion, and a dated startup or production record was not found.",
+      "notes_ja": "U.S.スチールによると、ねじ切りラインは2026年8月に完成した。約7,500万ドルの本事業は、4億7,500万ドルの焼入れ・焼戻しラインとは別事業。 完成は同社が確認したが、稼働開始や生産を示す日付付き資料は見つかっていない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status, notes, notes_ja. Follow-up evidence updated sources. Outstanding: installation complete; cutoff production milestone remains unconfirmed."
+      }
     },
     {
       "id": "ga-mhi-pooler-2026",
@@ -1696,11 +2078,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.mhi.com/jp/company/overview/profile",
+          "title": "会社概要",
+          "publisher": "Mitsubishi Heavy Industries, Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Kept from version 1 and confirmed. The company release says the $490 million is an investment from MHI. Completion is expected in 2029. Separate Florida headquarters expansions mentioned in the release carry no dollar value. parent_ja is the official name; the MHI Japanese outline page did not load at check time.",
-      "notes_ja": "第1版から継続し内容を確認。会社発表では4億9,000万ドルは三菱重工業からの投資と明記。2029年完成予定。同発表にあるフロリダ本社の拡張は金額の記載なし。日本語社名の会社ページは確認時に読込不可。"
+      "notes_ja": "第1版から継続し内容を確認。会社発表では4億9,000万ドルは三菱重工業からの投資と明記。2029年完成予定。同発表にあるフロリダ本社の拡張は金額の記載なし。日本語社名の会社ページは確認時に読込不可。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-kubota-gainesville-2022",
@@ -1774,11 +2173,28 @@
             "value"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.kubota.co.jp/corporate/overview/index.html",
+          "title": "会社概要",
+          "publisher": "Kubota Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Kept from version 1 and confirmed. Grand opening held 24 June 2025; local coverage of the opening describes a $190 million plant, above the $140 million announced. The announced figure is kept because no company restatement was found.",
-      "notes_ja": "第1版から継続し内容を確認。2025年6月24日に開所式。開所時の地元報道では1億9,000万ドルの工場とされ、発表額1億4,000万ドルを上回るが、会社による修正発表が見当たらないため発表額を採用。"
+      "notes_ja": "第1版から継続し内容を確認。2025年6月24日に開所式。開所時の地元報道では1億9,000万ドルの工場とされ、発表額1億4,000万ドルを上回るが、会社による修正発表が見当たらないため発表額を採用。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-kubota-gainesville-2014",
@@ -1839,7 +2255,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20250514144649/https://www.areadevelopment.com/newsitems/10-27-2014/kubota-manufacturing-of-america-headquarters-expansion-gainesville-georgia344423.shtml"
         },
         {
           "url": "https://www.businesswire.com/news/home/20170410006145/en/Kubota-Manufacturing-America-Celebrates-Expansion-Official-Grand",
@@ -1852,11 +2268,28 @@
             "location"
           ],
           "archived_url": "http://web.archive.org/web/20221109003518/https://www.businesswire.com/news/home/20170410006145/en/Kubota-Manufacturing-America-Celebrates-Expansion-Official-Grand"
+        },
+        {
+          "url": "https://www.kubota.co.jp/corporate/overview/index.html",
+          "title": "会社概要",
+          "publisher": "Kubota Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Status assumes the April 2017 grand opening of Kubota Manufacturing of America's Gainesville expansion is the completion of this 2014 project; the 2017 release does not restate the dollar amount.",
-      "notes_ja": "2017年4月のゲインズビル拡張の開所式を本件（2014年発表）の完了とみなした。2017年の発表に金額の記載はない。"
+      "notes_ja": "2017年4月のゲインズビル拡張の開所式を本件（2014年発表）の完了とみなした。2017年の発表に金額の記載はない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-yakult-bartow-2023",
@@ -1885,9 +2318,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2023-07-18",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2023-07-18",
-      "status_source": "https://gov.georgia.gov/node/21346",
+      "status": "under_construction",
+      "status_date": "2024-10-08",
+      "status_source": "https://www.gray.com/insights/gray-yakult-celebrate-groundbreaking-for-new-greenfield-facility/",
       "jobs_announced": 90,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1920,21 +2353,51 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/7-20-2023/yakult-usa-bartow-county-georgia.shtml",
-          "title": "Japan-Based Yakult U.S.A. Plans Bartow County, Georgia, Manufacturing Campus",
-          "publisher": "Area Development",
-          "date": "2023-07-20",
-          "type": "secondary",
+          "url": "https://www.yakult.co.jp/english/news/file.php?id=172231447825.pdf&type=release",
+          "title": "Construction of new plant in the United States",
+          "publisher": "Yakult Honsha Co., Ltd.",
+          "date": "2024-07-30",
+          "type": "primary",
           "supports": [
-            "value",
-            "location"
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.gray.com/insights/gray-yakult-celebrate-groundbreaking-for-new-greenfield-facility/",
+          "title": "Gray & Yakult Celebrate Groundbreaking for New Greenfield Facility",
+          "publisher": "Gray",
+          "date": "2024-10-08",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.yakult.co.jp/maintenance/company/about/profile/",
+          "title": "会社概要",
+          "publisher": "Yakult Honsha Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "'Estimated' $305 million. Site is the Highland 75 park near Cartersville. Groundbreaking was reported in October 2024 and production was targeted for 2026; no opening source found.",
-      "notes_ja": "推定投資額3億500万ドル。カーターズビル近郊のハイランド75工業団地。2024年10月起工と報じられ2026年生産開始予定だが、稼働を示す資料は未確認。"
+      "notes": "Georgia estimated $305 million in July 2023. Yakult restated the same project at $397 million in July 2024.",
+      "notes_ja": "ジョージア州は2023年7月に投資額を約3億500万ドルと発表した。ヤクルトは翌年7月に同事業の予定投資額を3億9,700万ドルに改定した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-toyota-industries-pendergrass-2023",
@@ -2012,7 +2475,13 @@
       ],
       "confidence": "high",
       "notes": "New building on Toyota Industries' existing Pendergrass campus, so coded as expansion. The status source reports the contractor delivered the building; the exact date of first production is not stated.",
-      "notes_ja": "既存のペンダーグラス拠点内での新棟建設のため拡張に分類。状況資料は施工会社による建物引渡しの報道で、生産開始日は明記されていない。"
+      "notes_ja": "既存のペンダーグラス拠点内での新棟建設のため拡張に分類。状況資料は施工会社による建物引渡しの報道で、生産開始日は明記されていない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "ga-toppan-griffin-2014",
@@ -2042,8 +2511,8 @@
       "announce_date": "2014-06-25",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2016-04",
-      "status_source": "http://web.archive.org/web/20250423220957/https://www.packworld.com/flexibles/press-release/13370215/toppan-opens-barrier-film-plant-in-georgia",
+      "status_date": "2016-04-08",
+      "status_source": "https://www.holdings.toppan.com/ja/news/2016/04/newsrelase0408_1.html",
       "jobs_announced": 80,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2064,19 +2533,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/6-25-2014/toppan-printing-company-production-facility-griffin-georgia189233.shtml",
-          "title": "Japan-Based Toppan Printing Company Invests $100 Million In Facility At Griffin, Georgia's The Lakes At Green Valley",
-          "publisher": "Area Development",
-          "date": "2014-06-25",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.packworld.com/flexibles/press-release/13370215/toppan-opens-barrier-film-plant-in-georgia",
           "title": "Toppan opens barrier film plant in Georgia",
           "publisher": "Packaging World",
@@ -2087,11 +2543,54 @@
             "value"
           ],
           "archived_url": "http://web.archive.org/web/20250423220957/https://www.packworld.com/flexibles/press-release/13370215/toppan-opens-barrier-film-plant-in-georgia"
+        },
+        {
+          "url": "https://www.holdings.toppan.com/ja/news/2016/04/newsrelase0408_1.html",
+          "title": "凸版印刷、海外初の透明バリアフィルムの生産拠点となる「TOPPAN USAジョージア工場」を竣工",
+          "publisher": "Toppan Printing",
+          "date": "2016-04-08",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://georgia.org/sites/default/files/2020-05/georgia_japan_connection_2020.pdf",
+          "title": "Georgia Japan Connection",
+          "publisher": "Georgia Department of Economic Development",
+          "date": "2020",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20210613042455/https://www.georgia.org/sites/default/files/2020-05/georgia_japan_connection_2020.pdf"
+        },
+        {
+          "url": "https://www.holdings.toppan.com/ja/about-us/overview.html",
+          "title": "会社概要",
+          "publisher": "TOPPAN Holdings Inc. (then Toppan Printing Co., Ltd.)",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "State figure of $100 million used. Opening coverage gives the company figure of 10 billion yen ($91.5 million). The plant opened in early April 2016.",
-      "notes_ja": "州発表の1億ドルを採用。開所時の報道では会社発表の100億円（9,150万ドル）とされる。2016年4月初めに開所。"
+      "notes_ja": "州発表の1億ドルを採用。開所時の報道では会社発表の100億円（9,150万ドル）とされる。2016年4月初めに開所。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-furukawa-ofs-norcross-2018",
@@ -2182,7 +2681,13 @@
       ],
       "confidence": "high",
       "notes": "Two Georgia sites (Norcross, Gwinnett County, and Carrollton, Carroll County) with no per-site split; allocated to the main named site, Norcross. The live georgia.org release returns an error; an archived copy was opened.",
-      "notes_ja": "州内2拠点（グウィネット郡ノークロス、キャロル郡キャロルトン）の合計で拠点別内訳なし。主たる拠点ノークロスに配分。州経済開発局の発表は現行ページが表示されず、アーカイブ版で確認。"
+      "notes_ja": "州内2拠点（グウィネット郡ノークロス、キャロル郡キャロルトン）の合計で拠点別内訳なし。主たる拠点ノークロスに配分。州経済開発局の発表は現行ページが表示されず、アーカイブ版で確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ga-nichiha-macon-2018",
@@ -2211,9 +2716,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2018-08-01",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2018-08-01",
-      "status_source": "https://nathandeal.georgia.gov/press-releases/2018-08-01/deal-nichiha-corporation-invest-120-million-macon-bibb-county-expansion/",
+      "status": "operating",
+      "status_date": "2025-10-06",
+      "status_source": "https://www.nichiha.com/nichiha-usa-announces-consolidation-of-its-plant-dedicated-to-residential-business-p1-as-part-of-strategic-restructuring/",
       "jobs_announced": 74,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2234,21 +2739,64 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/8-2-2018/nichiha-corporation-manufacturing-macon-bibb-county-georgia.shtml",
-          "title": "Japan-based Nichiha Corporation Expands Macon, Georgia, Plant",
-          "publisher": "Area Development",
+          "url": "https://www.macon.com/news/business/article215898230.html",
+          "title": "Macon’s Nichiha to expand, add 74 jobs, invest $120 million",
+          "publisher": "The Macon Telegraph",
           "date": "2018-08-02",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nse.or.jp/listing/search/files/140120220519551560.pdf",
+          "title": "2022年3月期 決算説明資料",
+          "publisher": "Nichiha Corporation",
+          "date": "2022-05-19",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nichiha.com/nichiha-usa-announces-consolidation-of-its-plant-dedicated-to-residential-business-p1-as-part-of-strategic-restructuring/",
+          "title": "Nichiha USA Announces Consolidation of Its Plant Dedicated to Residential Business (P1)",
+          "publisher": "Nichiha USA",
+          "date": "2025-10-06",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nichiha.co.jp/company/gaiyo/",
+          "title": "会社概要",
+          "publisher": "Nichiha Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Separate from the 2022 $150 million expansion. Local reporting in October 2025 (not opened) said Nichiha closed its original Macon Plant 1; the second plant remains open.",
-      "notes_ja": "2022年の1億5,000万ドルの拡張とは別事業。2025年10月の地元報道（未閲覧）ではメーコン第1工場を閉鎖し、第2工場は操業継続。"
+      "notes": "The parent reported completion of the second Macon plant in October 2021. Nichiha USA said on October 6, 2025 that Plant 2 continued operating as it partially closed Plant 1. The quoted value is the original 2018 announcement.",
+      "notes_ja": "ニチハによると、メーコン第2工場は2021年10月に完成した。米国子会社は2025年10月6日、第1工場を一部閉鎖する一方で、第2工場は操業を継続すると発表した。投資額は2018年の発表時点のもの。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ga-nichiha-macon-2022",
@@ -2300,21 +2848,52 @@
           "archived_url": null
         },
         {
-          "url": "https://middlegeorgiaceo.com/features/2022/10/nichiha-usa-expands-capabilities-american-made-products-macon-facility",
-          "title": "Nichiha USA Expands Capabilities for American-Made Products at Macon Facility",
-          "publisher": "Middle Georgia CEO",
-          "date": "2022-10",
+          "url": "https://www.macon.com/news/business/article267937027.html",
+          "title": "Nichiha USA invests $150 million in Macon facility",
+          "publisher": "The Macon Telegraph",
+          "date": "2022-11-08",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.georgiatrend.com/2023/02/28/macon-bibb-county-building-on-success/",
+          "title": "Macon-Bibb County: Building on Success",
+          "publisher": "Georgia Trend",
+          "date": "2023-02-28",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nichiha.co.jp/company/gaiyo/",
+          "title": "会社概要",
+          "publisher": "Nichiha Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "medium",
-      "notes": "The secondary source appears to reprint the same release, so independence is weak; confidence medium. The expansion adds about 500,000 square feet.",
-      "notes_ja": "二次資料は同一リリースの転載とみられ独立性が弱いため信頼度は中。約50万平方フィートの増設。"
+      "notes": "The industrial authority announced $150 million in October 2022. The Macon Telegraph reports about 500,000 square feet of additional space. The cited reporting does not identify the exact facilities or equipment completed under this award.",
+      "notes_ja": "地域の産業開発公社は2022年10月に1億5,000万ドルの投資を発表した。地元紙によると、約50万平方フィートを増設する計画。今回の投資により完成した施設・設備の内訳は確認できていない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ga-nlm-adairsville-2019",
@@ -2341,7 +2920,7 @@
       "fx_date": null,
       "jp_share_pct": 100,
       "jp_value_usd_m": 50,
-      "announce_date": "2019-11-21",
+      "announce_date": "2019-10-24",
       "date_precision": "day",
       "status": "unconfirmed",
       "status_date": "2019-11-21",
@@ -2366,22 +2945,41 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsItems/11-25-2019/nippon-light-metal-georgia-manufacturing-adairsville.shtml",
-          "title": "Nippon Light Metal Georgia Plans Adairsville, Georgia, Manufacturing Plant",
-          "publisher": "Area Development",
-          "date": "2019-11-25",
-          "type": "secondary",
+          "url": "https://georgia.org/sites/default/files/2022-12/georgia_japan_connection_2022.pdf",
+          "title": "Georgia Japan Connection",
+          "publisher": "Georgia Department of Economic Development",
+          "date": "2022",
+          "type": "primary",
           "supports": [
             "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20250110065707/https://georgia.org/sites/default/files/2022-12/georgia_japan_connection_2022.pdf"
+        },
+        {
+          "url": "https://www.nikkeikinholdings.co.jp/news/news/p2019102401.html",
+          "title": "北米における合弁会社設立に関するお知らせ",
+          "publisher": "Nippon Light Metal Holdings",
+          "date": "2019-10-24",
+          "type": "primary",
+          "supports": [
+            "date",
             "location",
             "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Joint venture of Nippon Light Metal North America and ITOCHU Metals, both Japanese, so the Japanese share is 100%. Exactly at the $50 million threshold. Opening was expected in 2022; not confirmed. parent_ja not confirmed on a loaded company page.",
-      "notes_ja": "日本軽金属の北米法人と伊藤忠メタルズ（いずれも日本企業）の合弁のため日本側比率は100%。金額は基準値5,000万ドルちょうど。2022年稼働予定だが未確認。日本語社名は会社ページで未確認。"
+      "confidence": "medium",
+      "notes": "The partners disclosed the Adairsville project on October 24, 2019, with a ¥5 billion capital plan. Georgia gave the $50 million dollar figure in November. Nippon Light Metal North America held 90% and ITOCHU Metals held 10% at announcement, for a combined Japanese share of 100%.",
+      "notes_ja": "両社は2019年10月24日にアデアーズビルでの設備投資計画（50億円）を発表し、ジョージア州は11月に5,000万ドルと公表した。発表時の出資比率は日本軽金属の北米子会社が90%、伊藤忠メタルズが10%で、日本側の合計は100%。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated sources, confidence. Follow-up evidence updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ga-toyo-tire-white-2018",
@@ -2443,11 +3041,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.toyotires.co.jp/corporate/data/",
+          "title": "会社概要",
+          "publisher": "Toyo Tire Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "'Over $138 million'. The state release gives Cartersville as the address; the plant is in White, Bartow County. The 2013 $371 million expansion predates the study window. parent_ja is the official name; the company outline page did not load at check time.",
-      "notes_ja": "金額は「1億3,800万ドル超」。州発表の所在地はカーターズビルだが、工場はバートウ郡ホワイトに所在。2013年の3億7,100万ドルの拡張は対象期間外。日本語社名の会社ページは確認時に読込不可。"
+      "notes_ja": "金額は「1億3,800万ドル超」。州発表の所在地はカーターズビルだが、工場はバートウ郡ホワイトに所在。2013年の3億7,100万ドルの拡張は対象期間外。日本語社名の会社ページは確認時に読込不可。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ga-ykk-ap-macon-2022",
@@ -2587,9 +3202,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2022-07-20",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2022-07-20",
-      "status_source": "https://gov.georgia.gov/press-releases/2022-07-20/gov-kemp-copper-foil-manufacturer-denkai-america-locate-new-manufacturing",
+      "status": "canceled",
+      "status_date": "2024-07-12",
+      "status_source": "https://www2.jpx.co.jp/disc/57590/140120240711548197.pdf",
       "jobs_announced": 250,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2628,7 +3243,19 @@
           "date": "2022-07-22",
           "type": "secondary",
           "supports": [
-            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www2.jpx.co.jp/disc/57590/140120240711548197.pdf",
+          "title": "当社連結子会社による米国新工場建設用地の返還に関するお知らせ",
+          "publisher": "Nippon Denkai, Ltd.",
+          "date": "2024-07-12",
+          "type": "primary",
+          "supports": [
+            "status",
             "location",
             "parent"
           ],
@@ -2636,8 +3263,14 @@
         }
       ],
       "confidence": "high",
-      "notes": "Total planned investment of $430 million over five years in three phases; the initial phase is $150 million (the figure most press used). The project was first announced in December 2021 for a site next to Nippon Denkai's existing Camden, South Carolina plant and then moved to Augusta; the South Carolina plan is logged as an exclusion, not a separate record. Operation was targeted for December 2024; not confirmed. parent_ja not confirmed on a loaded company page.",
-      "notes_ja": "5年間・3期で総額4億3,000万ドルを計画し、第1期は1億5,000万ドル（多くの報道はこの額）。2021年12月にサウスカロライナ州カムデンの既存工場隣接地で発表後、オーガスタへ変更。サウスカロライナ案は別レコードとせず除外リストに記録。2024年12月の全面稼働予定だが未確認。日本語社名は会社ページで未確認。"
+      "notes": "Georgia announced an initial $150 million phase and a five-year $430 million goal on July 20, 2022 after the project moved from Camden, South Carolina. Nippon Denkai disclosed on July 12, 2024 that it had decided to return the Augusta parcel to the local economic development authority.",
+      "notes_ja": "サウスカロライナ州カムデンから計画地を変更した後、ジョージア州は2022年7月20日に初期投資1億5,000万ドル、5年間の投資目標4億3,000万ドルを発表した。日本電解は2024年7月12日、オーガスタの用地を地元経済開発当局へ返還すると公表した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "ga-honda-tallapoosa-2017",
@@ -2700,11 +3333,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Georgia portion ($100 million) of a nearly $150 million two-state program; the release states the split, and the $49 million Ohio portion belongs to another shard. The release reports investment already made as production began, so the basis is reported spending.",
-      "notes_ja": "2州で総額約1億5,000万ドルの投資のうちジョージア分（1億ドル）。州別内訳は発表に明記され、オハイオ分4,900万ドルは他担当。生産開始時点で投資済みと報告されているため実績額として扱う。"
+      "notes_ja": "2州で総額約1億5,000万ドルの投資のうちジョージア分（1億ドル）。州別内訳は発表に明記され、オハイオ分4,900万ドルは他担当。生産開始時点で投資済みと報告されているため実績額として扱う。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "fl-noven-miami-2024",
@@ -2734,27 +3384,13 @@
       "announce_date": "2024-03-19",
       "date_precision": "day",
       "status": "announced",
-      "status_date": "2024-03-26",
-      "status_source": "https://www.miamitodaynews.com/2024/03/26/japanese-drugmaker-noven-gets-county-aid-to-expand-here/",
+      "status_date": "2024-03-19",
+      "status_source": "https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2024/240291.pdf",
       "jobs_announced": 10,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 1,
       "sources": [
-        {
-          "url": "https://www.miamidade.gov/govaction/matter.asp?file=true&fileAnalysis=false&matter=240291&yearFolder=Y2024",
-          "title": "Project Noven, legislative file 240291, resolution R-204-24 (returned 403 at the 2026-11-28 check; loaded for version 1; no Wayback copy)",
-          "publisher": "Miami-Dade County",
-          "date": "2024-03-19",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://www.miamitodaynews.com/2024/03/26/japanese-drugmaker-noven-gets-county-aid-to-expand-here/",
           "title": "Japanese drugmaker Noven gets county aid to expand here",
@@ -2767,11 +3403,41 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2024/240291.pdf",
+          "title": "Resolution approving Project Noven as a Targeted Jobs Incentive Fund Program business",
+          "publisher": "Miami-Dade County",
+          "date": "2024-03-19",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hisamitsu.co.jp/company/data.html",
+          "title": "会社概要",
+          "publisher": "Hisamitsu Pharmaceutical Co., Inc.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "Kept from version 1; below the $50 million threshold. $39.3 million is the company's planned capital spending (24,500 sq ft addition at 11960 SW 144th St.), separate from a $709,420 county incentive. The county file returned 403 to an automated check at the cutoff (it loaded for version 1); the Miami Today article confirms the same figures. Pin moved from central Miami to the South Miami-Dade site area (approximate).",
-      "notes_ja": "第1版から継続。5,000万ドル未満。3,930万ドルは会社の設備投資計画（SW 144th St. 11960番地の2万4,500平方フィート増築）で、郡の奨励金70万9,420ドルとは別。郡の議案ページは基準日時点の自動確認で403（第1版では閲覧可）。Miami Todayの記事で同じ数値を確認。地図上の位置をマイアミ中心部からマイアミ・デイド郡南部の所在地付近（概略）に移動。"
+      "notes_ja": "第1版から継続。5,000万ドル未満。3,930万ドルは会社の設備投資計画（SW 144th St. 11960番地の2万4,500平方フィート増築）で、郡の奨励金70万9,420ドルとは別。郡の議案ページは基準日時点の自動確認で403（第1版では閲覧可）。Miami Todayの記事で同じ数値を確認。地図上の位置をマイアミ中心部からマイアミ・デイド郡南部の所在地付近（概略）に移動。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "fl-sumitomo-miami-tower-2016",
@@ -2790,7 +3456,7 @@
       "sector_naics2": "53",
       "record_kind": "real_estate",
       "value_usd_m": 220,
-      "value_basis": "transaction_equity",
+      "value_basis": "reported_cost",
       "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
@@ -2801,8 +3467,8 @@
       "announce_date": "2016-05-24",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2016-05-24",
-      "status_source": "https://therealdeal.com/miami/2016/05/24/japanese-firm-makes-major-investment-play-with-220m-purchase-of-miami-tower/",
+      "status_date": "2016-05-25",
+      "status_source": "https://www.sumitomocorp.com/-/media/Files/us/news/release/2016/20160525/SCOA-Miami-Tower-PR-5_24.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2821,7 +3487,7 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260515052455/https://therealdeal.com/miami/2016/05/24/japanese-firm-makes-major-investment-play-with-220m-purchase-of-miami-tower/"
         },
         {
           "url": "https://rebusinessonline.com/sumitomo-buys-iconic-miami-tower-for-220m/",
@@ -2846,17 +3512,36 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sumitomocorp.com/-/media/Files/us/news/release/2016/20160525/SCOA-Miami-Tower-PR-5_24.pdf",
+          "title": "Sumitomo Corporation of Americas Purchases Iconic Miami Tower",
+          "publisher": "Sumitomo Corporation of Americas",
+          "date": "2016-05-25",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "low",
-      "notes": "Two independent secondary sources agree on the $220 million price, derived from county deed records that were not opened; no company or government primary source was found, so the record is kept at low confidence and excluded from totals. The price is the purchase price paid (value_basis transaction_equity is used as the closest code). A later secondary report says Sumitomo sold the tower in 2022 for about $60 million less.",
-      "notes_ja": "独立した二次資料2件が取得価格2億2,000万ドル（郡の登記記録に基づく、未閲覧）で一致するが、会社・行政の一次資料が見当たらないため信頼度は低とし合計から除外。金額は取得価格（最も近い区分としてtransaction_equityを使用）。後の二次報道では2022年に約6,000万ドル安く売却。"
+      "notes": "Trade reporting on May 24 was the first public evidence located for the $220 million purchase. The buyer’s May 25 release confirms it closed.",
+      "notes_ja": "2億2,000万ドルでの取得は5月24日に業界紙が報道し、買い手は翌25日の発表で取引完了を確認した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated value_basis."
+      }
     },
     {
       "id": "fl-kasumigaseki-miami-worldcenter-2026",
       "parent_en": "Kasumigaseki Capital Co., Ltd.",
       "parent_ja": "霞ヶ関キャピタル株式会社",
-      "investing_entity": "Kasumigaseki Capital (U.S. affiliate)",
+      "investing_entity": "Kasumigaseki Florida LLC",
       "target": null,
       "partners": null,
       "state_code": "FL",
@@ -2868,8 +3553,8 @@
       "project_ja": "マイアミ・ワールドセンター内の開発用地の取得",
       "sector_naics2": "53",
       "record_kind": "real_estate",
-      "value_usd_m": 88.8,
-      "value_basis": "transaction_equity",
+      "value_usd_m": 88.75,
+      "value_basis": "reported_cost",
       "value_qualifier": "exact",
       "orig_currency": null,
       "orig_value_m": null,
@@ -2880,28 +3565,13 @@
       "announce_date": "2026-03-23",
       "date_precision": "day",
       "status": "closed_deal",
-      "status_date": "2026-03-23",
-      "status_source": "https://therealdeal.com/miami/2026/03/23/kasumigaseki-capital-buys-miami-worldcenter-development-site/",
+      "status_date": "2026-09-01",
+      "status_source": "https://theamericandeveloper.com/news/kasumigaseki-miami-worldcenter-138-7m-flip/",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://therealdeal.com/miami/2026/03/23/kasumigaseki-capital-buys-miami-worldcenter-development-site/",
-          "title": "Japanese firm drops $89M on Miami Worldcenter site once planned for branded condo-hotel",
-          "publisher": "The Real Deal",
-          "date": "2026-03-23",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent",
-            "status"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://www.bisnow.com/south-florida/news/deal-sheet/japanese-developer-first-us-purchase-with-89m-miami-worldcenter-site-purchase-south-florida-deal-sheet-133786",
           "title": "Japanese Developer Pays $89M For Miami Worldcenter Site: The South Florida Deal Sheet",
@@ -2910,7 +3580,10 @@
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "date",
+            "location",
+            "parent",
+            "status"
           ],
           "archived_url": null
         },
@@ -2924,11 +3597,44 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://financetest.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20260826526568",
+          "title": "Notice Concerning Sale of For-Sale Real Estate (First Project in the U.S.: Development Site in Miami)",
+          "publisher": "Kasumigaseki Capital",
+          "date": "2026-08-26",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://theamericandeveloper.com/news/kasumigaseki-miami-worldcenter-138-7m-flip/",
+          "title": "Kasumigaseki Flips Miami Worldcenter Site for $138.7M",
+          "publisher": "The American Developer",
+          "date": "2026-09-01",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "low",
-      "notes": "Price from county records via The Real Deal ($88.8 million, with $45 million seller financing); Bisnow reports about $90 million. No company or government primary source with the price was opened, so confidence is low and the record is excluded from totals. Company earnings commentary (logmi transcript, not counted) says the site was bought in March 2026 and placed into a company-sponsored fund in August 2026; whether Japanese ownership above 10% continues is unclear.",
-      "notes_ja": "価格は郡記録に基づくThe Real Dealの報道（8,880万ドル、うち売主融資4,500万ドル）。Bisnowは約9,000万ドル。価格を示す会社・行政の一次資料が見当たらないため信頼度は低とし合計から除外。決算説明（logmi書き起こし、根拠には不採用）では2026年3月に取得し8月に自社組成ファンドへ組み入れたとされ、日本側10%以上の保有継続は不明。"
+      "confidence": "high",
+      "notes": "The $88.75 million purchase at 155 NE 10th Street closed on March 13 and was reported on March 23, 2026. $45 million was seller financing. The parent identified the U.S. subsidiary and parcel in its August disclosure of a subsequent sale to a Japan-backed fund.",
+      "notes_ja": "2026年3月13日にNE 10番街155番地の用地を8,875万ドルで取得し、同月23日に報じられた。うち4,500万ドルは売り手による融資。同社は8月に日本の投資家が出資するファンドへの売却を発表し、米国子会社と対象地を明らかにした。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated investing_entity, value_usd_m, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated value_basis, sources."
+      }
     },
     {
       "id": "sc-toray-moore-2014",
@@ -2989,7 +3695,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260209233906/https://www.areadevelopment.com/newsItems/2-18-2014/toray-industries-global-carbon-facility-moore-south-carolina289023.shtml"
         },
         {
           "url": "https://chemanager-online.com/en/news/toray-buys-land-for-u-s-advanced-materials-base",
@@ -3030,7 +3736,13 @@
       ],
       "confidence": "high",
       "notes": "Kept from version 1 and confirmed. $1 billion over about a decade (CHEManager reports $983 million through 2020). The version 1 state link (sccommerce.com/ko/node/6434) is now dead; the live state release and an archived copy were used. Status updated from 'announced' to 'operating': a July 2023 Toray release describes the Spartanburg plant producing from precursor to carbon fiber and prepreg and announces a further capacity expansion with no dollar value. Phases after 2014 are treated as part of this commitment, not added.",
-      "notes_ja": "第1版から継続し内容を確認。約10年間で10億ドル（CHEManagerは2020年までに9億8,300万ドルと報道）。第1版の州リンクは失効したため、現行の州発表とアーカイブ版を使用。状況を「発表」から「稼働」に更新：2023年7月の東レ発表で、スパータンバーグ工場がプリカーサーから炭素繊維・プリプレグまで生産していると記載（同発表の追加増強は金額非公表）。2014年以降の各期はこの投資計画の一部とみなし加算しない。"
+      "notes_ja": "第1版から継続し内容を確認。約10年間で10億ドル（CHEManagerは2020年までに9億8,300万ドルと報道）。第1版の州リンクは失効したため、現行の州発表とアーカイブ版を使用。状況を「発表」から「稼働」に更新：2023年7月の東レ発表で、スパータンバーグ工場がプリカーサーから炭素繊維・プリプレグまで生産していると記載（同発表の追加増強は金額非公表）。2014年以降の各期はこの投資計画の一部とみなし加算しない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "sc-mitsubishi-chemical-greer-2015",
@@ -3068,20 +3780,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.sccommerce.com/es/node/6256",
-          "title": "Mitsubishi Polyester Film expanding Upstate operations",
-          "publisher": "South Carolina Department of Commerce",
-          "date": "2015-09-28",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": "http://web.archive.org/web/20250106045950/https://www.sccommerce.com/es/node/6256"
-        },
-        {
           "url": "https://www.areadevelopment.com/newsitems/9-28-2015/mitsubishi-polyester-film-expansion-greer-south-carolina563422.shtml",
           "title": "Mitsubishi Polyester Film Invests $100 Million To Expand Its Greer, South Carolina, Manufacturing Complex",
           "publisher": "Area Development",
@@ -3091,7 +3789,7 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260312200144/https://www.areadevelopment.com/newsitems/9-28-2015/mitsubishi-polyester-film-expansion-greer-south-carolina563422.shtml"
         },
         {
           "url": "https://us.mitsubishi-chemical.com/mitsubishi-polyester-film-inc-celebrates-the-expansion-of-its-greer-sc-facility-with-a-ribbon-cutting-ceremony/",
@@ -3104,11 +3802,54 @@
             "value"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.m-petfilm.com/mitsubishi-polyester-film-inc-to-expand-pet-film-capacity/",
+          "title": "Mitsubishi Polyester Film, Inc. to Expand PET Film Capacity",
+          "publisher": "Mitsubishi Polyester Film",
+          "date": "2015-09-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.sccommerce.com/news/south-carolina-business-recruitment-tops-42-billion-2015",
+          "title": "South Carolina business recruitment tops $4.2 billion in 2015",
+          "publisher": "South Carolina Department of Commerce",
+          "date": "2016-01",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mcgc.com/group/outline/index.html",
+          "title": "会社概要",
+          "publisher": "Mitsubishi Chemical Group Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The live state release is gone (404); an archived copy was used. At announcement the parent was Mitsubishi Plastics within Mitsubishi Chemical Holdings; today's ultimate parent is Mitsubishi Chemical Group.",
-      "notes_ja": "州発表の現行ページは404のためアーカイブ版を使用。発表時の親会社は三菱ケミカルホールディングス傘下の三菱樹脂で、現在の最終親会社は三菱ケミカルグループ。"
+      "notes_ja": "州発表の現行ページは404のためアーカイブ版を使用。発表時の親会社は三菱ケミカルホールディングス傘下の三菱樹脂で、現在の最終親会社は三菱ケミカルグループ。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "sc-teijin-greenwood-2016",
@@ -3170,7 +3911,7 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": "http://web.archive.org/web/20260509192400/https://www.areadevelopment.com/newsitems/11-4-2016/teijin-manufacturing-facility-greenwood-south-carolina.shtml"
         },
         {
           "url": "https://compositesworld.com/articles/plant-tour-teijin-greenwood-sc-us",
@@ -3182,11 +3923,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.teijin.co.jp/about/company/",
+          "title": "会社概要",
+          "publisher": "Teijin Limited",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "$600 million planned through about 2030. Status is from a 2024 trade-press plant tour describing production. A single secondary research page (not counted) reports production was suspended from mid-January 2026; this could not be confirmed with a primary source and is flagged for follow-up.",
-      "notes_ja": "2030年頃までに6億ドルを計画。状況は2024年の業界誌による工場見学記事（生産中）に基づく。2026年1月中旬から生産停止との二次資料1件（根拠には不採用）があるが一次資料で未確認のため要追跡。"
+      "notes_ja": "2030年頃までに6億ドルを計画。状況は2024年の業界誌による工場見学記事（生産中）に基づく。2026年1月中旬から生産停止との二次資料1件（根拠には不採用）があるが一次資料で未確認のため要追跡。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "sc-nissin-greenville-2023",
@@ -3206,7 +3964,7 @@
       "record_kind": "greenfield",
       "value_usd_m": 228,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -3251,17 +4009,6 @@
           "archived_url": "http://web.archive.org/web/20260618074530/https://www.sccommerce.com/de/node/7926"
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/11-10-2023/nissin-foods-greenville-county-south-carolina.shtml",
-          "title": "Japan-Based Nissin Foods Plans Greenville County, South Carolina, Operations",
-          "publisher": "Area Development",
-          "date": "2023-11-10",
-          "type": "secondary",
-          "supports": [
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.nissin.com/en_jp/news/12026",
           "title": "Construction of a new plant in the U.S.",
           "publisher": "Nissin Foods Holdings",
@@ -3272,11 +4019,57 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nissin.com/jp/company/news/12025/",
+          "title": "米国日清 新工場建設に関するお知らせ",
+          "publisher": "Nissin Foods Holdings",
+          "date": "2023-11-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.foxcarolina.com/2023/11/09/ramen-noodle-company-bringing-300-jobs-greenville-co/",
+          "title": "Ramen noodle company bringing 300+ jobs to Greenville Co.",
+          "publisher": "FOX Carolina",
+          "date": "2023-11-09",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nissinfoods.com/story/nissin-foods-usa-hosts-weeklong-hiring-event-in-greenville-south-carolina/",
+          "title": "Nissin Foods USA Hosts Weeklong Hiring Event in Greenville, South Carolina",
+          "publisher": "Nissin Foods USA",
+          "date": "2025-01-29",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Site is 1170 Bracken Road, Piedmont (Greenville County). Operation was scheduled for August 2025; no opening source was found.",
-      "notes_ja": "所在地はグリーンビル郡ピードモント、ブラッケン・ロード1170番地。2025年8月稼働予定だったが、稼働を示す資料は未確認。"
+      "notes_ja": "所在地はグリーンビル郡ピードモント、ブラッケン・ロード1170番地。2025年8月稼働予定だったが、稼働を示す資料は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "sc-isuzu-greenville-2025",
@@ -3328,18 +4121,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsItems/2-15-2025/isuzu-north-america-corporation-greenville-county-south-carolina.shtml",
-          "title": "Isuzu North America Corporation Plans Greenville County, South Carolina, Production Operations",
-          "publisher": "Area Development",
-          "date": "2025-02-15",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://fleetowner.com/equipment/article/55320900/isuzu-breaks-ground-on-280-million-south-carolina-manufacturing-facility",
           "title": "Isuzu breaks ground on $280 million South Carolina manufacturing facility",
           "publisher": "FleetOwner",
@@ -3350,11 +4131,42 @@
             "value"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.isuzucv.com/en/app/press/doc/11480",
+          "title": "Isuzu Commemorates Production Facility in South Carolina",
+          "publisher": "Isuzu Commercial Truck of America",
+          "date": "2025-10-01",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.isuzu.co.jp/faq/company/",
+          "title": "会社概要",
+          "publisher": "Isuzu Motors Limited",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Conversion of an existing 1 million sq ft building on over 200 acres into a truck plant; coded greenfield because it is Isuzu's first U.S. production base. Production planned for 2027.",
-      "notes_ja": "200エーカー超の敷地にある既存の約100万平方フィートの建物をトラック工場に転用。いすゞ初の米国生産拠点のため新設に分類。2027年生産開始予定。"
+      "notes_ja": "200エーカー超の敷地にある既存の約100万平方フィートの建物をトラック工場に転用。いすゞ初の米国生産拠点のため新設に分類。2027年生産開始予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "sc-bridgestone-aiken-warehouses-2019",
@@ -3431,7 +4243,13 @@
       ],
       "confidence": "high",
       "notes": "Two-state program (272,000 sq ft in Aiken County, SC; 288,000 sq ft in Wilson, NC) with no per-state dollar split. Allocated whole to the first-named site, Aiken County, per the multi-site rule. Openings were expected in 2020; not confirmed.",
-      "notes_ja": "2州にまたがる計画（サウスカロライナ州エイケン郡27万2,000平方フィート、ノースカロライナ州ウィルソン28万8,000平方フィート）で州別金額の内訳なし。複数拠点の配分規則に従い、最初に記載されたエイケン郡に全額を配分。2020年完成予定だが未確認。"
+      "notes_ja": "2州にまたがる計画（サウスカロライナ州エイケン郡27万2,000平方フィート、ノースカロライナ州ウィルソン28万8,000平方フィート）で州別金額の内訳なし。複数拠点の配分規則に従い、最初に記載されたエイケン郡に全額を配分。2020年完成予定だが未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "nc-toyota-liberty-2021",
@@ -3451,13 +4269,13 @@
       "record_kind": "greenfield",
       "value_usd_m": 1290,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 1290,
       "announce_date": "2021-12-06",
       "date_precision": "day",
       "status": "operating",
@@ -3505,11 +4323,43 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.commerce.nc.gov/news/press-releases/2025/11/12/governor-stein-celebrates-grand-opening-toyota-battery-plant-randolph-county",
+          "title": "Governor Stein Celebrates Grand Opening of Toyota Battery Plant in Randolph County",
+          "publisher": "North Carolina Department of Commerce",
+          "date": "2025-11-12",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/newsroom/corporate/36418671.html",
+          "title": "トヨタ、米国での車載用電池工場の建設地をノースカロライナ州に決定",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2021-12-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Superseded by nc-toyota-liberty-2022 and then nc-toyota-liberty-13900. Not counted in totals.",
-      "notes_ja": "nc-toyota-liberty-2022、さらにnc-toyota-liberty-13900により置き換え済み。合計には含めない。"
+      "notes_ja": "nc-toyota-liberty-2022、さらにnc-toyota-liberty-13900により置き換え済み。合計には含めない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, jp_share_pct, jp_value_usd_m, sources."
+      }
     },
     {
       "id": "nc-toyota-liberty-2022",
@@ -3529,13 +4379,13 @@
       "record_kind": "greenfield",
       "value_usd_m": 3800,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "about",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 3800,
       "announce_date": "2022-08-31",
       "date_precision": "day",
       "status": "operating",
@@ -3547,10 +4397,33 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://pressroom.toyota.com/toyota-supercharges-north-carolina-battery-plant-with-new-8-billion-investment/",
-          "title": "Toyota Supercharges North Carolina Battery Plant with New $8 Billion Investment (recaps 31 August 2022 announcement)",
-          "publisher": "Toyota Motor North America",
-          "date": "2023-10-31",
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "トヨタ自動車",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.commerce.nc.gov/news/press-releases/2025/11/12/governor-stein-celebrates-grand-opening-toyota-battery-plant-randolph-county",
+          "title": "Governor Stein Celebrates Grand Opening of Toyota Battery Plant in Randolph County",
+          "publisher": "North Carolina Department of Commerce",
+          "date": "2025-11-12",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/newsroom/corporate/37964947.html",
+          "title": "トヨタ、日米での車載用電池生産に最大7,300億円を投資",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2022-08-31",
           "type": "primary",
           "supports": [
             "value",
@@ -3561,32 +4434,41 @@
           "archived_url": null
         },
         {
-          "url": "https://insideevs.com/news/607558/us-toyota-battery-gigafactory-north-carolina/",
-          "title": "US: Toyota To Invest $2.5 Billion In Battery Gigafactory In North Carolina",
-          "publisher": "InsideEVs",
+          "url": "https://techcrunch.com/2022/08/31/toyota-triples-u-s-ev-investment-in-north-carolina/",
+          "title": "Toyota triples US EV investment in North Carolina",
+          "publisher": "TechCrunch",
           "date": "2022-08-31",
           "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://burlingtonnc.gov/2433/Toyota-more-than-doubles-investment-in-G",
+          "title": "Toyota more than doubles investment in Greensboro-Randolph megasite",
+          "publisher": "City of Burlington",
+          "date": null,
+          "type": "primary",
           "supports": [
             "value",
             "location"
           ],
           "archived_url": null
-        },
-        {
-          "url": "https://global.toyota/jp/company/profile/overview/",
-          "title": "会社概要",
-          "publisher": "トヨタ自動車",
-          "date": null,
-          "type": "primary",
-          "supports": [
-            "parent"
-          ],
-          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Additional $2.5 billion announced 31 August 2022, bringing the restated total to about $3.8 billion. Superseded by nc-toyota-liberty-13900. Not counted in totals.",
-      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。"
+      "notes": "Additional $2.5 billion announced 31 August 2022, bringing the restated total to about $3.8 billion. Superseded by nc-toyota-liberty-13900. Not counted in totals. The cumulative amount rounds the original $1.29 billion plus the approximately $2.5 billion increment; the release directly quotes the increment.",
+      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。 累計額は当初の12億9,000万ドルに今回発表の約25億ドルを加えた概算値。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated value_qualifier, jp_share_pct, jp_value_usd_m, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "nc-toyota-liberty-13900",
@@ -3611,8 +4493,8 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 13900,
       "announce_date": "2023-10-31",
       "date_precision": "day",
       "status": "operating",
@@ -3623,20 +4505,6 @@
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://pressroom.toyota.com/toyota-supercharges-north-carolina-battery-plant-with-new-8-billion-investment/",
-          "title": "Toyota Supercharges North Carolina Battery Plant with New $8 Billion Investment",
-          "publisher": "Toyota Motor North America",
-          "date": "2023-10-31",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://www.cnbc.com/2023/10/31/toyota-pledges-8-billion-more-for-us-battery-plant-to-rev-up-ev-push.html",
           "title": "Toyota pledges $8 billion more for U.S. battery plant to rev up EV push",
@@ -3663,18 +4531,6 @@
           "archived_url": null
         },
         {
-          "url": "https://pressroom.toyota.com/?p=110937",
-          "title": "Production Begins at New $13.9 Billion North Carolina Facility",
-          "publisher": "Toyota Motor North America",
-          "date": "2025-11-12",
-          "type": "primary",
-          "supports": [
-            "status",
-            "value"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://global.toyota/jp/company/profile/overview/",
           "title": "会社概要",
           "publisher": "トヨタ自動車",
@@ -3684,11 +4540,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/newsroom/corporate/40011379.html",
+          "title": "トヨタ、米国での車載用電池生産に約80億ドルを追加投資",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2023-10-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Kept from version 1 (id unchanged). Announcement date corrected from the November 2025 opening to 31 October 2023, when the nearly $8 billion addition brought the total to about $13.9 billion; earlier announcements are kept as superseded records and not added. The investing company is a Toyota and Toyota Tsusho venture; both are Japanese. Opening does not prove the whole planned total was spent. The separate 'up to $10 billion' U.S.-wide pledge made at the opening is not allocated to North Carolina.",
-      "notes_ja": "第1版から継続（ID変更なし）。発表日を2025年11月の開所から、約80億ドルの追加で総額約139億ドルとなった2023年10月31日に修正。以前の発表は置き換え済みレコードとして残し、加算しない。投資主体はトヨタと豊田通商（いずれも日本企業）の合弁。開所は計画総額の全額支出を意味しない。開所時に表明した米国全体で最大100億ドルの追加投資はノースカロライナ州に配分しない。"
+      "notes_ja": "第1版から継続（ID変更なし）。発表日を2025年11月の開所から、約80億ドルの追加で総額約139億ドルとなった2023年10月31日に修正。以前の発表は置き換え済みレコードとして残し、加算しない。投資主体はトヨタと豊田通商（いずれも日本企業）の合弁。開所は計画総額の全額支出を意味しない。開所時に表明した米国全体で最大100億ドルの追加投資はノースカロライナ州に配分しない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated jp_share_pct, jp_value_usd_m, sources."
+      }
     },
     {
       "id": "nc-fujifilm-holly-springs-2021",
@@ -3718,7 +4594,7 @@
       "announce_date": "2021-03-18",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2025-09-24",
+      "status_date": "2025-09-25",
       "status_source": "https://www.fujifilm.com/nz/en/news/hq/12994",
       "jobs_announced": 725,
       "supersedes": null,
@@ -3746,16 +4622,43 @@
           "date": "2024-04-11",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
             "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.fujifilm.com/nz/en/news/hq/12994",
+          "title": "FUJIFILM Biotechnologies Celebrates the Grand Opening of its Commercial-Scale Cell Culture Manufacturing Site in North Carolina",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2025-09-25",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
+          "title": "会社概要",
+          "publisher": "FUJIFILM Holdings Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The company 'expressed its intent' to invest $2 billion. Superseded by nc-fujifilm-holly-springs-3200. Not counted in totals.",
-      "notes_ja": "会社は20億ドルの投資意向を表明。nc-fujifilm-holly-springs-3200により置き換え済み。合計には含めない。"
+      "notes_ja": "会社は20億ドルの投資意向を表明。nc-fujifilm-holly-springs-3200により置き換え済み。合計には含めない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date, sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "nc-fujifilm-holly-springs-3200",
@@ -3785,7 +4688,7 @@
       "announce_date": "2024-04-11",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2025-09-24",
+      "status_date": "2025-09-25",
       "status_source": "https://www.fujifilm.com/nz/en/news/hq/12994",
       "jobs_announced": 1405,
       "supersedes": "nc-fujifilm-holly-springs-2021",
@@ -3830,11 +4733,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
+          "title": "会社概要",
+          "publisher": "FUJIFILM Holdings Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Kept from version 1 (id unchanged). Announcement date corrected to 11 April 2024, when the $1.2 billion addition brought the site total to 'over $3.2 billion'. The first phase opened in September 2025; the second phase is under way. Do not add the $2 billion and $1.2 billion separately. Jobs are 725 (2021) plus 680 (2024). Customer contracts are not Japanese investment and are excluded.",
-      "notes_ja": "第1版から継続（ID変更なし）。発表日を、12億ドルの追加で拠点総額が「32億ドル超」となった2024年4月11日に修正。第1期は2025年9月に開所し、第2期は進行中。20億ドルと12億ドルを別々に加算しない。雇用は725人（2021年）と680人（2024年）の合計。顧客との受託契約は日本からの投資ではないため除外。"
+      "notes_ja": "第1版から継続（ID変更なし）。発表日を、12億ドルの追加で拠点総額が「32億ドル超」となった2024年4月11日に修正。第1期は2025年9月に開所し、第2期は進行中。20億ドルと12億ドルを別々に加算しない。雇用は725人（2021年）と680人（2024年）の合計。顧客との受託契約は日本からの投資ではないため除外。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "nc-kyowa-kirin-sanford-2024",
@@ -3972,9 +4892,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2024-07-17",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2024-11-15",
-      "status_source": "https://siteselection.com/medical-devices-technologyjapanese-project-helps-grow-a-north-carolina-cluster/",
+      "status": "under_construction",
+      "status_date": "2026-05-14",
+      "status_source": "https://pittperspectives.com/news/98b10fbd-7a6f-4e5d-a5f6-0caa13ac13e3",
       "jobs_announced": 232,
       "supersedes": null,
       "allocation_rule": "site",
@@ -4013,15 +4933,56 @@
           "date": "2024-11-15",
           "type": "secondary",
           "supports": [
-            "value",
+            "location",
             "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pittperspectives.com/news/98b10fbd-7a6f-4e5d-a5f6-0caa13ac13e3",
+          "title": "Nipro Pushes Ahead with Major Greenville Expansion",
+          "publisher": "Pitt Perspectives",
+          "date": "2026-05-14",
+          "type": "secondary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipro.co.jp/en/assets/document/newsrelease/240718.pdf",
+          "title": "Nipro Medical Corporation secures a site for a North Carolina plant",
+          "publisher": "Nipro Corporation",
+          "date": "2024-07-18",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.nipro.co.jp/corporate/profile/",
+          "title": "会社概要",
+          "publisher": "Nipro Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "'More than $397.8 million' over about five years. Construction was planned to begin in the fourth quarter of 2024 with production in 2027; start of construction was not confirmed by a dated source.",
-      "notes_ja": "約5年間で「3億9,780万ドル超」。2024年第4四半期着工、2027年生産開始の計画だが、着工は日付入りの資料で未確認。"
+      "notes": "North Carolina announced more than $397.8 million. In May 2026 the company expected to complete the first phase in November 2026. Nipro’s original site announcement targeted July 2027 for operations.",
+      "notes_ja": "ノースカロライナ州は3億9,780万ドル超の投資を発表した。2026年5月時点で、同社は第1期の工事を同年11月に終える見通しを示した。当初の用地取得発表では2027年7月の稼働開始を予定していた。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "nc-morinaga-mebane-2024",
@@ -4110,7 +5071,13 @@
       ],
       "confidence": "high",
       "notes": "State figure $136 million; the company release cited about $130 million. Ribbon cutting 21 April 2026; full operation expected by October 2026.",
-      "notes_ja": "州発表は1億3,600万ドル、会社発表は約1億3,000万ドル。2026年4月21日に開所式、同年10月までに本格稼働予定。"
+      "notes_ja": "州発表は1億3,600万ドル、会社発表は約1億3,000万ドル。2026年4月21日に開所式、同年10月までに本格稼働予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "nc-honda-aircraft-greensboro-2023",
@@ -4172,11 +5139,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.honda/jp/guide/corporate-profile/",
+          "title": "会社概要",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Investment due by 31 December 2027 under the state grant. Earlier Honda Aircraft projects in Greensboro were below the threshold.",
-      "notes_ja": "州の補助金条件では2027年12月31日までに投資。グリーンズボロでのホンダ エアクラフトの過去の案件は基準額未満。"
+      "notes_ja": "州の補助金条件では2027年12月31日までに投資。グリーンズボロでのホンダ エアクラフトの過去の案件は基準額未満。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "nc-smbc-charlotte-2026",
@@ -4206,8 +5190,8 @@
       "announce_date": "2026-04-07",
       "date_precision": "day",
       "status": "announced",
-      "status_date": "2026-04-07",
-      "status_source": "https://www.commerce.nc.gov/news/press-releases/2026/04/07/governor-stein-announces-2000-new-jobs-japans-smbc-group-selects-charlotte-bank-operations-expansion",
+      "status_date": "2026-05-04",
+      "status_source": "https://www.axios.com/local/charlotte/2026/05/04/smbc-headquarters-wells-fargo-center-uptown",
       "jobs_announced": 2000,
       "supersedes": null,
       "allocation_rule": "site",
@@ -4228,21 +5212,53 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsItems/4-20-2026/smbc-group-charlotte-north-carolina.shtml",
-          "title": "Japan-Based SMBC Group Plans Charlotte, North Carolina, Headquarters Operations",
-          "publisher": "Area Development",
-          "date": "2026-04-20",
+          "url": "https://www.axios.com/local/charlotte/2026/04/07/smbc-north-carolina-investment-jobs-uptown",
+          "title": "Japanese megabank SMBC to open hub with 2,000 jobs in Uptown Charlotte",
+          "publisher": "Axios",
+          "date": "2026-04-07",
           "type": "secondary",
           "supports": [
             "value",
-            "location"
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.smfg.co.jp/company/info/overview.html",
+          "title": "会社概要",
+          "publisher": "Sumitomo Mitsui Financial Group",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.axios.com/local/charlotte/2026/05/04/smbc-headquarters-wells-fargo-center-uptown",
+          "title": "SMBC picks 301 South College for Uptown HQ",
+          "publisher": "Axios",
+          "date": "2026-05-04",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Office and operations investment just above the threshold; the value is capital investment, not payroll. Jobs over six years. parent_ja not confirmed on a loaded company page.",
-      "notes_ja": "基準額をわずかに上回るオフィス・業務拠点への投資で、金額は人件費ではなく設備投資額。雇用は6年間で創出。日本語社名は会社ページで未確認。"
+      "confidence": "medium",
+      "notes": "The $50.5 million is planned capital spending through fall 2027. One Wells Fargo Center at 301 South College Street was identified in May 2026. The jobs commitment covers six years.",
+      "notes_ja": "5,050万ドルは2027年秋までの設備投資予定額。2026年5月、サウスカレッジ通り301番地のワン・ウェルズ・ファーゴ・センターに拠点を置くことが明らかになった。雇用計画の期間は6年間。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "nc-dnp-linwood-2023",
@@ -4316,11 +5332,40 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://co.davidson.nc.us/DocumentCenter/View/10773/2024---2025-Approved-Budget",
+          "title": "Davidson County FY 2024–2025 Approved Budget",
+          "publisher": "Davidson County",
+          "date": "2024",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.dnp.co.jp/corporate/overview/",
+          "title": "会社概要",
+          "publisher": "Dai Nippon Printing Co., Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "State figure $233 million over the project period. DNP's own release covers the land purchase and a first slitting line (Japanese trade press reported about 10 billion yen for that first step); operation targeted for fiscal 2026. Status not confirmed. parent_ja not confirmed on a loaded company page.",
-      "notes_ja": "州発表の2億3,300万ドルを採用。DNPの発表は用地取得と第1段階のスリット加工ライン導入に関するもの（国内報道では約100億円）。2026年度稼働予定。状況は未確認。日本語社名は会社ページで未確認。"
+      "confidence": "medium",
+      "notes": "State figure $233 million over the project period. DNP's own release covers the land purchase and a first slitting line (Japanese trade press reported about 10 billion yen for that first step); operation targeted for fiscal 2026. Status not confirmed. parent_ja not confirmed on a loaded company page. The subsequent county budget cites $277 million. The state announcement specified $233 million, and the two sources do not reconcile the difference.",
+      "notes_ja": "州発表の2億3,300万ドルを採用。DNPの発表は用地取得と第1段階のスリット加工ライン導入に関するもの（国内報道では約100億円）。2026年度稼働予定。状況は未確認。日本語社名は会社ページで未確認。 後の郡予算書では2億7,700万ドル。州の発表は2億3,300万ドルで、両資料は差額の内訳を説明していない。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "nc-bridgestone-wilson-2016",
@@ -4351,25 +5396,12 @@
       "date_precision": "day",
       "status": "unconfirmed",
       "status_date": "2016-03-09",
-      "status_source": "https://www.areadevelopment.com/newsitems/3-9-2016/bridgestone-americas-tire-operations-wilson-north-carolina235678.shtml",
+      "status_source": "https://www.prnewswire.com/news-releases/bridgestone-americas-celebrates-groundbreaking-of-wilson-passenger-tire-manufacturing-plant-expansion-300233440.html",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 0,
       "sources": [
-        {
-          "url": "https://www.automotiveworld.com/news-releases/bridgestone-announces-additional-180-million-investment-wilson-passenger-tire-manufacturing-plant/",
-          "title": "Bridgestone announces additional $180 million investment in Wilson passenger tire manufacturing plant (company release; refers to the January 2016 $164 million expansion)",
-          "publisher": "Bridgestone Americas (via Automotive World)",
-          "date": "2017-01-09",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://www.wral.com/amp/15216215/",
           "title": "Bridgestone to invest $164M in Wilson tire plant",
@@ -4384,30 +5416,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.areadevelopment.com/newsitems/1-6-2016/bridgestone-americas-tire-wilson-north-carolina448135.shtml",
-          "title": "Bridgestone Americas Tire Operations Plans Major Expansion At Its Wilson, North Carolina, Manufacturing Campus",
-          "publisher": "Area Development",
-          "date": "2016-01-06",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.areadevelopment.com/newsitems/3-9-2016/bridgestone-americas-tire-operations-wilson-north-carolina235678.shtml",
-          "title": "Bridgestone Americas Tire Operations Begins $164 Million Expansion At Wilson, North Carolina, Plant",
-          "publisher": "Area Development",
-          "date": "2016-03-09",
-          "type": "secondary",
-          "supports": [
-            "status",
-            "value"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.bridgestone.co.jp/corporate/outline/",
           "title": "会社概要",
           "publisher": "ブリヂストン",
@@ -4417,11 +5425,44 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/bridgestone-americas-announces-expansion-of-wilson-passenger-tire-manufacturing-plant-300199380.html",
+          "title": "Bridgestone Americas Announces Expansion of Wilson Passenger Tire Manufacturing Plant",
+          "publisher": "Bridgestone Americas",
+          "date": "2016-01-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/bridgestone-americas-celebrates-groundbreaking-of-wilson-passenger-tire-manufacturing-plant-expansion-300233440.html",
+          "title": "Bridgestone Americas Celebrates Groundbreaking of Wilson Passenger Tire Manufacturing Plant Expansion",
+          "publisher": "Bridgestone Americas",
+          "date": "2016-03-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "Construction began in March 2016 (Area Development); completion not confirmed. The January 2016 original company release was not opened; the January 2017 company release confirms the $164 million figure.",
-      "notes_ja": "2016年3月着工（Area Development）。完成は未確認。2016年1月の会社発表原文は未閲覧だが、2017年1月の会社発表で1億6,400万ドルを確認。"
+      "confidence": "medium",
+      "notes": "Bridgestone confirmed groundbreaking in March 2016 for the $164 million phase. Completion of this phase was not independently verified. The additional $180 million announced in 2017 is tracked separately.",
+      "notes_ja": "ブリヂストンは2016年3月、1億6,400万ドルの事業の起工を発表した。この段階の工事完了は確認できていない。2017年に発表した1億8,000万ドルの追加投資は別に記録している。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated status_source, sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "nc-bridgestone-wilson-2017",
@@ -4459,20 +5500,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.automotiveworld.com/news-releases/bridgestone-announces-additional-180-million-investment-wilson-passenger-tire-manufacturing-plant/",
-          "title": "Bridgestone announces additional $180 million investment in Wilson passenger tire manufacturing plant",
-          "publisher": "Bridgestone Americas (via Automotive World)",
-          "date": "2017-01-09",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://tyrepress.com/2017/01/further-investment-in-bridgestones-wilson-plant",
           "title": "Further investment in Bridgestone's Wilson plant",
           "publisher": "Tyrepress",
@@ -4494,11 +5521,43 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nceast.org/wilson-county-approves-14m-bridgestone-incentive-package/",
+          "title": "Wilson County approves $14M Bridgestone incentive package",
+          "publisher": "NC East Alliance",
+          "date": "2017-02",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.marketscreener.com/quote/stock/BRIDGESTONE-CORPORATION-6492260/news/Bridgestone-to-Invest-Extra-180-Million-at-US-Tyre-Plant-35232863/",
+          "title": "Bridgestone to Invest Extra $180 Million at US Tyre Plant",
+          "publisher": "Bridgestone Corporation",
+          "date": "2017-01-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "In addition to, not a restatement of, the January 2016 $164 million expansion (combined $344 million). Production on the new mixer was planned for autumn 2018; not confirmed.",
-      "notes_ja": "2016年1月の1億6,400万ドルの拡張への追加であり修正ではない（合計3億4,400万ドル）。新混練設備は2018年秋に稼働予定だったが未確認。"
+      "notes_ja": "2016年1月の1億6,400万ドルの拡張への追加であり修正ではない（合計3億4,400万ドル）。新混練設備は2018年秋に稼働予定だったが未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     }
   ],
   "exclusions": [

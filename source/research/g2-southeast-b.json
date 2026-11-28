@@ -30,9 +30,9 @@
       "jp_value_usd_m": 36.75,
       "announce_date": "2015-09-25",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "operating",
+      "status_date": "2017-02",
+      "status_source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000073309/a292a29c-8a2c-4afb-94b0-93439ce87487.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -75,11 +75,31 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000073309/a292a29c-8a2c-4afb-94b0-93439ce87487.pdf",
+          "title": "Nucor 2016 Form 10-K",
+          "publisher": "Nucor Corporation",
+          "date": "2017-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Whole mill installation value. Yamato Kogyo holds 49% of the operator. The implied Japanese share is calculated from ownership.",
-      "notes_ja": "設備導入の総額。大和工業は運営会社の49％を保有。日本側金額は持分比率から算出。"
+      "notes": "Whole mill installation value. Yamato Kogyo holds 49% of the operator. The implied Japanese share is calculated from ownership. Nucor’s 2016 annual filing reports that the joint venture began shipping steel from the new line.",
+      "notes_ja": "設備導入の総額。大和工業は運営会社の49％を保有。日本側金額は持分比率から算出。 ニューコアの2016年年次報告書によると、合弁会社は新ラインで生産した鋼材の出荷を開始した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "ar-nichirei-jonesboro-2026",
@@ -207,8 +227,8 @@
       "announce_date": "2014-01-23",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2016-09-14",
-      "status_source": "https://www.southcentralky.com/news/2016/09/14/main/constellium-uacj-celebrates-grand-opening-of-bowling-green-facility/",
+      "status_date": "2016-09-15",
+      "status_source": "https://www.uacj.co.jp/english/release/20160915.html",
       "jobs_announced": 65,
       "supersedes": null,
       "allocation_rule": "site",
@@ -254,22 +274,28 @@
           "archived_url": null
         },
         {
-          "url": "https://www.sec.gov/Archives/edgar/data/1563411/000119312514202968/d730879dex991.htm",
-          "title": "Constellium reports first-quarter 2014 results",
-          "publisher": "Constellium",
-          "date": "2014-05-21",
+          "url": "https://www.uacj.co.jp/english/release/20160915.html",
+          "title": "UACJ and Constellium Hold Opening Ceremony for Joint Venture Company",
+          "publisher": "UACJ Corporation",
+          "date": "2016-09-15",
           "type": "primary",
           "supports": [
-            "value",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The partners announced the $150 million venture in January and chose Bowling Green on May 9. UACJ's group held 49% at announcement. The plant opened in 2016.",
-      "notes_ja": "1月に総額1億5,000万ドルの合弁事業を発表し、5月9日にボーリンググリーンへの立地を公表。発表時のUACJ側持分は49％。工場は2016年に開業。"
+      "notes_ja": "1月に総額1億5,000万ドルの合弁事業を発表し、5月9日にボーリンググリーンへの立地を公表。発表時のUACJ側持分は49％。工場は2016年に開業。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources."
+      }
     },
     {
       "id": "ky-kobe-steel-forging-2015",
@@ -298,7 +324,7 @@
       "jp_value_usd_m": 56.6,
       "announce_date": "2015-10-29",
       "date_precision": "day",
-      "status": "announced",
+      "status": "unconfirmed",
       "status_date": "2017-04-28",
       "status_source": "https://www.kobelco.co.jp/english/releases/1196835_15581.html",
       "jobs_announced": 112,
@@ -345,11 +371,50 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+          "title": "会社概要",
+          "publisher": "Kobe Steel",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsui.com/jp/ja/company/outline/profile/index.html",
+          "title": "会社概要",
+          "publisher": "Mitsui & Co.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.toyota-tsusho.com/company/profile.html",
+          "title": "会社概要",
+          "publisher": "Toyota Tsusho",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Kobe Steel disclosed approximately $56.6 million. Kentucky rounded the plan to $57 million. The April 2017 company release still scheduled startup for summer 2017.",
-      "notes_ja": "神戸製鋼所の公表額は約5,660万ドル。州は5,700万ドルと発表。2017年4月の企業発表では同年夏に量産開始予定。"
+      "notes_ja": "神戸製鋼所の公表額は約5,660万ドル。州は5,700万ドルと発表。2017年4月の企業発表では同年夏に量産開始予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ky-toyota-reborn-2017",
@@ -513,11 +578,50 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.kobelco.co.jp/about-kobelco/profile.html",
+          "title": "会社概要",
+          "publisher": "Kobe Steel",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.mitsui.com/jp/ja/company/outline/profile/index.html",
+          "title": "会社概要",
+          "publisher": "Mitsui & Co.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.toyota-tsusho.com/company/profile.html",
+          "title": "会社概要",
+          "publisher": "Toyota Tsusho",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
       "notes": "Kobe Steel reported about $53 million and expected 100 hires. Kentucky reported over $51.3 million and 129 jobs.",
-      "notes_ja": "神戸製鋼所は約5,300万ドル、雇用約100人と発表。州発表は5,130万ドル超、雇用129人。"
+      "notes_ja": "神戸製鋼所は約5,300万ドル、雇用約100人と発表。州発表は5,130万ドル超、雇用129人。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ky-toyota-rav4-lexus-hybrid-2019",
@@ -601,9 +705,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -611,7 +723,13 @@
       ],
       "confidence": "high",
       "notes": "Kentucky portion of the March 2019 five-state package. Local reporting confirmed RAV4 Hybrid production in January 2020.",
-      "notes_ja": "2019年3月発表の5州投資のうちケンタッキー州分。地元報道が2020年1月にRAV4ハイブリッド車の生産を確認。"
+      "notes_ja": "2019年3月発表の5州投資のうちケンタッキー州分。地元報道が2020年1月にRAV4ハイブリッド車の生産を確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ky-toyota-modernization-2021",
@@ -681,9 +799,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -691,7 +817,13 @@
       ],
       "confidence": "high",
       "notes": "The announcement also converted 1,400 existing indirect positions to direct employment.",
-      "notes_ja": "同時に既存の間接雇用1,400人を直接雇用に切り替えると発表。"
+      "notes_ja": "同時に既存の間接雇用1,400人を直接雇用に切り替えると発表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ky-toyota-boshoku-hopkinsville-2023",
@@ -770,7 +902,13 @@
       ],
       "confidence": "high",
       "notes": "The new facility opened December 9, 2025.",
-      "notes_ja": "2025年12月9日に新工場を開所。"
+      "notes_ja": "2025年12月9日に新工場を開所。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "ky-astemo-berea-2023",
@@ -800,8 +938,8 @@
       "announce_date": "2023-07-11",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2024-09-06",
-      "status_source": "https://cityofbereaky.wordpress.com/2024/09/06/berea-land-sale-to-draw-industrial-suppliers/",
+      "status_date": "2026-09-02",
+      "status_source": "https://www.weku.org/the-commonwealth/2026-09-02/auto-manufacturer-expand-hybrid-ev-plant-in-madison-county-hire-114-workers",
       "jobs_announced": 167,
       "supersedes": null,
       "allocation_rule": "site",
@@ -818,19 +956,6 @@
             "date",
             "location",
             "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://cityofbereaky.wordpress.com/2024/09/06/berea-land-sale-to-draw-industrial-suppliers/",
-          "title": "Berea Land Sale to Draw Industrial Suppliers",
-          "publisher": "City of Berea",
-          "date": "2024-09-06",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location",
-            "status"
           ],
           "archived_url": null
         },
@@ -857,11 +982,30 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.weku.org/the-commonwealth/2026-09-02/auto-manufacturer-expand-hybrid-ev-plant-in-madison-county-hire-114-workers",
+          "title": "Auto manufacturer expands hybrid EV plant in Madison County",
+          "publisher": "WEKU",
+          "date": "2026-09-02",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "The city reported that the expansion had taken place by September 2024. The startup dates of individual lines remain unconfirmed.",
-      "notes_ja": "ベリア市は2024年9月時点で設備拡張が行われたと報告。個別の生産ラインの稼働開始日は未確認。"
+      "notes": "September 2026 reporting identified the $153 million expansion as an earlier completed expansion. Astemo’s new $112 million Berea plan is a separate announcement. Startup dates of individual lines are unconfirmed.",
+      "notes_ja": "2026年9月の報道によると、1億5,300万ドルの拡張は実施済み。Astemoが新たに発表したベリアでの1億1,200万ドルの計画は別案件。各ラインの稼働開始日は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "ky-toyota-bev-2024",
@@ -1065,7 +1209,13 @@
       ],
       "confidence": "high",
       "notes": "Kentucky announced the project in July. The December corporate release confirmed the same amount and targeted October 2027 for production.",
-      "notes_ja": "州は7月に事業を発表。三菱電機は12月に同額を確認し、2027年10月の生産開始を予定。"
+      "notes_ja": "州は7月に事業を発表。三菱電機は12月に同額を確認し、2027年10月の生産開始を予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "ky-toyota-paint-2024",
@@ -1096,7 +1246,7 @@
       "date_precision": "day",
       "status": "under_construction",
       "status_date": "2026-06-22",
-      "status_source": "https://www.kentucky.com/news/business/article316217872.html",
+      "status_source": "https://pressroom.toyota.com/?generate_pdf=115670",
       "jobs_announced": 0,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1117,9 +1267,32 @@
           "archived_url": null
         },
         {
-          "url": "https://kentuckylantern.com/2024/12/12/toyota-to-build-922-million-paint-facility-at-scott-county-manufacturing-plant/",
-          "title": "Toyota to build $922 million paint facility at Scott County manufacturing plant",
-          "publisher": "Kentucky Lantern",
+          "url": "https://global.toyota/jp/newsroom/corporate/42681280.html",
+          "title": "トヨタ、米国ウェストバージニア工場に8,800万ドルを追加投資",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2025-04-23",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=115670",
+          "title": "Toyota Kentucky Begins Assembly of All-New RAV4 Hybrid; Breaks Ground on Advanced Paint Facility",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-06-22",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://apnews.com/article/26943f181e523b10f4e11ed3bf24ab22",
+          "title": "Toyota to invest $922 million to build a new paint facility at its Kentucky complex",
+          "publisher": "Associated Press",
           "date": "2024-12-12",
           "type": "secondary",
           "supports": [
@@ -1131,36 +1304,26 @@
           "archived_url": null
         },
         {
-          "url": "https://www.kentucky.com/news/business/article316217872.html",
-          "title": "Toyota begins RAV4 Hybrid assembly in Kentucky, breaks ground on paint facility",
-          "publisher": "Lexington Herald-Leader",
-          "date": "2026-06-22",
-          "type": "secondary",
-          "supports": [
-            "status",
-            "value",
-            "location"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://global.toyota/jp/newsroom/corporate/42681280.html",
-          "title": "トヨタ、米国ウェストバージニア工場に8,800万ドルを追加投資",
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
           "publisher": "Toyota Motor Corporation",
-          "date": "2025-04-23",
+          "date": null,
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
             "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "The advanced paint shop broke ground June 22, 2026. The $922 million is the public announcement amount, separate from the electric vehicle assembly project.",
-      "notes_ja": "新塗装棟は2026年6月22日に着工。公表額の9億2,200万ドルは電気自動車組立事業とは別枠。"
+      "notes_ja": "新塗装棟は2026年6月22日に着工。公表額の9億2,200万ドルは電気自動車組立事業とは別枠。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated sources, confidence. Follow-up evidence updated status_source, sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ky-toyota-hybrid-machining-2025",
@@ -1232,9 +1395,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -1242,7 +1413,13 @@
       ],
       "confidence": "high",
       "notes": "Kentucky portion of the November 2025 five-state package.",
-      "notes_ja": "2025年11月発表の5州投資のうちケンタッキー州分。"
+      "notes_ja": "2025年11月発表の5州投資のうちケンタッキー州分。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ky-toyota-second-bev-2026",
@@ -1313,9 +1490,31 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=113224",
+          "title": "Driven by People, Powering the Future",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2026-03-23",
+          "type": "primary",
+          "supports": [
             "value",
             "date",
             "location",
+            "parent"
+          ],
+          "archived_url": "http://web.archive.org/web/20260716235056/https://pressroom.toyota.com/?generate_pdf=113224"
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -1323,7 +1522,13 @@
       ],
       "confidence": "high",
       "notes": "Kentucky portion of a $1 billion announcement covering Kentucky and Indiana. The Japanese corporate release appeared March 24.",
-      "notes_ja": "ケンタッキー州・インディアナ州の総額10億ドルのうち、ケンタッキー州分。本社発表は日本時間3月24日。"
+      "notes_ja": "ケンタッキー州・インディアナ州の総額10億ドルのうち、ケンタッキー州分。本社発表は日本時間3月24日。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "la-shinetsu-ethylene-2015",
@@ -1418,15 +1623,21 @@
           "date": "2014-04-15",
           "type": "primary",
           "supports": [
-            "date",
-            "location"
+            "location",
+            "parent"
           ],
           "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The 2014 permit announcement concerned a feasibility study. The company announced the funded project in April 2015. The plant was commissioned by February 2020.",
-      "notes_ja": "2014年の許可申請発表時は事業化調査中。2015年4月に投資計画を発表し、2020年2月までに稼働。"
+      "notes_ja": "2014年の許可申請発表時は事業化調査中。2015年4月に投資計画を発表し、2020年2月までに稼働。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources."
+      }
     },
     {
       "id": "la-shinetsu-pvc-2018",
@@ -1725,7 +1936,13 @@
       ],
       "confidence": "high",
       "notes": "Original estimate. Nine direct jobs at UBE and 47 initially at Cornerstone were announced. UBE later posted a $700 million estimate on an undated project page.",
-      "notes_ja": "当初見積額。直接雇用はUBEで9人、当初コーナーストーンで47人の予定。UBEは後に日付のない事業ページで7億ドルの見積額を公表。"
+      "notes_ja": "当初見積額。直接雇用はUBEで9人、当初コーナーストーンで47人の予定。UBEは後に日付のない事業ページで7億ドルの見積額を公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "la-bluepoint-ammonia",
@@ -1736,9 +1953,9 @@
       "partners": "CF Industries Holdings, Inc.",
       "state_code": "LA",
       "city": "Modeste",
-      "lat": null,
-      "lon": null,
-      "geo_precision": "city",
+      "lat": 30.17261,
+      "lon": -91.03739,
+      "geo_precision": "site",
       "project_en": "Blue Point One low-carbon ammonia plant",
       "project_ja": "ブルーポイント・ワン低炭素アンモニア製造工場の建設",
       "sector_naics2": "32",
@@ -1754,9 +1971,9 @@
       "jp_value_usd_m": 2400,
       "announce_date": "2025-04-08",
       "date_precision": "day",
-      "status": "announced",
-      "status_date": "2025-04-08",
-      "status_source": "https://www.cfindustries.com/newsroom/2025/blue-point-joint-venture",
+      "status": "under_construction",
+      "status_date": "2026-11",
+      "status_source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001324404/1f66690b-fdae-444d-a4bd-d909fdb22105.pdf",
       "jobs_announced": null,
       "supersedes": null,
       "allocation_rule": "site",
@@ -1813,11 +2030,41 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.mvn.usace.army.mil/Missions/Regulatory/Public-Notices/Article/3612975/mvn-2023-00269-cq/",
+          "title": "Permit Application MVN-2023-00269-CQ",
+          "publisher": "U.S. Army Corps of Engineers",
+          "date": "2023-12-11",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001324404/1f66690b-fdae-444d-a4bd-d909fdb22105.pdf",
+          "title": "Quarterly Report for Quarter Ending September 30, 2026",
+          "publisher": "CF Industries",
+          "date": "2026-11",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Initial estimate for the full joint venture. The announcement appeared on April 8 in the United States and April 9 in Japan. CF Industries separately budgeted common infrastructure.",
-      "notes_ja": "合弁事業全体の当初見積額。米国では4月8日、日本では4月9日に発表。CFインダストリーズの共用設備投資は別枠。"
+      "notes": "The April 2025 final investment decision estimated an approximately $4 billion joint-venture budget. The August 2025 revision to $3.7 billion supersedes this record. CF Industries’ November 2026 quarterly report confirms construction started in August 2026.",
+      "notes_ja": "2025年4月の最終投資決定時の合弁事業費は約40億ドル。2025年8月に37億ドルに改定された。CFインダストリーズの2026年11月の四半期報告書によると、同年8月に着工した。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status, status_date, status_source, notes, notes_ja. Follow-up evidence updated lat, lon, geo_precision, status_date, status_source, sources, notes, notes_ja."
+      }
     },
     {
       "id": "la-bluepoint-ammonia-revision-2025",
@@ -2059,7 +2306,13 @@
       ],
       "confidence": "high",
       "notes": "Louisiana announced the phased expansion on March 4. The parent issued its release March 5 in Japan. Completion was projected for 2030.",
-      "notes_ja": "ルイジアナ州は3月4日に段階的な増設計画を発表。本社発表は日本時間3月5日。2030年の完工を予定。"
+      "notes_ja": "ルイジアナ州は3月4日に段階的な増設計画を発表。本社発表は日本時間3月5日。2030年の完工を予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "ms-toyota-blue-springs-corolla-2018",
@@ -2130,9 +2383,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -2140,7 +2401,13 @@
       ],
       "confidence": "high",
       "notes": "The spending covered replacement of production lines for the new Corolla. WCBI reported production in March 2019.",
-      "notes_ja": "新型カローラ向け生産ラインの更新。WCBIは2019年3月に生産開始を報道。"
+      "notes_ja": "新型カローラ向け生産ラインの更新。WCBIは2019年3月に生産開始を報道。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "ms-toyota-apmm-guntown-2018",
@@ -2235,9 +2502,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -2245,7 +2520,13 @@
       ],
       "confidence": "high",
       "notes": "Supplier plant retooling in Guntown, separate from Toyota's assembly facility in Blue Springs.",
-      "notes_ja": "ガンタウンの部品工場を更新。ブルースプリングスのトヨタ組立工場とは別案件。"
+      "notes_ja": "ガンタウンの部品工場を更新。ブルースプリングスのトヨタ組立工場とは別案件。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ms-nissan-canton-ev-2022",
@@ -2323,7 +2604,13 @@
       ],
       "confidence": "high",
       "notes": "Nissan discontinued the Canton electric vehicle plan in 2026. The announcement projected retention and training for existing jobs.",
-      "notes_ja": "日産は2026年にカントン工場での電気自動車生産計画を中止。当初発表では既存雇用の維持と再訓練を予定。"
+      "notes_ja": "日産は2026年にカントン工場での電気自動車生産計画を中止。当初発表では既存雇用の維持と再訓練を予定。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reopened the cited evidence and screened the existing record."
+      }
     },
     {
       "id": "ms-toyota-corolla-hybrid-2025",
@@ -2395,9 +2682,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -2405,7 +2700,13 @@
       ],
       "confidence": "high",
       "notes": "Mississippi portion of the November 2025 five-state package.",
-      "notes_ja": "2025年11月発表の5州投資のうちミシシッピ州分。"
+      "notes_ja": "2025年11月発表の5州投資のうちミシシッピ州分。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ms-toyota-apmm-guntown-2026",
@@ -2500,9 +2801,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -2510,7 +2819,13 @@
       ],
       "confidence": "high",
       "notes": "The state identified a $53 million corporate commitment.",
-      "notes_ja": "州が5,300万ドルの事業投資を公表。"
+      "notes_ja": "州が5,300万ドルの事業投資を公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "ms-hitachi-gallman-2026",
@@ -2521,8 +2836,8 @@
       "partners": null,
       "state_code": "MS",
       "city": "Gallman",
-      "lat": null,
-      "lon": null,
+      "lat": 31.9321,
+      "lon": -90.3893,
       "geo_precision": "city",
       "project_en": "Power transformer factory",
       "project_ja": "電力用変圧器工場の新設",
@@ -2539,9 +2854,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2026-09-15",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "announced",
+      "status_date": "2026-09-15",
+      "status_source": "https://www.hitachienergy.com/news-and-events/press-releases/2026/09/hitachi-deepens-commitment-to-u-s-manufacturing-with-528-million-mississippi-transformer-factory",
       "jobs_announced": 654,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2561,20 +2876,6 @@
           "archived_url": null
         },
         {
-          "url": "https://mississippitoday.org/2026/09/15/hitachi-trump-reeves-copiah-county-plant/",
-          "title": "Trump administration helps announce Hitachi Energy plans for $528M transformer factory in Copiah County",
-          "publisher": "Mississippi Today",
-          "date": "2026-09-15",
-          "type": "secondary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.jetro.go.jp/biznews/2026/09/13d07e53f234b896.html",
           "title": "日立エナジー、米ミシシッピ州に5億2,800万ドル投資、変圧器供給能力を拡大",
           "publisher": "JETRO",
@@ -2586,11 +2887,42 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.hitachienergy.com/news-and-events/press-releases/2026/09/hitachi-deepens-commitment-to-u-s-manufacturing-with-528-million-mississippi-transformer-factory",
+          "title": "Hitachi deepens commitment to U.S. manufacturing with $528 million Mississippi transformer factory",
+          "publisher": "Hitachi Energy",
+          "date": "2026-09-15",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.hitachi.com/ja-jp/about/hitachi/?columnid=1794&media=24598",
+          "title": "会社概要",
+          "publisher": "Hitachi, Ltd.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "The local announcement preceded the Japanese-language release by one calendar day.",
-      "notes_ja": "現地発表の翌日に日本語版を公表。"
+      "notes_ja": "現地発表の翌日に日本語版を公表。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources. Follow-up evidence updated lat, lon. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "tn-denso-athens-injection-2015",
@@ -2628,20 +2960,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.tn.gov/former-governor-haslam/news/2015/1/28/governor-haslam-commissioner-boyd-announce-denso-manufacturing-athens-.html",
-          "title": "Governor Haslam, Commissioner Boyd Announce DENSO Manufacturing Athens Tennessee to Expand Operations",
-          "publisher": "Tennessee Department of Economic and Community Development",
-          "date": "2015-01-28",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.prnewswire.com/news-releases/denso-athens-tennessee-facility-expands-again-company-to-invest-approximately-85-million-and-hire-400-300027295.html",
           "title": "DENSO Athens Tennessee Facility Expands Again",
           "publisher": "DENSO Corporation",
@@ -2656,10 +2974,10 @@
           "archived_url": null
         },
         {
-          "url": "https://www.plasticstoday.com/plastics-processing/denso-athens-tennessee-facility-expands-again",
-          "title": "Denso Athens Tennessee facility expands again",
-          "publisher": "PlasticsToday",
-          "date": "2015-02-02",
+          "url": "https://www.youtube.com/watch?v=Gk2SDxT7g48",
+          "title": "Denso Manufacturing Athens TN adds 400 jobs",
+          "publisher": "Chattanooga Times Free Press",
+          "date": "2015-01-29",
           "type": "secondary",
           "supports": [
             "value",
@@ -2668,21 +2986,39 @@
           "archived_url": null
         },
         {
-          "url": "https://www.denso.com/jp/ja/newsroom/news/2015/20150129-01/",
-          "title": "デンソー､米国テネシー州にある生産拠点を拡張",
+          "url": "https://www.denso.com/global/en/newsroom/news/2015/20150129-01/",
+          "title": "DENSO to Expand its Plant in Athens, Tennessee",
           "publisher": "DENSO Corporation",
           "date": "2015-01-29",
           "type": "primary",
           "supports": [
-            "parent",
-            "location"
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/corporate-info/profile?media=26459",
+          "title": "会社概要",
+          "publisher": "DENSO Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "The $85 million is the 2015 increment. The $190 million mentioned in the same release is the cumulative total for three earlier phases, separate from the new $190 million project announced in 2018.",
-      "notes_ja": "8,500万ドルは2015年の追加投資。同じ発表の1億9,000万ドルは当時の3件の累計で、2018年発表の新規1億9,000万ドル計画とは別。"
+      "notes_ja": "8,500万ドルは2015年の追加投資。同じ発表の1億9,000万ドルは当時の3件の累計で、2018年発表の新規1億9,000万ドル計画とは別。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-nissan-smyrna-supplier-2015",
@@ -2720,41 +3056,15 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://tnecd.com/news/governor-haslam-commissioner-boyd-announce-nissan-to-undergo-major-expansion-at-smyrna-facility/",
-          "title": "Governor Haslam, Commissioner Boyd Announce Nissan to Undergo Major Expansion at Smyrna Facility",
-          "publisher": "Tennessee Department of Economic and Community Development",
-          "date": "2015-03-17",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://wpln.org/post/nissan-wants-suppliers-on-site-in-smyrna-even-if-theyre-selling-to-a-competitor/",
-          "title": "Nissan Wants Suppliers On Site In Smyrna, Even If They’re Selling To A Competitor",
-          "publisher": "WPLN",
+          "url": "https://www.automotivelogistics.media/supply-chain-planning/nissan-starts-work-on-logistics-park-in-smyrna/198283",
+          "title": "Nissan starts work on logistics park in Smyrna",
+          "publisher": "Automotive Logistics",
           "date": "2015-03-18",
           "type": "secondary",
           "supports": [
             "value",
             "location",
             "parent"
-          ],
-          "archived_url": null
-        },
-        {
-          "url": "https://www.automotivelogistics.media/supply-chain-planning/nissan-starts-work-on-logistics-park-in-smyrna/198283",
-          "title": "Nissan starts work on logistics park in Smyrna",
-          "publisher": "Automotive Logistics",
-          "date": null,
-          "type": "secondary",
-          "supports": [
-            "status",
-            "location"
           ],
           "archived_url": null
         },
@@ -2768,11 +3078,56 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2015/county/fy15rutherfordafr.pdf",
+          "title": "Rutherford County Comprehensive Annual Financial Report",
+          "publisher": "Rutherford County",
+          "date": "2015",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AFqesT4TGA8",
+          "title": "1,000 new jobs will result from a new supplier park for Nissan in Tennessee",
+          "publisher": "Nissan Motor Co., Ltd.",
+          "date": "2015-03-18",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://s3.amazonaws.com/nashvillechamber.com/Economic-Development/2014-2015-relocations-and-expansions.pdf",
+          "title": "Relocations and Expansions 2014–2015",
+          "publisher": "Nashville Area Chamber of Commerce",
+          "date": "2015",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "The state attributed the investment commitment to Nissan. The employment projection covers supplier jobs supported by the park.",
-      "notes_ja": "州は日産の投資計画として発表。雇用見込みは団地でのサプライヤー側の雇用。"
+      "notes_ja": "州は日産の投資計画として発表。雇用見込みは団地でのサプライヤー側の雇用。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-denso-maryville-logistics-2015",
@@ -2810,20 +3165,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.tn.gov/ecd/news/2015/8/25/governor-haslam-commissioner-boyd-announce-denso-manufacturing-tennessee-in.html",
-          "title": "Governor Haslam, Commissioner Boyd Announce DENSO Manufacturing Tennessee, Inc. To Expand Maryville Operations",
-          "publisher": "Tennessee Department of Economic and Community Development",
-          "date": "2015-08-25",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.prnewswire.com/news-releases/denso-in-maryville-tennessee-to-invest-400-million-and-hire-500-300133245.html",
           "title": "DENSO in Maryville, Tennessee to Invest $400 Million and Hire 500",
           "publisher": "DENSO",
@@ -2847,11 +3188,54 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.assemblymag.com/articles/93010-automotive-supplier-to-expand-tennessee-operations",
+          "title": "Automotive Supplier to Expand Tennessee Operations",
+          "publisher": "ASSEMBLY Magazine",
+          "date": "2015-08-26",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/corporate-info/profile?media=26459",
+          "title": "会社概要",
+          "publisher": "DENSO Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.densomedia-na.com/wp-content/uploads/DENSO-in-Maryville.pdf",
+          "title": "DENSO in Maryville, Tennessee Breaks Ground on New Warehouse",
+          "publisher": "DENSO Corporation",
+          "date": "2016",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "The investment included conversion of an existing warehouse into manufacturing space and construction of a consolidated warehouse.",
-      "notes_ja": "既存倉庫の生産設備への転用と集約倉庫の新設を含む。"
+      "notes_ja": "既存倉庫の生産設備への転用と集約倉庫の新設を含む。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-denso-maryville-2017",
@@ -3000,9 +3384,20 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.tn.gov/ecd/news/2018/2/28/governor-haslam--commissioner-rolfe-and-denso-announce--190-million-expansion-in-athens.html",
-          "title": "Governor Haslam, Commissioner Rolfe and DENSO Announce $190 Million Expansion in Athens",
-          "publisher": "Tennessee Department of Economic and Community Development",
+          "url": "https://careers.denso.com/about/data/",
+          "title": "数字で見るデンソー",
+          "publisher": "DENSO",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/us-ca/en/news/newsroom/2018/20180228-01/",
+          "title": "DENSO invests $190 million, adds 320 jobs in Athens, Tennessee manufacturing location",
+          "publisher": "DENSO Corporation",
           "date": "2018-02-28",
           "type": "primary",
           "supports": [
@@ -3028,9 +3423,23 @@
           "archived_url": null
         },
         {
-          "url": "https://careers.denso.com/about/data/",
-          "title": "数字で見るデンソー",
-          "publisher": "DENSO",
+          "url": "https://tnecd.com/news/governor-haslam-commissioner-rolfe-and-denso-announce-190-million-expansion-in-athens/",
+          "title": "Governor Haslam, Commissioner Rolfe and DENSO Announce $190 Million Expansion in Athens",
+          "publisher": "Tennessee Department of Economic and Community Development",
+          "date": "2018-02-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/corporate-info/profile?media=26459",
+          "title": "会社概要",
+          "publisher": "DENSO Corporation",
           "date": null,
           "type": "primary",
           "supports": [
@@ -3039,9 +3448,15 @@
           "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "",
-      "notes_ja": ""
+      "notes_ja": "",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-toyota-bodine-casting-2019",
@@ -3113,9 +3528,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -3123,12 +3546,18 @@
       ],
       "confidence": "high",
       "notes": "Tennessee portion of the March 2019 five-state package.",
-      "notes_ja": "2019年3月発表の5州投資のうちテネシー州分。"
+      "notes_ja": "2019年3月発表の5州投資のうちテネシー州分。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-nttdata-nashville-2021",
       "parent_en": "NTT, Inc. (formerly Nippon Telegraph and Telephone Corporation)",
-      "parent_ja": "NTT株式会社（旧・日本電信電話株式会社）",
+      "parent_ja": "NTT株式会社",
       "investing_entity": "NTT DATA Services",
       "target": null,
       "partners": null,
@@ -3152,28 +3581,14 @@
       "jp_value_usd_m": null,
       "announce_date": "2021-03-15",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": null,
-      "status_source": null,
+      "status": "operating",
+      "status_date": "2023",
+      "status_source": "https://www.nttdata.com/global/ja/-/media/nttdataglobal-ja/files/news/information/2023/022101/022101-01.pdf?rev=512c2dba8a6247c1b1d832acbe7ec5d8",
       "jobs_announced": 350,
       "supersedes": null,
       "allocation_rule": "site",
       "below_threshold": 1,
       "sources": [
-        {
-          "url": "https://www.tn.gov/ecd/news/2021/3/15/governor-lee--commissioner-rolfe-announce-ntt-data-to-establish-digital-innovation-center-in-nashville.html",
-          "title": "Governor Lee, Commissioner Rolfe Announce NTT DATA to Establish Digital Innovation Center in Nashville",
-          "publisher": "Tennessee Department of Economic and Community Development",
-          "date": "2021-03-15",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
         {
           "url": "https://tvasites.com/media-center/ntt-data-announced-plans-to-establish-its-digital-innovation-center-in-nashville-tennessee/",
           "title": "NTT Data announced plans to establish its digital innovation center in Nashville, Tennessee",
@@ -3209,11 +3624,45 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nttdata.com/global/ja/-/media/nttdataglobal-ja/files/news/information/2023/022101/022101-01.pdf?rev=512c2dba8a6247c1b1d832acbe7ec5d8",
+          "title": "Healthcare Provider Digital Services PEAK Matrix Assessment",
+          "publisher": "Everest Group",
+          "date": "2023",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://tnecd.com/news/governor-lee-commissioner-rolfe-announce-ntt-data-to-establish-digital-innovation-center-in-nashville/",
+          "title": "Governor Lee, Commissioner Rolfe Announce NTT DATA to Establish Digital Innovation Center in Nashville",
+          "publisher": "Tennessee Department of Economic and Community Development",
+          "date": "2021-03-15",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "The legacy record remains below the coverage threshold. The public announcement gives a single amount for the center.",
-      "notes_ja": "調査対象額を下回る旧版の案件。公表額は拠点全体の計画額。"
+      "notes": "The $9.9 million legacy record falls below the $50 million coverage threshold. Everest Group’s 2023 profile reports that the digital innovation center opened in 2021.",
+      "notes_ja": "従来版に収録された990万ドルの案件で、調査対象の5,000万ドルの基準を下回る。Everest Groupの2023年の調査によると、デジタルイノベーションセンターは2021年に開設された。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated parent_ja. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "tn-bridgestone-warren-2022",
@@ -3243,8 +3692,8 @@
       "announce_date": "2022-08-25",
       "date_precision": "day",
       "status": "under_construction",
-      "status_date": "2023-09-07",
-      "status_source": "https://www.nashville.us.emb-japan.go.jp/itpr_en/11_000001_00005.html",
+      "status_date": "2023-08-21",
+      "status_source": "https://www.european-rubber-journal.com/article/2094000/bridgestone-launches-550m-expansion-at-tbr-plant",
       "jobs_announced": 380,
       "supersedes": null,
       "allocation_rule": "site",
@@ -3291,19 +3740,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.nashville.us.emb-japan.go.jp/itpr_en/11_000001_00005.html",
-          "title": "Bridgestone America Expands Warren County Plant",
-          "publisher": "Consulate-General of Japan in Nashville",
-          "date": "2023-09-07",
-          "type": "primary",
-          "supports": [
-            "value",
-            "location",
-            "status"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.bridgestone.co.jp/corporate/outline/",
           "title": "基本情報",
           "publisher": "Bridgestone Corporation",
@@ -3313,11 +3749,30 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.bridgestoneamericas.com/en/press-release-details.en.2023.warren-plant-expansion-groundbreaking",
+          "title": "Bridgestone Celebrates Groundbreaking of $550 Million Expansion",
+          "publisher": "Bridgestone Americas",
+          "date": "2023-08-16",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Groundbreaking took place on August 16, 2023.",
-      "notes_ja": "2023年8月16日に起工式を開催。"
+      "notes_ja": "2023年8月16日に起工式を開催。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated status_date, status_source, sources."
+      }
     },
     {
       "id": "tn-kewpie-clarksville-2022",
@@ -3466,20 +3921,6 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://www.tn.gov/ecd/news/2024/10/24/governor-lee--commissioner-mcwhorter-and-denso-announce-expansion-of-auto-supplier-s-tennessee-presence.html",
-          "title": "Governor Lee, Commissioner McWhorter and DENSO Announce Expansion of Auto Supplier’s Tennessee Presence",
-          "publisher": "Tennessee Department of Economic and Community Development",
-          "date": "2024-10-24",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location",
-            "parent"
-          ],
-          "archived_url": null
-        },
-        {
           "url": "https://www.makeitinmcminn.org/news/p/item/60010/denso-announces-expansion-of-200-jobs-and-100-million-capital-investment",
           "title": "DENSO Announces Expansion of 200 Jobs and $100 Million Capital Investment",
           "publisher": "McMinn County Economic Development Agency",
@@ -3503,11 +3944,41 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.wdef.com/denso-manufacturing-plant-to-expand-in-athens/",
+          "title": "Denso Manufacturing Plant to expand in Athens",
+          "publisher": "WDEF",
+          "date": "2024-10-24",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/jp/ja/about-us/corporate-info/profile?media=26459",
+          "title": "会社概要",
+          "publisher": "DENSO Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "notes": "",
-      "notes_ja": ""
+      "notes_ja": "",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "tn-toyota-jackson-castings-2025",
@@ -3577,9 +4048,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -3587,7 +4066,13 @@
       ],
       "confidence": "medium",
       "notes": "Tennessee portion of the November 2025 five-state package.",
-      "notes_ja": "2025年11月発表の5州投資のうちテネシー州分。"
+      "notes_ja": "2025年11月発表の5州投資のうちテネシー州分。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "va-canon-newport-news-2015",
@@ -3625,6 +4110,17 @@
       "below_threshold": 0,
       "sources": [
         {
+          "url": "https://global.canon/ja/corporate/profile/",
+          "title": "基本情報",
+          "publisher": "Canon Inc.",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
           "url": "https://vedp.org/press-release/2015-01/newport-news-100-million-investment",
           "title": "Governor McAuliffe Announces $100 Million Investment in City of Newport News",
           "publisher": "Virginia Economic Development Partnership",
@@ -3639,37 +4135,58 @@
           "archived_url": null
         },
         {
-          "url": "https://virginiabusiness.com/for-the-record-february-2015/",
-          "title": "For the Record – February 2015",
-          "publisher": "Virginia Business",
-          "date": "2015-01-29",
+          "url": "https://s3.amazonaws.com/pageturnpro2.com/Publications/201505/685/65610/PDF/130752240257230000_SBDwinter2015.pdf",
+          "title": "Canon Virginia invests $100 million to expand in Newport News",
+          "publisher": "Southern Business & Development",
+          "date": "2015",
           "type": "secondary",
           "supports": [
+            "value",
             "location",
-            "value"
+            "parent"
           ],
           "archived_url": null
         },
         {
-          "url": "https://global.canon/ja/corporate/profile/",
-          "title": "基本情報",
-          "publisher": "Canon Inc.",
-          "date": null,
+          "url": "https://www.nnva.gov/ArchiveCenter/ViewFile/Item/290",
+          "title": "City of Newport News Comprehensive Annual Financial Report",
+          "publisher": "City of Newport News",
+          "date": "2015",
           "type": "primary",
           "supports": [
+            "value",
+            "location",
             "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.vedp.org/sites/default/files/2026-09/Finance%20and%20Audit%20Committee%20Meeting%20Book%20Sept%202026%20%28Public%20Materials%29.pdf",
+          "title": "Virginia Investment Performance project report",
+          "publisher": "Virginia Economic Development Partnership",
+          "date": "2026-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
           ],
           "archived_url": null
         }
       ],
-      "confidence": "high",
-      "notes": "The expansion covered cartridge production lines and toner manufacturing and filling.",
-      "notes_ja": "カートリッジ生産ライン、トナー製造・充填設備を増強。"
+      "confidence": "medium",
+      "notes": "The expansion covered cartridge production lines and toner manufacturing and filling. The state’s September 2026 incentive report records $108,991,147 in qualifying capital spending and a completed payout. The ledger uses the original $100 million announced amount. A production startup date remains unverified.",
+      "notes_ja": "カートリッジ生産ライン、トナー製造・充填設備を増強。 州の2026年9月の投資優遇制度報告書では、対象設備投資の実績額は1億899万1,147ドルで、奨励金の支給は完了。本レコードは当初発表の1億ドルを使用。生産開始時期は未確認。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "downgraded",
+        "changes": "Updated sources, confidence. Follow-up evidence updated sources. Follow-up evidence updated sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "va-ntt-va3-2016",
       "parent_en": "NTT, Inc. (formerly Nippon Telegraph and Telephone Corporation)",
-      "parent_ja": "NTT株式会社（旧・日本電信電話株式会社）",
+      "parent_ja": "NTT株式会社",
       "investing_entity": "RagingWire Data Centers, Inc.; NTT Communications Corporation",
       "target": null,
       "partners": null,
@@ -3755,7 +4272,13 @@
       ],
       "confidence": "high",
       "notes": "The announced value covers VA3, the first building on the new campus.",
-      "notes_ja": "公表額は新キャンパスの第1棟に当たるVA3の建設費。"
+      "notes_ja": "公表額は新キャンパスの第1棟に当たるVA3の建設費。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated parent_ja."
+      }
     },
     {
       "id": "va-mori-trust-herndon-2022",
@@ -4063,8 +4586,8 @@
       "partners": null,
       "state_code": "WV",
       "city": "Mineral Wells",
-      "lat": null,
-      "lon": null,
+      "lat": 39.1811984,
+      "lon": -81.5136156,
       "geo_precision": "city",
       "project_en": "Relocated truck assembly and cab production plant",
       "project_ja": "ミネラルウェルズのトラック・キャブ組立工場への移転",
@@ -4137,9 +4660,28 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas25/tigerweb_bas25_cdp_2020_tab20_wv.html",
+          "title": "West Virginia Census Designated Places",
+          "publisher": "U.S. Census Bureau",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -4147,7 +4689,13 @@
       ],
       "confidence": "medium",
       "notes": "The $100 million is the initial site plan. At opening Hino reported $60 million for the move within a $100 million U.S. program. Hino was a Toyota subsidiary at announcement.",
-      "notes_ja": "1億ドルは当初の現地計画額。開所時に日野は米国全体の投資1億ドルのうち6,000万ドルを移転に充てたと説明。発表時の日野はトヨタの子会社。"
+      "notes_ja": "1億ドルは当初の現地計画額。開所時に日野は米国全体の投資1億ドルのうち6,000万ドルを移転に充てたと説明。発表時の日野はトヨタの子会社。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated lat, lon, sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "wv-toyota-double-hybrid-2019",
@@ -4319,9 +4867,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -4329,7 +4885,13 @@
       ],
       "confidence": "high",
       "notes": "The investment expanded four-cylinder engine assembly and upgraded the six-cylinder production line.",
-      "notes_ja": "4気筒エンジンの組立能力増強と6気筒ラインの更新。"
+      "notes_ja": "4気筒エンジンの組立能力増強と6気筒ラインの更新。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     },
     {
       "id": "wv-toyota-hybrid-line-2021",
@@ -4411,9 +4973,31 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=70006",
+          "title": "West Virginia Leading the Charge in Toyota’s Electrified Future",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2021-11-11",
+          "type": "primary",
+          "supports": [
             "value",
             "date",
             "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -4421,7 +5005,13 @@
       ],
       "confidence": "medium",
       "notes": "The dedicated line and the additional 2022 capacity announcement together supported fifth-generation transaxles.",
-      "notes_ja": "専用ラインと2022年発表の追加設備で第5世代トランスアクスルの生産に対応。"
+      "notes_ja": "専用ラインと2022年発表の追加設備で第5世代トランスアクスルの生産に対応。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "wv-toyota-transaxle-stator-2022",
@@ -4505,9 +5095,17 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
-            "value",
-            "date",
-            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -4515,7 +5113,13 @@
       ],
       "confidence": "high",
       "notes": "This amount was additional to the $240 million line. Toyota began fifth-generation transaxle production in 2024.",
-      "notes_ja": "2億4,000万ドルの専用ラインに対する追加投資。2024年に第5世代品の生産を開始。"
+      "notes_ja": "2億4,000万ドルの専用ラインに対する追加投資。2024年に第5世代品の生産を開始。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "wv-toyota-hybrid-2025",
@@ -4592,11 +5196,28 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
       "notes": "Local reporting identified sixth-generation transaxles in production by October 2026. The $453 million announced later in 2025 was additional.",
-      "notes_ja": "地元報道によれば、2026年10月時点で第6世代トランスアクスルを生産。2025年後半に発表した4億5,300万ドルは追加投資。"
+      "notes_ja": "地元報道によれば、2026年10月時点で第6世代トランスアクスルを生産。2025年後半に発表した4億5,300万ドルは追加投資。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+      }
     },
     {
       "id": "wv-toyota-buffalo-hybrid-2025",
@@ -4667,9 +5288,31 @@
           "date": "2025-04-23",
           "type": "primary",
           "supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.cdfms.org/cdf/press-releases/november-2025/toyota-boosts-hybrid-production/",
+          "title": "Toyota Boosts Hybrid Production with $912 Million Investment Creating 252 New U.S. Manufacturing Jobs",
+          "publisher": "Toyota Motor North America",
+          "date": "2025-11-18",
+          "type": "primary",
+          "supports": [
             "value",
             "date",
             "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/jp/company/profile/overview/",
+          "title": "会社概要",
+          "publisher": "Toyota Motor Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
             "parent"
           ],
           "archived_url": null
@@ -4677,7 +5320,13 @@
       ],
       "confidence": "high",
       "notes": "West Virginia share of Toyota's November 2025 multi-state package. The April $88 million transaxle line was a separate commitment.",
-      "notes_ja": "2025年11月発表の複数州投資のうちウェストバージニア州分。4月発表の8,800万ドルの生産ラインは別枠。"
+      "notes_ja": "2025年11月発表の複数州投資のうちウェストバージニア州分。4月発表の8,800万ドルの生産ラインは別枠。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "corrected",
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+      }
     }
   ],
   "exclusions": [
