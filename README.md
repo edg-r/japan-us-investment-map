@@ -2,61 +2,58 @@
 
 Live site: https://edg-r.github.io/japan-us-investment-map/
 
-A static map of documented investment commitments and transactions involving Japanese firms, from 2014 through 29 October 2026.
+A static map of documented investment events by Japanese-parented firms in U.S. states, from 2014 to the research cutoff. The rules behind every record are in [data/METHODOLOGY.md](data/METHODOLOGY.md) (version 2).
 
-The **heat map is the main view**. Each state’s color is its documented subtotal: the sum of sourced, state-specific amounts in the ledger, on a log scale where larger amounts are darker green in the light theme and brighter green in the dark theme. A blank total is hatched, not drawn as zero. It is not foreign-direct-investment stock. The headline figure, **$41.04 billion**, is that sum across 41 states, rounded for display. Ten states have a record and no state total.
+The **heat map is the main view**. Each state's color is its documented subtotal: the sum of counted event values (METHODOLOGY section 6) on a fixed log scale, darker green in the light theme and brighter green in the dark theme. A hatched state has events but no counted value; a pale gray state has no events in the current view. It is not foreign-direct-investment stock. The header shows the rounded subtotal and its coverage (events, states, the kind of ledger and the date range).
 
-Click a state for the companies there. Click a company name to frame Japan and the Pacific and light that company’s other U.S. states.
-
-Flows are corporate links from a Japanese parent office to a U.S. project, headquarters, or state reference. Nearby Japanese origins are merged into five regional ports at representative city locations on the Japan outline; record details retain the original office location. Alaska and Hawaii use separate insets beside the western states, above the desktop legend. **Arc width follows the record’s documented amount** on a square-root scale. Arcs stay faint until hovered or selected. Dashed arcs have no state-allocated amount. They are not traced bank transfers.
+Click a state for its records, or open **Companies** and pick a company. Flows (arcs from five Japanese regional ports to U.S. states) appear for the selected state or company; **Both** and **Flows** show all of them. Arcs combine events by Japanese region and state, their width follows the documented amount on a square-root scale, and dashed arcs have no counted amount. Moving dots show direction, not traced transfers, and at most 24 arcs animate.
 
 ## Open locally
-
-From this directory:
 
 ```bash
 python3 -m http.server 8731
 ```
 
-Then open [http://127.0.0.1:8731](http://127.0.0.1:8731).
+Then open [http://127.0.0.1:8731](http://127.0.0.1:8731). Scripts are plain files, not modules; there is no build step for the site.
 
-`index.html` also opens directly in a browser. Scripts are plain files, not modules, so a server is optional.
+## Code layout
 
-## GitHub Pages
-
-The site is a static root: `index.html`, `css/`, `js/`, `vendor/`, and `fonts/`. Publish the branch with Pages set to the root. No build step is required to view it.
-
-To regenerate `js/data.js` and `js/atlas.js` after editing the files in `source/`:
-
-```bash
-node scripts/build.mjs
-```
+- `js/i18n.js`: every display string, in English and Japanese, plus money, date and name helpers. Company, project and note text in Japanese comes from the data (`parent_ja`, `project_ja`, `notes_ja`); the tables in this file are the version 1 fallback.
+- `js/model.js`: reads `window.MAP_DATA`, applies filters, aggregates by state and company. No DOM.
+- `js/cards.js`: record cards and the state summary.
+- `js/app.js`: map drawing, panels and interaction. SVG nodes persist across redraws, so keyboard focus survives the camera moving.
+- `js/downloads.js`: the data dialog.
 
 ## Map controls
 
-- **States** opens the state ranking. **Companies** opens a searchable, sortable company list; select a company for its total, state records and Pacific links. Clear the “Showing” chip or press Escape to return to all companies. Company selections can be shared with `#company=toyota`.
+- **States** opens the state ranking. **Companies** opens a searchable, sortable company list; select a company for its total, its records and its amount in each state (the map labels show the company's own amounts). Clear the "Showing" chip or press Escape to return.
+- **All investments / Greenfield only**: Greenfield only drops acquisitions and stakes, which are credited to the target's headquarters state.
+- **Years** (2014 to 2026) and **Sector** (two-digit NAICS, shown only when nearly every record has a code) filter the heat map, totals, labels, lists and flows. Undated records show only when the full year range is selected; the legend says how many are hidden.
+- The filter state lives in the URL hash with the selection and language, for example `#NC&from=2020&scope=greenfield`, `#company=toyota&lang=ja`, `#AZ&sector=31-33`. `?lang=ja` and `?mode=both` also work.
+- Arrow keys move to the nearest state in the arrow direction. Enter opens the records behind the focused state. Escape closes the detail and returns focus to the state.
+- Motion: **Pause / Play** beside Replay; the choice is remembered. Motion respects the reduced-motion setting.
+- On phones the details open as a bottom sheet, Japan is hidden unless flows show, and DC and the small Northeast states have enlarged tap targets.
 
-- Hover a company row with a mouse or focus it with the keyboard to preview its states and links; leaving restores the selected company or the normal view. State records within a company also preview on hover or keyboard focus. Taps select without preview.
-- Moving dots show investment direction along documented-amount arcs, not traced transfers. Use **Pause motion / Play motion** beside Replay to stop or resume them; the choice is remembered. Motion pauses in hidden tabs and Heat map mode and respects reduced motion.
-- **Both** is the default. **Heat map** and **Flows** turn one layer off.
-- Click or focus a state for its total and records. Click a flow for that record.
-- Arrow keys move between states. Enter opens the record list. Escape closes it.
-- **日本語 / English** (top right of the header) switches the interface language. The choice is remembered. Share a Japanese view with `?lang=ja` or `#lang=ja`; the hash form combines with other state, for example `#company=toyota&lang=ja`. All interface strings, including Japanese state, company, project and city names, live in one table in `js/i18n.js`. Source titles, the citation and the downloads stay in English.
-- The dollar figure in the header opens **About these figures**. The footer’s **Download data** link opens the download tab with format descriptions and a citation. The dialog has a sticky close button, closes with Escape or a backdrop click, and restores focus to its opener.
-
-## Data
-
-[Download all formats](data/japan_us_investment_data.zip), or use the site's **Download data** entry point for CSV, Excel, Stata 118 (Stata 14+), and a GeoPackage for QGIS. The release contains **67 records and 51 states including DC**, as of **2026-10-29**. Both tables sum to **41,036 USD millions**. Ten state totals remain blank. See [CODEBOOK.md](data/CODEBOOK.md) for all variables, units, category values, sources, limitations and the geometry repair log. The GeoPackage retains all 67 project rows: 63 points and four null geometries where the ledger has no coordinates.
-
-The data compilation is licensed **CC BY 4.0**; source materials and trademarks retain their rights. Suggested citation: Agunias, E. (2026). *Japanese investment in U.S. states, 2014 to October 2026* [Data set]. https://edg-r.github.io/japan-us-investment-map/
-
-To reproduce the exports, create a Python 3 virtual environment, install `pandas openpyxl geopandas`, and run:
+## Data pipeline
 
 ```bash
-python3 -I scripts/export_dataset.py --ledger /path/to/investment-ledger.csv
+python3 -I scripts/build_data.py           # research shards, or version 1 when no shard holds a valid record
+python3 -I scripts/build_data.py --v1      # force the version 1 conversion
+python3 -I scripts/build_data.py --check   # validate only, write nothing
+python3 -I scripts/export_dataset.py       # CSV, Excel, Stata, GeoPackage, ZIP (see below)
 ```
 
-The script uses `js/data.js` as the numerical source of truth, checks exact IDs and ledger amounts, and fails on a mismatch. It derives state polygons from bundled `js/atlas.js`; no geography download is needed. It applies a conservative missing-space cleanup to exported free-text fields only. The source ledger, IDs, URLs, codes, units and all numbers remain unchanged. Every changed string is logged with its record ID, field, original text and revised text in `data/validation_report.json`. It reads back all saved formats and checks their counts and totals. If pandas is unavailable, CSVs and `import_stata.do` provide the Stata import path. If geopandas is unavailable, GeoJSON replaces the GeoPackage. Excel requires openpyxl. The ZIP also includes the script and input files; after extracting, reproduce with `python3 -I scripts/export_dataset.py --ledger reproduction/investment-ledger.csv`.
+`scripts/build_data.py` reads every `source/research/*.json` shard (`records`, `exclusions`, `handoffs`, `search_log`, `open_questions`), tolerates partial or invalid files, validates each record against `source/schema.json` and the METHODOLOGY rules (two sources from distinct publishers, at least one primary, threshold flag, value basis, allocation rule, supersedes targets), and reports duplicate ids and likely duplicate events across shards (same parent, state and year, values within 10%). Records with errors are left out and listed in `source/validation.json`. It writes `source/ledger.csv`, `source/sources.csv` (one row per source link), `source/exclusions.csv`, `source/validation.json` and `js/data.js`. With no valid research record, or with `--v1`, it converts the frozen version 1 release in `source/v1/` into the version 2 shape (confidence `v1_unverified`, Japanese names from `js/i18n.js`). The build is deterministic; it uses only the standard library.
+
+Note: once any research shard holds a valid record, a plain run switches the site to the research ledger. Use `--v1` until the research is complete.
+
+## Data downloads
+
+The site's **Download data** entry opens the download tab: CSV (records, states, sources, exclusions), Excel (README, records, states, sources, exclusions, codebook), Stata 118 (records, states, sources), a GeoPackage for QGIS, the codebook, the methodology and a ZIP of everything. This release holds the **67 version 1 records** converted to the version 2 format, research cutoff **2026-10-29**, with a counted total of **41,036 USD millions** across 41 states. See [CODEBOOK.md](data/CODEBOOK.md) for every variable.
+
+`scripts/export_dataset.py` reconciles `source/ledger.csv` with `js/data.js` (ids, values, counted flags, source counts, national and state totals), writes every format, reads each one back and checks counts and totals; any mismatch aborts. It needs `openpyxl`; `pandas` adds Stata and `geopandas` adds the GeoPackage (GeoJSON otherwise). Install them in a virtual environment and run the script with that interpreter. The ZIP includes both scripts and their inputs under `reproduction/`.
+
+The data compilation is licensed **CC BY 4.0**; source materials and trademarks retain their rights. Suggested citation: Agunias, E. (2026). *Japanese investment in U.S. states, 2014 to October 2026* [Data set]. https://edg-r.github.io/japan-us-investment-map/
 
 ## Credits
 
