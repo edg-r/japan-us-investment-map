@@ -20,7 +20,7 @@
    "sector_naics2": "44-45",
    "record_kind": "acquisition",
    "value_usd_m": 21000,
-   "value_basis": "transaction_equity",
+   "value_basis": "transaction_enterprise",
    "value_qualifier": "exact",
    "orig_currency": null,
    "orig_value_m": null,
@@ -32,16 +32,16 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2021-05-14",
-   "status_source": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-completes-acquisition-of-3-800-speedway-stores",
+   "status_source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001510295/4028f5fd-a3c7-45c7-875e-25e1e5450b3d.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029520000080/pressrlse.htm",
-     "title": "Marathon Petroleum Corp. Announces Agreement for $21 Billion Sale of Speedway (8-K Exhibit 99.1)",
-     "publisher": "Marathon Petroleum Corp. (SEC filing)",
+     "url": "https://s2.q4cdn.com/142437514/files/doc_news/MPC-Strategic-Release-vUpload.pdf",
+     "title": "Marathon Petroleum announces agreement to sell Speedway",
+     "publisher": "Marathon Petroleum",
      "date": "2020-08-02",
      "type": "primary",
      "supports": [
@@ -52,46 +52,65 @@
      "archived_url": null
     },
     {
-     "url": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-transforms-its-u-s-store-network-through-acquisition-of-speedway",
-     "title": "7-Eleven, Inc. Transforms its U.S. Store Network Through Acquisition of Speedway",
-     "publisher": "7-Eleven, Inc.",
-     "date": "2020-08-02",
-     "type": "primary",
-     "supports": [
-      "value",
-      "date",
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.csnews.com/marathon-petroleum-7-eleven-close-speedway-acquisition",
-     "title": "Marathon Petroleum, 7-Eleven Close Speedway Acquisition",
-     "publisher": "Convenience Store News",
-     "date": "2021-05-14",
+     "url": "https://www.axios.com/2020/08/03/marathon-speedway-7-eleven-gas-stations-sale",
+     "title": "Marathon to sell Speedway gas stations to 7-Eleven for $21 billion",
+     "publisher": "Axios",
+     "date": "2020-08-03",
      "type": "secondary",
      "supports": [
-      "status",
-      "location",
-      "value"
+      "value",
+      "date",
+      "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-completes-acquisition-of-3-800-speedway-stores",
-     "title": "7-Eleven, Inc. Completes Acquisition of 3,800 Speedway Stores",
-     "publisher": "7-Eleven, Inc.",
+     "url": "https://www.nrc.com/news/articles/683",
+     "title": "Gas Stations for Sale – Convenience Stores for Sale",
+     "publisher": "NRC Realty & Capital Advisors",
+     "date": "2021",
+     "type": "secondary",
+     "supports": [
+      "location",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001510295/4028f5fd-a3c7-45c7-875e-25e1e5450b3d.pdf",
+     "title": "Marathon Petroleum Form 8-K reporting closing",
+     "publisher": "Marathon Petroleum",
      "date": "2021-05-14",
      "type": "primary",
      "supports": [
-      "status"
+      "status",
+      "value",
+      "date"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2021/11/ftc-approves-final-order-requiring-divestitures-hundreds-retail-gas-diesel-fuel-stations-owned-7",
+     "title": "FTC Approves Final Order Requiring Divestitures of Retail Fuel Stations Owned by 7-Eleven",
+     "publisher": "Federal Trade Commission",
+     "date": "2021-11-10",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "All-cash purchase price of $21 billion for Speedway, headquartered in Enon, Ohio, with about 3,800 stores in 36 states. Credited to Ohio under the headquarters rule. The Federal Trade Commission required divestiture of 293 outlets after closing.",
-   "notes_ja": "オハイオ州エノンに本社を置き、36州で約3,800店舗を展開するスピードウェイを現金210億ドルで取得。本社所在地ルールによりオハイオ州に計上。クロージング後、連邦取引委員会（FTC）の要請により293店舗を売却。"
+   "notes": "All-cash purchase price of $21 billion for Speedway, headquartered in Enon, Ohio, with about 3,800 stores in 36 states. Credited to Ohio under the headquarters rule. The Federal Trade Commission initially required divestiture in 293 local markets after closing. The final order calls for 292 outlet divestitures.",
+   "notes_ja": "公表現金対価は210億ドル。スピードウェイはオハイオ州イーノンに本社を置き、36州で約3,800店舗を展開していた。本社所在地のオハイオ州に配分した。米連邦取引委員会は買収後、最終命令で292店舗の売却を求めた。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, date, parent. Added source evidence for status, value, date. Seller filing describes a transfer of business assets and liabilities. The final regulator order confirms 292 divestiture outlets, compared with the initial order covering 293 local markets."
+   }
   },
   {
    "id": "ca-renesas-idt-2018",
@@ -265,7 +284,13 @@
    ],
    "confidence": "high",
    "notes": "Version 1 id kept. Hitachi gave an equity value of $8.5 billion, an enterprise value of $9.5 billion and a total cost of $9.6 billion including repayment of debt; the equity value is recorded. GlobalLogic was headquartered in San Jose, California (Silicon Valley); most staff work outside the United States.",
-   "notes_ja": "バージョン1のIDを維持。日立は株式価値85億ドル、企業価値95億ドル、有利子負債返済を含む取得総額96億ドルと公表しており、株式価値を計上。グローバルロジックの本社はカリフォルニア州サンノゼ（シリコンバレー）で、従業員の大半は米国外に所在。"
+   "notes_ja": "バージョン1のIDを維持。日立は株式価値85億ドル、企業価値95億ドル、有利子負債返済を含む取得総額96億ドルと公表しており、株式価値を計上。グローバルロジックの本社はカリフォルニア州サンノゼ（シリコンバレー）で、従業員の大半は米国外に所在。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
+   }
   },
   {
    "id": "az-panasonic-blueyonder-stake-2020",
@@ -1223,7 +1248,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2019-01-28",
-   "status_source": "https://www2.jpx.co.jp/disc/26070/140120190124463047.pdf",
+   "status_source": "https://www.fujioil.co.jp/en/news/2019/__icsFiles/afieldfile/2019/01/29/20190129_en.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1266,23 +1291,41 @@
       "date",
       "parent"
      ],
+     "archived_url": "https://web.archive.org/web/20250428131935/https://www.foodbusinessnews.net/articles/12900-fuji-oil-holding-to-acquire-blommer-chocolate-co"
+    },
+    {
+     "url": "https://www.fujioil.co.jp/en/news/2019/__icsFiles/afieldfile/2019/01/29/20190129_en.pdf",
+     "title": "Notification of the Completion of Procedures for Acquisition of the Stock of Blommer Chocolate Company",
+     "publisher": "Fuji Oil Holdings",
+     "date": "2019-01-29",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
      "archived_url": null
     },
     {
-     "url": "https://marketscreener.com/quote/stock/FUJI-OIL-HOLDINGS-INC-6494697/news/Fuji-Oil-Holdings-Inc-completed-the-acquisition-of-Blommer-Chocolate-Company-from-the-Bloomer-famil-34445180",
-     "title": "Fuji Oil Holdings Inc. completed the acquisition of Blommer Chocolate Company",
-     "publisher": "MarketScreener",
-     "date": "2019-01-29",
-     "type": "secondary",
+     "url": "https://www.blommer.com/press_releases/20240322-Blommer-Announces-Chicago-Closure-Transformation-Plan.pdf",
+     "title": "Blommer Chocolate to Close Its Chicago Manufacturing Plant and Expand and Transform Other Facilities",
+     "publisher": "Blommer Chocolate",
+     "date": "2024-03-22",
+     "type": "primary",
      "supports": [
-      "status"
+      "location"
      ],
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "Reverse triangular merger for 100% of Blommer from the Blommer family at an enterprise value of $750 million (about ¥84.8 billion per Fuji Oil); the final price was adjusted for net debt at closing. Fuji Oil's disclosure gives the registered head office as 600 West Kinzie St., Chicago; some press places Blommer's corporate headquarters in East Greenville, Pennsylvania. Completed January 28, 2019 (U.S. time).",
-   "notes_ja": "ブロマー一族から逆三角合併により全株式を企業価値7億5,000万ドル（不二製油の開示では約848億円）で取得。最終価格はクロージング時の純有利子負債等で調整。不二製油の開示では本店所在地はシカゴ市600 West Kinzie St.だが、一部報道は本社機能をペンシルベニア州イーストグリーンビルとしている。2019年1月28日（米国時間）に完了。"
+   "confidence": "medium",
+   "notes": "Fuji Oil disclosed $750 million in enterprise value for 100% of Blommer, subject to net-debt adjustments. Its announcement gives a Chicago head office, and Blommer later identified Chicago as its corporate headquarters and East Greenville as a plant. The Real Deal reported a Pennsylvania headquarters. Fuji Oil confirms January 28, 2019 completion. The announced value remains on the enterprise basis because an announcement-date equity price was unavailable.",
+   "notes_ja": "不二製油グループ本社は、全株式取得の企業価値を7億5,000万ドルと公表した。純有利子負債による調整がある。買収発表では本社をシカゴとし、ブロマーも後にシカゴを本社、ペンシルベニア州イーストグリーンビルを工場と記載した。一部報道は本社をペンシルベニア州とした。2019年1月28日の買収完了は買い手が確認した。 発表時の株式取得額を確認できないため、公表された企業価値を用いた。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Added source evidence for status, parent. Added source evidence for location. Resolved source conflict in favor of the announcement address and target’s own headquarters description. The announced value remains on the enterprise basis because an announcement-date equity price was unavailable."
+   }
   },
   {
    "id": "sc-asahi-kasei-sage-2018",
@@ -1313,7 +1356,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2018-09-27",
-   "status_source": "http://web.archive.org/web/20181007134649/http://www.asahi-kasei.co.jp:80/asahi/en/news/2018/e180928.html",
+   "status_source": "https://www.asahi-kasei.com/news/2015-2021/2018/e180928",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1346,20 +1389,27 @@
      "archived_url": null
     },
     {
-     "url": "https://www.asahi-kasei.co.jp/asahi/en/news/2018/e180928.html",
+     "url": "https://www.asahi-kasei.com/news/2015-2021/2018/e180928",
      "title": "Asahi Kasei completes acquisition of Sage Automotive Interiors",
      "publisher": "Asahi Kasei",
      "date": "2018-09-28",
      "type": "primary",
      "supports": [
-      "status"
+      "status",
+      "parent"
      ],
-     "archived_url": "http://web.archive.org/web/20181007134649/http://www.asahi-kasei.co.jp:80/asahi/en/news/2018/e180928.html"
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Cash transaction price of about $700 million (¥79.1 billion as stated by Asahi Kasei) paid to Clearlake Sage Holdings; $1.06 billion including Sage's net interest-bearing debt. Sage is headquartered in Greenville, South Carolina. Completed September 27, 2018.",
-   "notes_ja": "クリアレイク・セージ・ホールディングスに対し現金約7億ドル（旭化成公表では791億円）を支払い。セージの純有利子負債を含む買収総額は10億6,000万ドル。本社はサウスカロライナ州グリーンビル。2018年9月27日に完了。"
+   "notes_ja": "クリアレイク・セージ・ホールディングスに対し現金約7億ドル（旭化成公表では791億円）を支払い。セージの純有利子負債を含む買収総額は10億6,000万ドル。本社はサウスカロライナ州グリーンビル。2018年9月27日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, parent."
+   }
   },
   {
    "id": "ct-fujifilm-xerox-2018",
@@ -1486,7 +1536,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2021-08-09",
-   "status_source": "https://about.att.com/story/2021/sony_funimation_global_group_completes_acquisition_crunchyroll_att.html",
+   "status_source": "https://www.sony.com/en/SonyInfo/IR/news/20210809_E.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1519,26 +1569,33 @@
      "archived_url": null
     },
     {
-     "url": "https://about.att.com/story/2021/sony_funimation_global_group_completes_acquisition_crunchyroll_att.html",
-     "title": "Sony's Funimation Global Group Completes Acquisition of Crunchyroll from AT&T",
-     "publisher": "AT&T",
+     "url": "https://www.sony.com/en/SonyInfo/IR/news/20210809_E.pdf",
+     "title": "Sony Pictures Entertainment Announces the Completion of Acquisition of Ellation Holdings, Inc.",
+     "publisher": "Sony Corporation",
      "date": "2021-08-09",
      "type": "primary",
      "supports": [
       "status",
-      "value"
+      "value",
+      "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Purchase of 100% of Ellation Holdings (Crunchyroll), headquartered in San Francisco, for $1.175 billion in cash, subject to adjustments. Buyer was Funimation Global Group, a joint venture of Sony Pictures Entertainment and Aniplex, both Sony subsidiaries. Completed August 9, 2021.",
-   "notes_ja": "サンフランシスコに本社を置くエレーション・ホールディングス（クランチロール）の全株式を現金11億7,500万ドル（調整前）で取得。買い手はソニー・ピクチャーズ エンタテインメントとアニプレックス（いずれもソニー子会社）の合弁会社ファニメーション・グローバル・グループ。2021年8月9日に完了。"
+   "notes_ja": "サンフランシスコに本社を置くエレーション・ホールディングス（クランチロール）の全株式を現金11億7,500万ドル（調整前）で取得。買い手はソニー・ピクチャーズ エンタテインメントとアニプレックス（いずれもソニー子会社）の合弁会社ファニメーション・グローバル・グループ。2021年8月9日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, value, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "ca-sony-insomniac-2019",
-   "parent_en": "Sony Group Corporation (then Sony Corporation)",
-   "parent_ja": "ソニーグループ株式会社",
+   "parent_en": "Sony Corporation",
+   "parent_ja": "ソニー株式会社",
    "investing_entity": "Sony Interactive Entertainment LLC",
    "target": "Insomniac Games, Inc.",
    "partners": null,
@@ -1564,16 +1621,16 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2019-11-15",
-   "status_source": "https://gamedeveloper.com/console/sony-s-2019-acquisition-of-insomniac-games-priced-at-229-million",
+   "status_source": "https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2019Q3.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/313838/000115752319001884/a52080982.htm",
-     "title": "Sony Form 6-K: Sony Interactive Entertainment to acquire Insomniac Games",
-     "publisher": "Sony Corporation (SEC filing)",
+     "url": "https://www.sony.com/en/SonyInfo/IR/news/20190820_E.pdf",
+     "title": "Sony Corporation Announces Signing of a Definitive Agreement for the Acquisition of Equity Interest in Insomniac Games",
+     "publisher": "Sony Corporation",
      "date": "2019-08-19",
      "type": "primary",
      "supports": [
@@ -1605,11 +1662,41 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2019Q3.pdf",
+     "title": "Quarterly Securities Report for the three months ended December 31, 2019",
+     "publisher": "Sony Corporation",
+     "date": "2020-02-04",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.federalreserve.gov/releases/h10/Hist/dat00_ja.htm",
+     "title": "H.10 Japanese yen historical daily quotes",
+     "publisher": "Federal Reserve Board",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "value"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Terms were undisclosed at announcement. Sony's later quarterly filing put the consideration at ¥24,895 million, mainly cash, which press converted to about $229 million; converted here at the H.10 rate on the announcement date. Insomniac is based in Burbank, California, with a studio in Durham, North Carolina. Closed about November 15, 2019.",
-   "notes_ja": "発表時は条件非開示。ソニーの後の四半期報告で取得対価は248億9,500万円（主に現金）とされ、報道では約2億2,900万ドルと換算された。本データでは発表日のH.10レートで換算。インソムニアックの本拠はカリフォルニア州バーバンクで、ノースカロライナ州ダーラムにもスタジオがある。2019年11月15日頃に完了。"
+   "notes": "Sony announced the purchase of all equity on August 19 and completed it on November 15, 2019. Sony later disclosed ¥24,895 million, mainly cash, and gave a convenience translation of $229 million. The recorded value uses ¥106.50 per dollar, the Federal Reserve noon rate on announcement.",
+   "notes_ja": "ソニーは8月19日に全株式の取得を発表し、2019年11月15日に買収を完了した。取得対価は248億9,500万円で、主に現金で支払った。ソニーの参考換算額は2億2,900万ドル。計上額は発表日の米連邦準備制度の正午レート（1ドル106.50円）で換算した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for date, location, parent. Added source evidence for value, status, parent. Added source evidence for . Used verified August 19 exchange rate and exact November 15 closing date. Used the parent name at announcement. The Federal Reserve source supports only the exchange-rate input to the recorded value."
+   }
   },
   {
    "id": "ca-sony-gsn-2019",
@@ -2161,7 +2248,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2020-03-27",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/1362988/000114036120007240/ex99_1.htm",
+   "status_source": "https://static.aircastle.com/docs/Aircastle%20Limited%20Completes%20Merger%20with%20Affiliates%20of%20Marubeni%20and%20Mizuho%20Leasing.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2179,7 +2266,7 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20191212221538/https://www.sec.gov/Archives/edgar/data/1362988/000110465919061158/tm1922181d1_ex99-1.htm"
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1362988/000114036120001358/nt10006646x4_defm14a.htm",
@@ -2192,7 +2279,7 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20260504185132/https://www.sec.gov/Archives/edgar/data/1362988/000114036120001358/nt10006646x4_defm14a.htm"
     },
     {
      "url": "https://aviationweek.com/air-transport/aircastle-8",
@@ -2205,15 +2292,28 @@
       "date",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20260520125135/https://aviationweek.com/air-transport/aircastle-8"
     },
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1362988/000114036120007240/ex99_1.htm",
-     "title": "Aircastle Limited Completes Merger with Affiliates of Marubeni and Mizuho Leasing (8-K Exhibit 99.1)",
-     "publisher": "Aircastle Limited (SEC filing)",
+     "url": "https://static.aircastle.com/docs/Aircastle%20Limited%20Completes%20Merger%20with%20Affiliates%20of%20Marubeni%20and%20Mizuho%20Leasing.pdf",
+     "title": "Aircastle Limited Completes Merger with Affiliates of Marubeni and Mizuho Leasing",
+     "publisher": "Aircastle",
      "date": "2020-03-27",
      "type": "primary",
      "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.marubeni.com/en/news/2021/info/00019.html",
+     "title": "Aircastle Closes $100 Million Revolving Credit Facility with Mizuho Marubeni Leasing Corporation",
+     "publisher": "Marubeni",
+     "date": "2021-11-24",
+     "type": "primary",
+     "supports": [
+      "parent",
       "status"
      ],
      "archived_url": null
@@ -2221,7 +2321,13 @@
    ],
    "confidence": "medium",
    "notes": "$32.00 per share in cash for Aircastle, a Bermuda company headquartered at 201 Tresser Boulevard, Stamford, Connecticut. Marubeni already held 21,605,347 of the 74,956,134 common shares outstanding (about 28.8%), so the recorded value is the price for the other 53,350,787 shares: 53,350,787 x $32.00 = about $1,707 million (per the proxy fee table; about $28 million more for performance share units is excluded). The whole-company equity value was about $2.4 billion, about $7.4 billion including assumed or refinanced debt. The buyer, MM Air, was controlled by Marubeni and Mizuho Leasing; the proxy puts total funds needed, including fees, at about $1.8 billion. Completed March 27, 2020.",
-   "notes_ja": "バミューダ籍で、コネチカット州スタンフォード（201 Tresser Boulevard）に本社を置くエアキャッスルを1株32.00ドルの現金で買収。丸紅は既に発行済普通株式74,956,134株のうち21,605,347株（約28.8%）を保有していたため、計上額は残る53,350,787株の対価とした。53,350,787株×32.00ドル＝約17億700万ドル（委任状説明書の手数料計算表による。業績連動型株式ユニット分の約2,800万ドルは除外）。会社全体の株式価値は約24億ドル、承継・借換債務を含めると約74億ドル。買収主体MMエアは丸紅とみずほリースが支配し、手数料を含む必要資金は約18億ドル。2020年3月27日に完了。"
+   "notes_ja": "バミューダ籍で、コネチカット州スタンフォード（201 Tresser Boulevard）に本社を置くエアキャッスルを1株32.00ドルの現金で買収。丸紅は既に発行済普通株式74,956,134株のうち21,605,347株（約28.8%）を保有していたため、計上額は残る53,350,787株の対価とした。53,350,787株×32.00ドル＝約17億700万ドル（委任状説明書の手数料計算表による。業績連動型株式ユニット分の約2,800万ドルは除外）。会社全体の株式価値は約24億ドル、承継・借換債務を含めると約74億ドル。買収主体MMエアは丸紅とみずほリースが支配し、手数料を含む必要資金は約18億ドル。2020年3月27日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, parent. Added source evidence for parent, status. Could not independently reopen two sources tagged for the recorded value. 3 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "ca-mitsubishi-hc-cai-2021",
@@ -2252,7 +2358,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2021-11-22",
-   "status_source": "https://www.marketscreener.com/quote/stock/CAI-INTERNATIONAL-INC-50469/news/Mitsubishi-HC-Capital-Inc-completed-the-acquisition-of-CAI-International-Inc--37114436/",
+   "status_source": "https://www.mitsubishi-hc-capital.com/investors/library/pressrelease/pdf/2021112401.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2270,7 +2376,7 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20260207083300/https://www.sec.gov/Archives/edgar/data/1388430/000114036121021566/brhc10026007_ex99-1.htm"
     },
     {
      "url": "https://gcaptain.com/mitsubishi-hc-capital-pays-premium-to-acquire-container-leasing-giant-cai-international",
@@ -2285,20 +2391,41 @@
      "archived_url": null
     },
     {
-     "url": "https://www.marketscreener.com/quote/stock/CAI-INTERNATIONAL-INC-50469/news/Mitsubishi-HC-Capital-Inc-completed-the-acquisition-of-CAI-International-Inc--37114436/",
-     "title": "Mitsubishi HC Capital Inc. completed the acquisition of CAI International, Inc.",
-     "publisher": "MarketScreener",
-     "date": "2021-11-22",
-     "type": "secondary",
+     "url": "https://www.mitsubishi-hc-capital.com/investors/library/pressrelease/pdf/2021112401.pdf",
+     "title": "CAI社の買収完了に関するお知らせ",
+     "publisher": "Mitsubishi HC Capital",
+     "date": "2021-11-24",
+     "type": "primary",
      "supports": [
-      "status"
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.mitsubishi-hc-capital.com/investors/library/pressrelease/pdf/2021061801.pdf",
+     "title": "米国の大手海上コンテナリース企業CAI社の買収に関するお知らせ",
+     "publisher": "Mitsubishi HC Capital",
+     "date": "2021-06-18",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "location",
+      "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "All-cash acquisition at $56.00 per common share (preferred shares at $25.00 plus accrued dividends), a total equity value of about $1.1 billion; one data service gives about $980 million for the common equity. CAI was headquartered in San Francisco. Completed November 22, 2021.",
-   "notes_ja": "普通株1株56.00ドル（優先株は25.00ドルに経過配当を加算）の現金買収で、株式価値総額は約11億ドル（普通株部分を約9億8,000万ドルとするデータもある）。CAIの本社はサンフランシスコ。2021年11月22日に完了。"
+   "notes_ja": "普通株1株56.00ドル（優先株は25.00ドルに経過配当を加算）の現金買収で、株式価値総額は約11億ドル（普通株部分を約9億8,000万ドルとするデータもある）。CAIの本社はサンフランシスコ。2021年11月22日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, parent. Added source evidence for date, value, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "ca-toyota-woven-lyft-level5-2021",
@@ -2308,10 +2435,10 @@
    "target": "Lyft, Inc. Level 5 self-driving division",
    "partners": null,
    "state_code": "CA",
-   "city": null,
-   "lat": 36.7783,
-   "lon": -119.4179,
-   "geo_precision": "state",
+   "city": "Palo Alto",
+   "lat": 37.4419,
+   "lon": -122.143,
+   "geo_precision": "city",
    "project_en": "Acquisition of Lyft's Level 5 self-driving division",
    "project_ja": "リフトの自動運転部門「レベル5」の買収",
    "sector_naics2": "54",
@@ -2336,27 +2463,29 @@
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950921000020/pressrelease42621.htm",
-     "title": "Lyft to sell self-driving unit to Woven Planet (8-K press release)",
-     "publisher": "Lyft, Inc. (SEC filing)",
+     "url": "https://investor.lyft.com/financials/sec-filings/content/0001759509-21-000020/pressrelease42621.htm",
+     "title": "Lyft to sell self-driving unit to Woven Planet",
+     "publisher": "Lyft",
      "date": "2021-04-26",
      "type": "primary",
      "supports": [
-      "value",
       "date",
+      "value",
       "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://www.freightwaves.com/news/toyota-subsidiary-to-acquire-lyfts-self-driving-vehicle-division",
-     "title": "Toyota subsidiary to acquire Lyft's self-driving vehicle division",
-     "publisher": "FreightWaves",
-     "date": "2021-04-27",
+     "url": "https://techcrunch.com/2021/04/26/lyft-sells-self-driving-unit-to-toyotas-woven-planet-for-550m/",
+     "title": "Lyft sells self-driving unit to Toyota’s Woven Planet for $550M",
+     "publisher": "TechCrunch",
+     "date": "2021-04-26",
      "type": "secondary",
      "supports": [
+      "date",
       "value",
-      "date"
+      "parent",
+      "location"
      ],
      "archived_url": null
     },
@@ -2374,8 +2503,15 @@
     }
    ],
    "confidence": "high",
-   "notes": "About $550 million in cash: $200 million upfront and $350 million paid over five years (a fixed deferred payment, so it is included), plus commercial agreements. Level 5 had about 300 staff in Silicon Valley and London; the opened sources do not name the city, so the record is placed at state level in California. Closed July 20, 2021 after CFIUS review.",
-   "notes_ja": "現金約5億5,000万ドル（前払い2億ドル、5年間で3億5,000万ドル。確定した後払いのため計上額に含む）と商業契約。レベル5はシリコンバレーとロンドンに約300人の人員を擁していたが、確認した資料に市名の記載がないため、カリフォルニア州の州レベルで位置付けた。CFIUSの審査を経て2021年7月20日に完了。"
+   "notes": "Lyft disclosed about $550 million in cash, including $200 million payable at closing and $350 million in fixed deferred payments. Level 5 had staff in California and London. The California base in Palo Alto is used for headquarters allocation. Toyota announced completion on July 20, 2021.",
+   "notes_ja": "リフトの公表額は約5億5,000万ドルで、買収完了時に支払う現金2億ドルと固定の後払い3億5,000万ドルを含む。レベル5はカリフォルニア州とロンドンに人員を配置していた。本社所在地による配分では、カリフォルニア州パロアルトの拠点を用いた。トヨタは2021年7月20日に買収完了を発表した。",
+   "city_ja": "パロアルト",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for date, value, parent. Added source evidence for date, value, parent, location. Identified the target business headquarters city. Used the California operating base of the sold division for allocation."
+   }
   },
   {
    "id": "mo-olympus-veran-2020",
@@ -2462,7 +2598,7 @@
       "value",
       "date"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20241209060306/https://www.mddionline.com/business/olympus-to-acquire-veran-medical-for-up-to-340m"
     },
     {
      "url": "https://www.fdanews.com/articles/200682-olympus-finalizes-acquisition-of-veran-medical",
@@ -2491,7 +2627,13 @@
    ],
    "confidence": "high",
    "notes": "Olympus agreed to pay $300 million upfront for privately held Veran Medical Technologies, headquartered in St. Louis, Missouri, with a further $40 million tied to an undisclosed milestone: up to USD 340 million including milestones. The recorded value is the upfront payment. Olympus's December 4, 2020 timely disclosure gave the acquisition price as about ¥31.2 billion, consistent with $300 million (the disclosure PDF on the exchange site could not be opened; the figure is taken from a summary of it). Olympus announced completion on December 30, 2020.",
-   "notes_ja": "オリンパスはミズーリ州セントルイスに本社を置く非上場のベラン・メディカル・テクノロジーズを一時金3億ドルで取得し、非開示のマイルストン達成時にさらに4,000万ドルを支払う（マイルストンを含め最大3億4,000万ドル）。計上額は一時金。2020年12月4日の適時開示では取得価額を約312億円としており、3億ドルと整合する（取引所サイトの開示PDFは開けず、その要約記事から確認）。2020年12月30日に買収完了を公表。"
+   "notes_ja": "オリンパスはミズーリ州セントルイスに本社を置く非上場のベラン・メディカル・テクノロジーズを一時金3億ドルで取得し、非開示のマイルストン達成時にさらに4,000万ドルを支払う（マイルストンを含め最大3億4,000万ドル）。計上額は一時金。2020年12月4日の適時開示では取得価額を約312億円としており、3億ドルと整合する（取引所サイトの開示PDFは開けず、その要約記事から確認）。2020年12月30日に買収完了を公表。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Retained the record’s existing evidence caveat."
+   }
   },
   {
    "id": "or-jsr-inpria-2021",
@@ -2506,7 +2648,7 @@
    "lon": -123.262,
    "geo_precision": "city",
    "project_en": "Acquisition of the remaining 79% of Inpria (EUV metal-oxide photoresists)",
-   "project_ja": "EUV用メタルオキサイドレジストのインプリア社株式残り79%の取得",
+   "project_ja": "インプリアの株式78.7％を追加取得し完全子会社化",
    "sector_naics2": "32",
    "record_kind": "acquisition",
    "value_usd_m": 421,
@@ -2522,7 +2664,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2021-10-29",
-   "status_source": "https://www.businesswire.com/news/home/20211111005734/en/JSR-Closes-Deal-to-Acquire-EUV-Pioneer-Inpria-Corporation",
+   "status_source": "https://www2.jpx.co.jp/disc/41850/140120211029420932.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2535,7 +2677,6 @@
      "date": "2021-09-17",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "parent",
       "location"
@@ -2550,7 +2691,6 @@
      "date": "2021-09",
      "type": "secondary",
      "supports": [
-      "value",
       "date"
      ],
      "archived_url": null
@@ -2562,27 +2702,35 @@
      "date": "2021-09-22",
      "type": "secondary",
      "supports": [
-      "value",
       "parent"
      ],
      "archived_url": null,
      "language": "ja"
     },
     {
-     "url": "https://www.businesswire.com/news/home/20211111005734/en/JSR-Closes-Deal-to-Acquire-EUV-Pioneer-Inpria-Corporation",
-     "title": "JSR Closes Deal to Acquire EUV Pioneer Inpria Corporation",
-     "publisher": "JSR / Inpria (Business Wire)",
-     "date": "2021-11-11",
+     "url": "https://www2.jpx.co.jp/disc/41850/140120211029420932.pdf",
+     "title": "（開示事項の経過）Inpria Corporation の株式取得（子会社化）に関するお知らせ",
+     "publisher": "JSR",
+     "date": "2021-10-29",
      "type": "primary",
      "supports": [
-      "status"
+      "status",
+      "value",
+      "location",
+      "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "JSR held 21% from 2017 and 2020 venture rounds and agreed to buy the remaining 79%, valuing Inpria (Corvallis, Oregon) at a business value of $514 million. JSR's completion notice gives the acquisition price as about $421 million, which is recorded as the price for the 79% acquired in this event (buyout rule). Completed October 29, 2021.",
-   "notes_ja": "JSRは2017年・2020年の出資で21%を保有しており、残る79%を取得することで合意。インプリア（オレゴン州コーバリス）の事業価値は5億1,400万ドル。JSRの完了通知に記載の取得価額約4億2,100万ドルを、今回取得した79%の対価として計上（残余株式取得の規則）。2021年10月29日に完了。"
+   "notes": "JSR already held 21.3% of Inpria and acquired the remaining 78.7% on October 29, 2021. The announced $514 million was business value. Only JSR’s closing disclosure supports the approximately $421 million paid for the additional stake.",
+   "notes_ja": "JSRはインプリアの株式21.3％を保有しており、2021年10月29日に残り78.7％を取得した。発表時の5億1,400万ドルは事業価値を示す。追加取得の対価約4億2,100万ドルは、JSRの買収完了時の開示で確認できる。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, value, location, parent. Clarified the exact voting stake acquired and the single-source price. Could not independently reopen two sources tagged for the recorded value."
+   }
   },
   {
    "id": "tx-santen-eyevance-2020",
@@ -2660,7 +2808,13 @@
    ],
    "confidence": "high",
    "notes": "All-cash purchase price of $225 million for Fort Worth, Texas-based Eyevance; closed at signing on September 17, 2020. Two pipeline products were carved out of the sale.",
-   "notes_ja": "テキサス州フォートワースのアイバンスを現金2億2,500万ドルで取得し、2020年9月17日の契約締結と同時に完了。開発品2品目は譲渡対象から除外。"
+   "notes_ja": "テキサス州フォートワースのアイバンスを現金2億2,500万ドルで取得し、2020年9月17日の契約締結と同時に完了。開発品2品目は譲渡対象から除外。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
+   }
   },
   {
    "id": "ca-bridgestone-azuga-2021",
@@ -2738,7 +2892,13 @@
    ],
    "confidence": "medium",
    "notes": "Purchase of Azuga Holdings from Sumeru Equity Partners, Danlaw and other shareholders for $391 million (reported by trade press). Azuga is headquartered in Fremont, California. Completed September 7, 2021.",
-   "notes_ja": "スメル・エクイティ・パートナーズ、ダンロー等の株主からアズーガ・ホールディングスを3億9,100万ドル（業界紙報道）で取得。本社はカリフォルニア州フリーモント。2021年9月7日に完了。"
+   "notes_ja": "スメル・エクイティ・パートナーズ、ダンロー等の株主からアズーガ・ホールディングスを3億9,100万ドル（業界紙報道）で取得。本社はカリフォルニア州フリーモント。2021年9月7日に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "ca-astellas-xyphos-2019",
@@ -2863,23 +3023,24 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2018-12-13",
-   "status_source": "https://www.astellas.com/system/files/news/2018-12/181214_1_Eg.pdf",
+   "status_source": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/full-year-and-4q-fy2018-financial-results-en.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.astellas.com/system/files/news/2018-12/181214_1_Eg.pdf",
+     "url": "https://www.astellas.com/en/system/files/news/2018-12/181214_1_Eg.pdf",
      "title": "Astellas Acquires Potenza Therapeutics",
-     "publisher": "Astellas Pharma",
+     "publisher": "Astellas",
      "date": "2018-12-14",
      "type": "primary",
      "supports": [
       "value",
       "date",
-      "parent",
-      "status"
+      "location",
+      "status",
+      "parent"
      ],
      "archived_url": null
     },
@@ -2905,86 +3066,29 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/documents/financial-results/full-year-and-4q-fy2018-financial-results-en.pdf",
+     "title": "Astellas FY2018 Consolidated Financial Results",
+     "publisher": "Astellas",
+     "date": "2019-04-25",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Astellas exercised its 2015 option and closed the purchase on December 13, 2018 (U.S. Eastern time), paying $164.6 million upfront; further payments of up to $240.1 million depend on clinical progress . Only the upfront payment is recorded. The deal is worth up to USD 404.7 million including milestones. Potenza was based in Cambridge, Massachusetts.",
-   "notes_ja": "2015年に取得したオプションを行使し、2018年12月13日（米国東部時間）に買収を完了。一時金1億6,460万ドルを支払い、臨床開発の進捗に応じて最大2億4,010万ドルを追加。一時金のみを計上。マイルストンを含めた総額は最大4億470万ドル。ポテンザの所在地はマサチューセッツ州ケンブリッジ。"
-  },
-  {
-   "id": "wa-astellas-universal-cells-2018",
-   "parent_en": "Astellas Pharma Inc.",
-   "parent_ja": "アステラス製薬株式会社",
-   "investing_entity": "Astellas Pharma Inc.",
-   "target": "Universal Cells, Inc.",
-   "partners": null,
-   "state_code": "WA",
-   "city": "Seattle",
-   "lat": 47.6062,
-   "lon": -122.3321,
-   "geo_precision": "city",
-   "project_en": "Acquisition of Universal Cells (gene-edited donor stem cells)",
-   "project_ja": "ユニバーサルドナー細胞技術を持つユニバーサル・セルズの買収",
-   "sector_naics2": "54",
-   "record_kind": "acquisition",
-   "value_usd_m": null,
-   "value_basis": "undisclosed",
-   "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
-   "jp_share_pct": 100,
-   "jp_value_usd_m": null,
-   "announce_date": "2018-02-13",
-   "date_precision": "day",
-   "status": "closed_deal",
-   "status_date": "2018-02-13",
-   "status_source": "https://www.biospace.com/astellas-acquires-universal-cells-inc",
-   "jobs_announced": null,
-   "supersedes": null,
-   "allocation_rule": "target_hq",
-   "below_threshold": 0,
-   "sources": [
-    {
-     "url": "https://www.biospace.com/astellas-acquires-universal-cells-inc",
-     "title": "Astellas Acquires Universal Cells, Inc. (PR Newswire release)",
-     "publisher": "Astellas Pharma (via BioSpace)",
-     "date": "2018-02-13",
-     "type": "primary",
-     "supports": [
-      "date",
-      "parent",
-      "location"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.fiercebiotech.com/biotech/astellas-pledges-102-5m-for-universal-donor-cell-company",
-     "title": "Astellas pledges $102.5M for universal donor cell company",
-     "publisher": "Fierce Biotech",
-     "date": "2018-02",
-     "type": "secondary",
-     "supports": [
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.geekwire.com/2018/astellas-pharma-buying-universal-cells-102m-seattles-third-biotech-acquisition-month/",
-     "title": "Astellas Pharma buying Universal Cells for $102M",
-     "publisher": "GeekWire",
-     "date": "2018-02",
-     "type": "secondary",
-     "supports": [
-      "location"
-     ],
-     "archived_url": null
-    }
-   ],
-   "confidence": "medium",
-   "notes": "Astellas acquired 100% of Seattle-based Universal Cells for an undisclosed upfront payment plus clinical milestones. The upfront amount is not disclosed in the announcement or in the trade coverage opened, so value_basis is undisclosed and the event may fall under the $50 million threshold in cash actually paid. Astellas said the effect on its fiscal 2017 results would be immaterial. The deal is worth up to USD 102.5 million including milestones.",
-   "notes_ja": "アステラスはシアトルのユニバーサル・セルズの全株式を、非開示の一時金と臨床マイルストンで取得。一時金は発表資料・確認した業界報道のいずれにも記載がないため価額は非開示扱いとし、実際の支払額は5,000万ドル基準を下回る可能性がある。アステラスは2017年度業績への影響は軽微としている。取引総額は一時金とマイルストンを含め最大1億250万ドル。"
+   "notes_ja": "2015年に取得したオプションを行使し、2018年12月13日（米国東部時間）に買収を完了。一時金1億6,460万ドルを支払い、臨床開発の進捗に応じて最大2億4,010万ドルを追加。一時金のみを計上。マイルストンを含めた総額は最大4億470万ドル。ポテンザの所在地はマサチューセッツ州ケンブリッジ。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, parent. Added source evidence for value, date, location, status, parent. 1 listed source link(s) remained inaccessible or did not return substantive content. Retained the December 14 first public dateline and the December 13 legal acquisition date."
+   }
   },
   {
    "id": "ca-astellas-iota-2020",
@@ -3015,7 +3119,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2020-10-29",
-   "status_source": "https://www.astellas.com/system/files/news/2023-04/20201030_en_1_1.pdf",
+   "status_source": "https://www.astellas.com/us/system/files/news/2020-10/20201030_en_1.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3035,14 +3139,16 @@
      "archived_url": null
     },
     {
-     "url": "https://www.astellas.com/system/files/news/2023-04/20201030_en_1_1.pdf",
+     "url": "https://www.astellas.com/us/system/files/news/2020-10/20201030_en_1.pdf",
      "title": "Astellas Completes Acquisition of iota Biosciences",
-     "publisher": "Astellas Pharma",
+     "publisher": "Astellas",
      "date": "2020-10-30",
      "type": "primary",
      "supports": [
       "value",
-      "status"
+      "status",
+      "location",
+      "parent"
      ],
      "archived_url": null
     },
@@ -3056,12 +3162,18 @@
       "value",
       "date"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20201020060607/https://www.bioworld.com/articles/499024-astellas-betting-up-to-429m-on-bioelectronics-startup-iota-biosciences"
     }
    ],
    "confidence": "medium",
    "notes": "About $127.5 million at closing for the equity Astellas did not already hold in Berkeley, California-based iota, plus up to $176.5 million in milestones and a separate $125 million five-year operating commitment (both excluded). The deal is worth up to USD 304 million including milestones. Astellas's prior stake size is not stated in the opened sources. Completed October 29, 2020 (U.S. Pacific time).",
-   "notes_ja": "カリフォルニア州バークレーのイオタについて、アステラスが未保有の持分をクロージング時に約1億2,750万ドルで取得。最大1億7,650万ドルのマイルストンと5年間で1億2,500万ドルの事業資金拠出は除外。マイルストンを含めた総額は最大3億400万ドル。既存の持分比率は確認した資料に記載がない。2020年10月29日（米国太平洋時間）に完了。"
+   "notes_ja": "カリフォルニア州バークレーのイオタについて、アステラスが未保有の持分をクロージング時に約1億2,750万ドルで取得。最大1億7,650万ドルのマイルストンと5年間で1億2,500万ドルの事業資金拠出は除外。マイルストンを含めた総額は最大3億400万ドル。既存の持分比率は確認した資料に記載がない。2020年10月29日（米国太平洋時間）に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, status, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "wa-sekisui-aim-2019",
@@ -3307,94 +3419,6 @@
    }
   },
   {
-   "id": "ca-kurita-avista-2019",
-   "parent_en": "Kurita Water Industries Ltd.",
-   "parent_ja": "栗田工業株式会社",
-   "investing_entity": "Kurita America Holdings Inc.; Kurita Europe GmbH",
-   "target": "Avista Technologies, Inc. and Avista Technologies (UK) Ltd.",
-   "partners": null,
-   "state_code": "CA",
-   "city": "San Marcos",
-   "lat": 33.1434,
-   "lon": -117.1661,
-   "geo_precision": "city",
-   "project_en": "Acquisition of Avista Technologies (membrane water-treatment chemicals)",
-   "project_ja": "RO膜用水処理薬品メーカー、アビスタ・テクノロジーズの買収",
-   "sector_naics2": "32",
-   "record_kind": "acquisition",
-   "value_usd_m": 81.8,
-   "value_basis": "transaction_equity",
-   "value_qualifier": "exact",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
-   "jp_share_pct": 100,
-   "jp_value_usd_m": 81.8,
-   "announce_date": "2019-05-13",
-   "date_precision": "day",
-   "status": "closed_deal",
-   "status_date": "2019-05-15",
-   "status_source": "https://www.kurita.co.jp/english/aboutus/press190516.html",
-   "jobs_announced": null,
-   "supersedes": null,
-   "allocation_rule": "target_hq",
-   "below_threshold": 0,
-   "sources": [
-    {
-     "url": "https://www.kurita.co.jp/english/aboutus/press190513.html",
-     "title": "Kurita to acquire Avista Technologies, Inc. and Avista Technologies (UK) Ltd.",
-     "publisher": "Kurita Water Industries",
-     "date": "2019-05-13",
-     "type": "primary",
-     "supports": [
-      "value",
-      "date",
-      "parent"
-     ],
-     "archived_url": "http://web.archive.org/web/20220704022928/https://www.kurita.co.jp/english/aboutus/press190513.html"
-    },
-    {
-     "url": "https://www.waterworld.com/drinking-water-treatment/article/14033414/kurita-water-industries-ltd-acquires-avista-technologies-inc-and-avista-technologies-uk-ltd",
-     "title": "Kurita Water Industries Ltd. acquires Avista Technologies Inc. and Avista Technologies UK Ltd.",
-     "publisher": "WaterWorld",
-     "date": "2019-05",
-     "type": "secondary",
-     "supports": [
-      "location",
-      "date"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://chemanager-online.com/en/news/japans-kurita-buys-us-uk-water-treatment-company",
-     "title": "Japan's Kurita Buys US/UK Water Treatment Company",
-     "publisher": "CHEManager",
-     "date": "2019-05-16",
-     "type": "secondary",
-     "supports": [
-      "value",
-      "location"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.kurita.co.jp/english/aboutus/press190516.html",
-     "title": "Completion of acquisition of Avista Technologies",
-     "publisher": "Kurita Water Industries",
-     "date": "2019-05-16",
-     "type": "primary",
-     "supports": [
-      "status"
-     ],
-     "archived_url": "http://web.archive.org/web/20241011092935/https://www.kurita.co.jp/english/aboutus/press190516.html"
-    }
-   ],
-   "confidence": "medium",
-   "notes": "$81.8 million (about ¥9.2 billion as stated by Kurita) for 100% of Avista Technologies, headquartered in San Marcos, California, and its UK affiliate; no split was disclosed, so the whole value is credited to California. Completed May 15, 2019 (Pacific time). Kurita's releases were read through search excerpts and Wayback Machine copies.",
-   "notes_ja": "カリフォルニア州サンマルコスに本社を置くアビスタ・テクノロジーズとその英国関連会社の全株式を8,180万ドル（栗田工業公表では約92億円）で取得。内訳非開示のため全額をカリフォルニア州に計上。2019年5月15日（太平洋時間）に完了。栗田工業の発表は検索抜粋およびWayback Machineの保存版で確認。"
-  },
-  {
    "id": "mn-yanmar-asv-2019",
    "parent_en": "Yanmar Holdings Co., Ltd.",
    "parent_ja": "ヤンマーホールディングス株式会社",
@@ -3423,7 +3447,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2019-09-11",
-   "status_source": "https://www.yanmar.com/global/news/2019/09/11/60561.html",
+   "status_source": "https://www.yanmar.com/jp/construction/news/2019/09/12/60402.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3452,17 +3476,31 @@
       "value",
       "location"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20190708093217/https://www.equipmentworld.com/yanmar-buys-asv-for-70-7-million-will-bolster-product-lineup-with-virtually-no-overlap-in-distribution-networks/"
     },
     {
-     "url": "https://www.yanmar.com/global/news/2019/09/11/60561.html",
-     "title": "Yanmar Completes Acquisition of North American Loader Manufacturer ASV Holdings",
+     "url": "https://www.yanmar.com/jp/construction/news/2019/09/12/60402.html",
+     "title": "米国建機メーカー「ASV」社買収完了のお知らせ",
      "publisher": "Yanmar",
-     "date": "2019-09-11",
+     "date": "2019-09-12",
      "type": "primary",
      "supports": [
       "status",
       "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.yanmar.com/eu/news/2019/06/27/56700.html",
+     "title": "Yanmar to Acquire North American Loader Manufacturer ASV Holdings",
+     "publisher": "Yanmar",
+     "date": "2019-06-27",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "parent",
       "location"
      ],
      "archived_url": null
@@ -3470,7 +3508,13 @@
    ],
    "confidence": "high",
    "notes": "Statutory merger at $7.05 per share in cash, total consideration $70.7 million, for ASV of Grand Rapids, Minnesota. Completed September 2019.",
-   "notes_ja": "ミネソタ州グランドラピッズのASVを1株7.05ドルの現金による合併で取得（対価総額7,070万ドル）。2019年9月に完了。"
+   "notes_ja": "ミネソタ州グランドラピッズのASVを1株7.05ドルの現金による合併で取得（対価総額7,070万ドル）。2019年9月に完了。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, value, parent. Added source evidence for date, value, parent, location. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "nv-angel-gaming-partners-2018",
@@ -3603,93 +3647,6 @@
     "result": "corrected",
     "changes": "Corrected the municipality from Las Vegas to North Las Vegas and verified the Japanese parent name on its own website."
    }
-  },
-  {
-   "id": "ca-takeda-maverick-2021",
-   "parent_en": "Takeda Pharmaceutical Company Limited",
-   "parent_ja": "武田薬品工業株式会社",
-   "investing_entity": "Takeda Pharmaceutical Company Limited",
-   "target": "Maverick Therapeutics, Inc.",
-   "partners": null,
-   "state_code": "CA",
-   "city": "Brisbane",
-   "lat": 37.6808,
-   "lon": -122.3999,
-   "geo_precision": "city",
-   "project_en": "Acquisition of Maverick Therapeutics (T-cell engagers) through option exercise",
-   "project_ja": "オプション行使によるT細胞エンゲージャー開発企業マーベリック・セラピューティクスの買収",
-   "sector_naics2": "54",
-   "record_kind": "acquisition",
-   "value_usd_m": null,
-   "value_basis": "undisclosed",
-   "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
-   "jp_share_pct": 100,
-   "jp_value_usd_m": null,
-   "announce_date": "2021-03-09",
-   "date_precision": "day",
-   "status": "closed_deal",
-   "status_date": "2021-04",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000107/tak-20220331.htm",
-   "jobs_announced": null,
-   "supersedes": null,
-   "allocation_rule": "target_hq",
-   "below_threshold": 0,
-   "sources": [
-    {
-     "url": "https://www.takeda.com/newsroom/newsreleases/2021/takeda-to-acquire-maverick-therapeutics-to-advance-t-cell-engager-therapies-for-solid-tumors-and-expand-novel-immuno-oncology-portfolio/",
-     "title": "Takeda to Acquire Maverick Therapeutics to Advance T-Cell Engager Therapies for Solid Tumors",
-     "publisher": "Takeda Pharmaceutical",
-     "date": "2021-03-09",
-     "type": "primary",
-     "supports": [
-      "date",
-      "location",
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.statnews.com/2021/03/09/as-takeda-buys-maverick-for-up-to-525-million-rd-chief-promises-an-inflection-year/",
-     "title": "As Takeda buys Maverick for up to $525 million, R&D chief promises an inflection year",
-     "publisher": "STAT",
-     "date": "2021-03-09",
-     "type": "secondary",
-     "supports": [
-      "date"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.biopharmadive.com/news/takeda-maverick-cancer-antibody-drug-deal/596359/",
-     "title": "Takeda to buy out Maverick",
-     "publisher": "BioPharma Dive",
-     "date": "2021-03",
-     "type": "secondary",
-     "supports": [
-      "parent"
-     ],
-     "archived_url": null
-    },
-    {
-     "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000107/tak-20220331.htm",
-     "title": "Takeda Pharmaceutical Form 20-F for the fiscal year ended March 31, 2022",
-     "publisher": "Takeda Pharmaceutical Company Limited (SEC filing)",
-     "date": "2022-06-29",
-     "type": "primary",
-     "supports": [
-      "status",
-      "parent"
-     ],
-     "archived_url": null
-    }
-   ],
-   "confidence": "medium",
-   "notes": "Takeda, which held an equity stake from a 2017 collaboration, exercised its option to buy Brisbane, California-based Maverick for a pre-negotiated upfront payment plus development and regulatory milestones, subject to adjustment for Takeda's existing stake and Maverick's debt. Neither the announcement, the trade coverage nor Takeda's fiscal 2021 Form 20-F discloses the upfront amount, so value_basis is undisclosed. The 20-F dates the acquisition to April 2021. The deal is worth up to USD 525 million including milestones.",
-   "notes_ja": "2017年の提携で株式を保有していた武田薬品が、カリフォルニア州ブリスベンのマーベリックを事前合意の一時金と開発・承認マイルストンで取得するオプションを行使（武田の既存持分とマーベリックの債務で調整）。発表資料、業界報道、武田の2021年度Form 20-Fのいずれにも一時金の記載がないため価額は非開示扱い。20-Fでは取得を2021年4月としている。取引総額はマイルストンを含め最大5億2,500万ドル。"
   },
   {
    "id": "ny-uzabase-quartz-2018",
@@ -3891,15 +3848,15 @@
    "target": "Advanced Fresh Concepts Corp.",
    "partners": null,
    "state_code": "CA",
-   "city": null,
-   "lat": 36.7783,
-   "lon": -119.4179,
-   "geo_precision": "state",
+   "city": "Rancho Dominguez",
+   "lat": 33.8675,
+   "lon": -118.2237,
+   "geo_precision": "city",
    "project_en": "Acquisition of Advanced Fresh Concepts (supermarket sushi franchisor)",
    "project_ja": "スーパーマーケット内持ち帰りずし店のフランチャイザー、アドバンスト・フレッシュ・コンセプツの買収",
    "sector_naics2": "72",
    "record_kind": "acquisition",
-   "value_usd_m": 257,
+   "value_usd_m": 257.1,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -3907,12 +3864,12 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 257,
+   "jp_value_usd_m": 257.1,
    "announce_date": "2018-10-16",
    "date_precision": "day",
    "status": "closed_deal",
-   "status_date": "2019-02-05",
-   "status_source": "https://www2.jpx.co.jp/disc/75500/140120190205470032.pdf",
+   "status_date": "2018-11-16",
+   "status_source": "https://www.zensho.co.jp/jp/ir/resource/pdf/37.4Q.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -3953,7 +3910,7 @@
       "value",
       "date"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20260607143334/https://www.dlapiper.com/en-gl/news/2018/11/dla-piper-advises-zensho-holdings"
     },
     {
      "url": "https://www2.jpx.co.jp/disc/75500/140120190205470032.pdf",
@@ -3967,11 +3924,56 @@
      ],
      "archived_url": null,
      "language": "ja"
+    },
+    {
+     "url": "https://afcsushi.com/about-afc/",
+     "title": "About AFC: company history",
+     "publisher": "AFC Sushi",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "location",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.zensho.co.jp/jp/ir/resource/pdf/18.11.7.zensho.all.pdf",
+     "title": "ゼンショーホールディングス 2019年3月期 第2四半期決算説明会資料",
+     "publisher": "Zensho Holdings",
+     "date": "2018-11-07",
+     "type": "primary",
+     "supports": [
+      "date",
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.zensho.co.jp/jp/ir/resource/pdf/37.4Q.pdf",
+     "title": "ゼンショーホールディングス 第37期有価証券報告書",
+     "publisher": "Zensho Holdings",
+     "date": "2019-06",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Purchase of all shares of Advanced Fresh Concepts, a California franchisor of more than 4,000 supermarket sushi counters in the United States, Canada and Australia, for $257 million per both parties' counsel (Japanese press gave about ¥28.8 billion). The headquarters city is not stated in the opened sources, so the record is placed at state level. Zensho's February 2019 results confirm AFC became a subsidiary; Zensho's own October 2018 disclosure was not opened.",
-   "notes_ja": "米国・カナダ・豪州で4,000超のスーパー内持ち帰りずし店を展開するカリフォルニア州のフランチャイザー、AFCの全株式を取得。取得額は売り手・買い手双方の法律事務所によれば2億5,700万ドル（国内報道では約288億円）。確認した資料に本社所在都市の記載がないため州レベルで位置付けた。2019年2月の決算短信で子会社化を確認。2018年10月のゼンショー自身の適時開示は未確認。"
+   "notes": "AFC’s history places its headquarters in Rancho Dominguez from 2000. Zensho disclosed a $257.1 million expected price for all shares and later reported the November 16, 2018 acquisition of 100% of voting rights. Seller counsel reported a rounded $257 million.",
+   "notes_ja": "AFCの沿革によると、同社は2000年に本社をカリフォルニア州ランチョ・ドミンゲスに移した。ゼンショーは全株式の取得対価を2億5,710万ドルと見込み、2018年11月16日に議決権の100％を取得したと後日報告した。売り手の法律顧問は取得額を概算で2億5,700万ドルとした。",
+   "city_ja": "ランチョ・ドミンゲス",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for location, status. Identified the target business headquarters city. Replaced the missing-city caveat with the target’s history and distinguished disclosure from closing. 1 listed source link(s) remained inaccessible or did not return substantive content. Zensho confirms $257.1 million announced consideration and November 16 closing for all voting rights."
+   }
   },
   {
    "id": "mi-shionogi-tetra-2020",
@@ -3989,20 +3991,20 @@
    "project_ja": "認知機能障害治療薬を開発するテトラ・セラピューティクスの完全子会社化",
    "sector_naics2": "54",
    "record_kind": "acquisition",
-   "value_usd_m": null,
-   "value_basis": "undisclosed",
+   "value_usd_m": 95.59643,
+   "value_basis": "transaction_equity",
    "value_qualifier": "about",
-   "orig_currency": null,
-   "orig_value_m": null,
-   "fx_rate": null,
-   "fx_date": null,
+   "orig_currency": "JPY",
+   "orig_value_m": 10290,
+   "fx_rate": 107.64,
+   "fx_date": "2020-05-26",
    "jp_share_pct": 100,
-   "jp_value_usd_m": null,
+   "jp_value_usd_m": 95.59643,
    "announce_date": "2020-05-26",
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2020-05-26",
-   "status_source": "https://www.shionogi.com/content/dam/shionogi/global/news/pdf/2020/05/e_200526.pdf",
+   "status_source": "https://www.shionogi.com/content/dam/shionogi/jp/investors/pdf/fy2020/y156_all.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -4044,11 +4046,41 @@
       "location"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.shionogi.com/content/dam/shionogi/jp/investors/pdf/fy2020/y156_all.pdf",
+     "title": "第156期有価証券報告書",
+     "publisher": "Shionogi",
+     "date": "2021-06-23",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.federalreserve.gov/releases/h10/20200601/",
+     "title": "Foreign Exchange Rates H.10",
+     "publisher": "Federal Reserve Board",
+     "date": "2020-06-01",
+     "type": "primary",
+     "supports": [
+      "value"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Shionogi, which had invested $35 million in Tetra's equity under a December 2018 collaboration, acquired all remaining shares of Grand Rapids, Michigan-based Tetra. The total transaction value depends on regulatory and commercial milestones; the upfront amount and Shionogi's prior stake were not disclosed in the sources opened (English and Japanese searches), so value_basis is undisclosed. The deal is worth up to USD 500 million including milestones.",
-   "notes_ja": "2018年12月の提携でテトラ株式に3,500万ドルを出資していた塩野義製薬が、ミシガン州グランドラピッズのテトラの残り全株式を取得。取引総額は承認・販売マイルストンの達成に左右される。一時金と既存持分比率は確認した資料（英語・日本語）に記載がないため価額は非開示扱い。取引総額はマイルストンを含め最大5億ドル。"
+   "notes": "Shionogi disclosed ¥10.290 billion in cash for the remaining 50% of voting rights, acquired May 26, 2020. Shionogi held 100% thereafter and supplied the entire consideration for this purchase. The Federal Reserve noon rate was ¥107.64 per dollar on announcement. The filing reports up to $380 million in additional milestones and separately values the 50% previously held. The exact cash amount is supported by the buyer’s securities report.",
+   "notes_ja": "塩野義製薬は2020年5月26日に残る議決権50％を現金102億9,000万円で取得し、議決権比率は100％となった。今回の取得対価は全額を同社が負担した。発表日の米連邦準備制度の正午レートは1ドル107.64円。追加のマイルストーン支払いは最大3億8,000万ドルで、既保有分50％の評価額は別途開示された。 現金支払額の根拠は買い手の有価証券報告書である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, status, parent. Added source evidence for . Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. The exact cash amount is supported by the buyer’s securities report. The Federal Reserve source supports only the exchange-rate input to the recorded value."
+   }
   }
  ],
  "exclusions": [
@@ -4389,6 +4421,67 @@
    "urls": [
     "https://www.sec.gov/Archives/edgar/data/1824734/000119312523079276/d427246dex991.htm"
    ]
+  },
+  {
+   "id": "wa-astellas-universal-cells-2018",
+   "candidate": "wa-astellas-universal-cells-2018 — Universal Cells, Inc.",
+   "state_code": "WA",
+   "parent_en": "Astellas Pharma Inc.",
+   "value_usd_m": 47.84831,
+   "reason": "The buyer disclosed ¥5.148 billion cash paid, approximately $47.85 million at the announcement-date noon rate. Below the $50 million threshold and no legacy version-1 record was found.",
+   "urls": [
+    "https://www.astellas.com/en/system/files/news/2018-02/180214_1_Eg.pdf",
+    "https://www.fiercebiotech.com/biotech/astellas-pledges-102-5m-for-universal-donor-cell-company",
+    "https://www.geekwire.com/2018/astellas-pharma-buying-universal-cells-102m-seattles-third-biotech-acquisition-month/",
+    "https://www.astellas.com/content/dam/astellas-com/global/ja/documents/full-year-and-4q-fy2017-financial-results-jp.pdf",
+    "https://www.federalreserve.gov/releases/h10/20180220/"
+   ],
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "excluded",
+    "changes": "The buyer disclosed ¥5.148 billion cash paid, approximately $47.85 million at the announcement-date noon rate. Below the $50 million threshold and no legacy version-1 record was found."
+   }
+  },
+  {
+   "id": "ca-kurita-avista-2019",
+   "candidate": "ca-kurita-avista-2019 — Avista Technologies, Inc. and Avista Technologies (UK) Ltd.",
+   "state_code": "CA",
+   "parent_en": "Kurita Water Industries Ltd.",
+   "value_usd_m": 81.8,
+   "reason": "Unallocated bundled price. The buyer separately acquired all shares of two separately owned U.S. and UK targets, disclosing only a combined $81.8 million. The consideration for the San Marcos target and its eligibility at the $50 million threshold cannot be established.",
+   "urls": [
+    "https://www.kurita-water.com/content/uploads/en/ir/docs/KWI20190513_Disclosure-02_en.pdf",
+    "https://www.waterworld.com/drinking-water-treatment/article/14033414/kurita-water-industries-ltd-acquires-avista-technologies-inc-and-avista-technologies-uk-ltd",
+    "https://chemanager-online.com/en/news/japans-kurita-buys-us-uk-water-treatment-company",
+    "https://www.kurita-water.com/en/news/20190516-01/"
+   ],
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "excluded",
+    "changes": "Unallocated bundled price. The buyer separately acquired all shares of two separately owned U.S. and UK targets, disclosing only a combined $81.8 million. The consideration for the San Marcos target and its eligibility at the $50 million threshold cannot be established."
+   }
+  },
+  {
+   "id": "ca-takeda-maverick-2021",
+   "candidate": "ca-takeda-maverick-2021 — Maverick Therapeutics, Inc.",
+   "state_code": "CA",
+   "parent_en": "Takeda Pharmaceutical Company Limited",
+   "value_usd_m": null,
+   "reason": "The disclosed maximum of $525 million combines upfront and potential milestone payments. The upfront payment and eligibility at the $50 million threshold could not be verified.",
+   "urls": [
+    "https://www.takeda.com/newsroom/newsreleases/2021/takeda-to-acquire-maverick-therapeutics-to-advance-t-cell-engager-therapies-for-solid-tumors-and-expand-novel-immuno-oncology-portfolio/",
+    "https://www.statnews.com/2021/03/09/as-takeda-buys-maverick-for-up-to-525-million-rd-chief-promises-an-inflection-year/",
+    "https://www.biopharmadive.com/news/takeda-maverick-cancer-antibody-drug-deal/596359/",
+    "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000107/tak-20220331.htm"
+   ],
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "excluded",
+    "changes": "The disclosed maximum of $525 million combines upfront and potential milestone payments. The upfront payment and eligibility at the $50 million threshold could not be verified."
+   }
   }
  ],
  "handoffs": [

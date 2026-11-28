@@ -19,7 +19,7 @@
    "project_ja": "Bungie, Inc.の買収",
    "sector_naics2": "51",
    "record_kind": "acquisition",
-   "value_usd_m": 2525,
+   "value_usd_m": 2117,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -27,12 +27,12 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 2525,
+   "jp_value_usd_m": 2117,
    "announce_date": "2022-01-31",
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2022-07-15",
-   "status_source": "https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2022Q2.pdf",
+   "status_source": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/22q4_sony.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -47,8 +47,7 @@
      "supports": [
       "date",
       "location",
-      "parent",
-      "value"
+      "parent"
      ],
      "archived_url": null
     },
@@ -60,10 +59,9 @@
      "type": "secondary",
      "supports": [
       "date",
-      "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20261001032109/https://www.axios.com/2022/01/31/sony-buys-bungie"
     },
     {
      "url": "https://www.sony.com/ja/SonyInfo/IR/news/20220719_J.pdf",
@@ -78,10 +76,10 @@
      "archived_url": null
     },
     {
-     "url": "https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2022Q2.pdf",
-     "title": "Quarterly Securities Report for the three months ended September 30, 2022",
+     "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/22q4_sony.pdf",
+     "title": "Sony Financial Statements for the Fiscal Year Ended March 31, 2023",
      "publisher": "Sony Group",
-     "date": null,
+     "date": "2023-04-28",
      "type": "primary",
      "supports": [
       "value",
@@ -91,9 +89,15 @@
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "Sony allocated $2.525 billion to purchase consideration. The $3.6 billion announcement and $3.704 billion adjusted total included employee incentives.",
-   "notes_ja": "ソニーが取得対価に配分した25億2,500万ドルを計上。公表時の36億ドルおよび調整後の総額37億400万ドルには従業員向けの報酬が含まれる。"
+   "confidence": "medium",
+   "notes": "Sony’s final purchase accounting discloses $1.505 billion upfront and $612 million in deferred consideration, both included here. It separately identifies $304 million tied to employee shareholders’ continued employment. The $3.6 billion announcement included additional employee incentives. Only Sony’s final filing provides the consideration breakdown.",
+   "notes_ja": "ソニーの確定した取得会計では、一時金15億500万ドルと繰延対価6億1,200万ドルを計上した。株式を保有していた従業員の継続勤務を条件とする3億400万ドルは除いた。発表時の36億ドルには、これ以外の従業員向けインセンティブも含まれる。 対価の内訳はソニーの確定決算で確認できる。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Added source evidence for value, status, parent. Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. 2 listed source link(s) remained inaccessible or did not return substantive content. Only Sony’s final filing provides the consideration breakdown."
+   }
   },
   {
    "id": "tx-murata-resonant-2022",
@@ -296,11 +300,31 @@
       "value"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506422000150/form6k_121322.htm",
+     "title": "Takeda to Acquire 100% Ownership of Nimbus Therapeutics’ TYK2 Program Subsidiary",
+     "publisher": "Takeda",
+     "date": "2022-12-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Single-program subsidiary allocated to the parent business’s Boston headquarters. Upfront equity price excludes two potential $1 billion sales milestones. The deal is worth up to USD 6,000 million including milestones.",
-   "notes_ja": "単一の開発事業を保有する子会社の買収で、売り手の事業本社所在地であるボストンに計上。取得時の支払額であり、各10億ドルの売上連動型マイルストーン2件は含まない。マイルストンを含めた総額は最大60億ドル。"
+   "notes": "Takeda’s announcement lists Nimbus Lakshmi’s address at 22 Boston Wharf Road, Boston, and $4 billion of upfront cash for all shares. Two potential $1 billion sales milestones are excluded. The total could reach $6 billion.",
+   "notes_ja": "武田薬品工業の発表によると、ニンバス・ラクシュミの所在地はボストンのボストン・ワーフ・ロード22番地で、全株式の取得時に現金40億ドルを支払う。売上高に連動する各10億ドルのマイルストーン2件は計上額から除いた。総額は最大60億ドルとなる。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields. Replaced the headquarters proxy with the named target’s own address in Takeda’s disclosure."
+   }
   },
   {
    "id": "nj-astellas-iveric-2023",
@@ -401,7 +425,7 @@
    "lon": -97.3308,
    "geo_precision": "city",
    "project_en": "Acquisition of Entegris Electronic Chemicals business (CMC Materials KMG Corporation)",
-   "project_ja": "Entegris Electronic Chemicals business (CMC Materials KMG Corporation)の買収",
+   "project_ja": "エンテグリスの半導体用プロセスケミカル事業の買収",
    "sector_naics2": "32",
    "record_kind": "acquisition",
    "value_usd_m": 700,
@@ -417,7 +441,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2023-10-02",
-   "status_source": "https://www.fujifilm.com/jp/ja/news/list/9952",
+   "status_source": "https://www.entegris.com/en/home/about-us/news/entegris-completes-sale-of-electronic-chemicals-business-to-fujifilm-oct-2023.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -438,12 +462,13 @@
      "archived_url": null
     },
     {
-     "url": "https://investor.entegris.com/news/news-details/2023/Entegris-to-Sell-Electronic-Chemicals-Business-to-Fujifilm-05-10-2023/default.aspx",
-     "title": "Entegris to Sell Electronic Chemicals Business to Fujifilm",
+     "url": "https://www.entegris.com/en/home/about-us/news/entegris-completes-sale-of-electronic-chemicals-business-to-fujifilm-oct-2023.html",
+     "title": "Entegris Completes Sale of Electronic Chemicals Business to Fujifilm",
      "publisher": "Entegris",
-     "date": "2023-05-10",
+     "date": "2023-10-02",
      "type": "primary",
      "supports": [
+      "status",
       "date",
       "value",
       "parent"
@@ -461,17 +486,17 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20250306132118/https://www.sec.gov/Archives/edgar/data/1101302/000110130225000015/entg-20241231.htm"
     },
     {
-     "url": "https://www.fujifilm.com/jp/ja/news/list/9952",
-     "title": "米国半導体材料メーカーEntegris社の半導体用プロセスケミカル事業の買収完了に関するお知らせ",
-     "publisher": "FUJIFILM",
+     "url": "https://www.fujifilm.com/jp/en/news/hq/9952",
+     "title": "Fujifilm Completes Acquisition of Electronic Chemicals Business from Entegris",
+     "publisher": "Fujifilm",
      "date": "2023-10-02",
      "type": "primary",
      "supports": [
       "status",
-      "date",
+      "value",
       "parent"
      ],
      "archived_url": null
@@ -479,7 +504,13 @@
    ],
    "confidence": "high",
    "notes": "Announced cash price for the business unit. Entegris later reported $675.3 million at closing. The acquired company’s headquarters was in Fort Worth, with plants in multiple states and countries.",
-   "notes_ja": "事業部門の公表時の現金取得額。売り手が後日開示した完了時の価格は6億7,530万ドル。対象会社の本社はフォートワース、工場は複数の州と国に所在。"
+   "notes_ja": "事業部門の公表時の現金取得額。売り手が後日開示した完了時の価格は6億7,530万ドル。対象会社の本社はフォートワース、工場は複数の州と国に所在。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, value, parent. Added source evidence for status, date, value, parent. Translated the business unit name. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "co-nippn-utahflour-stake-2023",
@@ -617,21 +648,20 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2023-11-30",
-   "status_source": "https://www.mizuho-fg.co.jp/release/20231201_2release_jp.html",
+   "status_source": "https://www.mizuho-fg.co.jp/release/pdf/20231201_2release_jp.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1282977/000114036123025885/ny20009212x4_ex99-1.htm",
+     "url": "https://www.mizuhogroup.com/global-news/20230522release-eng",
      "title": "Mizuho to Acquire Premier M&A Advisory Firm Greenhill",
-     "publisher": "Mizuho Financial Group and Greenhill",
+     "publisher": "Mizuho and Greenhill",
      "date": "2023-05-22",
      "type": "primary",
      "supports": [
       "date",
-      "value",
       "location",
       "parent"
      ],
@@ -651,22 +681,27 @@
      "archived_url": null
     },
     {
-     "url": "https://www.mizuho-fg.co.jp/release/20231201_2release_jp.html",
+     "url": "https://www.mizuho-fg.co.jp/release/pdf/20231201_2release_jp.pdf",
      "title": "米国M&Aアドバイザリー会社Greenhill買収完了のお知らせ",
-     "publisher": "Mizuho Financial Group",
+     "publisher": "Mizuho",
      "date": "2023-12-01",
      "type": "primary",
      "supports": [
       "status",
-      "date",
       "parent"
      ],
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "JETRO reports $371 million in its 2023 deal table. The joint announcement quoted $15 per share and approximately $550 million of enterprise value, including assumed debt.",
-   "notes_ja": "ジェトロの2023年取引表に基づき3億7,100万ドルを計上。共同発表では1株15ドル、引受債務込みの企業価値は約5億5,000万ドル。"
+   "confidence": "medium",
+   "notes": "JETRO reports $371 million in its 2023 deal table. The joint announcement quoted $15 per share and approximately $550 million of enterprise value, including assumed debt. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value.",
+   "notes_ja": "ジェトロの2023年取引表に基づき3億7,100万ドルを計上。共同発表では1株15ドル、引受債務込みの企業価値は約5億5,000万ドル。 株式取得額の総額は日本貿易振興機構の集計に基づく。買収発表では1株当たりの価格と企業価値を公表している。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value."
+   }
   },
   {
    "id": "pa-denso-mitsubishi-silicon-carbide-2023",
@@ -795,7 +830,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2023-12-21",
-   "status_source": "https://www.ajinomoto.com/zh-TW/media/pressreleases/ajinomoto-group-completes-acquisition-of-forge-biologics",
+   "status_source": "https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2023_12_22E.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -822,13 +857,12 @@
      "type": "primary",
      "supports": [
       "date",
-      "value",
       "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://www.ajinomoto.com/zh-TW/media/pressreleases/ajinomoto-group-completes-acquisition-of-forge-biologics",
+     "url": "https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2023_12_22E.pdf",
      "title": "Ajinomoto Group Completes Acquisition of Forge Biologics",
      "publisher": "Ajinomoto",
      "date": "2023-12-22",
@@ -836,15 +870,20 @@
      "supports": [
       "status",
       "location",
-      "parent",
-      "value"
+      "parent"
      ],
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "At announcement, about $554 million was attributable to equity holders, versus $620 million headline value. Buyer reported $545 million at closing after adjustments.",
-   "notes_ja": "公表時の持分取得額は約5億5,400万ドル、取引総額は6億2,000万ドル。買い手によると、完了時の調整後の取得価額は5億4,500万ドル。"
+   "confidence": "medium",
+   "notes": "At announcement, about $554 million was attributable to equity holders, versus $620 million headline value. Buyer reported $545 million at closing after adjustments. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders.",
+   "notes_ja": "公表時の持分取得額は約5億5,400万ドル、取引総額は6億2,000万ドル。買い手によると、完了時の調整後の取得価額は5億4,500万ドル。 株主に帰属する取得対価は味の素の買収説明会資料で確認できる。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Added source evidence for status, location, parent. Could not independently reopen two sources tagged for the recorded value. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders."
+   }
   },
   {
    "id": "nc-astellas-propella-2023",
@@ -925,7 +964,13 @@
    ],
    "confidence": "high",
    "notes": "Cash equity acquisition. November 15 was the U.S. announcement date.",
-   "notes_ja": "現金による全持分取得。米国での初回公表日は11月15日。"
+   "notes_ja": "現金による全持分取得。米国での初回公表日は11月15日。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "confirmed",
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
+   }
   },
   {
    "id": "ny-otsuka-bonafide-2023",
@@ -978,14 +1023,15 @@
      "archived_url": null
     },
     {
-     "url": "https://pitchbook.com/profiles/company/61251-67",
-     "title": "Bonafide Health company profile",
-     "publisher": "PitchBook",
-     "date": null,
+     "url": "https://www.columbiawestcap.com/news/2024/3/18/cw-q4-2023-health-and-wellness-mergers-and-acquisitions-and-financing-report",
+     "title": "Q4 2023 Health and Wellness M&A and Financing Report",
+     "publisher": "Columbia West Capital",
+     "date": "2024-03-18",
      "type": "secondary",
      "supports": [
-      "date",
+      "value",
       "location",
+      "date",
       "parent",
       "status"
      ],
@@ -1015,11 +1061,28 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.pharmavite.com/contact/",
+     "title": "Pharmavite operating locations",
+     "publisher": "Pharmavite",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "location"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Pharmavite is an Otsuka Pharmaceutical subsidiary within Otsuka Holdings. The public announcement coincided with the completed acquisition.",
-   "notes_ja": "ファーマバイトは大塚ホールディングス傘下の大塚製薬の子会社。買収完了と同日に米国で公表。"
+   "notes_ja": "ファーマバイトは大塚ホールディングス傘下の大塚製薬の子会社。買収完了と同日に米国で公表。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "An independent transaction report and the buyer’s location directory confirm Harrison."
+   }
   },
   {
    "id": "tx-tokyo-gas-rockcliff-2023",
@@ -1263,7 +1326,7 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20250211082501/https://www.sec.gov/Archives/edgar/data/1715768/000119312524058005/d585789ddefm14a.htm"
     },
     {
      "url": "https://www.renesas.com/ja/about/newsroom/renesas-completes-acquisition-transphorm",
@@ -1281,7 +1344,13 @@
    ],
    "confidence": "high",
    "notes": "Cash acquisition at $5.10 per share, announced at approximately $339 million.",
-   "notes_ja": "1株5.10ドルでの現金買収。公表時の取引額は約3億3,900万ドル。"
+   "notes_ja": "1株5.10ドルでの現金買収。公表時の取引額は約3億3,900万ドル。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added archived source links."
+   }
   },
   {
    "id": "co-sekisui-mdc-2024",
@@ -1312,7 +1381,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2024-04-19",
-   "status_source": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2024/2024_kaiji/20240422.pdf",
+   "status_source": "https://www.sec.gov/Archives/edgar/data/773141/000095014224001115/eh240470925_8k.htm",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1325,22 +1394,22 @@
      "date": "2024-01-18",
      "type": "primary",
      "supports": [
-      "date",
       "value",
+      "date",
       "location",
       "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://apnews.com/article/sekisui-house-mdc-homebuilding-acquisition-home-construction-c0a210cb3327b963eb2350ca92f602a3",
-     "title": "Japan’s Sekisui House buying Denver-based homebuilder M.D.C. Holdings for $4.9 billion",
+     "url": "https://apnews.com/article/c0a210cb3327b963eb2350ca92f602a3",
+     "title": "Japan’s Sekisui House buying Denver-based M.D.C. Holdings for $4.9 billion",
      "publisher": "Associated Press",
      "date": "2024-01-18",
      "type": "secondary",
      "supports": [
-      "date",
       "value",
+      "date",
       "location",
       "parent"
      ],
@@ -1348,7 +1417,7 @@
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/773141/000095014224001115/eh240470925_8k.htm",
-     "title": "Form 8-K reporting closing of the merger",
+     "title": "M.D.C. Holdings Form 8-K reporting closing",
      "publisher": "M.D.C. Holdings",
      "date": "2024-04-19",
      "type": "primary",
@@ -1357,7 +1426,7 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20250424094555/https://www.sec.gov/Archives/edgar/data/773141/000095014224001115/eh240470925_8k.htm"
     },
     {
      "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2024/2024_kaiji/20240422.pdf",
@@ -1374,7 +1443,13 @@
    ],
    "confidence": "high",
    "notes": "Reported whole-company equity value, allocated to Denver as the target headquarters.",
-   "notes_ja": "公表された対象会社全体の株式価値を、本社所在地のデンバーに計上。"
+   "notes_ja": "公表された対象会社全体の株式価値を、本社所在地のデンバーに計上。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, date, location, parent. Added source evidence for status, location, parent."
+   }
   },
   {
    "id": "ga-miura-cleaver-brooks-2024",
@@ -1529,7 +1604,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2024-06-11",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/1654151/000119312524158772/d824393d8k.htm",
+   "status_source": "https://www.ono-pharma.com/en/news/20240611.html",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -1550,21 +1625,22 @@
      "archived_url": null
     },
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1654151/000119312524136665/d813161dsc14d9.htm",
-     "title": "Schedule 14D-9 solicitation/recommendation statement",
+     "url": "https://www.deciphera.com/news/deciphera-pharmaceuticals-be-acquired-ono-pharmaceutical-24-billion",
+     "title": "Deciphera Pharmaceuticals to be Acquired by ONO Pharmaceutical for $2.4 Billion",
      "publisher": "Deciphera Pharmaceuticals",
-     "date": "2024-05-13",
+     "date": "2024-04-29",
      "type": "primary",
      "supports": [
       "date",
+      "value",
       "location",
       "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://in.marketscreener.com/quote/stock/ONO-PHARMACEUTICAL-CO-LTD-6492021/news/Japan-s-Ono-Pharmaceutical-to-buy-Deciphera-for-2-4-billion-46563125/",
-     "title": "Japan’s Ono Pharmaceutical to buy Deciphera for $2.4 billion",
+     "url": "https://www.yahoo.com/news/japans-ono-pharmaceutical-buy-deciphera-110807321.html",
+     "title": "Japan’s Ono to buy US drugmaker Deciphera for $2.4 billion",
      "publisher": "Reuters",
      "date": "2024-04-29",
      "type": "secondary",
@@ -1576,23 +1652,29 @@
      "archived_url": null
     },
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1654151/000119312524158772/d824393d8k.htm",
-     "title": "Form 8-K reporting completion of the acquisition",
-     "publisher": "Deciphera Pharmaceuticals",
+     "url": "https://www.ono-pharma.com/en/news/20240611.html",
+     "title": "Ono Announces Results of Tender Offer and Completion of Acquisition of Deciphera",
+     "publisher": "Ono Pharmaceutical",
      "date": "2024-06-11",
      "type": "primary",
      "supports": [
       "status",
-      "date",
-      "location",
-      "parent"
+      "value",
+      "parent",
+      "location"
      ],
      "archived_url": null
     }
    ],
    "confidence": "high",
    "notes": "Fully diluted equity value. The target and Reuters establish April 29 as the U.S. public announcement date.",
-   "notes_ja": "完全希薄化ベースの株式価値。米国での初回公表日は対象会社の開示およびロイター報道に基づき4月29日とした。"
+   "notes_ja": "完全希薄化ベースの株式価値。米国での初回公表日は対象会社の開示およびロイター報道に基づき4月29日とした。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for status, value, parent, location. The independently published target release and Reuters confirm the equity price, Waltham and the April 29 announcement."
+   }
   },
   {
    "id": "tx-nippon-life-corebridge-2024",
@@ -1744,15 +1826,14 @@
      "archived_url": null
     },
     {
-     "url": "https://www.fiercebiotech.com/biotech/otsuka-pays-800m-jnana-therapeutics-and-clinical-stage-pku-drug",
-     "title": "Otsuka pays $800M for Jnana Therapeutics and its clinical-stage PKU drug",
-     "publisher": "Fierce Biotech",
+     "url": "https://www.biopharmadive.com/news/otsuka-jnana-acquire-biotech-startup-phenylketonuria/723013/",
+     "title": "Otsuka buys startup Jnana, adding to uptick in private biotech M&A",
+     "publisher": "BioPharma Dive",
      "date": "2024-08-01",
      "type": "secondary",
      "supports": [
       "value",
       "date",
-      "location",
       "parent"
      ],
      "archived_url": null
@@ -1786,7 +1867,13 @@
    ],
    "confidence": "high",
    "notes": "Upfront equity price. Up to $325 million in conditional milestones is excluded. September 24 was the closing announcement. The parent reports a September 19 closing. The deal is worth up to USD 1,125 million including milestones.",
-   "notes_ja": "株式取得時の支払額。最大3億2,500万ドルの条件付きマイルストーン支払いは含まない。買収完了日は9月19日、完了発表日は9月24日。マイルストンを含めた総額は最大11億2,500万ドル。"
+   "notes_ja": "株式取得時の支払額。最大3億2,500万ドルの条件付きマイルストーン支払いは含まない。買収完了日は9月19日、完了発表日は9月24日。マイルストンを含めた総額は最大11億2,500万ドル。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Independent contemporaneous coverage confirms $800 million cash plus up to $325 million in milestones."
+   }
   },
   {
    "id": "fl-jt-vector-2024",
@@ -1817,50 +1904,48 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2024-10-07",
-   "status_source": "https://www.jti.co.jp/investors/library/press_releases/pdf/2024/20241007_J01.pdf",
+   "status_source": "https://www.jt.com/media/news/2024/pdf/20241007_E01.pdf",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/2032607/000110465924091626/tm2422218d1_ex99-1.htm",
+     "url": "https://www.jt.com/media/news/2024/pdf/20240821_E1.pdf",
      "title": "JT Group to Acquire Vector Group Ltd.",
      "publisher": "Japan Tobacco",
      "date": "2024-08-21",
      "type": "primary",
      "supports": [
-      "date",
       "value",
+      "date",
       "parent",
       "location"
      ],
      "archived_url": null
     },
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/59440/000119312524204521/d868123dex992.htm",
-     "title": "Vector Group Enters into Definitive Agreement to Be Acquired by JT Group",
+     "url": "https://ir.vectorgroupltd.com/static-files/c65cc9b8-5c9c-4702-9744-12ef5a7bc732",
+     "title": "Vector Group Form 8-K and merger announcement",
      "publisher": "Vector Group",
      "date": "2024-08-21",
      "type": "primary",
      "supports": [
-      "date",
       "value",
-      "parent",
-      "location"
+      "date",
+      "location",
+      "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://www.jti.co.jp/investors/library/press_releases/pdf/2024/20241007_J01.pdf",
-     "title": "米国Vector Group Ltd.株式に対する公開買付けの結果及び子会社の異動に関するお知らせ",
+     "url": "https://www.jt.com/media/news/2024/pdf/20241007_E01.pdf",
+     "title": "JT Group Completes Acquisition of Vector Group Ltd.",
      "publisher": "Japan Tobacco",
      "date": "2024-10-07",
      "type": "primary",
      "supports": [
       "status",
-      "value",
-      "location",
       "parent"
      ],
      "archived_url": null
@@ -1868,7 +1953,13 @@
    ],
    "confidence": "high",
    "notes": "Fully diluted equity consideration of approximately $2.4 billion at $15 per share. Debt redemption or repayment was separate.",
-   "notes_ja": "1株15ドル、完全希薄化ベースの株式取得額は約24億ドル。債務の償還・返済は別途。"
+   "notes_ja": "1株15ドル、完全希薄化ベースの株式取得額は約24億ドル。債務の償還・返済は別途。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, date, parent, location. Added source evidence for status, parent. Vector Group’s separately filed release corroborates $2.4 billion of equity, separate from debt repayment, and Miami."
+   }
   },
   {
    "id": "il-tadano-manitex-2024",
@@ -2036,9 +2127,15 @@
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "Announced equity value at $30 per share. Enterprise value including net debt was approximately $1.34 billion.",
-   "notes_ja": "1株30ドルでの公表株式価値。純有利子負債込みの企業価値は約13億4,000万ドル。"
+   "confidence": "medium",
+   "notes": "Announced equity value at $30 per share. Enterprise value including net debt was approximately $1.34 billion. The independent source check could not reproduce full corroboration of the recorded value.",
+   "notes_ja": "1株30ドルでの公表株式価値。純有利子負債込みの企業価値は約13億4,000万ドル。 今回の監査では、計上額を裏付ける独立資料を十分に再確認できなかった。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
+   }
   },
   {
    "id": "ca-softbank-ampere-2025",
@@ -2090,15 +2187,16 @@
      "archived_url": null
     },
     {
-     "url": "https://apnews.com/article/softbank-ai-technology-japan-112f963825bb5409c937a4ac861f9811",
-     "title": "Japanese tech conglomerate SoftBank returns to profit from previous year",
-     "publisher": "Associated Press",
-     "date": "2026-02-12",
+     "url": "https://www.techradar.com/pro/softbank-set-to-buy-ampere-computing-for-usd65-billion-and-could-integrate-it-with-arm-and-graphcore",
+     "title": "SoftBank set to buy Ampere Computing for $6.5 billion",
+     "publisher": "TechRadar",
+     "date": "2025-03-20",
      "type": "secondary",
      "supports": [
       "value",
-      "parent",
-      "status"
+      "date",
+      "location",
+      "parent"
      ],
      "archived_url": null
     },
@@ -2115,11 +2213,45 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://group.softbank/en/news/press/20250320_0",
+     "title": "Acquisition of Ampere Computing Holdings LLC",
+     "publisher": "SoftBank Group",
+     "date": "2025-03-20",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://amperecomputing.com/press/softbank-group-to-acquire-ampere-computing",
+     "title": "SoftBank Group to Acquire Ampere Computing",
+     "publisher": "SoftBank Group and Ampere",
+     "date": "2025-03-19",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "Acquisition of all equity interests for the announced $6.5 billion.",
-   "notes_ja": "公表された65億ドルで全持分を取得。"
+   "notes": "SoftBank announced $6.5 billion and reported ¥964.832 billion in acquisition cash at closing. It held 8.08% of voting equity indirectly through Arm before the acquisition and 100% afterward. The consolidated statement separately values the previously held equity at ¥46.899 billion, outside the acquisition cash payment.",
+   "notes_ja": "ソフトバンクグループの公表取得額は65億ドルで、決算では買収完了時の現金支払額を9,648億3,200万円とした。買収前はアームを通じて議決権の8.08％を間接保有し、買収後は100％となった。既保有持分の公正価値468億9,900万円は、現金支払額とは別に計上した。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for value, date, location, parent. Disclosed preexisting stake and distinguished cash from accounting remeasurement."
+   }
   },
   {
    "id": "ca-sumitomo-air-lease-2025",
@@ -2931,7 +3063,7 @@
    "lon": -73.17096,
    "geo_precision": "city",
    "project_en": "Acquisition of Interlogic, Inc. (including OnLogic, Inc.)",
-   "project_ja": "Interlogic, Inc. (including OnLogic, Inc.)の買収",
+   "project_ja": "オンロジックおよび親会社インターロジックの買収",
    "sector_naics2": "31",
    "record_kind": "acquisition",
    "value_usd_m": 675,
@@ -2943,7 +3075,7 @@
    "fx_date": null,
    "jp_share_pct": 100,
    "jp_value_usd_m": 675,
-   "announce_date": "2026-10-13",
+   "announce_date": "2026-10-12",
    "date_precision": "day",
    "status": "announced",
    "status_date": "2026-10-19",
@@ -2954,17 +3086,16 @@
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.omron.com/jp/ja/news/2026/10/c1013.html",
-     "title": "米国OnLogic社及びその親会社の買収合意に関するお知らせ",
-     "publisher": "OMRON",
-     "date": "2026-10-13",
+     "url": "https://www.omron.com/global/en/news/2026/10/c1013.html",
+     "title": "Notice Regarding Agreement to Acquire OnLogic and Interlogic",
+     "publisher": "Omron",
+     "date": "2026-10-12",
      "type": "primary",
      "supports": [
       "date",
       "value",
       "location",
-      "parent",
-      "status"
+      "parent"
      ],
      "archived_url": null
     },
@@ -2999,8 +3130,14 @@
     }
    ],
    "confidence": "high",
-   "notes": "Enterprise value on a debt-free, cash-free basis. Agreement signed October 10 Japan time, publicly announced October 13. Scheduled to close around January 2027.",
-   "notes_ja": "有利子負債・現預金を除く企業価値。契約締結は日本時間10月10日、公表は10月13日。買収完了は2027年1月頃を予定。"
+   "notes": "OMRON announced its agreement to acquire all shares of Interlogic and indirectly acquire OnLogic. The U.S. website dates the release October 12 and the Japanese timely disclosure dates it October 13. The announced debt-free, cash-free enterprise value was $675 million. At cutoff, completion was scheduled for around January 2027.",
+   "notes_ja": "オムロンはインターロジックの全株式を取得し、傘下のオンロジックを間接取得すると発表した。英語版の発表日は10月12日、日本の適時開示は10月13日。現預金と有利子負債を除いた企業価値は6億7,500万ドル。基準日時点で買収完了は2027年1月ごろの予定だった。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "corrected",
+    "changes": "Added source evidence for date, value, location, parent. Corrected the first announcement date to the U.S. dateline and translated the project name. 1 listed source link(s) remained inaccessible or did not return substantive content. Still pending at the November 27 cutoff. The methodology includes announced events."
+   }
   },
   {
    "id": "ma-softbank-berkshiregrey-2023",
@@ -3031,20 +3168,19 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2023-07-20",
-   "status_source": "https://www.sec.gov/Archives/edgar/data/1824734/000114036123035403/brhc20056116_sc13da.htm",
+   "status_source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2023-405",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
    "below_threshold": 0,
    "sources": [
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1824734/000119312523079276/d427246dex991.htm",
-     "title": "Berkshire Grey Enters into Definitive Merger Agreement with SoftBank Group for Go-Private Transaction (8-K Exhibit 99.1)",
-     "publisher": "Berkshire Grey, Inc. (SEC filing)",
+     "url": "https://www.berkshiregrey.com/resources/press-release/berkshire-grey-enters-into-definitive-merger-agreement-with-softbank-group-for-go-private-transaction/",
+     "title": "Berkshire Grey Enters into Definitive Merger Agreement with SoftBank Group for Go-Private Transaction",
+     "publisher": "Berkshire Grey",
      "date": "2023-03-24",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "location",
       "parent"
@@ -3061,7 +3197,7 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": "https://web.archive.org/web/20230929024731/https://www.sec.gov/Archives/edgar/data/1824734/000114036123022469/ny20008555x1_prem14a.htm"
     },
     {
      "url": "https://www.robotics247.com/article/berkshire_grey_merging_with_softbank_group_will_go_private",
@@ -3070,7 +3206,6 @@
      "date": "2023-03-27",
      "type": "secondary",
      "supports": [
-      "value",
       "date",
       "location",
       "parent"
@@ -3084,16 +3219,15 @@
      "date": "2023-03-27",
      "type": "secondary",
      "supports": [
-      "value",
       "date",
       "parent"
      ],
      "archived_url": null
     },
     {
-     "url": "https://www.sec.gov/Archives/edgar/data/1824734/000114036123035403/brhc20056116_sc13da.htm",
-     "title": "Schedule 13D Amendment No. 3 (merger consummated July 20, 2023)",
-     "publisher": "SVF II BG (DE) LLC and SoftBank Group Corp. (SEC filing)",
+     "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2023-405",
+     "title": "Berkshire Grey merger closed and shares suspended",
+     "publisher": "Nasdaq",
      "date": "2023-07-20",
      "type": "primary",
      "supports": [
@@ -3103,9 +3237,15 @@
      "archived_url": null
     }
    ],
-   "confidence": "high",
-   "notes": "SoftBank Group agreed to buy all Berkshire Grey shares not held by SoftBank-managed funds for $1.40 per share in cash, a deal announced as valued at about $375 million; it closed July 20, 2023 and Berkshire Grey became a SoftBank subsidiary. SVF II BG (DE) LLC, a Vision Fund 2 vehicle wholly owned within SoftBank Group, already held 65,567,317 Class A shares (27.7%; about 27.0% of voting power). Under the buyout rule the recorded value is the price for the other shares only: (236,738,639 Class A - 65,567,317 + 5,750,000 Class C) x $1.40 = about $247.7 million, from the proxy's April 10, 2023 share counts. The $375 million headline and the proxy fee-table maximum of $372.9 million include the Vision Fund 2 shares and equity awards. Bedford, Massachusetts was the headquarters.",
-   "notes_ja": "ソフトバンクグループは、同社の運用ファンドが保有していないバークシャー・グレイの全株式を1株1.40ドルの現金で取得することで合意（発表時の取引規模は約3億7,500万ドル）。2023年7月20日に完了し、同社はソフトバンクの子会社となった。ソフトバンク・ビジョン・ファンド2の投資ビークルであるSVF II BG (DE) LLCは既にクラスA株65,567,317株（27.7%、議決権の約27.0%）を保有していたため、残余株式取得の規則に従い、計上額はそれ以外の株式の対価のみとした。委任状説明書の2023年4月10日時点の株式数により（クラスA 236,738,639株－65,567,317株＋クラスC 5,750,000株）×1.40ドル＝約2億4,770万ドル。3億7,500万ドルの公表額と委任状の手数料計算上の上限3億7,290万ドルは、ビジョン・ファンド2保有分と株式報酬を含む。本社はマサチューセッツ州ベッドフォード。"
+   "confidence": "medium",
+   "notes": "SoftBank Group agreed to buy all Berkshire Grey shares not held by SoftBank-managed funds for $1.40 per share in cash, a deal announced as valued at about $375 million; it closed July 20, 2023 and Berkshire Grey became a SoftBank subsidiary. SVF II BG (DE) LLC, a Vision Fund 2 vehicle wholly owned within SoftBank Group, already held 65,567,317 Class A shares (27.7%; about 27.0% of voting power). Under the buyout rule the recorded value is the price for the other shares only: (236,738,639 Class A - 65,567,317 + 5,750,000 Class C) x $1.40 = about $247.7 million, from the proxy's April 10, 2023 share counts. The $375 million headline and the proxy fee-table maximum of $372.9 million include the Vision Fund 2 shares and equity awards. Bedford, Massachusetts was the headquarters. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts.",
+   "notes_ja": "ソフトバンクグループは、同社の運用ファンドが保有していないバークシャー・グレイの全株式を1株1.40ドルの現金で取得することで合意（発表時の取引規模は約3億7,500万ドル）。2023年7月20日に完了し、同社はソフトバンクの子会社となった。ソフトバンク・ビジョン・ファンド2の投資ビークルであるSVF II BG (DE) LLCは既にクラスA株65,567,317株（27.7%、議決権の約27.0%）を保有していたため、残余株式取得の規則に従い、計上額はそれ以外の株式の対価のみとした。委任状説明書の2023年4月10日時点の株式数により（クラスA 236,738,639株－65,567,317株＋クラスC 5,750,000株）×1.40ドル＝約2億4,770万ドル。3億7,500万ドルの公表額と委任状の手数料計算上の上限3億7,290万ドルは、ビジョン・ファンド2保有分と株式報酬を含む。本社はマサチューセッツ州ベッドフォード。 計上した普通株式の取得額は、株数を記載した委任状説明書に基づく試算である。",
+   "audit": {
+    "audited_by": "gpt-6.2-sol",
+    "date": "2026-11-28",
+    "result": "downgraded",
+    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts."
+   }
   }
  ],
  "exclusions": [
