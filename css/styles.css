@@ -515,6 +515,33 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
 }
 
 /* ---------------------------------------------------------------- phones and small tablets */
+/* Desktop: layer and motion controls float on the map's top right. */
+.map-controls {
+  position: absolute; z-index: 3; top: 12px; right: 16px;
+  display: flex; align-items: center; gap: 6px; padding: 4px;
+  background: color-mix(in srgb, var(--panel) 88%, transparent); backdrop-filter: blur(6px);
+  border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.map-controls .seg { border: 0; background: transparent; }
+.map-controls .icon { border: 0; background: transparent; width: 34px; height: 34px; }
+.map-controls .icon:hover { background: var(--seg); }
+body.has-panel .map-controls { right: calc(min(var(--panel-width), 100%) + 16px); }
+
+/* Legend: color scale always; arc key on request. */
+.legend-more {
+  margin-top: 8px; padding: 0; border: 0; background: none; color: var(--muted);
+  font-size: 12px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.legend-more:hover { color: var(--ink); }
+@media (min-width: 861px) { #legend:not(.is-expanded) .flow-key { display: none; } }
+@media (max-width: 860px) { .legend-more { display: none; } }
+
+/* Open state or company: the header carries its name and total, so the panel
+   drops its duplicate total and kicker and tightens the company lockup. */
+body.context-view #panel .panel-head .big, body.context-view #panel .panel-head .kicker { display: none; }
+body.context-view #panel .company-lockup .logo { width: 40px; height: 40px; }
+body.context-view #panel .panel-head:has(.company-lockup) .text-btn { margin-bottom: 8px; }
+
 @media (max-width: 860px) {
   header { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand lang" "stat stat" "tools tools"; gap: 4px 10px; padding: 6px 12px; align-items: start; }
   h1 { font-size: 25px; }
@@ -677,6 +704,7 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
     box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.12);
   }
   #legend { right: 8px; bottom: 8px; width: min(320px, calc(100% - 16px)); box-shadow: var(--shadow); }
+
 }
 
 /* Phones, map tools: scope on one row, sector + reset + download on one row,

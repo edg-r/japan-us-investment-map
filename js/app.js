@@ -105,9 +105,12 @@
   const phoneLayout = window.matchMedia("(max-width: 599px)");
   const FOCUS_VIEWS = new Set(["details", "company", "companies", "ranking"]);
   function focusView() { return phoneLayout.matches && !panel.hidden && FOCUS_VIEWS.has(panelView); }
+  // Any width: an open state or company retitles the header with its own total.
+  function contextView() { return !panel.hidden && (panelView === "details" || panelView === "company"); }
   function syncFocusView() {
     const on = focusView();
     document.body.classList.toggle("focus-view", on);
+    document.body.classList.toggle("context-view", on || contextView());
     miniMapButton.hidden = !on;
     renderHeaderText();
     document.documentElement.style.setProperty("--hdr-h", header.offsetHeight + "px");
@@ -176,20 +179,20 @@
       { events: tn("events", agg.events), states: tn("states", agg.statesWithRecords), range: rangeText() });
   }
   function focusSummary() {
-    if (!document.body.classList.contains("focus-view")) return null;
+    if (!document.body.classList.contains("context-view")) return null;
     if (panelView === "companies" || panelView === "ranking") {
       return { title: t(panelView === "companies" ? "titleCompanies" : "title"), total: agg.total, coverage: coverageText(), list: true };
     }
     if (panelView === "details" && selectedCode) {
       const s = agg.byState.get(selectedCode);
       const q = s && model.sharedQualifier(s.records);
-      return s && { title: t("titleState", { state: stateName(selectedCode) }), total: s.total,
+      return s && { title: t("titleState", { state: stateName(selectedCode) }), total: s.total, records: s.records,
         qualifier: q ? t(q === "at_least" ? "atLeast" : q === "about" ? "about" : "upTo") : "",
         coverage: t("focusCoverage", { events: tn("events", s.records.length), range: rangeText() }) };
     }
     if (panelView === "company" && selectedCompany) {
       const c = agg.companyByName.get(selectedCompany) || { records: [], total: null, states: new Set() };
-      return { title: t("titleCompany", { company: companyLabel(selectedCompany) }), total: c.total,
+      return { title: t("titleCompany", { company: companyLabel(selectedCompany) }), total: c.total, records: c.records,
         coverage: t("focusCoverage", { events: tn("events", c.records.length), range: t("rangeStates", { states: tn("states", c.states.size), range: rangeText() }) }) };
     }
     return null;
@@ -206,8 +209,11 @@
     const methods = document.getElementById("methods-total");
     if (methods) methods.textContent = t("methodsTotal", { amount: agg.total == null ? formatLong(null) : formatLong(agg.total) });
     const headline = document.getElementById("headline");
-    const p = agg.largest;
-    if (!p || !agg.total) headline.textContent = t("headlineEmpty");
+    // With a state or company open, describe its largest event instead.
+    const scoped = focus && focus.records;
+    const p = scoped ? d3.greatest(focus.records.filter((r) => r.counted && r.value != null), (r) => r.value) : agg.largest;
+    if (scoped) headline.textContent = p ? t("headlineLargest", { company: companyLabel(p.group), state: stateName(p.state), amount: formatLong(p.value) }) : "";
+    else if (!p || !agg.total) headline.textContent = t("headlineEmpty");
     else {
       const share = p.value / agg.total;
       const company = companyLabel(p.group);
@@ -344,6 +350,13 @@
   }
 
   // ------------------------------------------------------------ legend
+  let legendExpanded = false;
+  legend.addEventListener("click", (event) => {
+    if (!event.target.closest(".legend-more")) return;
+    legendExpanded = !legendExpanded;
+    renderLegend();
+    legend.querySelector(".legend-more")?.focus();
+  });
   function renderLegend() {
     const range = theme() === "light" ? LIGHT : DARK;
     const stops = [0, 0.25, 0.5, 0.75, 1].map((x) => d3.interpolateRgbBasis(range)(x) + " " + x * 100 + "%").join(", ");
@@ -364,8 +377,11 @@
           '<p class="motion-note">' + esc(t("flowsCombined")) + " " + esc(t("motionNote")) + "</p>"
         : '<p class="motion-note">' + esc(t("flowsHint")) + "</p>") +
       "</div>" +
-      (agg.undatedHidden ? '<p class="legend-note">' + esc(tn("undatedHidden", agg.undatedHidden)) + "</p>" : "");
+      (agg.undatedHidden ? '<p class="legend-note">' + esc(tn("undatedHidden", agg.undatedHidden)) + "</p>" : "") +
+      '<button type="button" class="legend-more" aria-expanded="' + legendExpanded + '">' +
+      esc(t(legendExpanded ? "legendLess" : "legendMore")) + "</button>";
     legend.classList.toggle("is-heat-off", mode === "flows");
+    legend.classList.toggle("is-expanded", legendExpanded);
   }
 
   // ------------------------------------------------------------ SVG skeleton (built once)
@@ -1006,7 +1022,8 @@
     const rel = (el) => { const r = el.getBoundingClientRect(); return { x: r.left - stageBox.left, y: r.top - stageBox.top, width: r.width, height: r.height }; };
     if (box.japan) obstacles.push({ x: box.japan[0], y: box.japan[1], width: box.japan[2] - box.japan[0], height: box.japan[3] - box.japan[1] });
     if (legend.offsetWidth) obstacles.push(rel(legend));
-    if (legendToggle.offsetWidth) obstacles.push(rel(legendToggle));
+    const floating = stage.querySelector(".map-controls");
+    if (floating && floating.offsetWidth) obstacles.push(rel(floating));
     if (!companyChip.hidden) obstacles.push(rel(companyChip));
     for (const node of Object.values(insetLabels)) obstacles.push(node.node().getBBox());
     const overlaps = (b, p, gap) => b.x < p.x + p.width + gap && b.x + b.width + gap > p.x && b.y < p.y + p.height + gap && b.y + b.height + gap > p.y;
@@ -1823,6 +1840,20 @@
   });
   touchInput.addEventListener?.("change", () => { renderedFrame = ""; schedule(); });
   phoneLayout.addEventListener("change", () => { syncFocusView(); frameBesidePanel(); });
+  // Desktop: layer and motion controls float on the map; phones keep them in the tools sheet.
+  const viewTools = document.querySelector(".view-tools");
+  const viewToolsHome = viewTools.parentNode, viewToolsNext = viewTools.nextSibling;
+  function placeViewTools() {
+    if (!mobileLayout.matches) {
+      viewTools.classList.add("map-controls");
+      stage.append(viewTools);
+    } else if (viewTools.parentNode !== viewToolsHome) {
+      viewTools.classList.remove("map-controls");
+      viewToolsHome.insertBefore(viewTools, viewToolsNext);
+    }
+  }
+  placeViewTools();
+  mobileLayout.addEventListener("change", placeViewTools);
   miniMapButton.addEventListener("click", () => closePanel());
   window.addEventListener("resize", () => {
     if (document.body.classList.contains("focus-view")) {
