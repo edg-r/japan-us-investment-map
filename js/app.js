@@ -22,6 +22,7 @@
   const tip = document.getElementById("tip");
   const legend = document.getElementById("legend");
   const header = document.querySelector("header");
+  const miniMapButton = document.getElementById("mini-map-back");
   const motionButton = document.getElementById("flow-motion");
   const companiesButton = document.getElementById("companies-open");
   const rankingButton = document.getElementById("ranking-open");
@@ -99,6 +100,17 @@
   function theme() { return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light"; }
   function reduced() { return reducedMotion.matches; }
   function mobileWidth() { return stage.clientWidth <= 860; }
+  // Phones: an open state or company becomes a full-height reading view with the
+  // map shrunk to a floating thumbnail in the header.
+  const phoneLayout = window.matchMedia("(max-width: 599px)");
+  function focusView() { return phoneLayout.matches && !panel.hidden && (panelView === "details" || panelView === "company"); }
+  function syncFocusView() {
+    const on = focusView();
+    document.body.classList.toggle("focus-view", on);
+    miniMapButton.hidden = !on;
+    renderHeaderText();
+    document.documentElement.style.setProperty("--hdr-h", header.offsetHeight + "px");
+  }
   function norm(value) { return Math.log(value / model.domain.min) / Math.log(model.domain.max / model.domain.min); }
   function colorFor(total) {
     const x = Math.max(0, Math.min(1, norm(total)));
@@ -146,6 +158,7 @@
   // Flows show for a selected company or state; Both and Flows show them all.
   // On phones a selected state keeps the whole map; a company still shows Japan.
   function layoutFlows() {
+    if (document.body.classList.contains("focus-view")) return false;
     if (mode !== "heat" || selectedCompany) return true;
     return !mobileWidth() && !!selectedCode;
   }
@@ -161,10 +174,28 @@
     return t(model.mode === "research" ? "coverageResearch" : "coverageV1",
       { events: tn("events", agg.events), states: tn("states", agg.statesWithRecords), range: rangeText() });
   }
+  function focusSummary() {
+    if (!document.body.classList.contains("focus-view")) return null;
+    if (panelView === "details" && selectedCode) {
+      const s = agg.byState.get(selectedCode);
+      return s && { title: t("titleState", { state: stateName(selectedCode) }), total: s.total,
+        coverage: t("focusCoverage", { events: tn("events", s.records.length), range: rangeText() }) };
+    }
+    if (panelView === "company" && selectedCompany) {
+      const c = agg.companyByName.get(selectedCompany) || { records: [], total: null, states: new Set() };
+      return { title: t("titleCompany", { company: companyLabel(selectedCompany) }), total: c.total,
+        coverage: t("focusCoverage", { events: tn("events", c.records.length), range: t("rangeStates", { states: tn("states", c.states.size), range: rangeText() }) }) };
+    }
+    return null;
+  }
   function renderHeaderText() {
-    const amount = agg.total == null ? formatLong(null) : i18n.money(agg.total, "headline");
+    const focus = focusSummary();
+    document.querySelector("h1").textContent = focus ? focus.title : t("title");
+    const total = focus ? focus.total : agg.total;
+    const amount = total == null ? formatLong(null) : i18n.money(total, "headline");
     document.getElementById("stat-value").textContent = amount;
-    document.getElementById("stat-coverage").textContent = coverageText();
+    document.querySelector(".stat-label").hidden = !!focus;
+    document.getElementById("stat-coverage").textContent = focus ? focus.coverage : coverageText();
     document.getElementById("about-open").setAttribute("aria-label", t("aboutOpenLabel", { amount, coverage: coverageText() }));
     const methods = document.getElementById("methods-total");
     if (methods) methods.textContent = t("methodsTotal", { amount: agg.total == null ? formatLong(null) : formatLong(agg.total) });
@@ -425,6 +456,9 @@
   // ------------------------------------------------------------ layout and camera
   function layout(w, h) {
     const flows = layoutFlows();
+    if (document.body.classList.contains("focus-view")) {
+      return { mobile: true, mini: true, japan: null, lower: [3, 3, w - 3, h - 3] };
+    }
     if (w <= 860) {
       const available = panel.hidden ? h : Math.max(150, window.innerHeight -
         (sheetHeight || window.innerHeight * sheetFraction) - stage.getBoundingClientRect().top - 6);
@@ -455,7 +489,7 @@
   function frameKey() {
     return [stage.clientWidth, stage.clientHeight, panel.hidden,
       stage.clientWidth <= 860 ? Math.round(sheetHeight || 0) : panel.offsetWidth,
-      selectedCompany ? 1 : 0, layoutFlows() ? 1 : 0].join(":");
+      selectedCompany ? 1 : 0, layoutFlows() ? 1 : 0, document.body.classList.contains("focus-view") ? 1 : 0].join(":");
   }
   function frameBesidePanel() {
     if (renderedFrame !== frameKey()) draw(!sheetDrag);
@@ -1218,6 +1252,8 @@
     setSheetHeight(sheetHeight || restingSheetHeight());
     if (wasHidden) panel.getBoundingClientRect();
     requestAnimationFrame(() => { if (!panel.hidden) panel.classList.add("is-in"); });
+    syncFocusView();
+    frameBesidePanel();
   }
   function focusPanelTitle() {
     const title = document.getElementById("panel-title");
@@ -1470,6 +1506,7 @@
     panel.classList.remove("is-in");
     panel.hidden = true;
     document.body.classList.remove("has-panel", "company-sheet-expanded");
+    syncFocusView();
     setRecordLayout(false);
     rankingButton.setAttribute("aria-expanded", "false");
     companiesButton.setAttribute("aria-expanded", "false");
@@ -1763,7 +1800,14 @@
     syncFlowMotion();
   });
   touchInput.addEventListener?.("change", () => { renderedFrame = ""; schedule(); });
+  phoneLayout.addEventListener("change", () => { syncFocusView(); frameBesidePanel(); });
+  miniMapButton.addEventListener("click", () => closePanel());
   window.addEventListener("resize", () => {
+    if (document.body.classList.contains("focus-view")) {
+      document.documentElement.style.setProperty("--hdr-h", header.offsetHeight + "px");
+      frameBesidePanel();
+      return;
+    }
     if (!panel.hidden && window.innerWidth <= 860) setSheetHeight(window.innerHeight * sheetFraction);
     else frameBesidePanel();
   });

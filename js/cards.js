@@ -76,10 +76,19 @@
     out.push({ text: t(CONFIDENCE[r.confidence] || "confV1"), cls: "confidence conf-" + r.confidence });
     return out;
   }
+  // Status, basis and anything that changes the total stay as chips; the
+  // descriptive rest (kind, year, Japanese share, confidence) reads as one line.
+  const PRIMARY = /\b(status|basis|excluded)\b/;
   function chipsHtml(r) {
-    return '<ul class="chips">' + chips(r).map((c) =>
-      '<li class="chip' + (c.cls ? " " + c.cls : "") + '">' + esc(c.text) + "</li>").join("") + "</ul>";
+    const all = chips(r);
+    const primary = all.filter((c) => c.cls && PRIMARY.test(c.cls) || c.text === t("belowThreshold"));
+    const meta = all.filter((c) => !primary.includes(c));
+    const sep = i18n.lang === "ja" ? "・" : " · ";
+    return '<ul class="chips">' + primary.map((c) =>
+      '<li class="chip' + (c.cls ? " " + c.cls : "") + '">' + esc(c.text) + "</li>").join("") + "</ul>" +
+      (meta.length ? '<p class="chip-meta">' + meta.map((c) => esc(c.text)).join(sep) + "</p>" : "");
   }
+
 
   function sourcesHtml(r) {
     const list = r.sources || [];
