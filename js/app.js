@@ -30,6 +30,8 @@
   const filtersToggle = document.getElementById("filters-toggle");
   const yearFrom = document.getElementById("year-from");
   const yearTo = document.getElementById("year-to");
+  const timelineChart = d3.select("#timeline-chart");
+  const timelineYears = d3.range(model.YEAR_MIN, model.YEAR_MAX + 1);
   const sectorSelect = document.getElementById("sector");
 
   const stateByCode = model.stateByCode;
@@ -52,6 +54,7 @@
   let mode = qMode === "heat" || qMode === "flows" || qMode === "both" ? qMode : "heat";
   let filters = model.normalizeFilters(model.DEFAULTS);
   let agg = model.aggregate(filters);
+  let timelineKey = "";
   let hoverCompany = null, hoveredPanelRow = null, focusedPanelRow = null;
   let hoverCode = null, hoverFlow = null;
   let selectedCode = null, selectedFlow = null, selectedCompany = null;
@@ -136,6 +139,7 @@
   // ------------------------------------------------------------ header
   function rangeText() {
     const f = agg.filters;
+    if (f.from === f.to) return i18n.year(f.from);
     const to = f.to >= model.YEAR_MAX ? i18n.monthYear(model.asOf) : i18n.year(f.to);
     return t("rangeYears", { from: i18n.year(f.from), to });
   }
@@ -170,11 +174,85 @@
   }
 
   // ------------------------------------------------------------ filters UI
+  function setYears(from, to) {
+    setFilters({ ...filters, from, to });
+  }
+
+  function renderTimeline() {
+    const width = timelineChart.node().clientWidth;
+    if (!width) return;
+    const key = [width, i18n.lang, filters.from, filters.to, filters.scope, filters.sector].join("|");
+    if (key === timelineKey) return;
+    timelineKey = key;
+    const height = 99;
+    const plotBottom = 55;
+    const years = model.annualTotals(filters);
+    const peak = d3.greatest(years, (entry) => entry.total);
+    const x = d3.scaleLinear()
+      .domain([model.YEAR_MIN - 0.5, model.YEAR_MAX + 0.5]).range([32, width - 8]);
+    const y = d3.scaleLinear().domain([0, peak.total / 1000 || 1]).nice().range([plotBottom, 4]);
+    const cellWidth = x(model.YEAR_MIN + 0.5) - x(model.YEAR_MIN - 0.5);
+    const chartYear = (px) => Math.max(model.YEAR_MIN, Math.min(model.YEAR_MAX, Math.round(x.invert(px))));
+    const valueLabel = (entry) => t("timelineValue", { year: i18n.year(entry.year), amount: formatLong(entry.total) });
+    document.getElementById("timeline-peak").textContent = peak.total
+      ? t("timelinePeak", { year: i18n.year(peak.year), amount: formatShort(peak.total) }) : "";
+    document.getElementById("timeline-units").textContent = t("timelineUnits", { date: i18n.dateLong(model.asOf) });
+    document.getElementById("timeline-values").textContent = years.map(valueLabel).join("; ");
+
+    timelineChart.attr("viewBox", "0 0 " + width + " " + height);
+    timelineChart.selectAll("*").remove();
+    timelineChart.append("g").attr("class", "timeline-grid").attr("transform", "translate(32,0)")
+      .call(d3.axisLeft(y).ticks(2).tickFormat(i18n.number).tickSize(-(width - 40)).tickSizeOuter(0));
+    const labelStep = Math.max(1, Math.ceil(45 / cellWidth));
+    const ticks = timelineYears.filter((year, index) => index % labelStep === 0 && model.YEAR_MAX - year >= labelStep);
+    ticks.push(model.YEAR_MAX);
+    timelineChart.append("g").attr("class", "timeline-axis").attr("transform", "translate(0," + plotBottom + ")")
+      .call(d3.axisBottom(x).tickValues(ticks).tickFormat(String).tickSize(0).tickPadding(5));
+
+    const cells = timelineChart.append("g").selectAll("g").data(years).join("g")
+      .attr("class", (entry) => entry.year >= filters.from && entry.year <= filters.to ? "timeline-year is-selected" : "timeline-year")
+      .attr("transform", (entry) => "translate(" + x(entry.year) + ",0)")
+      .on("click", (_, entry) => setYears(entry.year, entry.year));
+    cells.append("rect").attr("class", "timeline-bar")
+      .attr("x", -cellWidth * 0.34).attr("width", cellWidth * 0.68)
+      .attr("y", (entry) => y(entry.total / 1000)).attr("height", (entry) => plotBottom - y(entry.total / 1000));
+    cells.append("rect").attr("fill", "transparent")
+      .attr("x", -cellWidth / 2).attr("width", cellWidth).attr("height", plotBottom)
+      .append("title").text(valueLabel);
+
+    const left = x(model.YEAR_MIN - 0.5);
+    const right = x(model.YEAR_MAX + 0.5);
+    let newRange = false;
+    const brush = d3.brushX().extent([[left, 74], [right, 97]]).handleSize(9)
+      .on("start", (event) => {
+        newRange = event.sourceEvent?.target.classList.contains("overlay") ?? false;
+      })
+      .on("end", (event) => {
+        if (!event.sourceEvent) return;
+        // Re-snap even if the gesture stays within the current year(s).
+        timelineKey = "";
+        if (event.selection) {
+          const [start, end] = event.selection;
+          // Brush endpoints sit on the edges of the selected year cells.
+          const inset = newRange ? 0 : Math.min(cellWidth / 2, (end - start) / 2);
+          const from = chartYear(start + inset);
+          const to = chartYear(end - inset);
+          setYears(from, to);
+        } else {
+          const pointer = event.sourceEvent.changedTouches?.[0] || event.sourceEvent;
+          const year = chartYear(d3.pointer(pointer, timelineChart.node())[0]);
+          setYears(year, year);
+        }
+      });
+    timelineChart.append("g").attr("class", "timeline-brush").call(brush)
+      .call(brush.move, [x(filters.from - 0.5), x(filters.to + 0.5)]);
+  }
+
   function renderFilterControls() {
-    const years = d3.range(model.YEAR_MIN, model.YEAR_MAX + 1);
     for (const [select, value] of [[yearFrom, filters.from], [yearTo, filters.to]]) {
-      select.innerHTML = years.map((y) => '<option value="' + y + '"' + (y === value ? " selected" : "") + ">" + esc(i18n.year(y)) + "</option>").join("");
+      select.innerHTML = timelineYears.map((y) => '<option value="' + y + '"' + (y === value ? " selected" : "") + ">" + esc(i18n.year(y)) + "</option>").join("");
     }
+    renderTimeline();
     const sectorWrap = document.getElementById("sector-field");
     sectorWrap.hidden = !model.sectorsClean;
     sectorSelect.innerHTML = '<option value="all">' + esc(t("sectorAll")) + "</option>" +
@@ -1344,7 +1422,11 @@
     const hashLang = i18n.hashLang();
     if (hashLang && !i18n.queryLang() && hashLang !== i18n.lang) i18n.setLang(hashLang, { fromHash: true });
     const parsed = model.parseHash(i18n.hashBase());
-    const nextFilters = model.normalizeFilters(parsed.filters);
+    const record = model.byId.get(parsed.target);
+    const dateFilters = !parsed.hasFilters && record
+      ? { from: record.year ?? model.YEAR_MIN, to: record.year ?? model.YEAR_MAX }
+      : parsed.filters;
+    const nextFilters = model.normalizeFilters(dateFilters);
     if (!model.sameFilters(nextFilters, filters)) setFilters(nextFilters, { silent: true });
     if (parsed.company) {
       const c = agg.companyBySlug.get(parsed.company) || model.baseline.companyBySlug.get(parsed.company);
@@ -1360,8 +1442,9 @@
   radioKeys(document.querySelector(".seg-mode"), "[data-mode]");
   document.querySelectorAll("[data-scope]").forEach((btn) => btn.addEventListener("click", () => setFilters(Object.assign({}, filters, { scope: btn.dataset.scope }))));
   radioKeys(document.querySelector(".seg-scope"), "[data-scope]");
-  yearFrom.addEventListener("change", () => setFilters(Object.assign({}, filters, { from: +yearFrom.value })));
-  yearTo.addEventListener("change", () => setFilters(Object.assign({}, filters, { to: +yearTo.value })));
+  yearFrom.addEventListener("change", () => setYears(+yearFrom.value, Math.max(+yearFrom.value, filters.to)));
+  yearTo.addEventListener("change", () => setYears(Math.min(filters.from, +yearTo.value), +yearTo.value));
+  document.getElementById("timeline-all").addEventListener("click", () => setYears(model.YEAR_MIN, model.YEAR_MAX));
   sectorSelect.addEventListener("change", () => setFilters(Object.assign({}, filters, { sector: sectorSelect.value })));
   document.getElementById("filters-reset").addEventListener("click", () => {
     setFilters(model.DEFAULTS);
@@ -1531,6 +1614,7 @@
   updateHitLabels();
   setMode(mode);
   new ResizeObserver(schedule).observe(stage);
+  new ResizeObserver(renderTimeline).observe(timelineChart.node());
   Promise.all([document.fonts.ready, document.fonts.load("600 12.5px Inter")]).then(() => { fontsReady = true; schedule(); });
   const panelObserver = new ResizeObserver(frameBesidePanel);
   panelObserver.observe(stage);

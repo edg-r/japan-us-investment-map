@@ -211,7 +211,7 @@ h1 {
 .field { display: flex; align-items: center; gap: 6px; }
 .field-label { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
 @media (min-width: 861px) {
-  /* The selects read "2014 to 2026" and "All sectors"; the labels stay for screen readers. */
+  /* The sector label stays available to screen readers. */
   .field-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
 }
 .field-sep { font-size: 12.5px; color: var(--muted); }
@@ -250,8 +250,43 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 }
 button:focus:not(:focus-visible), a:focus:not(:focus-visible) { outline: none; }
 
+/* ---------------------------------------------------------------- timeline */
+.timeline {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas: "heading plot" "controls plot";
+  align-content: center;
+  align-items: center;
+  gap: 2px 30px;
+  padding: 8px 28px;
+  border-bottom: 1px solid var(--line);
+}
+.timeline-heading { grid-area: heading; align-self: end; }
+.timeline h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.timeline p { margin: 0; color: var(--muted); font-size: 12px; }
+.timeline-controls { grid-area: controls; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; align-self: start; }
+.timeline-controls .field select, #timeline-all { height: 34px; min-height: 34px; }
+#timeline-all {
+  border: 1px solid var(--line); border-radius: 10px; padding: 0 10px;
+  background: var(--seg); color: var(--ink); font-size: 12px;
+}
+#timeline-all:hover { border-color: var(--line-strong); }
+.timeline-plot { grid-area: plot; min-width: 0; }
+#timeline-units { margin-left: 32px; }
+#timeline-chart { display: block; width: 100%; height: 99px; }
+.timeline-grid, .timeline-axis { color: var(--muted); }
+.timeline-grid .domain, .timeline-axis .domain { display: none; }
+.timeline-grid line { stroke: var(--line); }
+.timeline-year { cursor: pointer; }
+.timeline-bar { fill: var(--line-strong); }
+.timeline-year.is-selected .timeline-bar, .timeline-year:hover .timeline-bar { fill: var(--gold); }
+.timeline-brush { touch-action: none; }
+.timeline-brush .overlay { fill: var(--seg); }
+.timeline-brush .selection { fill: var(--chip); fill-opacity: 1; stroke: var(--gold); }
+.timeline-brush .handle { fill: var(--gold); rx: 3px; }
+
 /* ---------------------------------------------------------------- layout */
-.map-view { height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.map-view { height: 100dvh; display: grid; grid-template-rows: auto auto minmax(300px, 1fr) auto; overflow-y: auto; }
 main { position: relative; min-height: 0; overflow: hidden; }
 #stage {
   position: absolute; inset: 0;
@@ -493,6 +528,14 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
   .stat-coverage { margin-top: 3px; font-size: 12px; }
   .toolbar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .nav-tools .pill { flex: 1 1 0; justify-content: center; padding: 0 10px; }
+  .timeline {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "plot" "controls";
+    gap: 3px;
+    padding: 6px 16px 8px;
+  }
+  .timeline-heading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; }
+  .timeline-controls .field select, #timeline-all { height: 44px; min-height: 44px; }
   .filters-toggle { display: inline-flex; }
   .filters { display: none; flex-wrap: wrap; padding: 10px 0 2px; border-left: 0; border-top: 1px solid var(--line); }
   header.filters-open .filters { display: flex; }
@@ -568,6 +611,11 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
   .company-lockup .logo { width: 72px; height: 50px; }
   .dialog-header { padding: 14px 16px 0; }
   .dialog-body { padding: 18px 16px; }
+}
+
+@media (max-width: 375px) {
+  .view-tools { flex-wrap: wrap; }
+  .view-tools .seg { flex-basis: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -24,10 +24,10 @@
   // Offer a sector filter only when nearly every record carries a code.
   const sectorsClean = records.length > 0 && records.filter((r) => r.sector).length / records.length >= 0.9 && sectors.length > 1;
 
-  const DEFAULTS = Object.freeze({ from: YEAR_MIN, to: YEAR_MAX, scope: "all", sector: "all" });
+  const DEFAULTS = Object.freeze({ from: YEAR_MAX, to: YEAR_MAX, scope: "all", sector: "all" });
   function normalizeFilters(f) {
     const out = Object.assign({}, DEFAULTS, f);
-    out.from = Math.max(YEAR_MIN, Math.min(YEAR_MAX, parseInt(out.from, 10) || YEAR_MIN));
+    out.from = Math.max(YEAR_MIN, Math.min(YEAR_MAX, parseInt(out.from, 10) || DEFAULTS.from));
     out.to = Math.max(YEAR_MIN, Math.min(YEAR_MAX, parseInt(out.to, 10) || YEAR_MAX));
     if (out.from > out.to) [out.from, out.to] = [out.to, out.from];
     if (out.scope !== "greenfield") out.scope = "all";
@@ -39,7 +39,7 @@
     return f.from <= YEAR_MIN && f.to >= YEAR_MAX;
   }
   function activeCount(f) {
-    return (fullYears(f) ? 0 : 1) + (f.scope !== "all" ? 1 : 0) + (f.sector !== "all" ? 1 : 0);
+    return (f.from === DEFAULTS.from && f.to === DEFAULTS.to ? 0 : 1) + (f.scope !== "all" ? 1 : 0) + (f.sector !== "all" ? 1 : 0);
   }
   function sameFilters(a, b) {
     return a.from === b.from && a.to === b.to && a.scope === b.scope && a.sector === b.sector;
@@ -53,6 +53,16 @@
     if (!passesNonYear(r, f)) return false;
     if (r.year == null) return fullYears(f);
     return r.year >= f.from && r.year <= f.to;
+  }
+  function annualTotals(f) {
+    const totals = Array.from({ length: YEAR_MAX - YEAR_MIN + 1 }, (_, index) => ({
+      year: YEAR_MIN + index, total: 0,
+    }));
+    for (const r of records) {
+      const bucket = r.year == null ? null : totals[r.year - YEAR_MIN];
+      if (bucket && r.counted && passesNonYear(r, f)) bucket.total += r.value;
+    }
+    return totals;
   }
   function byValue(a, b) {
     return (b.counted ? b.value : -1) - (a.counted ? a.value : -1) || String(a.group).localeCompare(String(b.group)) || a.id.localeCompare(b.id);
@@ -102,7 +112,7 @@
 
   // Fixed color and width domains, from the unfiltered view, so a color means
   // the same amount whatever the filter.
-  const baseline = aggregate(DEFAULTS);
+  const baseline = aggregate({ from: YEAR_MIN, to: YEAR_MAX });
   const stateTotals = [...baseline.byState.values()].map((s) => s.total).filter((v) => v != null && v > 0);
   const domain = { min: Math.min(...stateTotals, Infinity), max: Math.max(...stateTotals, 0) };
   if (!Number.isFinite(domain.min)) { domain.min = 1; domain.max = 10; }
@@ -169,12 +179,15 @@
       else if (key === "lang") continue;
       else if (!key && !out.target) out.target = value;
     }
+    // Older links omitted either endpoint when it matched the full range.
+    if ("to" in out.filters && !("from" in out.filters)) out.filters.from = YEAR_MIN;
     return out;
   }
   function filterHash(f) {
     const parts = [];
-    if (f.from !== YEAR_MIN) parts.push("from=" + f.from);
-    if (f.to !== YEAR_MAX) parts.push("to=" + f.to);
+    if (f.from !== DEFAULTS.from || f.to !== DEFAULTS.to) {
+      parts.push("from=" + f.from, "to=" + f.to);
+    }
     if (f.scope !== "all") parts.push("scope=" + f.scope);
     if (f.sector !== "all") parts.push("sector=" + encodeURIComponent(f.sector));
     return parts;
@@ -184,7 +197,7 @@
     raw, mode: raw.mode, asOf: raw.asOf, cutoff: raw.cutoff, threshold: raw.threshold,
     YEAR_MIN, YEAR_MAX, DEFAULTS, states, stateByCode, records, all, byId, sectors, sectorsClean,
     domain, baseline, COMPANY_KINDS,
-    normalizeFilters, fullYears, activeCount, sameFilters, matches, aggregate, slug,
+    normalizeFilters, fullYears, activeCount, sameFilters, matches, annualTotals, aggregate, slug,
     statusKey, stageOf, summarize, sharedQualifier, parseHash, filterHash,
   };
 })();
