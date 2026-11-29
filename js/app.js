@@ -51,7 +51,7 @@
 
   const params = new URLSearchParams(location.search);
   const qMode = params.get("mode");
-  let mode = qMode === "heat" || qMode === "flows" || qMode === "both" ? qMode : "heat";
+  let mode = qMode === "heat" || qMode === "flows" ? qMode : "both";
   let filters = model.normalizeFilters(model.DEFAULTS);
   let agg = model.aggregate(filters);
   let timelineKey = "";
