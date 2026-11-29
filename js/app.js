@@ -30,6 +30,7 @@
   const filtersToggle = document.getElementById("filters-toggle");
   const yearFrom = document.getElementById("year-from");
   const yearTo = document.getElementById("year-to");
+  const timelinePlot = document.querySelector(".timeline-plot");
   const timelineChart = d3.select("#timeline-chart");
   const timelineYears = d3.range(model.YEAR_MIN, model.YEAR_MAX + 1);
   const sectorSelect = document.getElementById("sector");
@@ -59,7 +60,7 @@
   let mode = qMode === "heat" || qMode === "flows" ? qMode : "both";
   let filters = filtersForHash(model.parseHash(i18n.hashBase()));
   let agg = model.aggregate(filters);
-  let timelineKey = "", timelineDragging = false;
+  let timelineKey = "", timelineDragging = false, timelineFade, mapShift;
   let hoverCompany = null, hoveredPanelRow = null, focusedPanelRow = null;
   let hoverCode = null, hoverFlow = null;
   let selectedCode = null, selectedFlow = null, selectedCompany = null;
@@ -183,13 +184,12 @@
   }
 
   function renderTimeline() {
-    const width = timelineChart.node().clientWidth;
+    const { clientWidth: width, clientHeight: height } = timelineChart.node();
     if (!width || timelineDragging) return;
-    const key = [width, i18n.lang, filters.from, filters.to, filters.scope, filters.sector].join("|");
+    const key = [width, height, i18n.lang, filters.from, filters.to, filters.scope, filters.sector].join("|");
     if (key === timelineKey) return;
     timelineKey = key;
-    const height = 99;
-    const plotBottom = 55;
+    const plotBottom = height - 44;
     const years = model.annualTotals(filters);
     const peak = d3.greatest(years, (entry) => entry.total);
     const x = d3.scaleLinear()
@@ -227,7 +227,7 @@
     const left = x(model.YEAR_MIN - 0.5);
     const right = x(model.YEAR_MAX + 0.5);
     let newRange = false;
-    const brush = d3.brushX().extent([[left, 74], [right, 97]]).handleSize(9)
+    const brush = d3.brushX().extent([[left, height - 25], [right, height - 2]]).handleSize(9)
       .on("start", (event) => {
         timelineDragging = !!event.sourceEvent;
         newRange = event.sourceEvent?.target.classList.contains("overlay") ?? false;
@@ -1136,6 +1136,39 @@
     hoveredPanelRow = focusedPanelRow = null;
     hoverCode = hoverFlow = null;
   }
+  function setRecordLayout(active) {
+    const body = document.body;
+    if (body.classList.contains("has-record-panel") === active) return;
+    const animate = booted && !reduced();
+    const timing = { duration: 260, easing: "ease-out" };
+    const oldMapTop = animate ? svg.node().getBoundingClientRect().top : 0;
+    const opacity = getComputedStyle(timelinePlot).opacity;
+    timelineFade?.cancel();
+    mapShift?.cancel();
+    if (active && animate) {
+      // Fade a copy of the chart while the camera refits to its final size once.
+      const { left, top, width, height } = timelinePlot.getBoundingClientRect();
+      if (width && height) {
+        const copy = timelinePlot.cloneNode(true);
+        copy.classList.add("is-fading");
+        copy.setAttribute("aria-hidden", "true");
+        copy.querySelectorAll("[id]").forEach((node) => node.removeAttribute("id"));
+        Object.assign(copy.style, { left: left + "px", top: top + "px", width: width + "px", height: height + "px" });
+        body.append(copy);
+        timelineFade = copy.animate([{ opacity }, { opacity: 0, transform: "translateY(-6px)" }], timing);
+        timelineFade.onfinish = timelineFade.oncancel = () => copy.remove();
+      }
+    }
+    body.classList.toggle("has-record-panel", active);
+    if (!animate) return;
+    // Offset the page-level move so the existing map refit starts in place.
+    const offset = oldMapTop - stage.getBoundingClientRect().top;
+    if (offset) mapShift = svg.node().animate([{ transform: "translateY(" + offset + "px)" }, { transform: "none" }], timing);
+    if (!active) {
+      renderTimeline();
+      timelineFade = timelinePlot.animate([{ opacity: 0 }, { opacity: 1 }], timing);
+    }
+  }
   function showPanel(view) {
     resetPanelPreview();
     const wasHidden = panel.hidden;
@@ -1144,7 +1177,7 @@
     rankingButton.setAttribute("aria-expanded", String(view === "ranking"));
     companiesButton.setAttribute("aria-expanded", String(view === "companies" || view === "company"));
     document.body.classList.add("has-panel");
-    document.body.classList.toggle("has-record-panel", view === "details" || view === "company");
+    setRecordLayout(view === "details" || view === "company");
     panel.hidden = false;
     if (wasHidden || changedView) sheetHeight = null;
     setSheetHeight(sheetHeight || restingSheetHeight());
@@ -1401,7 +1434,8 @@
     selectedCompany = selectedCode = selectedFlow = null;
     panel.classList.remove("is-in");
     panel.hidden = true;
-    document.body.classList.remove("has-panel", "has-record-panel", "company-sheet-expanded");
+    document.body.classList.remove("has-panel", "company-sheet-expanded");
+    setRecordLayout(false);
     rankingButton.setAttribute("aria-expanded", "false");
     companiesButton.setAttribute("aria-expanded", "false");
     hashTarget = "";
@@ -1675,7 +1709,14 @@
   }));
   const panelObserver = new ResizeObserver(() => { if (geo) frameBesidePanel(); });
   panelObserver.observe(panel);
-  reducedMotion.addEventListener("change", () => { svg.selectAll("*").interrupt("frame"); flowKey = ""; applyFocus(); syncFlowMotion(); });
+  reducedMotion.addEventListener("change", () => {
+    timelineFade?.cancel();
+    mapShift?.cancel();
+    svg.selectAll("*").interrupt("frame");
+    flowKey = "";
+    applyFocus();
+    syncFlowMotion();
+  });
   touchInput.addEventListener?.("change", () => { renderedFrame = ""; schedule(); });
   window.addEventListener("resize", () => {
     if (!panel.hidden && window.innerWidth <= 860) setSheetHeight(window.innerHeight * sheetFraction);
