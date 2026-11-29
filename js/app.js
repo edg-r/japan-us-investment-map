@@ -1110,6 +1110,14 @@
   function sheetHandle() {
     return '<button type="button" class="grabber" aria-label="' + esc(t("sheetExpand")) + '" aria-expanded="false"></button>';
   }
+  function restingSheetHeight() {
+    const height = window.innerHeight;
+    const standard = height * 0.42;
+    if (window.innerWidth > 860 || (panelView !== "details" && panelView !== "company")) return standard;
+    // Leave some map visible above the panel on short screens.
+    const available = height - stage.getBoundingClientRect().top - 96;
+    return Math.max(standard, Math.min(height * 0.56, available));
+  }
   function setSheetHeight(height) {
     sheetHeight = Math.max(window.innerHeight * 0.2, Math.min(window.innerHeight * 0.94, height));
     sheetFraction = sheetHeight / window.innerHeight;
@@ -1136,9 +1144,10 @@
     rankingButton.setAttribute("aria-expanded", String(view === "ranking"));
     companiesButton.setAttribute("aria-expanded", String(view === "companies" || view === "company"));
     document.body.classList.add("has-panel");
+    document.body.classList.toggle("has-record-panel", view === "details" || view === "company");
     panel.hidden = false;
     if (wasHidden || changedView) sheetHeight = null;
-    setSheetHeight(sheetHeight || window.innerHeight * 0.42);
+    setSheetHeight(sheetHeight || restingSheetHeight());
     if (wasHidden) panel.getBoundingClientRect();
     requestAnimationFrame(() => { if (!panel.hidden) panel.classList.add("is-in"); });
   }
@@ -1310,8 +1319,7 @@
       (q ? '<p class="kicker">' + esc(t(q === "at_least" ? "atLeast" : q === "about" ? "about" : "upTo")) + "</p>" : "") +
       '<p class="big" id="panel-total">' + esc(formatLong(s.total)) + "</p>" +
       '<p class="quiet">' + esc(rows.length ? count : t("noRecordsFiltered")) + "</p>" +
-      cards.summaryHtml(rows) + "</div>" +
-      '<div class="panel-scroll">' + rows.map((p) => cards.recordCard(p, { heading: "company", logo: logoMark, current: p.id === selectedFlow })).join("") + "</div>";
+      '</div><div class="panel-scroll">' + cards.summaryHtml(rows) + rows.map((p) => cards.recordCard(p, { heading: "company", logo: logoMark, current: p.id === selectedFlow })).join("") + "</div>";
     showPanel("details");
     hydrateRecordDetails();
     if (focusTitle) focusPanelTitle();
@@ -1325,8 +1333,7 @@
       '<div class="company-lockup">' + logoMark(selectedCompany) + '<h2 id="panel-title" tabindex="-1">' + esc(companyLabel(selectedCompany)) + "</h2></div>" +
       '<p class="big">' + esc(formatLong(c.total)) + "</p>" +
       '<p class="quiet">' + esc(c.records.length ? t("statesRecords", { states: tn("states", c.states.size), records: tn("records", c.records.length) }) : t("noRecordsFiltered")) + "</p>" +
-      cards.summaryHtml(c.records) + "</div>" +
-      '<div class="panel-scroll">' + c.records.map((p) => cards.recordCard(p, { heading: "state" })).join("") + "</div>";
+      '</div><div class="panel-scroll">' + cards.summaryHtml(c.records) + c.records.map((p) => cards.recordCard(p, { heading: "state" })).join("") + "</div>";
     showPanel("company");
     hydrateRecordDetails();
     if (focusTitle) focusPanelTitle();
@@ -1394,7 +1401,7 @@
     selectedCompany = selectedCode = selectedFlow = null;
     panel.classList.remove("is-in");
     panel.hidden = true;
-    document.body.classList.remove("has-panel", "company-sheet-expanded");
+    document.body.classList.remove("has-panel", "has-record-panel", "company-sheet-expanded");
     rankingButton.setAttribute("aria-expanded", "false");
     companiesButton.setAttribute("aria-expanded", "false");
     hashTarget = "";
@@ -1569,7 +1576,8 @@
     if (sheetHeight < window.innerHeight * 0.28) closePanel();
     else {
       const upward = drag.y - event.clientY > 35, downward = event.clientY - drag.y > 35;
-      setSheetHeight(window.innerHeight * (upward ? 0.94 : downward ? 0.42 : sheetHeight > window.innerHeight * 0.67 ? 0.94 : 0.42));
+      const expand = upward || (!downward && sheetHeight > window.innerHeight * 0.67);
+      setSheetHeight(expand ? window.innerHeight * 0.94 : restingSheetHeight());
     }
   }
   panel.addEventListener("pointerup", finishSheetDrag);
@@ -1577,8 +1585,9 @@
   panel.addEventListener("keydown", (event) => {
     if (event.target.closest(".grabber") && ["ArrowUp", "ArrowDown", "Home", "End"].includes(event.key)) {
       event.preventDefault();
-      if (event.key === "ArrowDown" && sheetHeight <= window.innerHeight * 0.43) closePanel();
-      else setSheetHeight(window.innerHeight * (["ArrowUp", "End"].includes(event.key) ? 0.94 : 0.42));
+      const resting = restingSheetHeight();
+      if (event.key === "ArrowDown" && sheetHeight <= resting + 1) closePanel();
+      else setSheetHeight(["ArrowUp", "End"].includes(event.key) ? window.innerHeight * 0.94 : resting);
       return;
     }
     const selector = panelView === "companies" ? "[data-company]" : panelView === "company" ? "[data-company-state]" : "[data-select-state]";
@@ -1592,7 +1601,7 @@
   });
   panel.addEventListener("click", (event) => {
     if (event.target.closest(".grabber")) {
-      if (!suppressHandleClick) setSheetHeight(window.innerHeight * (sheetHeight > window.innerHeight * 0.65 ? 0.42 : 0.94));
+      if (!suppressHandleClick) setSheetHeight(sheetHeight > window.innerHeight * 0.65 ? restingSheetHeight() : window.innerHeight * 0.94);
       suppressHandleClick = false;
       return;
     }
