@@ -377,6 +377,12 @@ footer button { padding: 2px; border: 0; background: transparent; color: var(--m
   .has-record-panel #panel { grid-row-start: 2; }
   .has-record-panel .timeline { padding-inline-end: calc(var(--panel-width) + 20px); }
 }
+/* Wide screens: an open panel runs the full height of the page and the header's
+   figures and year range move left of it. */
+@media (min-width: 1360px) {
+  body.has-panel #panel { grid-row-start: 1; z-index: 6; }
+  body.has-panel .map-view > header { padding-right: calc(var(--panel-width) + 20px); }
+}
 #panel.is-in { transform: none; }
 #panel.is-dragging { transition: none; }
 .grabber { display: none; flex: none; width: 100%; height: 28px; border: 0; background: transparent; padding: 0; touch-action: none; cursor: ns-resize; }
