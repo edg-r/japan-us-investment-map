@@ -1189,6 +1189,7 @@
     "source/ledger.csv": "ccbfc69d26975f107b7c530f3871829e54f98153fa8b908b03acafe24ff286db",
     "source/sources.csv": "7b08a4eb3a0aa1e4c7d5a3fc5b81dca7e63fb2be49ed5019c7c3bfd9089c6332",
     "source/exclusions.csv": "fc27935d7c7af2b9ce62343cc7e54e0542a14cf9da37adca1726f39c6feb36f1",
-    "js/data.js": "ddc7f8b7aec9626a42ce8f291c3825f639ee6489cfca4c2962a75f4ee3b946b2"
+    "js/data.js": "ddc7f8b7aec9626a42ce8f291c3825f639ee6489cfca4c2962a75f4ee3b946b2",
+    "js/map-index.js": "ba6643a5a5552343b61966d751f5ebcccfff1f0751eee008cba01bb81a27a714"
   }
 }

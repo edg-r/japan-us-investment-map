@@ -1,7 +1,7 @@
-/* Data model: reads window.MAP_DATA (written by scripts/build_data.py),
-   applies the view filters and aggregates by state and company. No DOM. */
+/* Data model: reads window.MAP_INDEX (written by scripts/build_data.py),
+   applies view filters, aggregates records and loads evidence on demand. */
 (function () {
-  const raw = window.MAP_DATA;
+  const raw = window.MAP_INDEX;
   const i18n = window.I18N;
   const COMPANY_KINDS = new Set(["acquisition", "minority_stake"]);
   const YEAR_MIN = raw.yearMin || 2014;
@@ -16,6 +16,37 @@
   // A record restated by a later one stays in the downloads, not on the map.
   const records = all.filter((r) => !r.superseded_by && stateByCode.has(r.state));
   const byId = new Map(all.map((r) => [r.id, r]));
+  let detailsRequest;
+  function loadDetails() {
+    if (detailsRequest) return detailsRequest;
+    detailsRequest = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "js/data.js?v=" + raw.detailsVersion;
+      const fail = () => {
+        script.remove();
+        reject(new Error("Record details unavailable"));
+      };
+      script.onerror = fail;
+      script.onload = () => {
+        const data = window.MAP_DATA;
+        delete window.MAP_DATA;
+        if (!data?.records || data.records.length !== all.length || data.records.some((r) => !byId.has(r.id))) {
+          fail();
+          return;
+        }
+        for (const { id, notes, notes_ja, sources } of data.records) {
+          Object.assign(byId.get(id), { notes, notes_ja, sources });
+        }
+        script.remove();
+        resolve();
+      };
+      document.head.append(script);
+    }).catch((error) => {
+      detailsRequest = undefined;
+      throw error;
+    });
+    return detailsRequest;
+  }
   for (const r of records) i18n.registerCompany(r.group, r.group_ja, r.group_kana);
 
   const sectorCounts = new Map();
@@ -197,7 +228,7 @@
     raw, mode: raw.mode, asOf: raw.asOf, cutoff: raw.cutoff, threshold: raw.threshold,
     YEAR_MIN, YEAR_MAX, DEFAULTS, states, stateByCode, records, all, byId, sectors, sectorsClean,
     domain, baseline, COMPANY_KINDS,
-    normalizeFilters, fullYears, activeCount, sameFilters, matches, annualTotals, aggregate, slug,
+    normalizeFilters, fullYears, activeCount, sameFilters, matches, annualTotals, aggregate, slug, loadDetails,
     statusKey, stageOf, summarize, sharedQualifier, parseHash, filterHash,
   };
 })();

@@ -19,7 +19,7 @@ Then open [http://127.0.0.1:8731](http://127.0.0.1:8731). Scripts are plain file
 ## Code layout
 
 - `js/i18n.js`: every display string, in English and Japanese, plus money, date and name helpers. Company, project and note text in Japanese comes from the data (`parent_ja`, `project_ja`, `notes_ja`); the tables in this file are the version 1 fallback.
-- `js/model.js`: reads `window.MAP_DATA`, applies filters, aggregates by state and company. No DOM.
+- `js/model.js`: reads the compact `window.MAP_INDEX`, applies filters, aggregates by state and company, and loads project notes and sources when requested.
 - `js/cards.js`: record cards and the state summary.
 - `js/app.js`: map drawing, panels and interaction. SVG nodes persist across redraws, so keyboard focus survives the camera moving.
 - `js/downloads.js`: the data dialog.
@@ -43,7 +43,7 @@ python3 -I scripts/build_data.py --check   # validate only, write nothing
 python3 -I scripts/export_dataset.py       # CSV, Excel, Stata, GeoPackage, ZIP (see below)
 ```
 
-`scripts/build_data.py` reads every `source/research/*.json` shard (`records`, `exclusions`, `handoffs`, `search_log`, `open_questions`), tolerates partial or invalid files, validates each record against `source/schema.json` and the METHODOLOGY rules (two sources from distinct publishers, at least one primary, threshold flag, value basis, allocation rule, supersedes targets), and reports duplicate ids and likely duplicate events across shards (same parent, state and year, values within 10%). Records with errors are left out and listed in `source/validation.json`. It writes `source/ledger.csv`, `source/sources.csv` (one row per source link), `source/exclusions.csv`, `source/validation.json` and `js/data.js`. With no valid research record, or with `--v1`, it converts the frozen version 1 release in `source/v1/` into the version 2 shape (confidence `v1_unverified`, Japanese names from `js/i18n.js`). The build is deterministic; it uses only the standard library.
+`scripts/build_data.py` reads every `source/research/*.json` shard (`records`, `exclusions`, `handoffs`, `search_log`, `open_questions`), tolerates partial or invalid files, validates each record against `source/schema.json` and the METHODOLOGY rules (two sources from distinct publishers, at least one primary, threshold flag, value basis, allocation rule, supersedes targets), and reports duplicate ids and likely duplicate events across shards (same parent, state and year, values within 10%). Records with errors are left out and listed in `source/validation.json`. It writes `source/ledger.csv`, `source/sources.csv` (one row per source link), `source/exclusions.csv`, `source/validation.json` and `js/data.js`, plus the compact `js/map-index.js` for startup. With no valid research record, or with `--v1`, it converts the frozen version 1 release in `source/v1/` into the version 2 shape (confidence `v1_unverified`, Japanese names from `js/i18n.js`). The build is deterministic; it uses only the standard library.
 
 Note: once any research shard holds a valid record, a plain run switches the site to the research ledger. Use `--v1` until the research is complete.
 
@@ -62,3 +62,13 @@ State shapes are the U.S. Census / Natural Earth composite from [us-atlas](https
 ## Deploying changes
 
 GitHub Pages lets browsers cache CSS and JavaScript for 10 minutes. After editing `css/` or `js/`, bump the `?v=` value on those links in `index.html` so visitors never get new HTML with old styles.
+
+### Rebuild the bundled map library
+
+The site ships a subset of D3 7.9.0. To rebuild it, copy `scripts/d3-map.js` to a scratch directory, install `d3@7.9.0` and `esbuild@0.25.12` there, then run:
+
+```sh
+./node_modules/.bin/esbuild d3-map.js --bundle --minify --format=iife --global-name=d3 --target=es2020 --outfile=/path/to/repo/vendor/d3.min.js
+```
+
+Update `vendor/d3.LICENSE` if dependencies change. The site deploys these files directly and does not require a Node.js build.

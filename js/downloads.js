@@ -12,6 +12,7 @@
       document.getElementById(item.getAttribute("aria-controls")).hidden = !active;
     });
     notes.scrollTop = 0;
+    if (tab.id === "downloads-tab") loadSizes();
   }
   for (const id of ["about-open", "about-data", "download-data"]) {
     document.getElementById(id).addEventListener("click", (event) => {
@@ -74,8 +75,10 @@
     byteTitles();
     document.getElementById("citation-status").textContent = "";
   });
-  if (location.protocol !== "file:") {
-    fetch("data/manifest.json").then((response) => {
+  let sizesRequest;
+  function loadSizes() {
+    if (sizesRequest || location.protocol === "file:") return;
+    sizesRequest = fetch("data/manifest.json").then((response) => {
       if (!response.ok) throw new Error("Download manifest unavailable");
       return response.json();
     }).then((files) => {
@@ -87,6 +90,6 @@
         link.dataset.bytes = file.bytes;
       });
       byteTitles();
-    }).catch(() => { /* Static size labels also work when opened directly. */ });
+    }).catch(() => { sizesRequest = undefined; });
   }
 })();

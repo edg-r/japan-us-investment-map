@@ -112,6 +112,10 @@
     return lines.map((line) => '<p class="parent">' + esc(line) + "</p>").join("");
   }
 
+  function detailsHtml(r) {
+    return notesHtml(r) + sourcesHtml(r);
+  }
+
   /* heading: "company" (state panel) or "state" (company panel). */
   function recordCard(r, options) {
     options = options || {};
@@ -130,7 +134,8 @@
       (options.heading === "state" ? ' data-preview-state="' + esc(r.state) + '"' : "") + ">" +
       '<div class="record-top">' + head + '<p class="amt">' + esc(amountText(r)) + "</p></div>" +
       '<p class="project"' + projectLang + ">" + esc(i18n.project(r)) + "</p>" +
-      entityHtml(r) + chipsHtml(r) + notesHtml(r) + sourcesHtml(r) + "</article>";
+      entityHtml(r) + chipsHtml(r) + '<div class="record-details"' +
+      (r.sources ? "" : ' data-record-details="' + esc(r.id) + '"') + '>' + (r.sources ? detailsHtml(r) : "") + "</div></article>";
   }
 
   /* State summary: facility status counts on one line, value by basis on the
@@ -146,5 +151,5 @@
       (basis.length ? "<div><dt>" + esc(t("summaryValue")) + "</dt><dd>" + basis.join("") + "</dd></div>" : "") + "</dl>";
   }
 
-  window.JIM_CARDS = { esc, amountText, statusLabel, basisLabel, kindLabel, chips, recordCard, summaryHtml };
+  window.JIM_CARDS = { esc, amountText, statusLabel, basisLabel, kindLabel, chips, recordCard, detailsHtml, summaryHtml };
 })();

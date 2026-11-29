@@ -57,9 +57,9 @@
   const params = new URLSearchParams(location.search);
   const qMode = params.get("mode");
   let mode = qMode === "heat" || qMode === "flows" ? qMode : "both";
-  let filters = model.normalizeFilters(model.DEFAULTS);
+  let filters = filtersForHash(model.parseHash(i18n.hashBase()));
   let agg = model.aggregate(filters);
-  let timelineKey = "";
+  let timelineKey = "", timelineDragging = false;
   let hoverCompany = null, hoveredPanelRow = null, focusedPanelRow = null;
   let hoverCode = null, hoverFlow = null;
   let selectedCode = null, selectedFlow = null, selectedCompany = null;
@@ -72,7 +72,7 @@
   let rankingSort = "amount", rankingAscending = false;
   let sheetHeight = null, sheetFraction = 0.42, sheetDrag = null;
   let renderedFrame = "";
-  let resizeQueued = false, fontsReady = false, booted = false, introDone = false;
+  let resizeQueued = false, booted = false;
   let motionPaused = false;
   try { motionPaused = localStorage.getItem("ji-flow-motion-paused") === "true"; } catch (e) {}
   let statusMessage = null;
@@ -184,7 +184,7 @@
 
   function renderTimeline() {
     const width = timelineChart.node().clientWidth;
-    if (!width) return;
+    if (!width || timelineDragging) return;
     const key = [width, i18n.lang, filters.from, filters.to, filters.scope, filters.sector].join("|");
     if (key === timelineKey) return;
     timelineKey = key;
@@ -229,10 +229,12 @@
     let newRange = false;
     const brush = d3.brushX().extent([[left, 74], [right, 97]]).handleSize(9)
       .on("start", (event) => {
+        timelineDragging = !!event.sourceEvent;
         newRange = event.sourceEvent?.target.classList.contains("overlay") ?? false;
       })
       .on("end", (event) => {
         if (!event.sourceEvent) return;
+        timelineDragging = false;
         // Re-snap even if the gesture stays within the current year(s).
         timelineKey = "";
         if (event.selection) {
@@ -568,19 +570,13 @@
       const b = d3.geoPath(projFor(code)).bounds(code === "AK" ? alaska : hawaii);
       insetLabels[code].attr("x", b[1][0] + (box.mobile ? 3 : 7)).attr("y", (b[0][1] + b[1][1]) / 2 + 4);
     }
-    for (const [code, node] of hits) {
-      const visual = fills.select('.state[data-state="' + code + '"]').node();
-      node.setAttribute("d", visual.getAttribute("d"));
-      const b = visual.getBBox();
-      boxes.set(code, b);
-    }
+    statePaths.each(function (d) {
+      hits.get(d.properties.code).setAttribute("d", this.getAttribute("d"));
+    });
+    statePaths.each(function (d) {
+      boxes.set(d.properties.code, this.getBBox());
+    });
     drawSmallStates(boxes, w, h);
-    if (!introDone && !reduced()) {
-      svg.selectAll(".fills,.meshes,.japan-layer,.origins,.inset-label,.dots").style("opacity", 0)
-        .transition("intro").duration(360).style("opacity", null);
-      labelLayer.style("opacity", 0).transition("intro").delay(380).duration(240).style("opacity", 1);
-    }
-    introDone = true;
     drawOrigins();
     flowKey = labelKey = "";
     applyFocus();
@@ -846,7 +842,7 @@
       f.path.style.strokeDasharray = f.quiet ? "2.2 3.4" : "none";
       f.path.style.strokeDashoffset = "0";
     }
-    if (reduced() || !list.length) return;
+    if (!booted || reduced() || !list.length) return;
     const items = list.filter((f) => !f.quiet).sort((a, b) => (b.amount ?? 0) - (a.amount ?? 0));
     for (const f of items) {
       const len = f.path.getTotalLength();
@@ -1271,6 +1267,38 @@
     row?.scrollIntoView({ block: "nearest" });
   }
 
+  function hydrateRecordDetails() {
+    const scroller = panel.querySelector(".panel-scroll");
+    const slots = scroller.querySelectorAll("[data-record-details]");
+    if (!slots.length) return;
+    const status = document.createElement("p");
+    status.className = "quiet";
+    status.setAttribute("role", "status");
+    status.textContent = t("recordDetailsLoading");
+    scroller.prepend(status);
+    model.loadDetails().then(() => {
+      if (!scroller.isConnected || panel.hidden) return;
+      for (const slot of slots) {
+        slot.innerHTML = cards.detailsHtml(model.byId.get(slot.dataset.recordDetails));
+        slot.removeAttribute("data-record-details");
+      }
+      status.remove();
+    }).catch(() => {
+      if (!scroller.isConnected || panel.hidden) return;
+      status.textContent = t("recordDetailsUnavailable") + " ";
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "text-btn";
+      retry.textContent = t("recordDetailsRetry");
+      retry.addEventListener("click", () => {
+        status.remove();
+        focusPanelTitle();
+        hydrateRecordDetails();
+      });
+      status.append(retry);
+    });
+  }
+
   function renderPanel(focusTitle) {
     const s = agg.byState.get(selectedCode);
     const rows = s.records;
@@ -1285,6 +1313,7 @@
       cards.summaryHtml(rows) + "</div>" +
       '<div class="panel-scroll">' + rows.map((p) => cards.recordCard(p, { heading: "company", logo: logoMark, current: p.id === selectedFlow })).join("") + "</div>";
     showPanel("details");
+    hydrateRecordDetails();
     if (focusTitle) focusPanelTitle();
     if (selectedFlow) document.getElementById("rec-" + selectedFlow)?.scrollIntoView({ block: "nearest" });
   }
@@ -1299,6 +1328,7 @@
       cards.summaryHtml(c.records) + "</div>" +
       '<div class="panel-scroll">' + c.records.map((p) => cards.recordCard(p, { heading: "state" })).join("") + "</div>";
     showPanel("company");
+    hydrateRecordDetails();
     if (focusTitle) focusPanelTitle();
   }
 
@@ -1385,12 +1415,12 @@
 
   // ------------------------------------------------------------ redraw scheduling
   function schedule() {
-    if (!fontsReady || resizeQueued) return;
+    if (resizeQueued) return;
     resizeQueued = true;
     requestAnimationFrame(() => {
       resizeQueued = false;
       renderLegend();
-      draw();
+      frameBesidePanel();
     });
   }
   function setMode(next) {
@@ -1422,15 +1452,18 @@
     });
   }
 
+  function filtersForHash(parsed) {
+    const record = model.byId.get(parsed.target);
+    return model.normalizeFilters(!parsed.hasFilters && record
+      ? { from: record.year ?? model.YEAR_MIN, to: record.year ?? model.YEAR_MAX }
+      : parsed.filters);
+  }
+
   function openHash() {
     const hashLang = i18n.hashLang();
     if (hashLang && !i18n.queryLang() && hashLang !== i18n.lang) i18n.setLang(hashLang, { fromHash: true });
     const parsed = model.parseHash(i18n.hashBase());
-    const record = model.byId.get(parsed.target);
-    const dateFilters = !parsed.hasFilters && record
-      ? { from: record.year ?? model.YEAR_MIN, to: record.year ?? model.YEAR_MAX }
-      : parsed.filters;
-    const nextFilters = model.normalizeFilters(dateFilters);
+    const nextFilters = filtersForHash(parsed);
     if (!model.sameFilters(nextFilters, filters)) setFilters(nextFilters, { silent: true });
     if (parsed.company) {
       const c = agg.companyBySlug.get(parsed.company) || model.baseline.companyBySlug.get(parsed.company);
@@ -1619,9 +1652,19 @@
   setMode(mode);
   new ResizeObserver(schedule).observe(stage);
   new ResizeObserver(renderTimeline).observe(timelineChart.node());
-  Promise.all([document.fonts.ready, document.fonts.load("600 12.5px Inter")]).then(() => { fontsReady = true; schedule(); });
-  const panelObserver = new ResizeObserver(frameBesidePanel);
-  panelObserver.observe(stage);
+  document.fonts.addEventListener("loadingdone", () => {
+    labelMetrics.clear();
+    renderedFrame = "";
+    schedule();
+  });
+  // Fit and paint the map with the system fonts before fetching web fonts.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const fonts = document.createElement("link");
+    fonts.rel = "stylesheet";
+    fonts.href = "css/fonts.css?v=20261128f";
+    document.head.append(fonts);
+  }));
+  const panelObserver = new ResizeObserver(() => { if (geo) frameBesidePanel(); });
   panelObserver.observe(panel);
   reducedMotion.addEventListener("change", () => { svg.selectAll("*").interrupt("frame"); flowKey = ""; applyFocus(); syncFlowMotion(); });
   touchInput.addEventListener?.("change", () => { renderedFrame = ""; schedule(); });
@@ -1629,6 +1672,5 @@
     if (!panel.hidden && window.innerWidth <= 860) setSheetHeight(window.innerHeight * sheetFraction);
     else frameBesidePanel();
   });
-  renderLegend();
   schedule();
 })();
