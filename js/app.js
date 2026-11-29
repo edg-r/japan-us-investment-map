@@ -103,7 +103,8 @@
   // Phones: an open state or company becomes a full-height reading view with the
   // map shrunk to a floating thumbnail in the header.
   const phoneLayout = window.matchMedia("(max-width: 599px)");
-  function focusView() { return phoneLayout.matches && !panel.hidden && (panelView === "details" || panelView === "company"); }
+  const FOCUS_VIEWS = new Set(["details", "company", "companies", "ranking"]);
+  function focusView() { return phoneLayout.matches && !panel.hidden && FOCUS_VIEWS.has(panelView); }
   function syncFocusView() {
     const on = focusView();
     document.body.classList.toggle("focus-view", on);
@@ -176,9 +177,14 @@
   }
   function focusSummary() {
     if (!document.body.classList.contains("focus-view")) return null;
+    if (panelView === "companies" || panelView === "ranking") {
+      return { title: t(panelView === "companies" ? "titleCompanies" : "title"), total: agg.total, coverage: coverageText(), list: true };
+    }
     if (panelView === "details" && selectedCode) {
       const s = agg.byState.get(selectedCode);
+      const q = s && model.sharedQualifier(s.records);
       return s && { title: t("titleState", { state: stateName(selectedCode) }), total: s.total,
+        qualifier: q ? t(q === "at_least" ? "atLeast" : q === "about" ? "about" : "upTo") : "",
         coverage: t("focusCoverage", { events: tn("events", s.records.length), range: rangeText() }) };
     }
     if (panelView === "company" && selectedCompany) {
@@ -193,7 +199,7 @@
     document.querySelector("h1").textContent = focus ? focus.title : t("title");
     const total = focus ? focus.total : agg.total;
     const amount = total == null ? formatLong(null) : i18n.money(total, "headline");
-    document.getElementById("stat-value").textContent = amount;
+    document.getElementById("stat-value").textContent = focus && focus.qualifier ? focus.qualifier + " " + amount : amount;
     document.querySelector(".stat-label").hidden = !!focus;
     document.getElementById("stat-coverage").textContent = focus ? focus.coverage : coverageText();
     document.getElementById("about-open").setAttribute("aria-label", t("aboutOpenLabel", { amount, coverage: coverageText() }));

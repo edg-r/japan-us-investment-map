@@ -728,6 +728,10 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
   }
   body.focus-view #panel .panel-close { top: 4px; }
+  body.focus-view #panel .panel-head .kicker { display: none; }
+  body.focus-view #panel .company-lockup { margin-top: 4px; }
+  body.focus-view #panel .company-lockup .logo { width: 40px; height: 40px; }
+  body.focus-view #panel .panel-head > p:not(.quiet):not(.kicker) { margin-top: 2px; }
 }
 
 @media (max-width: 360px) {
