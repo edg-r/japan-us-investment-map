@@ -77,4 +77,5 @@ Update `vendor/d3.LICENSE` if dependencies change. The site deploys these files 
 
 - `index.html` carries an inline snapshot of the default map (`scripts/prerender.py`), so visitors see the colored map and headline figures as soon as the HTML and CSS arrive. `js/app.js` removes it after its first live draw. Regenerate the snapshot after data or default-view changes.
 - `js/atlas.js` is a topology-preserving simplification of the 10m U.S. states plus a simplified Japan outline (`scripts/simplify_atlas.mjs`).
+- The page runs `js/app.bundle.js` (the five app scripts, minified and concatenated) and `vendor/d3-lite.min.js` (only the d3 and topojson functions in use). Rebuild both with `scripts/build_js.mjs` after editing the sources. Record details (`js/data.js`) are prefetched at idle so the first panel opens without waiting.
 - `sw.js` caches versioned assets on the device and serves the page from cache while refreshing it in the background, so repeat visits do not wait on the network.

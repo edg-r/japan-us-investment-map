@@ -667,6 +667,10 @@
     if (!booted) {
       booted = true;
       stage.querySelector(".prerender")?.remove();
+      // Fetch record details (sources, notes) while the reader looks at the map,
+      // so the first state they open does not wait on the network.
+      const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1200));
+      idle(() => model.loadDetails().catch(() => {}), { timeout: 4000 });
       // Repeat visits load from the device (sw.js); register once the map is up.
       if ("serviceWorker" in navigator && location.protocol === "https:") {
         setTimeout(() => navigator.serviceWorker.register("sw.js").catch(() => {}), 1500);
