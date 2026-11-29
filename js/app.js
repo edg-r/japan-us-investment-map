@@ -47,7 +47,12 @@
   const PORT_AT = { "Tsuruoka": [139.830214, 38.700414], "Tokyo area": [139.749462, 35.686963],
     "Nagoya area": [136.913046, 35.156943], "Osaka area": [135.503754, 34.691095], "Western Japan": [132.440967, 34.389781] };
   const MOTION_LIMIT = 24;
-  const LOGO_READY = new Set("ajinomoto astellas astemo daikin denso etria fujifilm fujitsu hitachi honda kawasaki kikkoman kubota mazda-toyota mitsubishi-corporation mitsubishi-electric mitsubishi-heavy-industries mitsui-fudosan mitsui-jera mori-trust nippn nippon-steel nissui-corporation ntt olympus omron otsuka panasonic recruit resorttrust sekisui-chemical sekisui-house-reit softbank spiber sumitomo-rubber terumo tokyo-century tokyo-ohka-hamamatsu toray toyota yamato-kogyo yokohama-rubber".split(" "));
+  const LOGO_ALIASES = new Map([
+    ["aisin-corporation", "aisin"],
+    ["dai-ichi-life-insurance", "dai-ichi-life"],
+    ["shin-etsu-chemical-co-ltd", "shin-etsu-chemical"],
+    ["sony-group-corporation", "sony"],
+  ]);
 
   const params = new URLSearchParams(location.search);
   const qMode = params.get("mode");
@@ -103,17 +108,16 @@
     return i18n.stateName(code, s ? s.name : code);
   }
   function companyLabel(name) { return i18n.companyName(name); }
-  function logoSlug(name) { return model.slug(name); }
   function monogram(name) {
     const parts = String(name).split(/[^A-Za-z0-9]+/).filter(Boolean);
     return ((parts[0] || "?").slice(0, 1) + (parts[1] ? parts[1].slice(0, 1) : "")).toUpperCase();
   }
   function logoMark(company) {
     const mono = esc(monogram(company));
-    const slug = logoSlug(company);
-    if (!LOGO_READY.has(slug)) return '<span class="logo is-fallback" aria-hidden="true"><span class="mono">' + mono + "</span></span>";
-    return '<span class="logo" data-logo="' + slug + '" aria-hidden="true"><img src="logos/' + slug +
-      '.png?v=20261106a" alt="" onerror="this.parentNode.classList.add(\'is-fallback\')"><span class="mono">' + mono + "</span></span>";
+    const slug = model.slug(company);
+    const asset = LOGO_ALIASES.get(slug) || slug;
+    return '<span class="logo" data-logo="' + slug + '" aria-hidden="true"><img src="logos/' + asset +
+      '.png?v=20261128e" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add(\'is-fallback\')"><span class="mono">' + mono + "</span></span>";
   }
   function stateTotalText(code) {
     const s = agg.byState.get(code);

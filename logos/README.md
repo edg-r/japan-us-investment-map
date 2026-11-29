@@ -1,3 +1,5 @@
-# Logo assets
+# Company marks
 
-Toyota: red wordmark obtained from the header image on Toyota Motor Corporation’s official global website, https://global.toyota/en/, retrieved 2026-11-05. The original 90 × 46 PNG was cropped to its visible wordmark. Fujifilm: existing bundled asset cropped to its visible wordmark. Both are displayed with object-fit: contain in the same reserved 88 × 52 box with 10 px padding. Company marks retain their trademark rights and are not covered by the dataset’s CC BY 4.0 license.
+The map bundles cropped PNGs of company wordmarks and compact brand symbols. The marks fit square tiles using their original proportions. Some groups have an official joint-venture mark. The other multi-company tiles combine each partner's mark on one background.
+
+[Source index](sources.tsv) records the artwork URL for new assets, prior bundled artwork where retained, and the component filenames for combined marks. Company marks retain their trademark rights and are outside the dataset's Creative Commons Attribution 4.0 license.

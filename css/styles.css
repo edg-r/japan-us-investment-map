@@ -424,11 +424,11 @@ footer button { padding: 2px; border: 0; background: transparent; color: var(--m
 .source-archive { font-size: 12px; }
 .company-btn { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; margin: 0; padding: 0; border: 0; background: transparent; text-align: left; font-size: 16px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
 .company-btn:hover .name { text-decoration: underline; text-underline-offset: 3px; }
-.company-btn .logo, .company-lockup .logo {
+.logo {
   width: 56px; height: 56px; flex: none; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center;
   border-radius: 8px; background: #fff; border: 1px solid var(--line); overflow: hidden; color: #fff; font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
 }
-.logo img { width: 100%; height: 100%; object-fit: contain; padding: 2px 5px; }
+.logo img { width: 100%; height: 100%; object-fit: contain; }
 .logo .mono { display: none; }
 .logo.is-fallback { background: #146c3a; border-color: transparent; }
 .logo.is-fallback img { display: none; }
@@ -464,8 +464,6 @@ footer button { padding: 2px; border: 0; background: transparent; color: var(--m
 .company-list { list-style: none; margin: 0; padding: 0; }
 .company-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 2px; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; }
 .company-row:hover, .company-row:focus-visible { background: var(--wash); }
-.company-row .logo { width: 80px; height: 56px; flex: none; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: white; color: white; }
-.company-row .logo.is-fallback { background: #146c3a; }
 .company-row-body { display: block; flex: 1; min-width: 0; }
 .company-row-name { display: block; font-weight: 600; font-size: 14px; }
 .company-row-metrics { display: flex; justify-content: space-between; gap: 8px; margin-top: 3px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -603,12 +601,10 @@ dialog::backdrop { background: rgba(8, 10, 14, 0.64); }
   .summary > div { grid-template-columns: 76px minmax(0, 1fr); gap: 8px; }
   .company-controls { padding: 0 16px 6px; }
   .company-row { padding: 10px 2px; gap: 10px; }
-  .company-row .logo { width: 72px; height: 50px; }
   .company-row-name { font-size: 13px; }
   .company-row-metrics { font-size: 11px; }
   .panel-head:has(.company-lockup) .text-btn { padding: 4px 12px; font-size: 12px; margin: 0 0 4px; }
   .panel-head:has(.company-lockup) .kicker { margin: 0 0 4px; font-size: 11px; }
-  .company-lockup .logo { width: 72px; height: 50px; }
   .dialog-header { padding: 14px 16px 0; }
   .dialog-body { padding: 18px 16px; }
 }
