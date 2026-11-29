@@ -1047,7 +1047,10 @@
         [-72, 0], [72, 0], [-48, 32], [48, -32],
         ...[56, 80, 104, 128, 152, 176, 200].flatMap((radius) => d3.range(8).map((n) =>
           [Math.round(Math.cos(n * Math.PI / 4) * radius), Math.round(Math.sin(n * Math.PI / 4) * radius)]))];
+      // A leader longer than ~a fifth of the map's width reads as another state's label.
+      const reach = Math.max(72, (box.lower[2] - box.lower[0]) * 0.2);
       for (const [dx, dy] of candidates) {
+        if (Math.hypot(dx, dy) > reach) continue;
         const b = { x: c[0] + dx + metrics.left, y: c[1] + 4 + dy + metrics.top, width: metrics.width, height: metrics.height };
         if (b.x < 8 || b.y < 4 || b.x + b.width > w - 8 || b.y + b.height > h - 4) continue;
         if (b.x + b.width > box.lower[2] + 12) continue;
@@ -1852,8 +1855,24 @@
       viewToolsHome.insertBefore(viewTools, viewToolsNext);
     }
   }
+  // Desktop: the year range sits in the header's empty right side instead of its own row.
+  const yearControls = document.querySelector(".timeline-controls");
+  const yearControlsHome = yearControls.parentNode, yearControlsNext = yearControls.nextSibling;
+  const toolbar = header.querySelector(".toolbar");
+  const wideHeader = window.matchMedia("(min-width: 1100px)");
+  function placeYearControls() {
+    if (wideHeader.matches) {
+      yearControls.classList.add("header-years");
+      toolbar.append(yearControls);
+    } else if (yearControls.parentNode !== yearControlsHome) {
+      yearControls.classList.remove("header-years");
+      yearControlsHome.insertBefore(yearControls, yearControlsNext);
+    }
+  }
   placeViewTools();
-  mobileLayout.addEventListener("change", placeViewTools);
+  placeYearControls();
+  mobileLayout.addEventListener("change", () => { placeViewTools(); frameBesidePanel(); });
+  wideHeader.addEventListener("change", () => { placeYearControls(); frameBesidePanel(); });
   miniMapButton.addEventListener("click", () => closePanel());
   window.addEventListener("resize", () => {
     if (document.body.classList.contains("focus-view")) {

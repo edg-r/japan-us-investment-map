@@ -534,6 +534,27 @@ body.has-panel .map-controls { right: calc(min(var(--panel-width), 100%) + 16px)
 }
 .legend-more:hover { color: var(--ink); }
 @media (min-width: 861px) { #legend:not(.is-expanded) .flow-key { display: none; } }
+@media (min-width: 1100px) {
+  /* Year range in the header toolbar; the timeline row keeps only the chart and
+     disappears while a state or company is open. */
+  .header-years { margin-left: auto; flex-wrap: nowrap; }
+  .header-years .field select, .header-years #timeline-all { height: 34px; min-height: 34px; }
+  .timeline { grid-template-areas: "heading plot"; }
+  .timeline-heading { align-self: center; }
+  .has-record-panel .timeline { display: none; }
+}
+@media (min-width: 861px) {
+  /* Tighter panel: less air above the title, records and logos. */
+  .panel-head { padding-top: 12px; }
+  .panel-close { top: 10px; }
+  .panel-head .quiet { margin-top: 2px; }
+  .record { padding: 12px 0 12px; }
+  .record-top .logo { width: 44px; height: 44px; }
+  body.context-view #panel .company-lockup .logo { width: 36px; height: 36px; }
+  body.context-view #panel .panel-head:has(.company-lockup) .text-btn { margin-bottom: 6px; }
+  .map-controls { top: 10px; }
+}
+
 @media (max-width: 860px) { .legend-more { display: none; } }
 
 /* Open state or company: the header carries its name and total, so the panel
