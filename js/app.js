@@ -482,6 +482,8 @@
   }
   function fit(proj, box, feature, inset) {
     const pad = inset || 0;
+    // The atlas is already dense: adaptive resampling only costs time.
+    proj.precision(0);
     if (box[2] - box[0] < 4 || box[3] - box[1] < 4) return proj;
     proj.fitExtent([[box[0] + pad, box[1] + pad], [box[2] - pad, box[3] - pad]], feature);
     return proj;
@@ -517,29 +519,45 @@
     }
     return bezier((low + high) / 2, y1, y2);
   }
-  const GEOMETRY_ATTRS = ["d", "x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "width", "height"];
+  // Camera refits animate each layer as one GPU transform (FLIP) instead of
+  // interpolating every path string per frame, which stalled phones.
+  // Each key layer's bounding box drives one transform shared by its followers.
+  const MOVE_LAYERS = new Map([[".japan-layer", [".japan-layer"]],
+    [".fills", [".fills", ".meshes", ".interaction", ".small-hits", ".active-ring", ".inset-label"]]]);
+  const FADE_LAYERS = [".flows", ".origins", ".dots", ".labels"];
+  let refitAnimations = [];
   function snapshotGeometry() {
     const out = new Map();
-    for (const node of svg.node().querySelectorAll("path,rect,circle,line,text")) {
-      if (node.closest("defs")) continue;
-      const attrs = {};
-      for (const attr of GEOMETRY_ATTRS) if (node.hasAttribute(attr)) attrs[attr] = node.getAttribute(attr);
-      out.set(node, attrs);
+    for (const sel of MOVE_LAYERS.keys()) {
+      const node = svg.node().querySelector(sel);
+      if (!node || node.getAttribute("display") === "none") continue;
+      const box = node.getBBox();
+      if (box.width && box.height) out.set(sel, box);
     }
     return out;
   }
   function animateFrom(snapshot) {
     const motion = panelMotion();
-    for (const [node, old] of snapshot) {
-      if (!node.isConnected) continue;
-      let transition = null;
-      for (const attr of GEOMETRY_ATTRS) {
-        const target = node.getAttribute(attr);
-        if (old[attr] == null || target == null || old[attr] === target) continue;
-        if (!transition) transition = d3.select(node).transition("frame").duration(motion.duration).ease(motion.ease);
-        node.setAttribute(attr, old[attr]);
-        transition.attr(attr, target);
+    const timing = { duration: motion.duration, easing: "cubic-bezier(0.2, 0, 0, 1)" };
+    for (const a of refitAnimations) a.cancel();
+    refitAnimations = [];
+    for (const [sel, old] of snapshot) {
+      const node = svg.node().querySelector(sel);
+      if (!node || node.getAttribute("display") === "none") continue;
+      const now = node.getBBox();
+      if (!now.width || !now.height) continue;
+      const sx = old.width / now.width, sy = old.height / now.height;
+      const tx = old.x - now.x * sx, ty = old.y - now.y * sy;
+      if (Math.abs(sx - 1) < 0.002 && Math.abs(sy - 1) < 0.002 && Math.abs(tx) < 0.5 && Math.abs(ty) < 0.5) continue;
+      for (const follower of MOVE_LAYERS.get(sel)) {
+        for (const layer of svg.node().querySelectorAll(":scope > " + follower)) {
+          refitAnimations.push(layer.animate([{ transform: `matrix(${sx},0,0,${sy},${tx},${ty})` }, { transform: "none" }], timing));
+        }
       }
+    }
+    for (const sel of FADE_LAYERS) {
+      const node = svg.node().querySelector(sel);
+      if (node) refitAnimations.push(node.animate([{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], timing));
     }
   }
 
@@ -547,7 +565,6 @@
     const w = Math.round(stage.clientWidth);
     const h = Math.round(stage.clientHeight);
     if (w < 40 || h < 40) return;
-    svg.selectAll("*").interrupt("frame");
     const snapshot = animateRefit && booted && !reduced() ? snapshotGeometry() : null;
     renderedFrame = frameKey();
     const box = layout(w, h);
@@ -583,7 +600,7 @@
     }
     const akProj = fit(d3.geoConicEqualArea().rotate([154, 0]).center([-2, 58.5]).parallels([55, 65]), box.alaska, alaska, 1);
     const hiProj = fit(d3.geoConicEqualArea().rotate([157, 0]).center([-3, 19.9]).parallels([8, 18]), box.hawaii, hawaii, 1);
-    const jpProj = d3.geoMercator();
+    const jpProj = d3.geoMercator().precision(0);
     if (box.japan) {
       const side = box.mobile && box.japan[2] - box.japan[0] > 250 ? 60 : 12;
       jpProj.fitExtent([[box.japan[0] + side, box.japan[1] + (box.mobile ? 20 : 28)],
@@ -596,13 +613,13 @@
     oceanHit.attr("width", w).attr("height", h);
     japanLayer.attr("display", box.japan ? null : "none");
     if (box.japan) {
-      japanPath.attr("d", d3.geoPath(jpProj)(window.JAPAN));
+      japanPath.attr("d", d3.geoPath(jpProj).digits(1)(window.JAPAN));
       japanPlace.attr("x", (box.japan[0] + box.japan[2]) / 2).attr("y", box.japan[1] + (box.mobile ? 12 : 17)).text(t("japan"));
     }
     centroids = new Map();
     const boxes = new Map();
     statePaths.each(function (d) {
-      const path = d3.geoPath(projFor(d.properties.code));
+      const path = d3.geoPath(projFor(d.properties.code)).digits(1);
       this.setAttribute("d", path(d));
       const c = path.centroid(d);
       if (Number.isFinite(c[0]) && Number.isFinite(c[1])) centroids.set(d.properties.code, c);
@@ -616,7 +633,7 @@
         meshCache.set(meshKey, [topojson.mesh(window.US_ATLAS, obj, (a, b) => a !== b), topojson.mesh(window.US_ATLAS, obj, (a, b) => a === b)]);
       }
       const [border, coast] = meshCache.get(meshKey);
-      const path = d3.geoPath(projection);
+      const path = d3.geoPath(projection).digits(1);
       meshPaths[key][0].attr("d", path(border));
       meshPaths[key][1].attr("d", path(coast));
     }
@@ -1248,12 +1265,11 @@
     document.body.classList.add("has-panel");
     setRecordLayout(view === "details" || view === "company");
     panel.hidden = false;
+    syncFocusView();
     if (wasHidden || changedView) sheetHeight = null;
     setSheetHeight(sheetHeight || restingSheetHeight());
     if (wasHidden) panel.getBoundingClientRect();
     requestAnimationFrame(() => { if (!panel.hidden) panel.classList.add("is-in"); });
-    syncFocusView();
-    frameBesidePanel();
   }
   function focusPanelTitle() {
     const title = document.getElementById("panel-title");
@@ -1794,7 +1810,7 @@
   reducedMotion.addEventListener("change", () => {
     timelineFade?.cancel();
     mapShift?.cancel();
-    svg.selectAll("*").interrupt("frame");
+    for (const a of refitAnimations) a.cancel();
     flowKey = "";
     applyFocus();
     syncFlowMotion();
