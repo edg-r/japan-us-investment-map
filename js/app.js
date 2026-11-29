@@ -17,6 +17,9 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const touchInput = window.matchMedia("(hover: none), (pointer: coarse)");
   const svg = d3.select("#map");
+  const baseSvg = d3.select("#map-base");
+  const motionCanvas = document.getElementById("map-motion");
+  const mapLayers = () => [baseSvg.node(), svg.node(), motionCanvas];
   const stage = document.getElementById("stage");
   const panel = document.getElementById("panel");
   const tip = document.getElementById("tip");
@@ -392,21 +395,21 @@
   pattern.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 6).attr("stroke", "var(--unq-line)").attr("stroke-width", 1.35);
   const oceanHit = svg.append("rect").attr("class", "ocean-hit").attr("fill", "transparent")
     .on("click", () => { if (selectedCode) closePanel(); });
-  const japanLayer = svg.append("g").attr("class", "japan-layer");
+  const japanLayer = baseSvg.append("g").attr("class", "japan-layer");
   const japanPath = japanLayer.append("path").attr("class", "japan");
   const japanPlace = japanLayer.append("text").attr("class", "place").attr("text-anchor", "middle");
-  const fills = svg.append("g").attr("class", "fills");
+  const fills = baseSvg.append("g").attr("class", "fills");
   const statePaths = fills.selectAll("path.state").data(stateFeatures, (d) => d.properties.code).join("path")
     .attr("class", "state").attr("data-state", (d) => d.properties.code);
-  const meshLayer = svg.append("g").attr("class", "meshes");
+  const meshLayer = baseSvg.append("g").attr("class", "meshes");
   const meshPaths = {};
   for (const key of ["lower", "AK", "HI"]) {
     meshPaths[key] = [meshLayer.append("path").attr("class", "border"), meshLayer.append("path").attr("class", "coast")];
   }
-  const insetLabels = { AK: svg.append("text").attr("class", "inset-label").text("AK"), HI: svg.append("text").attr("class", "inset-label").text("HI") };
-  const dotLayer = svg.append("g").attr("class", "dots");
+  const insetLabels = { AK: baseSvg.append("text").attr("class", "inset-label").text("AK"), HI: baseSvg.append("text").attr("class", "inset-label").text("HI") };
+  const dotLayer = baseSvg.append("g").attr("class", "dots");
   const flowLayer = svg.append("g").attr("class", "flows").attr("aria-hidden", "true");
-  const originLayer = svg.append("g").attr("class", "origins").attr("aria-hidden", "true");
+  const originLayer = baseSvg.append("g").attr("class", "origins").attr("aria-hidden", "true");
   const ringUnder = svg.append("path").attr("class", "active-ring").attr("fill", "none").attr("stroke", "var(--bg)").attr("stroke-width", 4.5).attr("display", "none");
   const ring = svg.append("path").attr("class", "active-ring").attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5).attr("display", "none");
   const labelLayer = svg.append("g").attr("class", "labels").attr("aria-hidden", "true");
@@ -541,45 +544,30 @@
     }
     return bezier((low + high) / 2, y1, y2);
   }
-  // Camera refits animate each layer as one GPU transform (FLIP) instead of
-  // interpolating every path string per frame, which stalled phones.
-  // Each key layer's bounding box drives one transform shared by its followers.
-  const MOVE_LAYERS = new Map([[".japan-layer", [".japan-layer"]],
-    [".fills", [".fills", ".meshes", ".interaction", ".small-hits", ".active-ring", ".inset-label"]]]);
-  const FADE_LAYERS = [".flows", ".origins", ".dots", ".labels"];
+  // Camera refits move whole layers (HTML-level SVG and canvas), which the
+  // compositor animates without repainting; the overlay fades back in.
   let refitAnimations = [];
   function snapshotGeometry() {
-    const out = new Map();
-    for (const sel of MOVE_LAYERS.keys()) {
-      const node = svg.node().querySelector(sel);
-      if (!node || node.getAttribute("display") === "none") continue;
-      const box = node.getBBox();
-      if (box.width && box.height) out.set(sel, box);
-    }
-    return out;
+    const box = fills.node().getBBox();
+    return box.width && box.height ? box : null;
   }
-  function animateFrom(snapshot) {
+  function animateFrom(old) {
+    if (!old) return;
     const motion = panelMotion();
     const timing = { duration: motion.duration, easing: "cubic-bezier(0.2, 0, 0, 1)" };
     for (const a of refitAnimations) a.cancel();
     refitAnimations = [];
-    for (const [sel, old] of snapshot) {
-      const node = svg.node().querySelector(sel);
-      if (!node || node.getAttribute("display") === "none") continue;
-      const now = node.getBBox();
-      if (!now.width || !now.height) continue;
-      const sx = old.width / now.width, sy = old.height / now.height;
-      const tx = old.x - now.x * sx, ty = old.y - now.y * sy;
-      if (Math.abs(sx - 1) < 0.002 && Math.abs(sy - 1) < 0.002 && Math.abs(tx) < 0.5 && Math.abs(ty) < 0.5) continue;
-      for (const follower of MOVE_LAYERS.get(sel)) {
-        for (const layer of svg.node().querySelectorAll(":scope > " + follower)) {
-          refitAnimations.push(layer.animate([{ transform: `matrix(${sx},0,0,${sy},${tx},${ty})` }, { transform: "none" }], timing));
-        }
-      }
-    }
-    for (const sel of FADE_LAYERS) {
-      const node = svg.node().querySelector(sel);
-      if (node) refitAnimations.push(node.animate([{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], timing));
+    const now = fills.node().getBBox();
+    if (!now.width || !now.height) return;
+    const sx = old.width / now.width, sy = old.height / now.height;
+    const tx = old.x - now.x * sx, ty = old.y - now.y * sy;
+    const moved = !(Math.abs(sx - 1) < 0.002 && Math.abs(sy - 1) < 0.002 && Math.abs(tx) < 0.5 && Math.abs(ty) < 0.5);
+    const from = `matrix(${sx},0,0,${sy},${tx},${ty})`;
+    if (moved) refitAnimations.push(baseSvg.node().animate([{ transform: from }, { transform: "none" }], timing));
+    for (const node of [svg.node(), motionCanvas]) {
+      refitAnimations.push(node.animate(moved
+        ? [{ transform: from, opacity: 0 }, { opacity: 0, offset: 0.55 }, { transform: "none", opacity: 1 }]
+        : [{ opacity: 0 }, { opacity: 0, offset: 0.55 }, { opacity: 1 }], timing));
     }
   }
 
@@ -632,6 +620,8 @@
     geo = { w, h, box, usProj, akProj, hiProj, jpProj, projFor };
 
     svg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
+    baseSvg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
+    sizeMotionCanvas(w, h);
     oceanHit.attr("width", w).attr("height", h);
     japanLayer.attr("display", box.japan ? null : "none");
     if (box.japan) {
@@ -858,13 +848,93 @@
       " L" + (bx - px * w).toFixed(1) + "," + (by + py * w).toFixed(1) + " Z";
   }
 
+  // ------------------------------------------------------------ moving dots (canvas)
+  // Dots ride precomputed points along each arc and draw on their own canvas
+  // layer at the display's refresh rate; the SVG never repaints for motion.
+  const motionCtx = motionCanvas.getContext("2d");
+  let motionItems = [], motionFrame = null, motionRunning = false, motionVisible = false;
+  let motionColor = "#527b66", motionDpr = 1, clockBase = 0, clockStart = null;
+  const MOTION_SAMPLES = 64;
+  function sizeMotionCanvas(w, h) {
+    motionDpr = Math.min(2, window.devicePixelRatio || 1);
+    motionCanvas.width = Math.round(w * motionDpr);
+    motionCanvas.height = Math.round(h * motionDpr);
+    drawMotion();
+  }
+  // Arcs are "M x,y C ... [C ...]" built by curve(); sample the cubics directly
+  // and resample by arc length (getPointAtLength cost ~1 ms per arc).
+  function samplePath(d) {
+    const n = d.match(/-?\d+(?:\.\d+)?/g).map(Number);
+    const fine = [n[0], n[1]];
+    for (let k = 2; k + 5 < n.length; k += 6) {
+      const x0 = fine[fine.length - 2], y0 = fine[fine.length - 1];
+      for (let i = 1; i <= 32; i++) {
+        const t = i / 32, u = 1 - t;
+        fine.push(u * u * u * x0 + 3 * u * u * t * n[k] + 3 * u * t * t * n[k + 2] + t * t * t * n[k + 4],
+          u * u * u * y0 + 3 * u * u * t * n[k + 1] + 3 * u * t * t * n[k + 3] + t * t * t * n[k + 5]);
+      }
+    }
+    const count = fine.length / 2, cum = new Float32Array(count);
+    for (let i = 1; i < count; i++) cum[i] = cum[i - 1] + Math.hypot(fine[2 * i] - fine[2 * i - 2], fine[2 * i + 1] - fine[2 * i - 1]);
+    const length = cum[count - 1] || 1, pts = new Float32Array((MOTION_SAMPLES + 1) * 2);
+    let j = 1;
+    for (let i = 0; i <= MOTION_SAMPLES; i++) {
+      const target = length * i / MOTION_SAMPLES;
+      while (j < count - 1 && cum[j] < target) j++;
+      const seg = cum[j] - cum[j - 1] || 1, f = Math.max(0, Math.min(1, (target - cum[j - 1]) / seg));
+      pts[2 * i] = fine[2 * j - 2] + (fine[2 * j] - fine[2 * j - 2]) * f;
+      pts[2 * i + 1] = fine[2 * j - 1] + (fine[2 * j + 1] - fine[2 * j - 1]) * f;
+    }
+    return { length, pts };
+  }
+  function motionPoint(m, s) {
+    const u = Math.max(0, Math.min(MOTION_SAMPLES, s / m.length * MOTION_SAMPLES));
+    const i = Math.min(MOTION_SAMPLES - 1, Math.floor(u)), f = u - i, p = m.pts;
+    return [p[2 * i] + (p[2 * i + 2] - p[2 * i]) * f, p[2 * i + 1] + (p[2 * i + 3] - p[2 * i + 1]) * f];
+  }
+  function motionClock(now) { return clockStart == null ? clockBase : clockBase + (now - clockStart); }
+  function drawMotion(now = performance.now()) {
+    const ctx = motionCtx;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, motionCanvas.width, motionCanvas.height);
+    if (!motionVisible || !motionItems.length) return;
+    const t = motionClock(now);
+    ctx.setTransform(motionDpr, 0, 0, motionDpr, 0, 0);
+    ctx.strokeStyle = motionColor;
+    ctx.lineWidth = 2.8;
+    ctx.lineCap = "round";
+    for (const m of motionItems) {
+      if (m.opacity <= 0.01) continue;
+      const s = ((t + m.phase) % m.duration) / m.duration * m.length;
+      const a = motionPoint(m, s), b = motionPoint(m, Math.min(m.length, s + 1.8));
+      ctx.globalAlpha = m.opacity;
+      ctx.beginPath();
+      ctx.moveTo(a[0], a[1]);
+      ctx.lineTo(b[0], b[1]);
+      ctx.stroke();
+    }
+  }
+  function motionTick(now) {
+    drawMotion(now);
+    motionFrame = motionRunning ? requestAnimationFrame(motionTick) : null;
+  }
+  function setMotionRunning(on) {
+    const now = performance.now();
+    if (on && !motionRunning) clockStart = now;
+    if (!on && motionRunning) { clockBase = motionClock(now); clockStart = null; }
+    motionRunning = on;
+    if (on && motionFrame == null) motionFrame = requestAnimationFrame(motionTick);
+    if (!on) drawMotion(now);
+  }
+
   function updateFlows(force) {
     if (!geo) return;
     const source = arcRecords();
     const key = [source.key, mode, renderedFrame, filters.from, filters.to, filters.scope, filters.sector, theme()].join("|");
     if (!force && key === flowKey) return;
     flowKey = key;
-    for (const f of flowEls) f.animation?.cancel();
+    const nextMotion = [];
+    motionColor = getComputedStyle(document.documentElement).getPropertyValue("--flow").trim() || motionColor;
     const arcs = geo.box.japan ? aggregateArcs(source.list) : [];
     const fans = d3.group(arcs, (a) => a.port);
     for (const list of fans.values()) {
@@ -889,7 +959,6 @@
         .on("click", (event, a) => { event.stopPropagation(); openArc(a); });
       g.append("path").attr("class", "flow-line");
       g.append("path").attr("class", "mark");
-      g.append("path").attr("class", "flow-motion").style("visibility", "hidden");
       return g;
     });
     groups.order();
@@ -906,24 +975,17 @@
         ? "M" + (a.xy[0] - 2.2).toFixed(1) + "," + a.xy[1].toFixed(1) + "a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0"
         : arrowPath(shape.c, a.xy, size))
         .attr("fill", quiet ? "var(--flow-quiet)" : "var(--flow)").node();
-      const motionNode = g.select(".flow-motion").node();
-      let animation = null, motionPhase = 0;
+      let motion = null;
       if (moving.has(a.key) && !reduced()) {
-        const length = path.getTotalLength();
-        motionNode.setAttribute("d", shape.d);
-        motionNode.setAttribute("stroke", "var(--flow)");
-        motionNode.setAttribute("stroke-dasharray", "1.8 " + Math.max(0, length - 1.8));
         const duration = 5400 + (index * 431 % 1500);
-        animation = motionNode.animate([{ strokeDashoffset: "0px" }, { strokeDashoffset: -length + "px" }],
-          { duration, iterations: Infinity, easing: "linear" });
-        animation.pause();
-        motionPhase = (index * 0.61803398875 % 1) * duration;
-        animation.currentTime = motionPhase;
-      } else motionNode.removeAttribute("d");
+        motion = { ...samplePath(shape.d), duration, phase: (index * 0.61803398875 % 1) * duration, opacity: 0.3 };
+        nextMotion.push(motion);
+      }
       const entering = !previous.has(a.key);
       flowEls.push({ key: a.key, arc: a, state: a.state, port: a.port, amount: a.amount, quiet, path, mark, group: g,
-        motion: animation ? motionNode : null, animation, entering });
+        motion, entering });
     });
+    motionItems = nextMotion;
     revealFlows(flowEls.filter((f) => f.entering));
     renderLegend();
     syncFlowMotion();
@@ -963,12 +1025,8 @@
   function syncFlowMotion() {
     const available = !reduced() && flowEls.length > 0;
     const running = available && !motionPaused && !document.hidden;
-    for (const f of flowEls) {
-      if (!f.animation) continue;
-      f.motion.style.visibility = available ? "visible" : "hidden";
-      if (running && f.animation.playState !== "running") f.animation.play();
-      else if (!running && f.animation.playState !== "paused") f.animation.pause();
-    }
+    motionVisible = available;
+    setMotionRunning(running);
     const label = reduced() ? t("motionReduced") : t(motionPaused ? "motionPlay" : "motionPause");
     motionButton.setAttribute("aria-label", label);
     motionButton.setAttribute("aria-pressed", String(motionPaused));
@@ -1130,9 +1188,10 @@
       f.path.style.strokeOpacity = String(op);
       f.path.style.strokeWidth = width + "px";
       if (f.mark.style.opacity !== "0") f.mark.style.opacity = String(Math.max(op, 0.3));
-      if (f.motion) f.motion.style.opacity = String(hot ? 0.85 : code && !mine ? 0.025 : 0.3);
+      if (f.motion) f.motion.opacity = hot ? 0.85 : code && !mine ? 0.025 : 0.3;
       if (hot && hoverFlow) f.group.raise();
     }
+    if (!motionRunning) drawMotion();
     const idle = !code && !states && !allHot;
     for (const o of originNodes) {
       const hot = hotPorts.has(o.name);
@@ -1252,7 +1311,7 @@
     if (body.classList.contains("has-record-panel") === active) return;
     const animate = booted && !reduced();
     const timing = { duration: 260, easing: "ease-out" };
-    const oldMapTop = animate ? svg.node().getBoundingClientRect().top : 0;
+    const oldMapTop = animate ? baseSvg.node().getBoundingClientRect().top : 0;
     const opacity = getComputedStyle(timelinePlot).opacity;
     timelineFade?.cancel();
     mapShift?.cancel();
@@ -1274,7 +1333,11 @@
     if (!animate) return;
     // Offset the page-level move so the existing map refit starts in place.
     const offset = oldMapTop - stage.getBoundingClientRect().top;
-    if (offset) mapShift = svg.node().animate([{ transform: "translateY(" + offset + "px)" }, { transform: "none" }], timing);
+    if (offset) {
+      const shift = [{ transform: "translateY(" + offset + "px)" }, { transform: "none" }];
+      const runs = mapLayers().map((node) => node.animate(shift, timing));
+      mapShift = { cancel: () => runs.forEach((a) => a.cancel()) };
+    }
     if (!active) {
       renderTimeline();
       timelineFade = timelinePlot.animate([{ opacity: 0 }, { opacity: 1 }], timing);
