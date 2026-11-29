@@ -14,11 +14,11 @@
     notes.scrollTop = 0;
     if (tab.id === "downloads-tab") loadSizes();
   }
-  for (const id of ["about-open", "about-data", "download-data"]) {
-    document.getElementById(id).addEventListener("click", (event) => {
+  for (const trigger of document.querySelectorAll("#about-open, #about-data, [data-download-trigger]")) {
+    trigger.addEventListener("click", (event) => {
       event.preventDefault();
       opener = event.currentTarget;
-      selectSection(document.getElementById(id === "download-data" ? "downloads-tab" : "about-tab"));
+      selectSection(document.getElementById(trigger.hasAttribute("data-download-trigger") ? "downloads-tab" : "about-tab"));
       notes.showModal();
       document.getElementById("notes-close").focus({ preventScroll: true });
     });

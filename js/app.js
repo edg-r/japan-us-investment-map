@@ -28,6 +28,15 @@
   const companyChip = document.getElementById("company-focus");
   const selectionStatus = document.getElementById("selection-status");
   const filtersToggle = document.getElementById("filters-toggle");
+  const timelineToggle = document.getElementById("timeline-open");
+  const legendToggle = document.getElementById("legend-open");
+  const mobileLayout = window.matchMedia("(max-width: 860px)");
+  const mobileDisclosures = [
+    [filtersToggle, header, "filters-open"],
+    [timelineToggle, document.getElementById("timeline"), "is-open"],
+    [legendToggle, legend, "is-open"],
+  ];
+  let mobileDisclosure = null;
   const yearFrom = document.getElementById("year-from");
   const yearTo = document.getElementById("year-to");
   const timelinePlot = document.querySelector(".timeline-plot");
@@ -270,10 +279,11 @@
     });
     const active = model.activeCount(filters);
     document.getElementById("filters-reset").hidden = !active;
+    const mapFilters = Number(filters.scope !== "all") + Number(filters.sector !== "all");
     const badge = filtersToggle.querySelector(".badge");
-    badge.textContent = active ? i18n.number(active) : "";
-    badge.hidden = !active;
-    filtersToggle.setAttribute("aria-label", active ? t("filtersButtonActive", { n: active }) : t("filtersButton"));
+    badge.textContent = mapFilters ? i18n.number(mapFilters) : "";
+    badge.hidden = !mapFilters;
+    filtersToggle.setAttribute("aria-label", mapFilters ? t("mapToolsActive", { n: mapFilters }) : t("mapTools"));
   }
 
   function setFilters(next, options) {
@@ -414,7 +424,6 @@
 
   // ------------------------------------------------------------ layout and camera
   function layout(w, h) {
-    const legendH = legend.getBoundingClientRect().height + 24;
     const flows = layoutFlows();
     if (w <= 860) {
       const available = panel.hidden ? h : Math.max(150, window.innerHeight -
@@ -424,9 +433,10 @@
         mobile: true,
         // The company chip sits top-left, so Japan moves to the right half.
         japan: flows ? [selectedCompany ? Math.round(w * 0.55) : 14, 6, w - 14, jTop] : null,
-        lower: [8, flows ? jTop + 4 : 8, w - 8, Math.max(jTop + 90, available - (panel.hidden ? legendH : 6))],
+        lower: [8, flows ? jTop + 4 : 8, w - 8, Math.max(jTop + 90, available - (panel.hidden ? 16 : 6))],
       };
     }
+    const legendH = legend.getBoundingClientRect().height + 24;
     const pacific = !!selectedCompany;
     const available = w - (panel.hidden ? 0 : panel.getBoundingClientRect().width);
     const left = panel.hidden ? Math.min(pacific ? 310 : 280, w * 0.22) : 300;
@@ -516,6 +526,16 @@
     const hawaii = stateFeatures.find((f) => f.properties.code === "HI");
     const lowerGeo = { type: "FeatureCollection", features: lowerFeatures };
     const usProj = fit(d3.geoAlbers(), box.lower, lowerGeo, 2);
+    // On narrow screens the U.S. is width-bound, so drop it to the bottom of its
+    // box and let the Pacific arcs use the spare height above it.
+    if (box.mobile && box.japan && panel.hidden) {
+      const fitted = d3.geoPath(usProj).bounds(lowerGeo);
+      const slack = box.lower[3] - 2 - fitted[1][1];
+      if (slack > 8) {
+        const [tx, ty] = usProj.translate();
+        usProj.translate([tx, ty + slack * 0.85]);
+      }
+    }
     const usBounds = d3.geoPath(usProj).bounds(lowerGeo);
     const usW = usBounds[1][0] - usBounds[0][0];
     const usH = usBounds[1][1] - usBounds[0][1];
@@ -928,7 +948,8 @@
     const obstacles = [];
     const rel = (el) => { const r = el.getBoundingClientRect(); return { x: r.left - stageBox.left, y: r.top - stageBox.top, width: r.width, height: r.height }; };
     if (box.japan) obstacles.push({ x: box.japan[0], y: box.japan[1], width: box.japan[2] - box.japan[0], height: box.japan[3] - box.japan[1] });
-    if (!legend.hidden && getComputedStyle(legend).visibility !== "hidden") obstacles.push(rel(legend));
+    if (legend.offsetWidth) obstacles.push(rel(legend));
+    if (legendToggle.offsetWidth) obstacles.push(rel(legendToggle));
     if (!companyChip.hidden) obstacles.push(rel(companyChip));
     for (const node of Object.values(insetLabels)) obstacles.push(node.node().getBBox());
     const overlaps = (b, p, gap) => b.x < p.x + p.width + gap && b.x + b.width + gap > p.x && b.y < p.y + p.height + gap && b.y + b.height + gap > p.y;
@@ -1106,6 +1127,19 @@
   }
   function hideTip() { tip.hidden = true; }
 
+  // ------------------------------------------------------------ mobile disclosures
+  function setMobileDisclosure(button) {
+    if (button === mobileDisclosure) return;
+    const legendChanged = button === legendToggle || mobileDisclosure === legendToggle;
+    mobileDisclosure = button;
+    for (const [toggle, target, className] of mobileDisclosures) {
+      const open = toggle === button;
+      target.classList.toggle(className, open);
+      toggle.setAttribute("aria-expanded", String(open));
+    }
+    if (legendChanged) updateLabels(true);
+  }
+
   // ------------------------------------------------------------ panels
   function sheetHandle() {
     return '<button type="button" class="grabber" aria-label="' + esc(t("sheetExpand")) + '" aria-expanded="false"></button>';
@@ -1173,6 +1207,7 @@
     resetPanelPreview();
     const wasHidden = panel.hidden;
     const changedView = panelView !== view;
+    if (wasHidden || changedView) setMobileDisclosure(null);
     panelView = view;
     rankingButton.setAttribute("aria-expanded", String(view === "ranking"));
     companiesButton.setAttribute("aria-expanded", String(view === "companies" || view === "company"));
@@ -1528,10 +1563,14 @@
     setFilters(model.DEFAULTS);
     filtersToggle.offsetParent ? filtersToggle.focus() : yearFrom.focus();
   });
-  filtersToggle.addEventListener("click", () => {
-    const open = !header.classList.contains("filters-open");
-    header.classList.toggle("filters-open", open);
-    filtersToggle.setAttribute("aria-expanded", String(open));
+  for (const [button] of mobileDisclosures) {
+    button.addEventListener("click", () => setMobileDisclosure(mobileDisclosure === button ? null : button));
+  }
+  mobileLayout.addEventListener("change", () => setMobileDisclosure(null));
+  document.addEventListener("click", (event) => {
+    if (!mobileDisclosure || event.target.closest("dialog")) return;
+    const content = document.getElementById(mobileDisclosure.getAttribute("aria-controls"));
+    if (!content.contains(event.target) && !mobileDisclosure.contains(event.target)) setMobileDisclosure(null);
   });
   document.getElementById("theme").addEventListener("click", () => setTheme(theme() === "dark" ? "light" : "dark"));
   document.getElementById("theme").setAttribute("aria-label", t(theme() === "dark" ? "themeToLight" : "themeToDark"));
@@ -1667,12 +1706,18 @@
     if (company) openCompany(company.getAttribute("data-company"));
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !panel.hidden && !document.querySelector("dialog[open]")) {
+    if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
+    if (mobileDisclosure) {
+      event.preventDefault();
+      const opener = mobileDisclosure;
+      setMobileDisclosure(null);
+      opener.focus({ preventScroll: true });
+    } else if (!panel.hidden) {
       event.preventDefault();
       if (selectedCompany) clearCompany();
       else closePanel();
     }
-    if (event.key === "Escape") hideTip();
+    hideTip();
   });
   // Re-render every generated string in place when the language changes.
   i18n.onChange(() => {
