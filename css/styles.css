@@ -283,6 +283,15 @@ main { grid-row: 3; position: relative; min-height: 0; overflow: hidden; }
   position: absolute; inset: 0;
   background: radial-gradient(ellipse 46% 70% at 14% 48%, var(--ocean) 0%, transparent 70%);
 }
+/* Static snapshot of the default map (scripts/prerender.py), shown until the
+   first live draw removes it. */
+.prerender { position: absolute; inset: 0; pointer-events: none; }
+.prerender svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pre-phone { display: none; }
+@media (max-width: 860px) { .pre-desktop { display: none; } .pre-phone { display: block; } }
+:root[data-theme="dark"] .prerender, :root.has-view .prerender { display: none; }
+#legend:empty { display: none; }
+@media (min-width: 1100px) { .timeline-controls:not(.header-years) { visibility: hidden; } }
 #map, #map-base, #map-motion { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; transform-origin: 0 0; }
 /* Static map, interactive overlay and moving dots are separate composited
    layers, so motion never re-rasterizes the whole map. */

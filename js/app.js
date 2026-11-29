@@ -666,6 +666,11 @@
     updateLabels(true);
     if (!booted) {
       booted = true;
+      stage.querySelector(".prerender")?.remove();
+      // Repeat visits load from the device (sw.js); register once the map is up.
+      if ("serviceWorker" in navigator && location.protocol === "https:") {
+        setTimeout(() => navigator.serviceWorker.register("sw.js").catch(() => {}), 1500);
+      }
       openHash();
     }
     if (snapshot) animateFrom(snapshot);

@@ -72,3 +72,9 @@ The site ships a subset of D3 7.9.0. To rebuild it, copy `scripts/d3-map.js` to 
 ```
 
 Update `vendor/d3.LICENSE` if dependencies change. The site deploys these files directly and does not require a Node.js build.
+
+## Load performance
+
+- `index.html` carries an inline snapshot of the default map (`scripts/prerender.py`), so visitors see the colored map and headline figures as soon as the HTML and CSS arrive. `js/app.js` removes it after its first live draw. Regenerate the snapshot after data or default-view changes.
+- `js/atlas.js` is a topology-preserving simplification of the 10m U.S. states plus a simplified Japan outline (`scripts/simplify_atlas.mjs`).
+- `sw.js` caches versioned assets on the device and serves the page from cache while refreshing it in the background, so repeat visits do not wait on the network.
