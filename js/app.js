@@ -417,7 +417,7 @@
   const smallHitLayer = svg.append("g").attr("class", "small-hits").attr("aria-hidden", "true");
 
   function previewState(code, event) {
-    if (touchInput.matches || (event && event.pointerType === "touch")) return;
+    if (touchInput.matches || (event && event.pointerType === "touch") || panning) return;
     hoverFlow = null;
     hoverCode = code;
     applyFocus();
@@ -478,6 +478,163 @@
     }
   }
 
+  // ------------------------------------------------------------ zoom and pan
+  // A gesture moves the layer wrapper with a CSS transform (compositor only).
+  // When it settles, the map redraws at the new zoom, so lines and text stay
+  // crisp and labels are placed again. Zoom {k, x, y} maps 1x stage pixels to
+  // screen pixels: screen = base * k + shift.
+  const mapLayersEl = document.getElementById("map-layers");
+  const zoomControls = document.getElementById("zoom-controls");
+  const zoomInButton = document.getElementById("zoom-in");
+  const zoomOutButton = document.getElementById("zoom-out");
+  const zoomResetButton = document.getElementById("zoom-reset");
+  const ZOOM_MAX = 8;
+  const IDENTITY = { k: 1, x: 0, y: 0 };
+  let zoom = IDENTITY, drawnZoom = IDENTITY;
+  let zoomSettle = null, zoomAnim = null, panning = false, travel = 0;
+  const pointers = new Map();
+
+  function activeZoom() { return document.body.classList.contains("focus-view") ? IDENTITY : zoom; }
+  function isZoomed() { return zoom.k > 1.001; }
+  function clampZoom(k, x, y, w = stage.clientWidth, h = stage.clientHeight) {
+    k = Math.max(1, Math.min(ZOOM_MAX, k));
+    if (k < 1.001) return IDENTITY;
+    return { k, x: Math.min(0, Math.max(w - w * k, x)), y: Math.min(0, Math.max(h - h * k, y)) };
+  }
+  function stagePoint(event) {
+    const r = stage.getBoundingClientRect();
+    return { x: event.clientX - r.left, y: event.clientY - r.top };
+  }
+  function zoomable(target) {
+    return !document.body.classList.contains("focus-view") && !!(target && target.closest && target.closest("#map"));
+  }
+  function setZoom(next, settleDelay) {
+    zoom = clampZoom(next.k, next.x, next.y);
+    const r = zoom.k / drawnZoom.k;
+    mapLayersEl.style.transform = "matrix(" + r + ",0,0," + r + "," + (zoom.x - drawnZoom.x * r) + "," + (zoom.y - drawnZoom.y * r) + ")";
+    hideTip();
+    syncZoomControls();
+    clearTimeout(zoomSettle);
+    zoomSettle = settleDelay == null ? null : setTimeout(settleZoom, settleDelay);
+  }
+  function settleZoom() {
+    clearTimeout(zoomSettle);
+    zoomSettle = null;
+    if (zoom.k !== drawnZoom.k || zoom.x !== drawnZoom.x || zoom.y !== drawnZoom.y) draw(false);
+    mapLayersEl.style.transform = "";
+  }
+  function zoomAround(p, k, settleDelay) {
+    const k1 = Math.max(1, Math.min(ZOOM_MAX, k)), f = k1 / zoom.k;
+    setZoom({ k: k1, x: p.x - (p.x - zoom.x) * f, y: p.y - (p.y - zoom.y) * f }, settleDelay);
+  }
+  function cancelZoomAnim() {
+    if (zoomAnim) cancelAnimationFrame(zoomAnim);
+    zoomAnim = null;
+  }
+  // Buttons and keys: a short eased move, then one redraw.
+  function animateZoom(target) {
+    cancelZoomAnim();
+    const from = zoom, to = clampZoom(target.k, target.x, target.y);
+    if (reduced()) { setZoom(to); settleZoom(); return; }
+    const start = performance.now();
+    const step = (now) => {
+      const u = Math.min(1, (now - start) / 260), e = 1 - Math.pow(1 - u, 3);
+      setZoom({ k: from.k + (to.k - from.k) * e, x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e });
+      if (u < 1) zoomAnim = requestAnimationFrame(step);
+      else { zoomAnim = null; settleZoom(); }
+    };
+    zoomAnim = requestAnimationFrame(step);
+  }
+  // Steps zoom about the part of the U.S. that is on screen (left of an open
+  // desktop panel); on phones the map sits low, so the stage center is sky.
+  function zoomStep(factor) {
+    const cover = !panel.hidden && !mobileWidth() ? panel.getBoundingClientRect().width : 0;
+    const view = [0, 0, stage.clientWidth - cover, stage.clientHeight];
+    const b = fills.node().getBBox(), r = zoom.k / drawnZoom.k;
+    const sx = zoom.x - drawnZoom.x * r, sy = zoom.y - drawnZoom.y * r;
+    const x0 = Math.max(view[0], b.x * r + sx), x1 = Math.min(view[2], (b.x + b.width) * r + sx);
+    const y0 = Math.max(view[1], b.y * r + sy), y1 = Math.min(view[3], (b.y + b.height) * r + sy);
+    const c = x1 > x0 && y1 > y0 ? { x: (x0 + x1) / 2, y: (y0 + y1) / 2 } : { x: view[2] / 2, y: view[3] / 2 };
+    const k1 = Math.max(1, Math.min(ZOOM_MAX, zoom.k * factor)), f = k1 / zoom.k;
+    animateZoom({ k: k1, x: c.x - (c.x - zoom.x) * f, y: c.y - (c.y - zoom.y) * f });
+  }
+  function syncZoomControls() {
+    const zoomed = isZoomed();
+    stage.classList.toggle("is-zoomed", zoomed);
+    zoomInButton.disabled = zoom.k >= ZOOM_MAX - 0.001;
+    zoomOutButton.disabled = !zoomed;
+    if (!zoomed && document.activeElement === zoomResetButton) zoomInButton.focus();
+    zoomResetButton.hidden = !zoomed;
+  }
+  zoomInButton.addEventListener("click", () => zoomStep(2));
+  zoomOutButton.addEventListener("click", () => zoomStep(0.5));
+  zoomResetButton.addEventListener("click", () => animateZoom(IDENTITY));
+  svg.on("keydown.zoom", (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const factor = { "+": 2, "=": 2, "-": 0.5, "_": 0.5 }[event.key];
+    if (factor) { event.preventDefault(); zoomStep(factor); }
+    else if (event.key === "0") { event.preventDefault(); animateZoom(IDENTITY); }
+  });
+  // Wheel and trackpad pinch (ctrl + wheel). At full extent, scrolling out
+  // leaves the page free to scroll.
+  stage.addEventListener("wheel", (event) => {
+    if (!zoomable(event.target)) return;
+    const delta = -event.deltaY * (event.deltaMode === 1 ? 0.05 : event.deltaMode ? 1 : 0.002) * (event.ctrlKey ? 10 : 1);
+    if (!isZoomed() && delta <= 0) return;
+    event.preventDefault();
+    cancelZoomAnim();
+    zoomAround(stagePoint(event), zoom.k * Math.pow(2, delta), 160);
+  }, { passive: false });
+  // Drag to pan once zoomed in; two pointers pinch. A short press stays a click.
+  stage.addEventListener("pointerdown", (event) => {
+    if (!zoomable(event.target) || (event.pointerType === "mouse" && event.button !== 0)) return;
+    cancelZoomAnim();
+    if (!pointers.size) travel = 0;
+    pointers.set(event.pointerId, stagePoint(event));
+    if (pointers.size > 1) beginPan();
+  });
+  function beginPan() {
+    if (panning) return;
+    panning = true;
+    stage.classList.add("is-panning");
+    hoverCode = null;
+    hoverFlow = null;
+    applyFocus();
+    for (const id of pointers.keys()) { try { stage.setPointerCapture(id); } catch (e) {} }
+  }
+  window.addEventListener("pointermove", (event) => {
+    const last = pointers.get(event.pointerId);
+    if (!last) return;
+    const p = stagePoint(event);
+    if (pointers.size === 1) {
+      travel += Math.hypot(p.x - last.x, p.y - last.y);
+      pointers.set(event.pointerId, p);
+      if (!panning && (travel < 5 || !isZoomed())) return;
+      beginPan();
+      setZoom({ k: zoom.k, x: zoom.x + p.x - last.x, y: zoom.y + p.y - last.y });
+      return;
+    }
+    const [a0, b0] = [...pointers.values()];
+    pointers.set(event.pointerId, p);
+    const [a1, b1] = [...pointers.values()];
+    const d0 = Math.hypot(b0.x - a0.x, b0.y - a0.y) || 1, d1 = Math.hypot(b1.x - a1.x, b1.y - a1.y);
+    const m0 = { x: (a0.x + b0.x) / 2, y: (a0.y + b0.y) / 2 }, m1 = { x: (a1.x + b1.x) / 2, y: (a1.y + b1.y) / 2 };
+    const k1 = Math.max(1, Math.min(ZOOM_MAX, zoom.k * d1 / d0)), f = k1 / zoom.k;
+    setZoom({ k: k1, x: m1.x - (m0.x - zoom.x) * f, y: m1.y - (m0.y - zoom.y) * f });
+  });
+  function endPointer(event) {
+    if (!pointers.delete(event.pointerId) || pointers.size || !panning) return;
+    panning = false;
+    stage.classList.remove("is-panning");
+    // The click that ends a drag must not open or close a state.
+    const swallow = (e) => { e.stopPropagation(); e.preventDefault(); };
+    window.addEventListener("click", swallow, true);
+    setTimeout(() => window.removeEventListener("click", swallow, true), 0);
+    settleZoom();
+  }
+  window.addEventListener("pointerup", endPointer);
+  window.addEventListener("pointercancel", endPointer);
+
   // ------------------------------------------------------------ layout and camera
   function layout(w, h) {
     const flows = layoutFlows();
@@ -516,7 +673,8 @@
   function frameKey() {
     return [stage.clientWidth, stage.clientHeight, panel.hidden,
       stage.clientWidth <= 860 ? Math.round(sheetHeight || 0) : panel.offsetWidth,
-      selectedCompany ? 1 : 0, layoutFlows() ? 1 : 0, document.body.classList.contains("focus-view") ? 1 : 0].join(":");
+      selectedCompany ? 1 : 0, layoutFlows() ? 1 : 0, document.body.classList.contains("focus-view") ? 1 : 0,
+      zoom.k.toFixed(4), zoom.x.toFixed(1), zoom.y.toFixed(1)].join(":");
   }
   function frameBesidePanel() {
     if (renderedFrame !== frameKey()) draw(!sheetDrag);
@@ -576,8 +734,16 @@
     const h = Math.round(stage.clientHeight);
     if (w < 40 || h < 40) return;
     const snapshot = animateRefit && booted && !reduced() ? snapshotGeometry() : null;
+    if (!document.body.classList.contains("focus-view")) zoom = clampZoom(zoom.k, zoom.x, zoom.y, w, h);
+    const z = drawnZoom = activeZoom();
+    mapLayersEl.style.transform = "";
     renderedFrame = frameKey();
     const box = layout(w, h);
+    // Zoom is a scale and shift of the layout boxes, so every projection
+    // (Japan, the lower 48 and both insets) refits to the zoomed frame.
+    const zbox = (b) => b && [b[0] * z.k + z.x, b[1] * z.k + z.y, b[2] * z.k + z.x, b[3] * z.k + z.y];
+    box.lower = zbox(box.lower);
+    box.japan = zbox(box.japan);
     if (stateFeatures.length !== 51) {
       stage.insertAdjacentHTML("beforeend", '<p class="noscript">' + esc(t("shapesMismatch")) + "</p>");
       return;
@@ -586,13 +752,13 @@
     const alaska = stateFeatures.find((f) => f.properties.code === "AK");
     const hawaii = stateFeatures.find((f) => f.properties.code === "HI");
     const lowerGeo = { type: "FeatureCollection", features: lowerFeatures };
-    const usProj = fit(d3.geoAlbers(), box.lower, lowerGeo, 2);
+    const usProj = fit(d3.geoAlbers(), box.lower, lowerGeo, 2 * z.k);
     // On narrow screens the U.S. is width-bound, so drop it to the bottom of its
     // box and let the Pacific arcs use the spare height above it.
     if (box.mobile && box.japan && panel.hidden) {
       const fitted = d3.geoPath(usProj).bounds(lowerGeo);
-      const slack = box.lower[3] - 2 - fitted[1][1];
-      if (slack > 8) {
+      const slack = box.lower[3] - 2 * z.k - fitted[1][1];
+      if (slack > 8 * z.k) {
         const [tx, ty] = usProj.translate();
         usProj.translate([tx, ty + slack * 0.85]);
       }
@@ -600,24 +766,24 @@
     const usBounds = d3.geoPath(usProj).bounds(lowerGeo);
     const usW = usBounds[1][0] - usBounds[0][0];
     const usH = usBounds[1][1] - usBounds[0][1];
-    const insetBottom = usBounds[1][1] - 6;
+    const insetBottom = usBounds[1][1] - 6 * z.k;
     box.alaska = [usBounds[0][0] + usW * 0.01, insetBottom - usH * 0.23, usBounds[0][0] + usW * 0.20, insetBottom];
     box.hawaii = [usBounds[0][0] + usW * 0.22, insetBottom - usH * 0.13, usBounds[0][0] + usW * 0.33, insetBottom];
     if (!box.mobile) {
       const bottom = legend.getBoundingClientRect().top - stage.getBoundingClientRect().top - 30;
-      box.alaska = [24, bottom - 78, 142, bottom];
-      box.hawaii = [174, bottom - 43, 222, bottom];
+      box.alaska = zbox([24, bottom - 78, 142, bottom]);
+      box.hawaii = zbox([174, bottom - 43, 222, bottom]);
     }
     const akProj = fit(d3.geoConicEqualArea().rotate([154, 0]).center([-2, 58.5]).parallels([55, 65]), box.alaska, alaska, 1);
     const hiProj = fit(d3.geoConicEqualArea().rotate([157, 0]).center([-3, 19.9]).parallels([8, 18]), box.hawaii, hawaii, 1);
     const jpProj = d3.geoMercator().precision(0);
     if (box.japan) {
-      const side = box.mobile && box.japan[2] - box.japan[0] > 250 ? 60 : 12;
-      jpProj.fitExtent([[box.japan[0] + side, box.japan[1] + (box.mobile ? 20 : 28)],
-        [box.japan[2] - side, box.japan[3] - (box.mobile ? 8 : 14)]], window.JAPAN);
+      const side = (box.mobile && box.japan[2] - box.japan[0] > 250 * z.k ? 60 : 12) * z.k;
+      jpProj.fitExtent([[box.japan[0] + side, box.japan[1] + (box.mobile ? 20 : 28) * z.k],
+        [box.japan[2] - side, box.japan[3] - (box.mobile ? 8 : 14) * z.k]], window.JAPAN);
     }
     const projFor = (code) => (code === "AK" ? akProj : code === "HI" ? hiProj : usProj);
-    geo = { w, h, box, usProj, akProj, hiProj, jpProj, projFor };
+    geo = { w, h, box, usProj, akProj, hiProj, jpProj, projFor, zoom: z };
 
     svg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
     baseSvg.attr("viewBox", "0 0 " + w + " " + h).attr("width", w).attr("height", h);
@@ -626,7 +792,7 @@
     japanLayer.attr("display", box.japan ? null : "none");
     if (box.japan) {
       japanPath.attr("d", d3.geoPath(jpProj).digits(1)(window.JAPAN));
-      japanPlace.attr("x", (box.japan[0] + box.japan[2]) / 2).attr("y", box.japan[1] + (box.mobile ? 12 : 17)).text(t("japan"));
+      japanPlace.attr("x", (box.japan[0] + box.japan[2]) / 2).attr("y", box.japan[1] + (box.mobile ? 12 : 17) * z.k).text(t("japan"));
     }
     centroids = new Map();
     const boxes = new Map();
@@ -678,6 +844,7 @@
       openHash();
     }
     if (snapshot) animateFrom(snapshot);
+    syncZoomControls();
     frameBesidePanel();
   }
 
@@ -743,7 +910,7 @@
     originNodes = [];
     originLayer.selectAll("*").remove();
     if (!geo.box.japan) return;
-    const { jpProj, box, w } = geo;
+    const { jpProj, box, w, zoom: z } = geo;
     const at = Object.fromEntries(PORTS.map((name) => [name, jpProj(PORT_AT[name])]));
     const southernPort = d3.max(PORTS, (name) => at[name][1]);
     const small = box.mobile && !panel.hidden;
@@ -761,10 +928,10 @@
       const southern = ["Western Japan", "Osaka area", "Nagoya area"].includes(name);
       const text = originLayer.append("text").attr("class", "origin-label").attr("data-origin", name)
         .attr("text-anchor", name === "Osaka area" ? "middle" : "start")
-        .attr("x", name === "Western Japan" || (name === "Tokyo area" && !box.mobile) ? dx : p[0] + dx)
+        .attr("x", name === "Western Japan" || (name === "Tokyo area" && !box.mobile) ? dx * z.k + z.x : p[0] + dx)
         .attr("y", southern ? dy : p[1] + dy).text(t(PORT_KEYS[name]));
       let b = text.node().getBBox();
-      const shift = Math.max(0, 18 - b.x) - Math.max(0, b.x + b.width - (w - 18));
+      const shift = z.k > 1 ? 0 : Math.max(0, 18 - b.x) - Math.max(0, b.x + b.width - (w - 18));
       text.attr("x", +text.attr("x") + shift);
       b = text.node().getBBox();
       const end = southern ? [b.x + b.width / 2, b.y - 6] :
@@ -824,27 +991,29 @@
     const dx = b[0] - a[0];
     const dy = b[1] - a[1];
     const dist = Math.hypot(dx, dy) || 1;
+    const z = geo.zoom;
     if (!inset && geo.box.mobile) {
-      const side = 24 + fan * 22;
+      const side = (24 + fan * 22) * z.k;
       const m1 = [a[0] + dx * 0.2 + side, a[1] + dy * 0.45];
       const m2 = [b[0] + side * 0.6, b[1] - dy * 0.35];
       return { c: m2, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + m1[0].toFixed(1) + "," + m1[1].toFixed(1) +
         " " + m2[0].toFixed(1) + "," + m2[1].toFixed(1) + " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
     }
     if (inset) {
-      const bend = Math.min(80, dist * 0.25);
-      const outer = geo.box.mobile ? geo.w - 24 : Math.max(318, a[0] + 135);
-      const turn = [outer, a[1] + 90];
-      const c1 = [a[0] + 65, a[1] - 42];
-      const c = [b[0] + bend + fan * 18, b[1] - bend];
+      const k = z.k;
+      const bend = Math.min(80 * k, dist * 0.25);
+      const outer = geo.box.mobile ? (geo.w - 24) * k + z.x : Math.max(318 * k + z.x, a[0] + 135 * k);
+      const turn = [outer, a[1] + 90 * k];
+      const c1 = [a[0] + 65 * k, a[1] - 42 * k];
+      const c = [b[0] + bend + fan * 18 * k, b[1] - bend];
       return { c, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
-        " " + outer.toFixed(1) + "," + (a[1] - 50).toFixed(1) + " " + turn[0].toFixed(1) + "," + turn[1].toFixed(1) +
-        " C" + outer.toFixed(1) + "," + (a[1] + 180).toFixed(1) + " " + c[0].toFixed(1) + "," + c[1].toFixed(1) +
+        " " + outer.toFixed(1) + "," + (a[1] - 50 * k).toFixed(1) + " " + turn[0].toFixed(1) + "," + turn[1].toFixed(1) +
+        " C" + outer.toFixed(1) + "," + (a[1] + 180 * k).toFixed(1) + " " + c[0].toFixed(1) + "," + c[1].toFixed(1) +
         " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
     }
-    const band = 14 + (fan + 0.5) * Math.min(78, geo.h * 0.12);
+    const band = (14 + (fan + 0.5) * Math.min(78, geo.h * 0.12)) * z.k + z.y;
     const c1 = [a[0] + dx * 0.22, band];
-    const c2 = [a[0] + dx * 0.78 + fan * 24, band];
+    const c2 = [a[0] + dx * 0.78 + fan * 24 * z.k, band];
     return { c: c2, d: "M" + a[0].toFixed(1) + "," + a[1].toFixed(1) + " C" + c1[0].toFixed(1) + "," + c1[1].toFixed(1) +
       " " + c2[0].toFixed(1) + "," + c2[1].toFixed(1) + " " + b[0].toFixed(1) + "," + b[1].toFixed(1) };
   }
@@ -1091,6 +1260,7 @@
     if (legend.offsetWidth) obstacles.push(rel(legend));
     const floating = stage.querySelector(".map-controls");
     if (floating && floating.offsetWidth) obstacles.push(rel(floating));
+    if (zoomControls.offsetWidth) obstacles.push(rel(zoomControls));
     if (!companyChip.hidden) obstacles.push(rel(companyChip));
     for (const node of Object.values(insetLabels)) obstacles.push(node.node().getBBox());
     const overlaps = (b, p, gap) => b.x < p.x + p.width + gap && b.x + b.width + gap > p.x && b.y < p.y + p.height + gap && b.y + b.height + gap > p.y;
@@ -1115,7 +1285,7 @@
         ...[56, 80, 104, 128, 152, 176, 200].flatMap((radius) => d3.range(8).map((n) =>
           [Math.round(Math.cos(n * Math.PI / 4) * radius), Math.round(Math.sin(n * Math.PI / 4) * radius)]))];
       // A leader longer than ~a fifth of the map's width reads as another state's label.
-      const reach = Math.max(72, (box.lower[2] - box.lower[0]) * 0.2);
+      const reach = Math.max(72, (box.lower[2] - box.lower[0]) / geo.zoom.k * 0.2);
       for (const [dx, dy] of candidates) {
         if (Math.hypot(dx, dy) > reach) continue;
         const b = { x: c[0] + dx + metrics.left, y: c[1] + 4 + dy + metrics.top, width: metrics.width, height: metrics.height };
