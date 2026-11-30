@@ -21,16 +21,17 @@
   <meta name="twitter:image" content="https://edg-r.github.io/japan-us-investment-map/share.png">
   <meta name="twitter:image:alt" content="Map of documented Japanese investment by U.S. state.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0e13'/%3E%3Cpath d='M6 22c6-12 14-12 20-2' fill='none' stroke='%23e6c98a' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=20261129n">
+  <link rel="stylesheet" href="css/styles.css?v=20261129o">
   <script>
     (function () {
-      try { localStorage.removeItem("ji-theme"); localStorage.removeItem("ji-theme-v2"); localStorage.removeItem("ji-theme-v3"); } catch (e) {}
+      // Theme: ?theme= wins, then a choice made with the toggle, then the device setting.
+      try { ["ji-theme", "ji-theme-v2", "ji-theme-v3", "ji-theme-v4"].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {}
       var q = new URLSearchParams(location.search).get("theme");
       var t = q === "light" || q === "dark" ? q : null;
       if (!t) {
-        try { t = localStorage.getItem("ji-theme-v4"); } catch (e) {}
+        try { t = localStorage.getItem("ji-theme-v5"); } catch (e) {}
       }
-      if (t !== "light" && t !== "dark") t = "light";
+      if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", t);
       var lang = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
       if (lang !== "en" && lang !== "ja") {
@@ -45,10 +46,10 @@
       if (view.length) document.documentElement.classList.add("has-view");
     })();
   </script>
-  <script defer src="vendor/d3-lite.min.js?v=20261129n"></script>
-  <script defer src="js/atlas.js?v=20261129n"></script>
-  <script defer src="js/map-index.js?v=20261129n"></script>
-  <script defer src="js/app.bundle.js?v=20261129n"></script>
+  <script defer src="vendor/d3-lite.min.js?v=20261129o"></script>
+  <script defer src="js/atlas.js?v=20261129o"></script>
+  <script defer src="js/map-index.js?v=20261129o"></script>
+  <script defer src="js/app.bundle.js?v=20261129o"></script>
 </head>
 <body>
   <div class="map-view">

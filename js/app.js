@@ -1829,9 +1829,24 @@
     if (geo) { frameBesidePanel(); applyFocus(); }
     renderLegend();
   }
-  function setTheme(next) {
+  // The page follows the device's light or dark setting. The toggle saves an
+  // override only when it differs from the device; matching it clears the
+  // override, so later device changes apply again.
+  const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+  const systemTheme = () => (systemDark.matches ? "dark" : "light");
+  const urlTheme = /^(light|dark)$/.test(new URLSearchParams(location.search).get("theme") || "");
+  function savedTheme() { try { return localStorage.getItem("ji-theme-v5"); } catch (e) { return null; } }
+  systemDark.addEventListener?.("change", () => {
+    if (!urlTheme && !savedTheme() && theme() !== systemTheme()) setTheme(systemTheme(), false);
+  });
+  function setTheme(next, save = true) {
     document.documentElement.setAttribute("data-theme", next);
-    try { localStorage.setItem("ji-theme-v4", next); } catch (e) {}
+    if (save) {
+      try {
+        if (next === systemTheme()) localStorage.removeItem("ji-theme-v5");
+        else localStorage.setItem("ji-theme-v5", next);
+      } catch (e) {}
+    }
     document.getElementById("theme").setAttribute("aria-label", t(next === "dark" ? "themeToLight" : "themeToDark"));
     applyFocus();
     renderLegend();
