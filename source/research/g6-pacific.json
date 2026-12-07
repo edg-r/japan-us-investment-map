@@ -1054,7 +1054,7 @@
       "below_threshold": 0,
       "sources": [
         {
-          "url": "https://newsroom.astellas.com/2022-07-22-Astellas-Unveils-Plans-to-Open-New-Biotech-Campus-in-South-San-Francisco",
+          "url": "https://filecache.mediaroom.com/mr5mr_globalastellas/177507/20220722_en_1_1.pdf",
           "title": "Astellas unveils plans to open new biotech campus in South San Francisco",
           "publisher": "Astellas",
           "date": "2022-07-22",
@@ -1065,7 +1065,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.biopharmadive.com/news/astellas-biotech-center-san-francisco-cell-gene-therapy/627912/",
@@ -1091,6 +1097,20 @@
             "parent",
             "location",
             "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://newsroom.astellas.com/2022-07-22-Astellas-Unveils-Plans-to-Open-New-Biotech-Campus-in-South-San-Francisco",
+          "title": "Astellas unveils plans to open new biotech campus in South San Francisco",
+          "publisher": "Astellas",
+          "date": "2022-07-22",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
           ],
           "archived_url": null
         }

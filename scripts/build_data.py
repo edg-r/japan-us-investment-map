@@ -71,7 +71,7 @@ LEDGER_FIELDS = [
     "state_code", "city", "lat", "lon", "geo_precision", "project_en", "project_ja",
     "sector_naics2", "record_kind", "value_usd_m", "value_basis", "value_class", "value_qualifier",
     "orig_currency", "orig_value_m", "fx_rate", "fx_date", "jp_share_pct", "jp_value_usd_m", "target_voting_pct", "fund_investment",
-    "announce_date", "date_precision", "year", "original_year", "year_allocations", "status", "status_date", "status_source",
+    "announce_date", "date_precision", "year", "original_year", "year_allocations", "unallocated_usd_m", "status", "status_date", "status_source",
     "jobs_announced", "supersedes", "superseded_by", "allocation_rule", "below_threshold",
     "confidence", "counted_in_total", "not_counted_reason", "source_count",
     "primary_source_count", "notes", "notes_ja", "origin_lon", "origin_lat", "origin_label",
@@ -474,7 +474,7 @@ def evidence(rec):
         if not publisher or not fields:
             continue
         all_publishers.add(publisher)
-        primary |= source["type"] == "primary"
+        primary |= source["type"] == "primary" and "value" in fields
         voting_evidence |= "voting_power" in fields
         for field in fields:
             publishers[field].add(publisher)
@@ -528,26 +528,35 @@ def allocate_years(rec, by_id):
         chain.append(by_id[chain[-1]["supersedes"]])
     if rec.get("value_usd_m") == 0:
         return chain[-1].get("year"), {rec["year"]: 0}
-    buckets = {}
+    # Each segment ends at a verified cumulative amount. A missing checkpoint
+    # leaves the increase across its interval without a unique year.
+    segments = []
     previous = 0
+    interval_years = set()
     for version in reversed(chain):
-        if version.get("value_usd_m") is None:
+        interval_years.add(version["year"])
+        amount = version.get("value_usd_m")
+        if amount is None or (version is not rec and not evidence(version)[1]):
             continue
-        amount = version["value_usd_m"]
         delta = amount - previous
         if delta > 0:
-            year = version["year"]
-            buckets[year] = buckets.get(year, 0) + delta
-        else:
+            year = version["year"] if len(interval_years) == 1 else None
+            segments.append([year, delta])
+        elif delta < 0:
             remaining = -delta
-            for year in reversed(buckets):
-                reduction = min(buckets[year], remaining)
-                buckets[year] -= reduction
+            for segment in reversed(segments):
+                reduction = min(segment[1], remaining)
+                segment[1] -= reduction
                 remaining -= reduction
                 if remaining <= 0:
                     break
         previous = amount
-    return chain[-1].get("year"), {year: round(amount, 8) for year, amount in buckets.items() if amount > 1e-8}
+        interval_years.clear()
+    buckets = defaultdict(float)
+    for year, amount in segments:
+        if year is not None and amount > 0:
+            buckets[year] += amount
+    return chain[-1].get("year"), dict(buckets)
 
 
 def link_supersedes(records, report, legacy=False):
@@ -793,6 +802,7 @@ def build(force_v1=False):
         rec["original_year"] = original
         rec["_year_allocations"] = allocations if ok else {}
         rec["year_allocations"] = json.dumps(rec["_year_allocations"], separators=(",", ":")) if ok else None
+        rec["unallocated_usd_m"] = round(rec["value_usd_m"] - sum(allocations.values()), 8) if ok else None
         rec["counted_in_total"] = int(ok)
         rec["not_counted_reason"] = reason
         rec["superseded_by"] = superseded.get(rec["id"])
@@ -850,6 +860,7 @@ def map_record(rec):
         "date": rec.get("announce_date"), "year": rec.get("year"), "status": rec["status"],
         "value_class": rec.get("value_class"),
         "year_allocations": rec["_year_allocations"] if rec.get("supersedes") and rec["counted_in_total"] else None,
+        "unallocated_usd_m": rec.get("unallocated_usd_m") or None,
         "status_date": rec.get("status_date"), "alloc": rec["allocation_rule"],
         "below": rec["below_threshold"], "supersedes": rec.get("supersedes"),
         "superseded_by": rec.get("superseded_by"), "confidence": rec["confidence"],

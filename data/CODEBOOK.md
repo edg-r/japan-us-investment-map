@@ -10,19 +10,19 @@ Version 3 research ledger. Counted values require two independent sources, inclu
 
 ## Coverage
 
-409 records, 79 counted in totals, 23 states with a total. Cutoff 2026-11-27.
+409 records, 79 counted in totals, 26 states with a total. Cutoff 2026-11-27.
 
 ## Documented subtotal
 
-133,111.002 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
+134,789.002 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
 
 ## Value classes
 
-Paid or reported spent: 79,130.212 USD millions. Announced budgets: 53,980.790 USD millions.
+Paid or reported spent: 82,292.212 USD millions. Announced budgets: 52,496.790 USD millions.
 
 ## Year allocation
 
-Use year_allocations to sum each year. A revision credits the increase to its own year, keeping the original amount in its announcement year.
+Sum year_allocations for annual figures. Add unallocated_usd_m once for the all-years total. 年別集計には year_allocations を使い、全期間の合計には時期未確定額を一度だけ加えます。
 
 ## Method
 
@@ -100,6 +100,7 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | year | integer | none | number or blank | This record’s announcement year. The map filters by year_allocations for revisions. |
 | original_year | integer | none | number or blank | Announcement year of the first record in the revision chain. |
 | year_allocations | string | none | text; blank = missing | JSON object mapping each credited year to USD millions. Blank for uncounted records. |
+| unallocated_usd_m | numeric | USD millions (nominal) | number or blank | Verified cumulative amount without a verified year, USD millions. 年別集計に含めない時期未確定額（百万米ドル）。 |
 | status | string | none | announced; canceled; closed_deal; operating; unconfirmed; under_construction; withdrawn | Status as of the cutoff: announced, under_construction, operating, closed_deal, canceled, withdrawn or unconfirmed. |
 | status_date | string | none | text; blank = missing | Date of the latest evidence for status. |
 | status_source | string | none | text; blank = missing | URL of the latest evidence for status. |

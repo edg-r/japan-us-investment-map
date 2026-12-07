@@ -115,8 +115,18 @@
      "result": "scope_conflict",
      "evidence_note": "Baseline USD 13667m. Reviewed USD 13667m (transaction_equity). Selected $13.667bn is precise equity value; $13.6bn in LA Times is rounded and $16bn is debt-inclusive. Closing target filing blocked. Look for target independent precise price. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Suntory estimated $13.667 billion in equity consideration. Beam independently estimated up to $13.987 billion on the merger proxy fee basis using outstanding shares, in-the-money options and incentive shares. The $16 billion headline includes debt. The proxy establishes the transaction and per-share valuation, but the aggregate estimates differ.",
+     "sources": [
+      "https://www.suntory.com/about/financial/pdf/securities_201312.pdf#page=40",
+      "https://www.sec.gov/Archives/edgar/data/789073/000119312514035028/d664263dprem14a.htm"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "nj-mizkan-raguberto-2014",
@@ -919,8 +929,19 @@
      "result": "access_limited",
      "evidence_note": "Baseline USD 3539m. Reviewed USD 3539m (transaction_equity). LA Times reports rounded $3.5bn. Direct corporate links blocked. Verify exact fully diluted equity figure through filings with separate origins. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Otsuka’s presentation gives $3.539 billion in fully diluted equity. Its own tender filing calculates a similar fee valuation from shares plus options and restricted units, so it is the same origin. Avanir’s standalone response confirms $17 and 193,811,203 outstanding common shares, but those common shares alone do not reproduce the selected diluted total.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/858803/000138713114003941/ex99a5c.htm",
+      "https://www.sec.gov/Archives/edgar/data/1586698/000119312515000945/d845683dsctota.htm",
+      "https://www.sec.gov/Archives/edgar/data/858803/000119312514441178/d837003dsc14d9.htm"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "nc-asahikasei-polypore-2015",
@@ -1701,7 +1722,7 @@
    "project_ja": "StanCorp Financial Group, Inc.の買収",
    "sector_naics2": "52",
    "record_kind": "acquisition",
-   "value_usd_m": 4997,
+   "value_usd_m": 5000,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -1709,7 +1730,7 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 4997,
+   "jp_value_usd_m": 5000.0,
    "announce_date": "2015-07-23",
    "date_precision": "day",
    "status": "closed_deal",
@@ -1746,7 +1767,11 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     },
     {
      "url": "https://www.willkie.com/-/media/files/publications/2016/01/2015_year_in_review_developments_and_trends_in_insurance_transactions_and_regulation.pdf",
@@ -1784,11 +1809,31 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1079577/000119312515296585/d91438dprem14a.htm",
+     "title": "Preliminary merger proxy",
+     "publisher": "StanCorp Financial Group",
+     "date": "2015-08-20",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "The Japanese release reported $4.997 billion, rounded to $5.0 billion in the U.S. joint release. Dates use U.S. local time.",
-   "notes_ja": "日本語の発表資料では約49億9,700万ドル、米国での共同発表では約50億ドル。日付は米国現地時間。",
+   "notes": "Meiji Yasuda estimated $4.997 billion of cash equity consideration. StanCorp independently calculated $4,998,917,635 in its preliminary proxy from 43,468,849 outstanding common shares at $115 per share. Both estimates support an approximately $5.0 billion cash-equity valuation at shared precision.",
+   "notes_ja": "明治安田生命は現金による株式取得対価を49.97億ドルと推計。スタンコープは予備委任状で発行済み普通株式4,346万8,849株に1株115ドルを乗じ、49億9,891万7,635ドルと独自に算出した。両資料が一致する約50億ドルを採用。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1798,6 +1843,15 @@
      "date": "2026-12-07",
      "result": "unresolved_independence",
      "evidence_note": "Buyer disclosed $4.997bn on fully diluted basis. Target joint release inaccessible. Counsel rounds deal to approximately $5bn; exact same basis remains unclear."
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "corroborated",
+     "evidence_note": "Meiji Yasuda estimated $4.997 billion of cash equity consideration. StanCorp independently calculated $4,998,917,635 in its preliminary proxy from 43,468,849 outstanding common shares at $115 per share. Both estimates support an approximately $5.0 billion cash-equity valuation at shared precision.",
+     "sources": [
+      "https://www.meijiyasuda.co.jp/profile/news/release/2015/pdf/20150724_01.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1079577/000119312515296585/d91438dprem14a.htm"
+     ]
     }
    }
   },
@@ -1848,7 +1902,12 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "parent"
+     ]
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1403385/000095015715000925/defa14a.htm",
@@ -1888,11 +1947,29 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1403385/000104746915007096/a2225833zprem14a.htm",
+     "title": "Preliminary merger proxy",
+     "publisher": "Symetra Financial",
+     "date": "2015-08-27",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "Sumitomo's cash consideration was $32.00 per share, approximately $3.732 billion. The $3.8 billion figure includes a separate $0.50 per share special dividend.",
-   "notes_ja": "住友生命の現金対価は1株32ドル、総額約37億3,200万ドル。約38億ドルという金額には別途支払われる1株0.50ドルの特別配当を含む。",
+   "notes": "Sumitomo Life estimated $3.732 billion in cash equity consideration. Symetra independently calculated $3,732,310,864 for its preliminary proxy from eligible shares and options. The separate $0.50 special dividend is excluded.",
+   "notes_ja": "住友生命は現金による株式取得対価を約37.32億ドルと公表。シメトラの予備委任状では対象株式とオプションから37億3,231万864ドルと独自に算出。1株当たり0.50ドルの特別配当は含まない。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1902,6 +1979,15 @@
      "date": "2026-12-07",
      "result": "unresolved_basis",
      "evidence_note": "Sumitomo reports $3.732bn. Target inaccessible. Third-party counsel cited broader deal including special dividend; resolve exact component from target filings."
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "corroborated",
+     "evidence_note": "Sumitomo Life estimated $3.732 billion in cash equity consideration. Symetra independently calculated $3,732,310,864 for its preliminary proxy from eligible shares and options. The separate $0.50 special dividend is excluded.",
+     "sources": [
+      "https://www.sumitomolife.co.jp/english/newsrelease/pdf/nr20150811.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1403385/000104746915007096/a2225833zprem14a.htm"
+     ]
     }
    }
   },
@@ -2470,8 +2556,18 @@
      "date": "2026-12-07",
      "result": "unresolved_independence",
      "evidence_note": "Panasonic disclosed $1.545bn share price, with fees separate. Reuters inaccessible here."
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Panasonic’s acquisition filing reports $1.545 billion for all shares with advisory fees separate. Ingersoll Rand’s quarterly report confirms closing and its own $422.5 million in net proceeds including closing settlements. The seller’s partial proceeds cannot establish the gross price for all shares.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/63271/000119312515413289/d108087d6k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1466258/000146625816000492/ir-10qx06302016xq2.htm"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "pa-bridgestone-pepboys-dec24-2015",
@@ -3369,7 +3465,7 @@
    "project_ja": "Intersil Corporationの買収",
    "sector_naics2": "33",
    "record_kind": "acquisition",
-   "value_usd_m": 3219,
+   "value_usd_m": 3200,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
    "orig_currency": null,
@@ -3377,7 +3473,7 @@
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 3219,
+   "jp_value_usd_m": 3200.0,
    "announce_date": "2016-09-12",
    "date_precision": "day",
    "status": "closed_deal",
@@ -3451,11 +3547,47 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.renesas.com/en/document/ppt/fy201612-presentation-materials-relating-acquisition-intersil-renesas-and-intersil-clear-path-become#page=2",
+     "title": "Intersil acquisition presentation",
+     "publisher": "Renesas Electronics",
+     "date": "2016-09-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1096325/000119312516736793/d252346dprem14a.htm",
+     "title": "Preliminary merger proxy",
+     "publisher": "Intersil",
+     "date": "2016-10-14",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "The detailed price was $3.219 billion. The joint investor presentation rounded equity value to $3.2 billion and reported $3.0 billion enterprise value.",
-   "notes_ja": "詳細資料の株式取得対価は32億1,900万ドル。共同説明資料では株式価値約32億ドル、企業価値約30億ドル。",
+   "notes": "Renesas presented $3.2 billion of announced equity value and $3.0 billion of enterprise value. Intersil independently calculated $3.22565 billion from common shares and equity awards in its preliminary merger proxy. Both equity estimates round to $3.2 billion at the shared precision.",
+   "notes_ja": "ルネサスは株式価値を約32億ドル、企業価値を約30億ドルと発表。インターシルは予備委任状で普通株式と株式報酬から株式対価を約32.26億ドルと独自に算出した。両資料が一致する約32億ドルを採用。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -3466,6 +3598,15 @@
      "result": "access_limited",
      "evidence_note": "Baseline USD 3219m. Reviewed USD 3219m (transaction_equity). Renesas confirms $3,219m. Joint release rounds to $3.2bn and does not form a second independent amount. Target 8-K direct access blocked. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "corroborated",
+     "evidence_note": "Renesas presented $3.2 billion of announced equity value and $3.0 billion of enterprise value. Intersil independently calculated $3.22565 billion from common shares and equity awards in its preliminary merger proxy. Both equity estimates round to $3.2 billion at the shared precision.",
+     "sources": [
+      "https://www.renesas.com/en/document/ppt/fy201612-presentation-materials-relating-acquisition-intersil-renesas-and-intersil-clear-path-become#page=2",
+      "https://www.sec.gov/Archives/edgar/data/1096325/000119312516736793/d252346dprem14a.htm"
+     ]
     }
    }
   },

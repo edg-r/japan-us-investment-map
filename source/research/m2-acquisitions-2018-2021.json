@@ -19,15 +19,15 @@
    "project_ja": "スピードウェイ（コンビニエンスストア・燃料小売事業）の買収",
    "sector_naics2": "44-45",
    "record_kind": "acquisition",
-   "value_usd_m": 21000,
-   "value_basis": "transaction_enterprise",
+   "value_usd_m": 21083.918,
+   "value_basis": "reported_cost",
    "value_qualifier": "exact",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 21000,
+   "jp_value_usd_m": 21083.918,
    "announce_date": "2020-08-02",
    "date_precision": "day",
    "status": "closed_deal",
@@ -51,7 +51,6 @@
      ],
      "archived_url": null,
      "independent_supports": [
-      "value",
       "date",
       "parent"
      ]
@@ -99,7 +98,6 @@
      ],
      "archived_url": null,
      "independent_supports": [
-      "value",
       "parent",
       "status"
      ]
@@ -129,7 +127,6 @@
       "jp_share"
      ],
      "independent_supports": [
-      "value",
       "status",
       "parent",
       "jp_share"
@@ -148,16 +145,48 @@
       "parent"
      ],
      "independent_supports": [
-      "value",
       "status",
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www2.jpx.co.jp/disc/33820/140120220406518363.pdf#page=49",
+     "title": "Fiscal 2022 results, Speedway business combination",
+     "publisher": "Seven & i Holdings",
+     "date": "2022-04-07",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "language": "ja",
+     "independent_supports": [
+      "value",
+      "status",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.marathonpetroleum.com/content/documents/Investors/Annual_Report/2021_MPC_Annual_Report_and_10K.pdf#page=106",
+     "title": "2021 Form 10-K, Discontinued Operations",
+     "publisher": "Marathon Petroleum",
+     "date": "2022-02",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status"
+     ],
+     "language": "en",
+     "independent_supports": [
+      "status"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "All-cash purchase price of $21 billion for Speedway, headquartered in Enon, Ohio, with about 3,800 stores in 36 states. Credited to Ohio under the headquarters rule. The Federal Trade Commission initially required divestiture in 293 local markets after closing. The final order calls for 292 outlet divestitures. The buyer and the seller separately disclosed the USD 21 billion consideration at closing.",
-   "notes_ja": "公表現金対価は210億ドル。スピードウェイはオハイオ州イーノンに本社を置き、36州で約3,800店舗を展開していた。本社所在地のオハイオ州に配分した。米連邦取引委員会は買収後、最終命令で292店舗の売却を求めた。買い手と売り手がそれぞれ、取得完了時の対価を210億米ドルと公表した。",
+   "notes": "The May 2021 closing notices used the USD 21 billion base price. Seven & i subsequently reported USD 21.083918 billion of cash acquisition consideration, while Marathon reported about USD 21.38 billion of cash proceeds. The disclosures do not reconcile those two figures, so the buyer-reported cash amount is shown outside the totals. The purchase is allocated to Enon, Ohio, where Speedway was headquartered.",
+   "notes_ja": "2021年5月の完了通知に記載された基本価格は210億米ドル。セブン＆アイの決算資料による現金取得対価は210億8,391万8,000米ドル、マラソンの現金売却収入は約213億8,000万米ドル。両額の差を説明できる開示が確認できないため、買い手の公表額は集計から除外した。買収は対象企業の本社があったオハイオ州イーノンに配分した。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -168,7 +197,8 @@
      "result": "corroborated_amount",
      "evidence_note": "Buyer closing disclosure and seller's closing filing both confirm $21bn. Seller describes customary adjustments."
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-renesas-idt-2018",
@@ -254,11 +284,47 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.renesas.com/en/document/ppt/fy201812-presentation-materials-relating-acquisition-integrated-device-technology-renesas-acquire#page=3",
+     "title": "IDT acquisition presentation",
+     "publisher": "Renesas Electronics",
+     "date": "2018-09-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/703361/000119312518324008/d652152dprem14a.htm",
+     "title": "Preliminary merger proxy",
+     "publisher": "Integrated Device Technology",
+     "date": "2018-11-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "Renesas announced approximately $6.7 billion of cash consideration at $49 per share for all outstanding shares of IDT, based in San Jose. The agreement was announced September 10, 2018 and the merger closed March 29, 2019, California time. The corresponding dates in Japan were September 11 and March 30.",
-   "notes_ja": "ルネサスはサンノゼに本社を置くIDTの全発行済み株式を1株49ドル、総額約67億ドルの現金で取得すると発表した。カリフォルニア州の現地時間では2018年9月10日に発表し、2019年3月29日に買収が完了した。日本時間ではそれぞれ9月11日と3月30日。",
+   "notes": "Renesas announced about $6.7 billion in cash equity consideration at $49 per share. IDT independently calculated $7.25479 billion for its filing fee, including $587.96 million for assumed conversion of senior notes. The proxy’s share and equity-award components excluding those notes total $6.66683 billion, which rounds to $6.7 billion.",
+   "notes_ja": "ルネサスは1株49ドル、総額約67億ドルの現金対価を発表。IDTの予備委任状は届出手数料の算定額を約72.55億ドルとし、転換社債の転換想定分約5.88億ドルを含む。社債分を除いた株式・株式報酬の対価は約66.67億ドルで、公表額と丸めの範囲で一致する。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -269,6 +335,15 @@
      "result": "provenance_unresolved",
      "evidence_note": "Baseline USD 6700m. Reviewed USD 6700m (transaction_equity). Renesas gives $6.7bn equity. Reuters and closing filing available as leads, but separately established same-basis amount remains unclear. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "corroborated",
+     "evidence_note": "Renesas announced about $6.7 billion in cash equity consideration at $49 per share. IDT independently calculated $7.25479 billion for its filing fee, including $587.96 million for assumed conversion of senior notes. The proxy’s share and equity-award components excluding those notes total $6.66683 billion, which rounds to $6.7 billion.",
+     "sources": [
+      "https://www.renesas.com/en/document/ppt/fy201812-presentation-materials-relating-acquisition-integrated-device-technology-renesas-acquire#page=3",
+      "https://www.sec.gov/Archives/edgar/data/703361/000119312518324008/d652152dprem14a.htm"
+     ]
     }
    }
   },
@@ -365,8 +440,19 @@
        "finding": "Seller primary release corroborating Hitachi acquisition of GlobalLogic."
       }
      ]
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Hitachi disclosed $8.5 billion of equity value. The target-hosted copy is the same Hitachi announcement. Seller Partners Group and target counsel Kirkland disclose $9.5 billion of enterprise value. The $8.5 billion equity amount lacks a second independent origin.",
+     "sources": [
+      "https://www.hitachi.com/content/dam/hitachi/global/en/press/articles/2021/03/0331/f_210331.pdf#page=3",
+      "https://www.partnersgroup.com/news-and-views/press-releases/investment-news/detail?news_id=3bfaf579-bc4f-4be0-ae22-926c964f0e4d",
+      "https://www.kirkland.com/news/press-release/2021/03/kirkland-represents-globallogic-in-9_5b-sale-to-hi"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "az-panasonic-blueyonder-stake-2020",
@@ -1169,8 +1255,19 @@
        "finding": "Target company SEC Schedule 14D-9 independently corroborating the $60/share (~$3B) cash tender offer."
       }
      ]
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Astellas’s standalone presentation estimates approximately $3 billion for common shares and equity awards. Its tender fee valuation of $3.077 billion is from the buyer as well. Audentes’s standalone tender response confirms $60 per share and the common share count, but the cited target materials do not establish a separate aggregate estimate at the recorded scope.",
+     "sources": [
+      "https://fs2.magicalir.net/tdnet/2019/4503/20191203433198.pdf#page=3",
+      "https://www.sec.gov/Archives/edgar/data/1628738/000119312519314292/d837696dsctot.htm",
+      "https://www.sec.gov/Archives/edgar/data/1628738/000119312519314312/d837991dsc14d9.htm"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "mi-hitachi-jr-automation-2019",
@@ -2587,8 +2684,19 @@
      "result": "scope_conflict",
      "evidence_note": "Baseline USD 1707.2m. Reviewed USD 1707.2m (transaction_equity). Merger price $32 per share is accessible from investor materials. $7.4bn includes debt. Reconcile equity purchase amount against closing shares and acquired ownership. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Aircastle’s proxy supports $1,707.2 million for the acquired outstanding common shares. Marubeni’s $1.142 billion release covers its own purchase amount through the transaction and shows its existing stake. The Philippine competition decision identifies the acquisition but provides no independently sourced matching combined common-share consideration.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1362988/000114036120001358/nt10006646x4_defm14a.htm",
+      "https://www.marubeni.com/en/news/2019/release/20191107E.pdf#page=2",
+      "https://www.phcc.gov.ph/public/resource-details/commission-decision-no-02-m-001-2020-in-the-matter-of-the-proposed-acquisition-by-mm-air-limited-of-shares-in-aircastle-limited"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-mitsubishi-hc-cai-2021",
@@ -3701,7 +3809,7 @@
    "record_kind": "acquisition",
    "value_usd_m": 270,
    "value_basis": "transaction_equity",
-   "value_qualifier": "about",
+   "value_qualifier": "exact",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
@@ -3813,15 +3921,46 @@
       "status"
      ],
      "independent_supports": [
-      "value",
       "parent",
       "status"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/66756/000006675620000082/ale-20200930.htm",
+     "title": "ALLETE Form 10-Q, updated net proceeds of U.S. Water Services sale",
+     "publisher": "ALLETE",
+     "date": "2020-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status"
+     ],
+     "language": "en",
+     "independent_supports": [
+      "status"
+     ]
+    },
+    {
+     "url": "https://www.kurita-water.com/content/uploads/en/ir/docs/KWI20200518_FinancialResults_en.pdf#page=18",
+     "title": "Fiscal 2020 results, U.S. Water Services business combination",
+     "publisher": "Kurita Water Industries",
+     "date": "2020-05-18",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "language": "en",
+     "independent_supports": [
+      "status",
+      "parent"
      ]
     }
    ],
    "confidence": "medium",
-   "notes": "ALLETE announced $270 million in cash for the sale of U.S. Water Services, headquartered in St. Michael, Minnesota. ALLETE’s quarterly filing reports the sale closed on March 26, 2019.",
-   "notes_ja": "アリートは、ミネソタ州セントマイケルに本社を置くU.S. Water Servicesを2億7,000万ドルの現金で売却すると発表した。同社の四半期報告書によると、取引は2019年3月26日に完了した。",
+   "notes": "Kurita and ALLETE announced USD 270 million for the shares, subject to working-capital adjustments. ALLETE reported about USD 265 million in cash at the March 26 closing, net of transaction costs and cash retained, and later reported approximately USD 270 million on that net basis. Kurita’s fiscal 2020 results report gross cash consideration of JPY 30.630 billion, with acquisition expenses separately stated. The map displays the announced USD equity price outside the totals because the gross closing consideration has no matching second disclosure.",
+   "notes_ja": "栗田工業とアリートは、運転資本等の調整前の株式取得価格を2億7,000万米ドルと公表した。アリートによると、3月26日の完了時の取引費用・留保現金控除後の受取額は約2億6,500万米ドルで、その後、同じ純額基準で約2億7,000万米ドルと報告した。栗田工業の2020年3月期決算では現金取得対価を306億3,000万円とし、取得関連費用を別計上している。完了時の総取得対価に対応する独立した資料がないため、発表時の米ドル建て株式取得価格は集計から除外した。",
    "city_ja": "セントマイケル",
    "audit": {
     "audited_by": "gpt-6.2-sol",
@@ -3833,7 +3972,8 @@
      "result": "corroborated_amount",
      "evidence_note": "Buyer presentation and seller closing release establish $270m gross cash price. Seller's operating cash proceeds are lower after costs."
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "mn-yanmar-asv-2019",

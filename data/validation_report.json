@@ -3,62 +3,63 @@
   "mode": "research",
   "record_count": 409,
   "counted_records": 79,
-  "counted_groups": 50,
-  "source_rows": 1804,
+  "counted_groups": 52,
+  "source_rows": 1830,
   "exclusion_rows": 283,
   "state_count": 51,
-  "total_usd_million": 133111.002159,
-  "states_with_total": 23,
-  "paid_spent_usd_million": 79130.212159,
-  "announced_budget_usd_million": 53980.79,
+  "total_usd_million": 134789.002159,
+  "states_with_total": 26,
+  "paid_spent_usd_million": 82292.212159,
+  "announced_budget_usd_million": 52496.79,
+  "unallocated_usd_m": 160,
   "totals_by_year": {
     "2014": {
-      "usd_million": 5704,
+      "usd_million": 5704.0,
       "state_count": 2
     },
     "2015": {
-      "usd_million": 11963.6,
-      "state_count": 6
+      "usd_million": 20695.6,
+      "state_count": 8
     },
     "2016": {
-      "usd_million": 1222,
-      "state_count": 2
+      "usd_million": 4422.0,
+      "state_count": 3
     },
     "2017": {
-      "usd_million": 2906.5,
-      "state_count": 6
-    },
-    "2018": {
-      "usd_million": 3331,
+      "usd_million": 1491.5,
       "state_count": 4
     },
+    "2018": {
+      "usd_million": 10031.0,
+      "state_count": 5
+    },
     "2019": {
-      "usd_million": 4552.7,
+      "usd_million": 4282.7,
       "state_count": 6
     },
     "2020": {
-      "usd_million": 23186,
-      "state_count": 3
+      "usd_million": 2186.0,
+      "state_count": 2
     },
     "2021": {
       "usd_million": 6001.19,
       "state_count": 4
     },
     "2022": {
-      "usd_million": 15058,
-      "state_count": 8
+      "usd_million": 14888.0,
+      "state_count": 7
     },
     "2023": {
-      "usd_million": 19397,
-      "state_count": 6
+      "usd_million": 19328.0,
+      "state_count": 5
     },
     "2024": {
-      "usd_million": 10744.012159,
+      "usd_million": 16564.012159,
       "state_count": 9
     },
     "2025": {
-      "usd_million": 10265,
-      "state_count": 6
+      "usd_million": 10255.0,
+      "state_count": 5
     },
     "2026": {
       "usd_million": 18780.0,
@@ -191,11 +192,11 @@
     "GeoPackage"
   ],
   "input_sha256": {
-    "source/ledger.csv": "2fa7e9a56a99df2362b49d9d648087c6205db1cd867b87d97b3d409e271baa0e",
-    "source/sources.csv": "7c44574ee1fb93a87f8c7c3b944d077374f92b70a2ee4dfc4a9ace780b15afe7",
+    "source/ledger.csv": "1d44e803ff47ffc9f4fe22adf5a229ebb9a641bd18590f966f28eb0b188edd11",
+    "source/sources.csv": "90a09e6f1cfef4f7f4b957a298038dc8b937235de259d222e80441e5010ac9c6",
     "source/exclusions.csv": "4524b8de666aedd25015d2e4c387afefa288dce1e80d31631dcae5d5f4707f77",
     "source/schema.json": "69179f125bc0be7b3816080e24a75f436ae7b6e4a2fc672233026a8541cf087d",
-    "js/data.js": "745950ed091bf7699fabc6c74ff1ef7b2cb8530afcabc0a10788116f5e72e873",
+    "js/data.js": "ecac83f07b43352e4585ce166828bc70fd9ec20a42bb1d55f4aabf7dcf43ac7a",
     "js/atlas.js": "33bd2c6ee037b713e924797c931244a9849ea6ca7ad9f2b7db898544f3cd71c6"
   }
 }

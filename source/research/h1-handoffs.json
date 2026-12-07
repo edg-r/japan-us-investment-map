@@ -251,8 +251,19 @@
           "result": "access_limited",
           "evidence_note": "Baseline USD 1500m. Reviewed USD 1500m (transaction_enterprise). JERA confirms $1.5bn upfront. Trade articles track JERA and Williams filing blocked. Seller share proceeds and total multi-seller asset price can have different scopes. Prior pass: ok.",
           "prior_verdict": "ok"
+        },
+        "high_value_review": {
+          "date": "2026-12-07",
+          "result": "unresolved",
+          "evidence_note": "JERA supports $1.5 billion upfront for both sellers’ interests. Its transaction counsel repeats the same buyer figure with no separate price derivation. Williams and its counsel disclose only Williams’s $398 million tranche plus deferred amounts. Independent support for the full asset’s upfront consideration remains unresolved.",
+          "sources": [
+            "https://www.jera.co.jp/en/news/information/20251023_2298",
+            "https://www.bakerbotts.com/news/2025/10/baker-botts-advises-jera-on-1-5-billion-acquisition-of-haynesville-shale-assets",
+            "https://www.haynesboone.com/news/press-releases/haynes-boone-advises-williams-in-398-million-sale-of-south-mansfield-upstream-assets"
+          ]
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "target": null,
@@ -682,7 +693,6 @@
           "archived_url": null,
           "language": "en",
           "independent_supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -703,15 +713,48 @@
           "archived_url": null,
           "language": "en",
           "independent_supports": [
-            "value",
             "date",
             "location",
             "parent"
           ]
+        },
+        {
+          "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-completes-acquisition-of-a-dedicated-cell-therapy-manufacturing-facility-from-atara-biotherapeutics-inc/",
+          "title": "Fujifilm completes acquisition of Atara cell therapy manufacturing facility",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2022-04-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ],
+          "language": "en"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1604464/000095017023002185/atra-20221231.htm",
+          "title": "Atara 2022 Form 10-K, Note 7, Fujifilm Transaction",
+          "publisher": "Atara Biotherapeutics",
+          "date": "2023-02-08",
+          "type": "primary",
+          "supports": [
+            "value",
+            "status"
+          ],
+          "independent_supports": [
+            "status"
+          ],
+          "language": "en"
         }
       ],
-      "notes": "Asset purchase of Atara's ATOM facility at 2430 Conejo Spectrum Street, Thousand Oaks: the business, equipment, assumed site lease and staff (134 employees retained at closing), for USD 100 million in cash, subject to inventory and timing adjustments. The business unit sits in Thousand Oaks, so headquarters and site allocation coincide in California. Closed 4 April 2022. A long-term supply agreement with Atara accompanied the deal.",
-      "notes_ja": "アタラ社のATOM施設（サウザンドオークス、2430 Conejo Spectrum Street）の事業、設備、賃借権および従業員（完了時134人を継続雇用）を現金1億ドルで取得する資産譲受。在庫水準と時期による調整条項あり。対象事業はサウザンドオークスに所在し、本社基準と所在地基準はいずれもカリフォルニア州。2022年4月4日に完了。アタラ社との長期製造受託契約を併せて締結。",
+      "notes": "Fujifilm acquired Atara’s Thousand Oaks manufacturing operation, including equipment and the assigned site lease, on April 4, 2022. Closing disclosures gave approximately USD 100 million subject to adjustments. Atara later reported USD 94.8 million in net proceeds after USD 4.6 million in transaction costs and other price adjustments. The map displays the approximate closing disclosure outside the totals pending matching evidence for adjusted gross consideration. A long-term supply agreement accompanied the asset purchase.",
+      "notes_ja": "富士フイルムは2022年4月4日、設備と施設の賃借権を含むアタラ社のサウザンドオークス製造事業を取得した。完了時の開示額は調整前で約1億米ドル。アタラ社はその後、取引費用460万米ドルとその他の価格調整を差し引いた純受取額を9,480万米ドルと報告した。調整後の総取得対価を同じ基準で裏付ける資料が確認できないため、完了時の概算額を表示し、集計から除外した。資産譲受に伴い長期供給契約も締結した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -723,7 +766,8 @@
           "evidence_note": "Baseline USD 100m. Reviewed USD 100m (reported_cost). Seller closing filing and buyer's own facility acquisition release each specify ~$100m upfront. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "target": null,

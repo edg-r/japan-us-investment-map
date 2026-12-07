@@ -212,6 +212,8 @@
     document.getElementById("stat-subtotals").textContent = t("statSubtotals", {
       paid: i18n.money(subtotals.paid, "headline"), budget: i18n.money(subtotals.budget, "headline"),
     });
+    const pending = (focus?.records || agg.list).reduce((sum, r) => sum + (r.unallocated_usd_m || 0), 0);
+    if (pending && model.fullYears(filters)) document.getElementById("stat-subtotals").textContent += " · " + t("timingPending", { amount: i18n.money(pending, "headline") });
     document.getElementById("about-open").setAttribute("aria-label", t("aboutOpenLabel", { amount, coverage: coverageText() }));
     const methods = document.getElementById("methods-total");
     if (methods) methods.textContent = t("methodsTotal", { amount: agg.total == null ? formatLong(null) : formatLong(agg.total) });
@@ -231,7 +233,8 @@
       } else headline.textContent = t("headlineLargest", { company, state: stateName(p.state), amount: formatLong(p.value) });
     }
     const intro = document.getElementById("downloads-intro");
-    if (intro) intro.textContent = t("downloadsIntro", { records: i18n.number(model.all.length), states: tn("states", model.states.length), cutoff: i18n.dateLong(model.asOf) });
+    if (intro) intro.textContent = t("downloadsIntro", { records: i18n.number(model.all.length), withRecords: i18n.number(new Set(model.all.map(r => r.state)).size),
+      withValue: i18n.number(new Set(model.all.filter(r => r.counted).map(r => r.state)).size), cutoff: i18n.dateLong(model.asOf) });
     document.getElementById("data-citation").textContent = t("citationText", { month: i18n.monthYearEnglish(model.asOf) });
     const v1 = document.getElementById("about-v1");
     if (v1) { v1.hidden = model.mode !== "v1"; v1.textContent = t("aboutV1", { n: i18n.number(model.all.length) }); }
@@ -1870,6 +1873,7 @@
 
   function filtersForHash(parsed) {
     const record = model.byId.get(parsed.target);
+    if (!parsed.hasFilters && record?.unallocated_usd_m) return model.normalizeFilters({ from: model.YEAR_MIN, to: model.YEAR_MAX });
     return model.normalizeFilters(!parsed.hasFilters && record
       ? { from: record.year ?? model.YEAR_MIN, to: record.year ?? model.YEAR_MAX }
       : parsed.filters);

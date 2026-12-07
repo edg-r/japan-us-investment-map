@@ -36,7 +36,7 @@ SOURCE = ROOT / "source"
 PREFIX = "japan_us_investment"
 URL = "https://edg-r.github.io/japan-us-investment-map/"
 
-NUMERIC = {"lat", "lon", "value_usd_m", "orig_value_m", "fx_rate", "jp_share_pct", "jp_value_usd_m",
+NUMERIC = {"unallocated_usd_m", "lat", "lon", "value_usd_m", "orig_value_m", "fx_rate", "jp_share_pct", "jp_value_usd_m",
            "origin_lon", "origin_lat", "documented_total_usd_million", "greenfield_total_usd_million",
            "announced_total_usd_million", "reported_cost_usd_million", "equity_value_usd_million",
            "enterprise_value_usd_million", "paid_spent_usd_million", "target_voting_pct", "value_usd_m_excluded"}
@@ -74,6 +74,7 @@ DEFINITIONS = {
     "target_voting_pct": "Verified target voting power held after this transaction, percent.",
     "fund_investment": "1 if the investor is an investment fund and the voting-power test applies.",
     "original_year": "Announcement year of the first record in the revision chain.",
+    "unallocated_usd_m": "Verified cumulative amount without a verified year, USD millions. 年別集計に含めない時期未確定額（百万米ドル）。",
     "year_allocations": "JSON object mapping each credited year to USD millions. Blank for uncounted records.",
     "independent_supports": "Fields independently established by this publisher, after human review.",
     "paid_spent_usd_million": "Counted transaction equity, enterprise value and reported spending.",
@@ -344,9 +345,10 @@ def main():
     for row in counted_ledger:
         allocations = json.loads(row["year_allocations"])
         latest = site[row["id"]]
-        browser_allocations = latest.get("year_allocations") or {str(latest["year"]): latest["value"]}
+        browser_allocations = latest["year_allocations"] if latest["year_allocations"] is not None else {str(latest["year"]): latest["value"]}
         check(allocations == browser_allocations, "Year allocation mismatch: " + row["id"])
-        check(close(sum(allocations.values()), row["value_usd_m"]), "Year allocations do not sum: " + row["id"])
+        check(close(row["unallocated_usd_m"], latest.get("unallocated_usd_m") or 0), "Unallocated mismatch: " + row["id"])
+        check(close(sum(allocations.values()) + row["unallocated_usd_m"], row["value_usd_m"]), "Year allocations do not sum: " + row["id"])
         for year, amount in allocations.items():
             if year not in totals_by_year:
                 totals_by_year[year] = {"usd_million": 0, "states": set()}
@@ -400,7 +402,7 @@ def main():
         "Coverage": f"{len(records)} records, {counted_n} counted in totals, {sum(not s['no_state_total'] for s in states)} states with a total. Cutoff {data['asOf']}.",
         "Documented subtotal": f"{total:,.3f} USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.",
         "Value classes": f"Paid or reported spent: {paid:,.3f} USD millions. Announced budgets: {budget:,.3f} USD millions.",
-        "Year allocation": "Use year_allocations to sum each year. A revision credits the increase to its own year, keeping the original amount in its announcement year.",
+        "Year allocation": "Sum year_allocations for annual figures. Add unallocated_usd_m once for the all-years total. 年別集計には year_allocations を使い、全期間の合計には時期未確定額を一度だけ加えます。",
         "Method": "See METHODOLOGY.md: unit of observation, universe, variables, allocation, value rules and verification standard.",
         "Allocation": "Site events count in the site's state. Acquisitions and stakes (allocation_rule target_hq) count in the target's headquarters state; greenfield_total_usd_million drops them.",
         "Sources": "Sources holds one row per source link, keyed by id. Exclusions lists candidate events the researchers left out, with reasons.",
@@ -469,6 +471,7 @@ def main():
               "source_rows": len(sources), "exclusion_rows": len(exclusion_rows), "state_count": len(states),
               "total_usd_million": round(total, 6), "states_with_total": sum(not s["no_state_total"] for s in states),
               "paid_spent_usd_million": round(paid, 6), "announced_budget_usd_million": round(budget, 6),
+              "unallocated_usd_m": sum(row["unallocated_usd_m"] for row in counted_ledger),
               "totals_by_year": {year: {"usd_million": round(entry["usd_million"], 6), "state_count": len(entry["states"])}
                                  for year, entry in sorted(totals_by_year.items())},
               "points_with_coordinates": sum(r["lat"] is not None for r in records), "geometry_repairs": repairs,
@@ -484,7 +487,7 @@ def main():
         for path in files:
             archive.write(path, path.name)
         reproduction = inputs + [
-            Path(__file__), ROOT / "scripts/build_data.py", ROOT / "js/i18n.js",
+            Path(__file__), ROOT / "scripts/requirements-export.txt", ROOT / "scripts/build_data.py", ROOT / "js/i18n.js",
             ROOT / "README.md", OUT / "METHODOLOGY.md", SOURCE / "validation.json",
         ]
         for folder in ("v1", "research", "search-log", "audit"):

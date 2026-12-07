@@ -1,0 +1,12 @@
+# Historical budget review, 7 December 2026
+
+Amounts are USD millions. The ledger source rows identify the issuer disclosures. This review checks whether a separate origin substantiates each historical budget.
+
+| Historical record | Decision and independent evidence |
+|---|---|
+| Mazda Toyota Huntsville, 2018, 1,600 | Verified. Huntsville identifies 1,600 in its [account of signing the development agreement](https://www.huntsvilleal.gov/huntsville-signs-toyota-mazda-development-agreement/). The Mazda and Toyota copies of the joint announcement count once. |
+| Toyota Liberty, 2021, 1,290 | Verified. [NC Commerce's grant award](https://www.commerce.nc.gov/node/3555) identifies the 1,290 project. The award has separate performance thresholds. |
+| Toyota Liberty, 2022, about 3,800 cumulative | Verified at published precision. The [state economic development partnership project inventory, p. 7](https://edpnc.com/wp-content/uploads/2024/03/Clean-Energy-White-Paper.pdf#page=7) records 3,800. The [county development corporation's project accounting](https://www.rcedc.com/content/rcedc/uploads/annual_report_2023.pdf#page=4) dates the 2,500 expansion to August 2022. Toyota reports both figures. The ledger difference of 2,510 reflects rounding. |
+| Fujifilm Holly Springs, 2021, 2,000 | Verified. The [Local Government Commission financing agenda, p. 5](https://files.nc.gov/nctreasurer/documents/files/SLGFD/LGC/TheCommission/05-04-21_lgc_agenda.pdf#page=5) records the project amount in the town's land financing case. The state's 1,500 minimum investment is a grant condition. |
+| Astellas South San Francisco, 2022, about 70 | Provisional. The [issuer's budget](https://newsroom.astellas.com/2022-07-22-Astellas-Unveils-Plans-to-Open-New-Biotech-Campus-in-South-San-Francisco) is repeated in trade coverage. The [city's Forbes Boulevard planning record](https://ci-ssf-ca.legistar.com/ViewReport.ashx?GID=642&GUID=10E8DEF9-F3FA-4784-8441-A30908437C4A&ID=5528862&M=R&N=Text) covers the broader development. Neither establishes an independent tenant budget. Carry 90 only in the all-years total. |
+| Hitachi Energy Mount Pleasant, 2024, 60 | Provisional. The [issuer's announcement](https://www.hitachi.com/en/press/articles/2024/09/0925a/) gives 60. The [local newspaper](https://www.post-gazette.com/business/powersource/2025/04/08/electric-grid-hitachi-energy-tariffs/stories/202504080084/) attributes that number to Hitachi. The state incentive announcement concerns the later expansion. Carry 70 only in the all-years total. |

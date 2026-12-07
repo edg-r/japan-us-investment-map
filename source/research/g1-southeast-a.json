@@ -53,9 +53,9 @@
           "archived_url": null
         },
         {
-          "url": "https://global.toyota/en/newsroom/corporate/20589963.html",
-          "title": "Mazda, Toyota select Alabama for new U.S. auto manufacturing plant",
-          "publisher": "Toyota Motor Corporation",
+          "url": "https://newsroom.mazda.com/en/publicity/release/2018/201801/180111a.pdf",
+          "title": "Mazda and Toyota select Alabama for new US auto manufacturing plant",
+          "publisher": "Mazda Motor Corporation",
           "date": "2018-01-11",
           "type": "primary",
           "supports": [
@@ -64,7 +64,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.mazda.com/ja/about/outline/",
@@ -99,6 +105,35 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://global.toyota/en/newsroom/corporate/20589963.html",
+          "title": "Mazda, Toyota select Alabama for new U.S. auto manufacturing plant",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2018-01-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.huntsvilleal.gov/huntsville-signs-toyota-mazda-development-agreement/",
+          "title": "City signs development agreement for $1.6 billion plant",
+          "publisher": "City of Huntsville",
+          "date": "2018-01-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -1690,7 +1725,6 @@
           ],
           "archived_url": null,
           "independent_supports": [
-            "value",
             "location",
             "parent"
           ]
@@ -1754,8 +1788,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "First phase of a multi-phase project. New logistics buildings opened 2 August 2018. The value is the announced budget for this project.",
-      "notes_ja": "複数期計画の第1期。2018年8月2日に新物流棟が開所。記載額は当該事業の公表予算である。",
+      "notes": "Honda announced a USD 85 million first-phase budget on March 27, 2017. Alabama Commerce’s next-day story reports Honda’s announcement, and its 2018 opening coverage quotes Honda for the same amount. The August 2018 opening is documented. An independent second source for the budget was not established.",
+      "notes_ja": "ホンダは2017年3月27日、第1期予算を8,500万米ドルと発表した。翌日のアラバマ州商務省の記事は同社発表に基づき、2018年の開所記事も同額をホンダ幹部の発言から確認している。2018年8月の開所は確認できるが、予算額を独自に裏付ける2件目の資料は確認できなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1768,7 +1802,8 @@
           "prior_verdict": "fix_field",
           "reconciliation": "Honda announced the Lincoln project on March 27. State reporting followed March 28."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-honda-lincoln-2018",
@@ -2823,8 +2858,8 @@
       "announce_date": "2023-11-14",
       "date_precision": "day",
       "status": "operating",
-      "status_date": "2026-10-05",
-      "status_source": "https://rebusinessonline.com/shimizu-north-america-opens-69m-toyota-electronics-manufacturing-facility-in-pendergrass-georgia/",
+      "status_date": "2026-09-15",
+      "status_source": "https://shimizu.com/news-insights/shimizu-celebrates-tiesna-grand-opening/",
       "jobs_announced": 250,
       "supersedes": null,
       "allocation_rule": "site",
@@ -2864,7 +2899,6 @@
           ],
           "archived_url": null,
           "independent_supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -2880,11 +2914,29 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://shimizu.com/news-insights/shimizu-celebrates-tiesna-grand-opening/",
+          "title": "Shimizu North America Celebrates TIESNA Automotive Electronics Factory Grand Opening",
+          "publisher": "Shimizu North America",
+          "date": "2026-09-15",
+          "type": "primary",
+          "supports": [
+            "status",
+            "location",
+            "parent"
+          ],
+          "language": "en",
+          "independent_supports": [
+            "status",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
-      "notes": "New building on Toyota Industries' existing Pendergrass campus, so coded as expansion. The status source reports the contractor delivered the building; the exact date of first production is not stated. The value is the announced budget for this project.",
-      "notes_ja": "既存のペンダーグラス拠点内での新棟建設のため拡張に分類。状況資料は施工会社による建物引渡しの報道で、生産開始日は明記されていない。記載額は当該事業の公表予算である。",
+      "notes": "Georgia announced a USD 69 million budget for the new converter plant on Toyota Industries’ existing campus. REBusinessOnline repeats the amount in its delivery coverage without giving its origin. Contractor Shimizu confirms the September 2026 opening and identifies current converter manufacturing, with no project price in its announcement. The exact production start date is unavailable.",
+      "notes_ja": "ジョージア州は、豊田自動織機の既存拠点に新設するコンバーター工場の予算を6,900万米ドルと発表した。REBusinessOnlineの引渡し記事にも同額の記載があるが、金額の出所は示されていない。施工会社の清水建設は2026年9月に開所とコンバーターの製造を報告したが、事業費は公表していない。正確な生産開始日は未確認。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2896,7 +2948,8 @@
           "evidence_note": "Baseline USD 69m. Reviewed USD 69m (announced_total). Georgia gives $69m and independent delivery reporting attributes built $69m facility to contractor Shimizu. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ga-toppan-griffin-2014",
@@ -4868,7 +4921,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.foxbusiness.com/lifestyle/toyota-new-electric-vehicle-north-carolina",
@@ -4919,6 +4978,26 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-selects-north-carolina-greensboro-randolph-site-for-new-u-s-automotive-battery-plant/",
+          "title": "Toyota selects North Carolina Greensboro-Randolph site for new U.S. automotive battery plant",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2021-12-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -5028,6 +5107,56 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-announces-2-5-billion-expansion-of-north-carolina-plant-with-350-additional-jobs-and-bev-battery-capacity/",
+          "title": "Toyota announces $2.5 billion expansion of North Carolina plant",
+          "publisher": "Toyota Motor Corporation",
+          "date": "2022-08-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://edpnc.com/wp-content/uploads/2024/03/Clean-Energy-White-Paper.pdf#page=7",
+          "title": "Clean transportation project inventory, Toyota plant at $3.8 billion",
+          "publisher": "Economic Development Partnership of North Carolina",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
+          ]
+        },
+        {
+          "url": "https://www.rcedc.com/content/rcedc/uploads/annual_report_2023.pdf#page=4",
+          "title": "FY2023 annual project report, August 2022 expansion of $2.5 billion",
+          "publisher": "Randolph County Economic Development Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -5252,6 +5381,41 @@
           ],
           "archived_url": null,
           "language": "en"
+        },
+        {
+          "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-selects-north-carolina-as-the-location-to-build-the-largest-cell-culture-biopharmaceutical-cdmo-facility-in-north-america/",
+          "title": "Fujifilm selects North Carolina for its $2 billion cell culture facility",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2021-03-18",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://files.nc.gov/nctreasurer/documents/files/SLGFD/LGC/TheCommission/05-04-21_lgc_agenda.pdf#page=5",
+          "title": "Local Government Commission financing agenda, Holly Springs land acquisition, p. 5",
+          "publisher": "North Carolina Local Government Commission",
+          "date": "2021-05-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "high",

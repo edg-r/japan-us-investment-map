@@ -2938,7 +2938,7 @@
       "record_kind": "expansion",
       "value_usd_m": 90,
       "value_basis": "announced_total",
-      "value_qualifier": "exact",
+      "value_qualifier": "at_least",
       "orig_currency": "USD",
       "orig_value_m": null,
       "fx_rate": null,
@@ -3045,8 +3045,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The Michigan governor’s office confirmed Pontiac as the location of the production-ready facility in July 2026. FANUC’s separate training academy is in Auburn Hills. Trade reporting on the new manufacturing site preceded FANUC’s March 24 release.",
-      "notes_ja": "ミシガン州知事室は2026年7月、ロボット製造に対応する新施設の建設地をポンティアックと確認した。別事業の研修施設はオーバーンヒルズにある。新工場計画は、ファナックの3月24日付発表に先立ち報じられた。",
+      "notes": "FANUC announced a USD 90 million budget for acquiring property and building the facility. Michigan’s performance-grant announcement identifies Pontiac and records at least USD 90 million in total capital investment. The map uses USD 90 million as the documented minimum. FANUC’s separate training academy is in Auburn Hills.",
+      "notes_ja": "ファナックは用地取得と施設建設の予算を9,000万米ドルと発表した。ミシガン州の成果連動型助成の発表では、建設地をポンティアック、設備投資額を少なくとも9,000万米ドルとしている。地図では確認できた下限額を採用した。別事業の研修施設はオーバーンヒルズにある。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

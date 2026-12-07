@@ -67,6 +67,7 @@
     const out = [{ text: statusLabel(r), cls: "status stage-" + model.stageOf(r) }];
     out.push({ text: basisLabel(r), cls: "basis" });
     out.push({ text: kindLabel(r), cls: r.alloc === "target_hq" ? "kind hq" : "kind" });
+    if (r.unallocated_usd_m) out.push({ text: t("timingPending", { amount: money(r.unallocated_usd_m) }) });
     if (r.fullValue != null) out.push({ text: t("revisionAmount", { amount: money(r.fullValue) }) });
     if (r.year) out.push({ text: t("chipYear", { year: r.year }) });
     if (r.jp_share != null) {

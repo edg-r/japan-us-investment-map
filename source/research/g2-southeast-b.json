@@ -526,7 +526,6 @@
           ],
           "archived_url": null,
           "independent_supports": [
-            "value",
             "date",
             "location",
             "parent"
@@ -577,11 +576,28 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://cedky.com/cdn/kyedc/KEDFA/04102017_KEDFA_BOOK_Special.pdf#page=3",
+          "title": "KJRA supplemental project approval, KJRA-F-13-19488-S1",
+          "publisher": "Kentucky Economic Development Finance Authority",
+          "date": "2017-04-10",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
-      "notes": "Includes the earlier Reborn paint shop. Toyota announced the next advanced paint facility separately in 2024. Production of the new Camry began on June 28, 2017. The value is the announced budget for this project.",
-      "notes_ja": "先行するリボーン塗装棟を含む。次の新塗装棟は2024年に別途発表。新型カムリの生産は2017年6月28日に始まった。記載額は当該事業の公表予算である。",
+      "notes": "Toyota and Kentucky jointly announced a USD 1.33 billion overhaul for Georgetown, including the Reborn paint shop. The contractor Aristeo identifies its paint-shop work as part of the program and gives no independent total. The state authority’s incentive schedule budgets USD 1.2124 billion for supplemental building and equipment costs. The USD 1.33 billion program remains outside totals pending independent evidence on that scope. Toyota began producing the new Camry on June 28, 2017.",
+      "notes_ja": "トヨタとケンタッキー州は、リボーン塗装棟を含むジョージタウン工場の13億3,000万米ドルの改修を共同発表した。施工会社アリステオは自社の塗装棟工事を同計画の一部と位置付けている。州の優遇措置資料に記載された追加の建物・設備費は12億1,240万米ドル。13億3,000万米ドルについて同じ事業範囲の独立資料が確認できないため、集計から除外した。新型カムリは2017年6月28日に生産を開始した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -593,7 +609,8 @@
           "evidence_note": "Baseline USD 1330m. Reviewed USD 1330m (announced_total). Kentucky and Toyota list $1.33bn Georgetown project. Contractor separately identifies its scope as part of this amount. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ky-kobe-steel-forging-2017",
@@ -2616,8 +2633,19 @@
           "result": "scope_conflict",
           "evidence_note": "Baseline USD 3700m. Reviewed USD 3700m (announced_total). CF Industries confirms $3.7bn full JV build. Mitsui’s primary release gives ~$1bn Mitsui-specific investment, not full cost. JERA’s own project announcement also documents the project. Prior pass: ok.",
           "prior_verdict": "ok"
+        },
+        "high_value_review": {
+          "date": "2026-12-07",
+          "result": "unresolved",
+          "evidence_note": "CF Industries’s annual report supports the revised $3.7 billion joint-venture ammonia facility budget excluding Linde’s air separation unit and CF’s separate infrastructure. Mitsui’s disclosure covers its own roughly $1 billion contribution to the original project, and JERA’s April notice predates the revision. A distinct origin for the revised total remains unresolved.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1324404/000132440426000007/cf-20251231.htm",
+            "https://www.mitsui.com/jp/ja/release/2025/1251205_14873.html",
+            "https://www.jera.co.jp/news/information/20250409_2155"
+          ]
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "la-shinetsu-plaquemine-2026",
@@ -3642,9 +3670,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2015-08-25",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2016-07-21",
-      "status_source": "https://www.densomedia-na.com/wp-content/uploads/DENSO-in-Maryville.pdf",
+      "status": "operating",
+      "status_date": "2017-05",
+      "status_source": "https://www.maryvillegov.com/uploads/8/2/6/7/8267180/june_2019_audit_report.pdf#page=7",
       "jobs_announced": 500,
       "supersedes": null,
       "allocation_rule": "site",
@@ -3720,25 +3748,27 @@
         },
         {
           "url": "https://www.maryvillegov.com/uploads/8/2/6/7/8267180/june_2019_audit_report.pdf#page=7",
-          "title": "City of Maryville disclosure on Electronics production and warehouse expansion",
+          "title": "City of Maryville Comprehensive Annual Financial Report, FY2019",
           "publisher": "City of Maryville",
-          "date": null,
+          "date": "2019",
           "type": "primary",
           "supports": [
             "value",
             "location",
-            "parent"
+            "parent",
+            "status"
           ],
           "independent_supports": [
             "value",
             "location",
-            "parent"
+            "parent",
+            "status"
           ]
         }
       ],
       "confidence": "medium",
-      "notes": "The investment included conversion of an existing warehouse into manufacturing space and construction of a consolidated warehouse. DENSO broke ground on the 186,528-square-foot warehouse on July 21, 2016, with completion due in October 2017. No later dated source on completion was located, so the status remains unconfirmed and the status source is the groundbreaking release.",
-      "notes_ja": "既存倉庫の生産設備への転用と集約倉庫の新設を含む。デンソーは2016年7月21日に延床186,528平方フィートの倉庫を着工し、2017年10月の完成を予定していた。その後の完成を示す日付入りの資料は見つからないため、状況は未確認とし、状況の出典には着工時の発表を用いる。",
+      "notes": "The USD 400 million project included conversion of an existing warehouse into manufacturing space and construction of a consolidated warehouse. Maryville’s 2019 financial report records the new warehouse opening in May 2017 and distinguishes the USD 1 billion expansion announced that October.",
+      "notes_ja": "4億米ドルの計画には既存倉庫の生産施設への転用と集約倉庫の新設が含まれる。市の2019年度財務報告書によると新倉庫は2017年5月に開設した。同年10月に発表された10億米ドルの拡張は別事業である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3872,9 +3902,9 @@
         },
         {
           "url": "https://www.maryvillegov.com/uploads/8/2/6/7/8267180/june_2019_audit_report.pdf#page=7",
-          "title": "City of Maryville disclosure on Electrification and safety systems expansion",
+          "title": "City of Maryville Comprehensive Annual Financial Report, FY2019",
           "publisher": "City of Maryville",
-          "date": null,
+          "date": "2019",
           "type": "primary",
           "supports": [
             "value",
@@ -3889,8 +3919,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "DENSO confirmed expanded production and opened the training center in February 2020. The training center was part of the 2017 commitment. The value is the announced budget for this project.",
-      "notes_ja": "デンソーは2020年2月に生産拡大を報告し、技術研修センターを開設。同センターは2017年発表の投資計画に含まれる。記載額は当該事業の公表予算である。",
+      "notes": "DENSO announced the USD 1 billion Maryville expansion on October 6, 2017. Maryville’s 2019 financial report records the October announcement and completion of the facility in fall 2018. It places the May 2017 warehouse opening under the separate USD 400 million expansion announced in 2015. DENSO opened the technical training center in February 2020.",
+      "notes_ja": "デンソーは2017年10月6日、メアリービルで10億米ドルの拡張計画を発表した。市の2019年度財務報告書は10月の発表と2018年秋の施設完成を記録している。2017年5月に開設した倉庫は、2015年発表の別事業（4億米ドル）に属する。デンソーは2020年2月に技術研修センターを開設した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

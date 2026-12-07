@@ -1698,11 +1698,27 @@
       "parent",
       "status"
      ]
+    },
+    {
+     "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2023/2023_kessan/p20240118se.pdf#page=19",
+     "title": "Overseas business briefing, p. 19",
+     "publisher": "Sekisui House",
+     "date": "2024-01-18",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "Reported whole-company equity value, allocated to Denver as the target headquarters. The target reported about $4.9 billion in closing consideration, including $664.6 million funded by the target. The buyer’s $4.992 billion closing estimate included advisory fees and other expenses.",
-   "notes_ja": "公表された対象会社全体の株式価値を、本社所在地のデンバーに計上。買収先が公表した完了時の対価は約49億米ドルで、このうち6億6,460万米ドルは買収先が負担した。買い手が示した49億9,200万米ドルの見積額には助言手数料などの費用が含まれる。",
+   "notes": "Sekisui House’s standalone investor briefing estimates $4.914 billion in equity value at announcement and distinguishes $4.623 billion in enterprise value. M.D.C. separately reports about $4.9 billion of closing merger consideration, including $664.6 million funded by the target and $53.2 million related to equity-award vesting. The equity amounts agree at $4.9 billion, the reported precision. The buyer’s $4.992 billion closing estimate includes advisory and other transaction expenses.",
+   "notes_ja": "積水ハウスの説明資料は発表時の株式価値を49.14億ドル、企業価値を46.23億ドルと記載。M.D.C.の四半期報告書は合併対価を約49億ドルとし、うち6.646億ドルを対象会社が負担し、0.532億ドルが株式報酬の権利確定に関連すると報告した。共通の精度で約49億ドルを採用。買い手の完了時公表額49.92億ドルには助言料等が含まれる。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1714,6 +1730,15 @@
      "evidence_note": "Baseline USD 4900m. Reviewed USD 4900m (transaction_equity). Joint $4.9bn announcement and $4.992bn buyer closing estimate have different bases. The latter includes advisory and other costs. Obtain fee-exclusive closing equity consideration. Prior pass: fix_field.",
      "prior_verdict": "fix_field",
      "reconciliation": "Retained $4.9bn based on target post-close reporting. Buyer closing estimate has a different scope. Additional same-basis price evidence is pending."
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "corroborated",
+     "evidence_note": "Sekisui House’s standalone investor briefing estimates $4.914 billion in equity value at announcement and distinguishes $4.623 billion in enterprise value. M.D.C. separately reports about $4.9 billion of closing merger consideration, including $664.6 million funded by the target and $53.2 million related to equity-award vesting. The equity amounts agree at $4.9 billion, the reported precision. The buyer’s $4.992 billion closing estimate includes advisory and other transaction expenses.",
+     "sources": [
+      "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2023/2023_kessan/p20240118se.pdf#page=19",
+      "https://www.sec.gov/Archives/edgar/data/773141/000077314124000039/mdc-20240630.htm"
+     ]
     }
    }
   },
@@ -3158,8 +3183,19 @@
      "result": "access_limited",
      "evidence_note": "Baseline USD 3100m. Reviewed USD 3100m (transaction_equity). SoftBank confirms $3.1bn stock price versus $4bn enterprise. Independently confirm price in full target financial records. Direct SEC fetch blocked. Prior pass: ok.",
      "prior_verdict": "ok"
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "SoftBank’s interim financial report confirms $3.1 billion in closing cash. DigitalBridge’s closing filing confirms $16 per common share and treatment of operating partnership units, but supplies no matching closing aggregate. The target’s July 31 outstanding common share count alone yields approximately $3.0 billion and omits units and awards.",
+     "sources": [
+      "https://group.softbank/en/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf#page=54",
+      "https://www.sec.gov/Archives/edgar/data/1679688/000110465926112148/tm2626145d9_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1679688/000167968826000115/dbrg-20260630.htm"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "tx-mitsubishi-aethon-2026",
@@ -3644,8 +3680,19 @@
      "date": "2026-12-07",
      "result": "unresolved_independence",
      "evidence_note": "Buyer reports $1.4bn for all equity. Axios blocked. Seek seller disclosure or consent filings."
+    },
+    "high_value_review": {
+     "date": "2026-12-07",
+     "result": "unresolved",
+     "evidence_note": "Mitsubishi Electric disclosed a $1.4 billion base purchase price for all shares, subject to adjustments. PCI’s standalone release corroborates location and agreement but does not give a price. Axios reports the figure without establishing a distinct source.",
+     "sources": [
+      "https://www.mitsubishielectric.com/en/pr/2026/pdf/0820_ei1.pdf",
+      "https://www.pcienergysolutions.com/news/pci-energy-solutions-to-join-mitsubishi-electric-reinforcing-long-term-commitment-to-customers-employees-the-energy-industry/",
+      "https://www.axios.com/newsletters/axios-pro-rata-91c00586-7280-42cf-8209-9de1ceb922ad"
+     ]
     }
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "tx-shionogi-intrabio-2026",
@@ -4119,12 +4166,29 @@
       "status",
       "parent"
      ]
+    },
+    {
+     "url": "https://www.7andi.com/en/ir/file/library/pdf/25_7andi_int04_en.pdf#page=238",
+     "title": "Integrated Report 2025, Sunoco business combination",
+     "publisher": "Seven & i Holdings",
+     "date": "2025",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "language": "en",
+     "independent_supports": [
+      "value",
+      "status",
+      "parent"
+     ]
     }
    ],
-   "single_source_searched": 1,
    "confidence": "medium",
-   "notes": "Seven & i announced a USD 950 million purchase price in January. Its April notice confirms closing without a price. Sunoco reports approximately USD 1 billion at closing, including fuel and merchandise inventory adjustments. No independent source matched that closing basis. The outlets span Texas, New Mexico and Oklahoma. Texas is a state-level proxy based on the Dallas headquarters of the Stripes operating entity identified by the Federal Trade Commission in 2018.",
-   "notes_ja": "セブン＆アイは1月に取得価格を9億5,000万米ドルと発表した。4月の完了通知には価格の記載がない。スノコによると、完了時の価格は燃料・商品在庫の調整を含め約10億米ドル。これと同じ算定基準による金額を裏付ける独立資料は確認できなかった。店舗はテキサス州、ニューメキシコ州、オクラホマ州にまたがる。米連邦取引委員会の2018年資料がストライプスの事業会社の本社をダラスと特定しているため、州単位の配分先をテキサス州とした。"
+   "notes": "Seven & i reports USD 995.608 million in cash acquisition consideration at closing. Sunoco reports about USD 1.0 billion for the same 204 stores, including customary fuel and merchandise inventory adjustments. The map uses about USD 1.0 billion, the precision both disclosures support. The January USD 950 million announcement preceded these adjustments. Texas is the state-level proxy for the multistate carve-out, based on the Dallas headquarters of Stripes LLC identified by the Federal Trade Commission.",
+   "notes_ja": "セブン＆アイの決算資料による完了時の現金取得対価は9億9,560万8,000米ドル。スノコは、同じ204店舗について燃料・商品在庫の調整を含め約10億米ドルと開示した。地図では両社の開示が一致する精度に合わせ、約10億米ドルを採用した。1月発表の9億5,000万米ドルは調整前の金額。複数州にまたがる取得の配分先は、米連邦取引委員会の資料がストライプスの本社をダラスとしていることに基づき、テキサス州とした。"
   },
   {
    "id": "ca-morinaga-mymochi-2026",

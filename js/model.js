@@ -82,6 +82,7 @@
   }
   function matches(r, f) {
     if (!passesNonYear(r, f)) return false;
+    if (r.year_allocations && fullYears(f)) return true;
     if (r.year_allocations) return Object.keys(r.year_allocations).some((year) => year >= f.from && year <= f.to);
     if (r.year == null) return fullYears(f);
     return r.year >= f.from && r.year <= f.to;

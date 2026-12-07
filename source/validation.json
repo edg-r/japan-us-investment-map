@@ -1173,29 +1173,29 @@
   "inputs": {
     "source/research/c1-coverage-gaps.json": "55806d0e94e939e5c3f390821f5072c0b69808ea65e88e2e4aacd1524eefce7f",
     "source/research/c2-coverage-gaps.json": "96faf99744fa84a1c43040b88c1be724a598368dd0cc2c9b37a8e2e11968931e",
-    "source/research/g1-southeast-a.json": "44a9f896ca530ba47b2760a4d7982f4062997a2079629ec9e4aff0ac9030fb09",
-    "source/research/g2-southeast-b.json": "71ef93db14c7ec3358ff2f01e634356ae937214d00384f9a68b80b23c6cb963f",
-    "source/research/g3-great-lakes.json": "44123a5afbe8e4b824d2fe9acc7f13909162d3664500283240c84bdcb456d3fb",
+    "source/research/g1-southeast-a.json": "428555227e1db98dec0b4b9f4a93c62626c5ce8523c3ff0406fef3274473ecfd",
+    "source/research/g2-southeast-b.json": "2e7986826830626407c96ac2c2f0ba80479db9b510a4222802dc318e59e989bb",
+    "source/research/g3-great-lakes.json": "d66e6ce49fb8693400645c1370a4c2fbf5c2cc994182238b7a7c6c46f17446e8",
     "source/research/g4-plains.json": "8dff2b72e97833c2e5a5ff65d5f69dfde354ccfc633602da3b460ba52d29c16a",
     "source/research/g5-southwest-mountain.json": "1eb786eb01c348625ed81e45bbb61d4441f97bf33c983551657951bad7787a73",
-    "source/research/g6-pacific.json": "a0510cade60cb11d8afe543c024fb0691aa56c0bd3e7092e276c19d42379d7b9",
-    "source/research/g7-northeast.json": "96cc62a243c220297570f8b454a0af78d2f45c8eccdf18e85e755e91ce4f2761",
-    "source/research/h1-handoffs.json": "5000cd0ac2f78a1084f416ac571ba274c3d27b3086718b4b8d82dcf8ee9c8092",
-    "source/research/m1-acquisitions-2014-2017.json": "78fcb89f67e05efd1db70af28fb5d8cbe8dc7b180931f276855539d45b1dd04f",
-    "source/research/m2-acquisitions-2018-2021.json": "b7f3d84d52a284d58fb1cdbf84c7489e7fdcccf84d35708d05ae2f898b1213be",
-    "source/research/m3-acquisitions-2022-2026.json": "7d974a5e6e03e5aff2f0109a80df6fb4840674e4215437c3110c96b30aab9be3",
+    "source/research/g6-pacific.json": "beb865c4f6efa560c3843e64735871b0dbc5250bd420ee8c73f5d66f1e994149",
+    "source/research/g7-northeast.json": "536d9092ab5f01b6bb3fb3001d6cd487c7eb38f1357ae1ca63ecc60e4aa16be4",
+    "source/research/h1-handoffs.json": "e8ac6936a3e5f03aa366a904f6a631438ac54c429f2d6245ea449f049904fa93",
+    "source/research/m1-acquisitions-2014-2017.json": "c47806ebb71d7dc3f458a74448b522faf0df68bcc56340240d2733b7db292e87",
+    "source/research/m2-acquisitions-2018-2021.json": "9674291a1b8cf0c266ae23da0ab097f4ba46b51c1a604c3d582e611e919d09bb",
+    "source/research/m3-acquisitions-2022-2026.json": "c29db25111dd1f8d852ff96dc4297a9a1864c30bcc6620c0e06019a3b3c684e0",
     "source/research/z3-completeness.json": "89f87e300a473ecff4e6b36f8ba23de0016de19f94489e5d0ab417e6e4efbc2d"
   },
   "mode": "research",
   "summary": {
     "records": 409,
     "counted_records": 79,
-    "total_usd_m": 133111.002159,
+    "total_usd_m": 134789.002159,
     "states_with_records": 46,
-    "states_with_total": 23,
-    "counted_groups": 50,
-    "independence_review_pending_records": 168,
-    "single_independent_source_records": 120,
+    "states_with_total": 26,
+    "counted_groups": 52,
+    "independence_review_pending_records": 153,
+    "single_independent_source_records": 135,
     "below_threshold_records": 11,
     "exclusions": 283,
     "research_candidates": 409,
@@ -1204,10 +1204,10 @@
     "warning_records": 8
   },
   "outputs": {
-    "source/ledger.csv": "2fa7e9a56a99df2362b49d9d648087c6205db1cd867b87d97b3d409e271baa0e",
-    "source/sources.csv": "7c44574ee1fb93a87f8c7c3b944d077374f92b70a2ee4dfc4a9ace780b15afe7",
+    "source/ledger.csv": "1d44e803ff47ffc9f4fe22adf5a229ebb9a641bd18590f966f28eb0b188edd11",
+    "source/sources.csv": "90a09e6f1cfef4f7f4b957a298038dc8b937235de259d222e80441e5010ac9c6",
     "source/exclusions.csv": "4524b8de666aedd25015d2e4c387afefa288dce1e80d31631dcae5d5f4707f77",
-    "js/data.js": "745950ed091bf7699fabc6c74ff1ef7b2cb8530afcabc0a10788116f5e72e873",
-    "js/map-index.js": "d2d5fa18e53d56d583f7c095dc7821f24e196fa225d33ea1e19c77cfd609ed5a"
+    "js/data.js": "ecac83f07b43352e4585ce166828bc70fd9ec20a42bb1d55f4aabf7dcf43ac7a",
+    "js/map-index.js": "a2b8642a554a0c0acac7507988052294849d9d5bca9ae720e0e9f255c92f2c9b"
   }
 }
