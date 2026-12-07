@@ -92,8 +92,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The original conditional contract was priced at $300 million. The October 9 revision supersedes this record. The purchaser acquired the hotel property via a wholly owned subsidiary.",
-      "notes_ja": "当初の条件付き契約額は3億ドル。10月9日の改定発表で本記録を更新。完全子会社を通じてホテル不動産を取得。",
+      "notes": "The original conditional contract was priced at $300 million. The October 9 revision supersedes this record. The purchaser acquired the hotel property via a wholly owned subsidiary. The value is the announced budget for this project.",
+      "notes_ja": "当初の条件付き契約額は3億ドル。10月9日の改定発表で本記録を更新。完全子会社を通じてホテル不動産を取得。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -422,14 +422,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown. The recorded value rests on one source (Los Angeles City Clerk project docket, 2019-06-17); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。計上額の根拠は1件の資料（Los Angeles City Clerk project docket、2019年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "June 2016 reporting describes the filed proposal. The 2019 city docket contains an estimated $438 million development budget. The Los Angeles Times later described spending of up to $350 million. The reported amounts have different bases and the final audited cost is unknown. The recorded value rests on one source (Los Angeles City Clerk project docket, 2019-06-17); a second search for an independent source giving the same value found none. The value is the announced budget for this project.",
+      "notes_ja": "2016年6月に計画申請が報道された。2019年の市議会資料では事業費を約4億3,800万ドルと推計。開業後のロサンゼルス・タイムズ紙は最大3億5,000万ドルの支出と報道。両者の金額の基準は異なり、最終的な監査済み事業費は不明。計上額の根拠は1件の資料（Los Angeles City Clerk project docket、2019年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "The cited city docket link redirects and the Los Angeles Times reports a different, up-to-$350 million amount. The $438 million figure needs a recoverable primary document. Added or replaced a citation with Los Angeles City Clerk project docket evidence. Recovered the economic impact analysis specifying the $438 million budget; the Los Angeles Times gives a different spending estimate. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-takenaka-california-street-2016",
@@ -1045,8 +1046,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Original estimate at announcement. The later $90 million opening announcement supersedes this record.",
-      "notes_ja": "発表時の当初見込み額。開設時に公表された9,000万ドルの記録で更新。",
+      "notes": "Original estimate at announcement. The later $90 million opening announcement supersedes this record. The value is the announced budget for this project.",
+      "notes_ja": "発表時の当初見込み額。開設時に公表された9,000万ドルの記録で更新。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1196,14 +1197,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The mortgage term sheet reports a $134 million all-cash leasehold purchase closed on December 14, 2022. FPG’s December 1 Japanese securities filing reports 100% initial indirect equity ownership of the acquiring Hawaiʻi limited partnership, with later investor syndication planned. The share applies to the acquisition stage.",
-      "notes_ja": "証券化資料によると、借地権の取得は2022年12月14日に完了し、取得額は現金で1億3,400万ドル。ＦＰＧの12月1日付臨時報告書では、取得主体であるハワイ州のリミテッド・パートナーシップへの当初の間接出資比率は100％。その後に投資家への販売を予定しており、記載の持分比率は取得時のもの。",
+      "notes": "The mortgage term sheet reports a $134 million all-cash leasehold purchase closed on December 14, 2022. FPG’s December 1 Japanese securities filing reports 100% initial indirect equity ownership of the acquiring Hawaiʻi limited partnership, with later investor syndication planned. The share applies to the acquisition stage. The fund and property ownership documents do not establish voting power in a U.S. target entity for this investment.",
+      "notes_ja": "証券化資料によると、借地権の取得は2022年12月14日に完了し、取得額は現金で1億3,400万ドル。ＦＰＧの12月1日付臨時報告書では、取得主体であるハワイ州のリミテッド・パートナーシップへの当初の間接出資比率は100％。その後に投資家への販売を予定しており、記載の持分比率は取得時のもの。ファンドと不動産の権利関係に関する資料からは、投資先の米国法人における議決権比率を確認できない。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "The term sheet explicitly states purchase price. The registry identifies the Japanese sponsor’s vehicle as general partner. No voting percentage was invented. The Japanese securities filing confirms 100% indirect ownership of the Hawaii partnership at the initial capitalization, before investor syndication."
-      }
+      },
+      "fund_investment": 1
     },
     {
       "id": "ca-astellas-innovation-center-2024",
@@ -1613,14 +1615,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026. The recorded value rests on one source (Takeda, 2025-06-25); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。計上額の根拠は1件の資料（Takeda、2025年6月25日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The 2025 annual filing reports a ¥34.009 billion budget for the same project. Federal Reserve H.10 conversion uses ¥145.59 per dollar. This estimate was superseded in 2026. The recorded value rests on one source (Takeda, 2025-06-25); a second search for an independent source giving the same value found none.",
+      "notes_ja": "2025年の年次報告書は同事業の予算を340億900万円と記載。米連邦準備制度の1ドル＝145.59円で換算。2026年に予算を改定。計上額の根拠は1件の資料（Takeda、2025年6月25日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "hi-mitsubishi-eneos-kapolei-renewables-2025",
@@ -1765,8 +1768,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Par Pacific estimates the full facility construction cost at approximately $120 million. Alohi separately contributed $100 million for 36.5% of the joint venture. The $43.8 million implied pro rata construction value is a calculation on the facility cost. Commercial operations began in April 2026.",
-      "notes_ja": "パー・パシフィックが推計した施設建設費の総額は約1億2,000万ドル。アロヒはこれと別に持分36.5%の対価として1億ドルを出資。建設費に持分比率を乗じた参考値は4,380万ドル。2026年4月に商業運転開始。",
+      "notes": "Par Pacific estimates the full facility construction cost at approximately $120 million. Alohi separately contributed $100 million for 36.5% of the joint venture. The $43.8 million implied pro rata construction value is a calculation on the facility cost. Commercial operations began in April 2026. The value is the announced budget for this project.",
+      "notes_ja": "パー・パシフィックが推計した施設建設費の総額は約1億2,000万ドル。アロヒはこれと別に持分36.5%の対価として1億ドルを出資。建設費に持分比率を乗じた参考値は4,380万ドル。2026年4月に商業運転開始。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2066,14 +2069,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar. The recorded value rests on one source (Takeda, 2026-06-17); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。計上額の根拠は1件の資料（Takeda、2026年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The 2026 annual filing revises the same construction budget to ¥38.966 billion. By March 2026, ¥29.767 billion had been paid. Expected completion changed to February 2028. Federal Reserve H.10 conversion uses ¥160.22 per dollar. The recorded value rests on one source (Takeda, 2026-06-17); a second search for an independent source giving the same value found none. The 2026 budget contributes only the increase over the 2025 figure. The amount actually paid as of March is a separate interim figure.",
+      "notes_ja": "2026年の年次報告書で同事業の予算を389億6,600万円に改定。2026年3月時点の支払済額は297億6,700万円。完成予定は2028年2月。米連邦準備制度の1ドル＝160.22円で換算。計上額の根拠は1件の資料（Takeda、2026年6月17日）のみである。同額を示す独立した資料を再度探したが見つからなかった。2026年には2025年公表額からの増額分のみを配分する。3月までの支出額は、予算とは別の中間時点の実績である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
-      }
+      },
+      "single_source_searched": 1
     }
   ],
   "exclusions": [

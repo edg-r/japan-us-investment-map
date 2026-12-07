@@ -2,7 +2,7 @@
 
 Live site: https://edg-r.github.io/japan-us-investment-map/
 
-A static map of documented investment events by Japanese-parented firms in U.S. states, from 2014 to the research cutoff. The rules behind every record are in [data/METHODOLOGY.md](data/METHODOLOGY.md) (version 2).
+A static map of documented investment events by Japanese-parented firms in U.S. states, from 2014 to the research cutoff. The rules behind every record are in [data/METHODOLOGY.md](data/METHODOLOGY.md) (version 3).
 
 The **heat map is the main view**. Each state's color is its documented subtotal: the sum of counted event values (METHODOLOGY section 6) on a fixed log scale, darker green in the light theme and brighter green in the dark theme. A hatched state has events but no counted value; a pale gray state has no events in the current view. It is not foreign-direct-investment stock. The header shows the rounded subtotal and its coverage (events, states, the kind of ledger and the date range).
 
@@ -11,10 +11,10 @@ Click a state for its records, or open **Companies** and pick a company. Flows (
 ## Open locally
 
 ```bash
-python3 -m http.server 8731
+python3 -I -m http.server 8731
 ```
 
-Then open [http://127.0.0.1:8731](http://127.0.0.1:8731). Scripts are plain files, not modules; there is no build step for the site.
+Then open [http://127.0.0.1:8731](http://127.0.0.1:8731). The checked-in site runs directly. Rebuild the generated files after data or app changes.
 
 ## Code layout
 
@@ -28,7 +28,7 @@ Then open [http://127.0.0.1:8731](http://127.0.0.1:8731). Scripts are plain file
 
 - **States** opens the state ranking. **Companies** opens a searchable, sortable company list; select a company for its total, its records and its amount in each state (the map labels show the company's own amounts). Clear the "Showing" chip or press Escape to return.
 - **All investments / Greenfield only**: Greenfield only drops acquisitions and stakes, which are credited to the target's headquarters state.
-- **Years** (2014 to 2026) and **Sector** (two-digit NAICS, shown only when nearly every record has a code) filter the heat map, totals, labels, lists and flows. Undated records show only when the full year range is selected; the legend says how many are hidden.
+- **Years** (2014 to 2026) and **Sector** (two-digit NAICS, shown only when nearly every record has a code) filter the heat map, totals, labels, lists and flows. A project revision contributes its increase in the revision year. The original amount stays in its announcement year. The header reports both paid or reported spending and announced budgets.
 - The filter state lives in the URL hash with the selection and language, for example `#NC&from=2020&scope=greenfield`, `#company=toyota&lang=ja`, `#AZ&sector=31-33`. `?lang=ja` and `?mode=both` also work.
 - Arrow keys move to the nearest state in the arrow direction. Enter opens the records behind the focused state. Escape closes the detail and returns focus to the state.
 - Motion: **Pause / Play** beside Replay; the choice is remembered. Motion respects the reduced-motion setting.
@@ -43,17 +43,17 @@ python3 -I scripts/build_data.py --check   # validate only, write nothing
 python3 -I scripts/export_dataset.py       # CSV, Excel, Stata, GeoPackage, ZIP (see below)
 ```
 
-`scripts/build_data.py` reads every `source/research/*.json` shard (`records`, `exclusions`, `handoffs`, `search_log`, `open_questions`), tolerates partial or invalid files, validates each record against `source/schema.json` and the METHODOLOGY rules (two sources from distinct publishers, at least one primary, threshold flag, value basis, allocation rule, supersedes targets), and reports duplicate ids and likely duplicate events across shards (same parent, state and year, values within 10%). Records with errors are left out and listed in `source/validation.json`. It writes `source/ledger.csv`, `source/sources.csv` (one row per source link), `source/exclusions.csv`, `source/validation.json` and `js/data.js`, plus the compact `js/map-index.js` for startup. With no valid research record, or with `--v1`, it converts the frozen version 1 release in `source/v1/` into the version 2 shape (confidence `v1_unverified`, Japanese names from `js/i18n.js`). The build is deterministic; it uses only the standard library.
+`scripts/build_data.py` reads every `source/research/*.json` shard (`records`, `exclusions`, `handoffs`, `search_log`, `open_questions`), tolerates partial or invalid files, validates the schema and applies the methodology for field-level corroboration, verified voting power, value basis, geographic allocation and revision chains, and reports duplicate ids and likely duplicate events across shards (same parent, state and year, values within 10%). Records with errors are left out and listed in `source/validation.json`. It writes `source/ledger.csv`, `source/sources.csv` (one row per source link), `source/exclusions.csv`, `source/validation.json` and `js/data.js`, plus the compact `js/map-index.js` for startup. With no valid research record, or with `--v1`, it converts the frozen version 1 release in `source/v1/` into the version 3 shape (confidence `v1_unverified`, Japanese names from `js/i18n.js`). The build is deterministic; it uses only the standard library.
 
-Note: once any research shard holds a valid record, a plain run switches the site to the research ledger. Use `--v1` until the research is complete.
+A plain build uses the research ledger. The frozen version 1 records remain available for reproducing the legacy format. Run `--check --strict` to validate the research inputs without replacing outputs.
 
 ## Data downloads
 
-The site's **Download data** entry opens the download tab: CSV (records, states, sources, exclusions), Excel (README, records, states, sources, exclusions, codebook), Stata 118 (records, states, sources), a GeoPackage for QGIS, the codebook, the methodology and a ZIP of everything. This release holds the **67 version 1 records** converted to the version 2 format, research cutoff **2026-10-29**, with a counted total of **41,036 USD millions** across 41 states. See [CODEBOOK.md](data/CODEBOOK.md) for every variable.
+The site's **Download data** entry opens the download tab: CSV (records, states, sources, exclusions), Excel (README, records, states, sources, exclusions, codebook), Stata 118 (records, states, sources), a GeoPackage for QGIS, the codebook, the methodology and a ZIP of everything. Version 3 uses the **2026-11-27** research cutoff. The [validation report](data/validation_report.json) lists the gross total, both value classes, counted records, and annual state counts. See [CODEBOOK.md](data/CODEBOOK.md) for every variable.
 
-`scripts/export_dataset.py` reconciles `source/ledger.csv` with `js/data.js` (ids, values, counted flags, source counts, national and state totals), writes every format, reads each one back and checks counts and totals; any mismatch aborts. It needs `openpyxl`; `pandas` adds Stata and `geopandas` adds the GeoPackage (GeoJSON otherwise). Install them in a virtual environment and run the script with that interpreter. The ZIP includes both scripts and their inputs under `reproduction/`.
+`scripts/export_dataset.py` reconciles `source/ledger.csv` with `js/data.js` (ids, values, counted flags, source counts, national and state totals), writes every format, reads each one back and checks counts and totals; any mismatch aborts. It needs `openpyxl`; `pandas` adds Stata and `geopandas` adds the GeoPackage (GeoJSON otherwise). Install them in a virtual environment and run the script with that interpreter. The ZIP contains the two scripts, research shards, evidence audits, search logs, and required inputs under `reproduction/`. From that directory, run the data build and export commands above. The states table uses `paid_spent_usd_million` and `announced_total_usd_million` for the two subtotals. For a year-specific calculation, sum the amounts keyed by that year in the counted records’ `year_allocations`.
 
-The data compilation is licensed **CC BY 4.0**; source materials and trademarks retain their rights. Suggested citation: Agunias, E. (2026). *Japanese investment in U.S. states, 2014 to October 2026* [Data set]. https://edg-r.github.io/japan-us-investment-map/
+The data compilation is licensed **CC BY 4.0**; source materials and trademarks retain their rights. Suggested citation: Agunias, E. (2026). *Japanese investment in U.S. states, 2014 to November 2026* [Data set]. https://edg-r.github.io/japan-us-investment-map/
 
 ## Credits
 

@@ -102,8 +102,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The figure is the company’s announced capital investment. The state’s lending and tax incentives are outside the figure.",
-      "notes_ja": "金額は同社が発表した設備投資額。州の融資・税制優遇は含まない。",
+      "notes": "The figure is the company’s announced capital investment. The state’s lending and tax incentives are outside the figure. The value is the announced budget for this project.",
+      "notes_ja": "金額は同社が発表した設備投資額。州の融資・税制優遇は含まない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -224,8 +224,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period. Ink World subsequently reported commissioning of the second phase.",
-      "notes_ja": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。その後、Ink Worldが第2期設備の稼働開始を報じた。",
+      "notes": "This is the second dispersion plant. The $19 million first plant is a separate project. The latest phase-specific evidence reviewed is from the permitting and construction period. Ink World subsequently reported commissioning of the second phase. The value is the announced budget for this project.",
+      "notes_ja": "第2製造施設の増設。1,900万ドルの第1施設は別事業。第2施設を特定できる最新資料は許認可・建設段階のもの。その後、Ink Worldが第2期設備の稼働開始を報じた。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -361,8 +361,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Maryland announced $20 million for the Columbia expansion and Innovation Center in June 2015. Shimadzu’s journal describes the amount as planned research and development investment over five years. The company confirms the center opened in 2015. A separate later research center is outside this record.",
-      "notes_ja": "メリーランド州は2015年6月、コロンビア拠点の拡張とイノベーションセンターの開設に2,000万ドルを投じると発表した。島津製作所の機関誌では、5年間の研究開発投資予定額としている。同社によるとセンターは2015年に開所した。後年に開設した別の研究施設は本記録の対象外。",
+      "notes": "Maryland announced $20 million for the Columbia expansion and Innovation Center in June 2015. Shimadzu’s journal describes the amount as planned research and development investment over five years. The company confirms the center opened in 2015. A separate later research center is outside this record. The value is the announced budget for this project.",
+      "notes_ja": "メリーランド州は2015年6月、コロンビア拠点の拡張とイノベーションセンターの開設に2,000万ドルを投じると発表した。島津製作所の機関誌では、5年間の研究開発投資予定額としている。同社によるとセンターは2015年に開所した。後年に開設した別の研究施設は本記録の対象外。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -835,8 +835,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "U.S. announcement was October 22 local time. Approximately $3 billion is the board-approved hot strip mill budget. November reporting documents public permitting proceedings. Related projects are counted separately only when their cost and scope are identifiable.",
-      "notes_ja": "米国での発表日は現地時間10月22日。約30億ドルは取締役会が承認した熱間圧延設備の予算。11月には環境許認可の公聴会が開かれた。関連事業は金額と工事範囲を特定できる場合に別計上。",
+      "notes": "U.S. announcement was October 22 local time. Approximately $3 billion is the board-approved hot strip mill budget. November reporting documents public permitting proceedings. Related projects are counted separately only when their cost and scope are identifiable. The year allocation assigns the USD 600 million increase above the 2025 plan to 2026.",
+      "notes_ja": "米国での発表日は現地時間10月22日。約30億ドルは取締役会が承認した熱間圧延設備の予算。11月には環境許認可の公聴会が開かれた。関連事業は金額と工事範囲を特定できる場合に別計上。2026年には2025年計画からの増額分6億米ドルを配分する。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1016,14 +1016,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million. The recorded value rests on one source (Olympus Corporation of the Americas, 2021-04-06); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。計上額の根拠は1件の資料（Olympus Corporation of the Americas、2021年4月6日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million. The recorded value rests on one source (Olympus Corporation of the Americas, 2021-04-06); a second search for an independent source giving the same value found none.",
+      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。計上額の根拠は1件の資料（Olympus Corporation of the Americas、2021年4月6日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
         "changes": "The company’s opening release provides the nearly $45 million figure; the incentive proceedings establish project timing. Updated source support, dates, or available archive links."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "md-hitachi-rail-factory-2022",
@@ -1103,8 +1104,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Original facility plan. The opening disclosure reports a cumulative $100 million.",
-      "notes_ja": "工場新設の当初計画。開所時に累計1億ドルの投資額を公表。",
+      "notes": "Original facility plan. The opening disclosure reports a cumulative $100 million. The value is the announced budget for this project.",
+      "notes_ja": "工場新設の当初計画。開所時に累計1億ドルの投資額を公表。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1263,8 +1264,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "State announcement covers the new switchgear factory and expanded power electronics facilities. The announced figure includes both components. The main factory opened in October 2026.",
-      "notes_ja": "州の発表額は開閉装置工場の新設とパワーエレクトロニクス拠点の拡張を含む。主施設は2026年10月に開所。",
+      "notes": "State announcement covers the new switchgear factory and expanded power electronics facilities. The announced figure includes both components. The main factory opened in October 2026. The value is the announced budget for this project.",
+      "notes_ja": "州の発表額は開閉装置工場の新設とパワーエレクトロニクス拠点の拡張を含む。主施設は2026年10月に開所。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1349,8 +1350,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget. The completion release gives a different total exceeding ¥600 billion at a stated ¥145 per dollar. The September 2017 amount represents original capitalization.",
-      "notes_ja": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。竣工発表では総事業費が6,000億円超（1ドル145円換算）とされている。ここでの金額は2017年9月公表の当初資金調達額。",
+      "notes": "Total construction budget including land. Mitsui Fudosan held approximately 90% of the venture; the implied amount is a pro rata share of the project budget. The completion release gives a different total exceeding ¥600 billion at a stated ¥145 per dollar. The September 2017 amount represents original capitalization. The value is the announced budget for this project.",
+      "notes_ja": "土地代を含む総建設予算。三井不動産の持分は約90％。日本側の金額は総予算に持分比率を乗じた推計値。竣工発表では総事業費が6,000億円超（1ドル145円換算）とされている。ここでの金額は2017年9月公表の当初資金調達額。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1634,14 +1635,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work. The recorded value rests on one source (Hitachi, 2024-09-23); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。計上額の根拠は1件の資料（Hitachi、2024年9月23日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "Pennsylvania allocation from the original North American expansion announcement. This amount was superseded by the expanded Westmoreland County program. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work. The recorded value rests on one source (Hitachi, 2024-09-23); a second search for an independent source giving the same value found none. The value is the announced budget for this project.",
+      "notes_ja": "北米増強計画のうちペンシルベニア州分。当初発表額は、後のウェストモアランド郡内拠点の拡張計画で更新。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。計上額の根拠は1件の資料（Hitachi、2024年9月23日）のみである。同額を示す独立した資料を再度探したが見つからなかった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
         "changes": "The state confirms the expanded program, while the company is the source for the original Pennsylvania amount. Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "pa-hitachi-energy-switchgear-2025",
@@ -1722,8 +1724,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work.",
-      "notes_ja": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。",
+      "notes": "Statewide value is assigned to Mount Pleasant, the main named site. The governor describes three facilities in the same county. A site-by-site split and later operating milestone were unavailable. The county reported in fall 2026 that the related Westmoreland expansion was wrapping up early in the year, with higher output from subsequent complementary work. The value is the announced budget for this project.",
+      "notes_ja": "州内の投資総額を主拠点のマウントプレザントに配分。州は同郡内の3施設が対象と説明。施設別内訳とその後の稼働を示す資料は未確認。郡の2026年秋の報告によると、関連する拡張は年初に大詰めを迎え、その後の追加事業により生産が増加した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1860,8 +1862,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "December 2014 city filings disclosed the Japanese stake before the January 2015 construction launch. The $1.4 billion value covers the development budget. The approximately $259 million stake purchase forms part of the same project and is excluded as an overlapping item. The bond disclosure identifies a 92.09% Japanese interest.",
-      "notes_ja": "2014年12月に市の登記で日本側の持分取得が明らかになり、2015年1月に着工した。14億ドルは開発事業費。持分の取得額約2億5,900万ドルは同じ事業に含まれるため、重複計上しない。債券開示資料上の日本側持分は92.09％。",
+      "notes": "December 2014 city filings disclosed the Japanese stake before the January 2015 construction launch. The $1.4 billion value covers the development budget. The approximately $259 million stake purchase forms part of the same project and is excluded as an overlapping item. The bond disclosure identifies a 92.09% Japanese interest. The value is the announced budget for this project.",
+      "notes_ja": "2014年12月に市の登記で日本側の持分取得が明らかになり、2015年1月に着工した。14億ドルは開発事業費。持分の取得額約2億5,900万ドルは同じ事業に含まれるため、重複計上しない。債券開示資料上の日本側持分は92.09％。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1972,14 +1974,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions. Alexandria’s filing separately reports $66.1 million for the 18% interest it sold. The other seller’s 2% interest has no disclosed price in the filing. The recorded value rests on one source (Alexandria Real Estate Equities, 2023-04-24); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。アレクサンドリアの開示では、同社が売却した18％の持分の対価は6,610万ドル。別の売り手が売却した2％の対価は同資料では明らかにされていない。計上額の根拠は1件の資料（Alexandria Real Estate Equities、2023年4月24日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The $567 million was Alexandria’s disclosed total project budget. Mori Trust acquired 20% at entry, with planned staged contributions to increase its interest to 37%. A pro rata share of the budget is distinct from the initial cash payment and planned subsequent contributions. Alexandria’s filing separately reports $66.1 million for the 18% interest it sold. The other seller’s 2% interest has no disclosed price in the filing. The recorded value rests on one source (Alexandria Real Estate Equities, 2023-04-24); a second search for an independent source giving the same value found none. The value is the announced budget for this project.",
+      "notes_ja": "5億6,700万ドルはアレクサンドリアが公表した総事業費。森トラストの参画時の持分は20％で、段階的な追加拠出により37％に引き上げる計画。持分比率で按分した額は、取得時の支払額やその後の出資予定額とは異なる。アレクサンドリアの開示では、同社が売却した18％の持分の対価は6,610万ドル。別の売り手が売却した2％の対価は同資料では明らかにされていない。計上額の根拠は1件の資料（Alexandria Real Estate Equities、2023年4月24日）のみである。同額を示す独立した資料を再度探したが見つからなかった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
         "changes": "Distinguished the documented purchase price of Alexandria’s portion from the full project budget. The project budget has only one independently verified publisher."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ma-astellas-westborough-2017",
@@ -2204,14 +2207,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The town held a public hearing on December 4, 2017. Massachusetts reported a planned investment of about $80 million. Trade reporting put the cost at opening in October 2020 at $120 million. Equipment offered at auction in November 2026 does not establish ongoing site status. The institute opened in October 2020. The latest dated evidence is the November 3, 2026 auction of the site's equipment, which does not establish whether the facility still operated at the cutoff, so the status remains unconfirmed. The recorded value rests on one source (Massachusetts Office of Business Development, 2017); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "町は2017年12月4日に公聴会を開いた。マサチューセッツ州が発表した投資予定額は約8,000万ドル。業界報道によると、2020年10月の開所時の費用は1億2,000万ドルだった。2026年11月の設備競売情報からは、施設の稼働状況は確定できない。同研究所は2020年10月に開所した。最新の日付入り資料は2026年11月3日の設備競売であり、基準日時点で施設が稼働していたかは確認できないため、状況は未確認とする。計上額の根拠は1件の資料（Massachusetts Office of Business Development、2017年）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The town held a public hearing on December 4, 2017. Massachusetts reported a planned investment of about $80 million. Trade reporting put the cost at opening in October 2020 at $120 million. Equipment offered at auction in November 2026 does not establish ongoing site status. The institute opened in October 2020. The latest dated evidence is the November 3, 2026 auction of the site's equipment, which does not establish whether the facility still operated at the cutoff, so the status remains unconfirmed. The recorded value rests on one source (Massachusetts Office of Business Development, 2017); a second search for an independent source giving the same value found none.",
+      "notes_ja": "町は2017年12月4日に公聴会を開いた。マサチューセッツ州が発表した投資予定額は約8,000万ドル。業界報道によると、2020年10月の開所時の費用は1億2,000万ドルだった。2026年11月の設備競売情報からは、施設の稼働状況は確定できない。同研究所は2020年10月に開所した。最新の日付入り資料は2026年11月3日の設備競売であり、基準日時点で施設が稼働していたかは確認できないため、状況は未確認とする。計上額の根拠は1件の資料（Massachusetts Office of Business Development、2017年）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Dated the development to its 2017 public hearing and distinguished announced investment from cost at opening."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ny-mori-245-park-2023",
@@ -2596,14 +2600,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased, and the net proceeds reflect only that interest. The recorded amount is paid entirely by the Japanese investor, so the Japanese share of the event is 100%. The recorded value rests on one source (SL Green Realty, 2025-02-18); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分であり、純受取額は当該持分のみの金額である。計上額は全額日本側の投資家が負担するため、本件の日本側比率は100％とする。計上額の根拠は1件の資料（SL Green Realty、2025年2月18日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "Seller disclosed $189.5 million in net transaction proceeds for the 11% interest. This is a proxy for equity consideration because gross equity proceeds were undisclosed. The $4.7 billion headline was the valuation of the entire property. The 11% is the property interest purchased, and the net proceeds reflect only that interest. The recorded amount is paid entirely by the Japanese investor, so the Japanese share of the event is 100%. The recorded value rests on one source (SL Green Realty, 2025-02-18); a second search for an independent source giving the same value found none.",
+      "notes_ja": "売主が11％の持分売却による純受取額1億8,950万ドルを公表。控除前の持分売買価格が非公表のため、純受取額を代用。47億ドルは物件全体の評価額。11％は取得した不動産持分であり、純受取額は当該持分のみの金額である。計上額は全額日本側の投資家が負担するため、本件の日本側比率は100％とする。計上額の根拠は1件の資料（SL Green Realty、2025年2月18日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "The buyer documents an 11% interest. Recorded the evidence qualification in both languages. Recovered the cited document through the web reader."
-      }
+      },
+      "single_source_searched": 1
     }
   ],
   "exclusions": [

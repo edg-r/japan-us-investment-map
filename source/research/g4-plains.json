@@ -214,8 +214,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Kubota disclosed approximately $53 million for the project. Kansas reported more than $43 million for building acquisition and renovation. Production began in October 2022.",
-      "notes_ja": "クボタの発表した事業投資額は約5,300万ドル。州は建物の取得・改修に4,300万ドル超と報告。2022年10月に生産開始。",
+      "notes": "Kubota disclosed approximately $53 million for the project. Kansas reported more than $43 million for building acquisition and renovation. Production began in October 2022. The value is the announced budget for this project.",
+      "notes_ja": "クボタの発表した事業投資額は約5,300万ドル。州は建物の取得・改修に4,300万ドル超と報告。2022年10月に生産開始。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -326,8 +326,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Kansas first announced an investment of up to $4 billion. At the opening the governor identified it as a $4 billion project. The rounded figure is an announced project budget.",
-      "notes_ja": "州の当初発表では投資額は上限40億ドル。開所時の知事布告は40億ドル規模の事業と記載した。本記録は公表された事業予算の概数を示す。",
+      "notes": "Kansas first announced an investment of up to $4 billion. At the opening the governor identified it as a $4 billion project. The rounded figure is an announced project budget. The value is the announced budget for this project.",
+      "notes_ja": "州の当初発表では投資額は上限40億ドル。開所時の知事布告は40億ドル規模の事業と記載した。本記録は公表された事業予算の概数を示す。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -508,14 +508,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Initial state disclosure of the capacity expansion. The later $525 million plan supersedes this estimate. The recorded value rests on one source (Minnesota Governor's Office, 2023-09-12); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。計上額の根拠は1件の資料（Minnesota Governor's Office、2023年9月12日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "Initial state disclosure of the capacity expansion. The later $525 million plan supersedes this estimate. The recorded value rests on one source (Minnesota Governor's Office, 2023-09-12); a second search for an independent source giving the same value found none.",
+      "notes_ja": "生産能力増強に関する州の当初発表。その後の5億2,500万ドルの計画に更新。計上額の根拠は1件の資料（Minnesota Governor's Office、2023年9月12日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
         "changes": "The $372 million amount is established by the state and the subsequent company announcement covers a revised plan. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mn-sanken-polar-2024",
@@ -852,8 +853,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Legacy below-threshold event. The company release is dated June 19 and reports a June 18 groundbreaking in Minnesota.",
-      "notes_ja": "第1版から引き継いだ基準額未満の案件。6月19日付の発表によると、現地で6月18日に着工。",
+      "notes": "Legacy below-threshold event. The company release is dated June 19 and reports a June 18 groundbreaking in Minnesota. The project falls below the coverage threshold. Its dollar value is eligible only under the same verification rules as other legacy entries.",
+      "notes_ja": "第1版から引き継いだ基準額未満の案件。6月19日付の発表によると、現地で6月18日に着工。本件は調査対象額の下限を下回る。旧版から継承した他の案件と同じ出典検証の要件を満たす場合に限り、金額を集計できる。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -948,14 +949,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The initial release projected $39 million and 220–240 jobs. The city recorded a higher bond-financed construction and equipment budget in October 2017. Ajinomoto's retrospective gives approximately $50.1 million spent and production starting in November 2017. The legacy record represents the realized value for this single project, which was below the threshold at its initial announcement. The recorded value rests on one source (Ajinomoto); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。計上額の根拠は1件の資料（Ajinomoto）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The initial release projected $39 million and 220–240 jobs. The city recorded a higher bond-financed construction and equipment budget in October 2017. Ajinomoto's retrospective gives approximately $50.1 million spent and production starting in November 2017. The legacy record represents the realized value for this single project, which was below the threshold at its initial announcement. The recorded value rests on one source (Ajinomoto); a second search for an independent source giving the same value found none.",
+      "notes_ja": "当初の発表では投資額3,900万ドル、雇用220～240人を見込んでいた。2017年10月の市資料には起債対象の建設・設備予算の増額が記載されている。味の素の社史によると、実際の投資額は約5,010万ドルで、稼働開始は2017年11月。当初発表額は基準額未満であり、第1版から引き継いだ実績額を計上。計上額の根拠は1件の資料（Ajinomoto）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated source support, dates, or available archive links."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mo-toyota-troy-2019",
@@ -1048,8 +1050,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The Missouri allocation is part of a multi-state Toyota announcement. Completion of this specific increment was not established. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project.",
-      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。",
+      "notes": "The Missouri allocation is part of a multi-state Toyota announcement. Completion of this specific increment was not established. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project. The value is the announced budget for this project.",
+      "notes_ja": "複数州を対象としたトヨタの発表のうち、ミズーリ州への配分額。この増強分の完了は未確認。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1149,8 +1151,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Missouri allocation for new equipment on three production lines. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project.",
-      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。",
+      "notes": "Missouri allocation for new equipment on three production lines. Toyota reported in May 2026 that the Troy plant casts aluminum cylinder heads for internal combustion and hybrid engines; this plant-level evidence is the basis for the operating status of the lines added in this project. The value is the announced budget for this project.",
+      "notes_ja": "3本の生産ラインへの新設備導入に係るミズーリ州への配分額。トヨタは2026年5月、トロイ工場が内燃機関用およびハイブリッド用のアルミ製シリンダーヘッドを鋳造していると公表した。本件で追加したラインの稼働状況は、この工場単位の情報に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1233,14 +1235,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The city approved up to $110 million in bond authority on December 17. The governor disclosed approximately $97 million over three years the next day. The relationship to a $21 million Perryville plan disclosed in January 2024 remains unclear. The recorded value rests on one source (Missouri Governor's Office, 2024-12-18); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。計上額の根拠は1件の資料（Missouri Governor's Office、2024年12月18日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "The city approved up to $110 million in bond authority on December 17. The governor disclosed approximately $97 million over three years the next day. The relationship to a $21 million Perryville plan disclosed in January 2024 remains unclear. The recorded value rests on one source (Missouri Governor's Office, 2024-12-18); a second search for an independent source giving the same value found none.",
+      "notes_ja": "市は12月17日に上限1億1,000万ドルの起債を承認。翌日、州知事は3年間で約9,700万ドルの投資計画を発表。2024年1月公表の同拠点の2,100万ドルの計画との重複は未確認。計上額の根拠は1件の資料（Missouri Governor's Office、2024年12月18日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated source support, dates, or available archive links."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mo-toyota-troy-2025",
@@ -1420,8 +1423,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The 550 jobs announced in 2021 covered both consumer products and railcars. Subsequent testimony confirmed the project and gave an equipment count but did not establish completion of the full program. Kawasaki's Lincoln plant president testified to the Nebraska Legislature on February 2, 2024 that the expansion had added more than 75 robots, which is the basis for the operating status.",
-      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。カワサキのリンカーン工場社長は2024年2月2日にネブラスカ州議会で、拡張により75台超のロボットを導入したと証言した。稼働状況はこの証言に基づく。",
+      "notes": "The 550 jobs announced in 2021 covered both consumer products and railcars. Subsequent testimony confirmed the project and gave an equipment count but did not establish completion of the full program. Kawasaki's Lincoln plant president testified to the Nebraska Legislature on February 2, 2024 that the expansion had added more than 75 robots, which is the basis for the operating status. The value is the announced budget for this project.",
+      "notes_ja": "2021年発表の雇用550人には、消費者向け製品部門と鉄道車両部門の双方が含まれる。後日の議会証言で事業と設備台数を確認したが、事業全体の完了は未確認。カワサキのリンカーン工場社長は2024年2月2日にネブラスカ州議会で、拡張により75台超のロボットを導入したと証言した。稼働状況はこの証言に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1494,8 +1497,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The program covers the new 175,000-square-foot Madison headquarters and plant and improvements at the existing Thousand Oaks, California, facility. No state split was disclosed. The full program is assigned to Madison as the main new site. Operating status refers to Madison.",
-      "notes_ja": "マディソンの新本社・製造施設（17万5,000平方フィート）と、カリフォルニア州サウザンドオークスの既存施設の改修を含む。州別の内訳は非公表。新設の主拠点であるマディソンに全額を配分し、稼働状況も同拠点に基づく。",
+      "notes": "The program covers the new 175,000-square-foot Madison headquarters and plant and improvements at the existing Thousand Oaks, California, facility. No state split was disclosed. The full program is assigned to Madison as the main new site. Operating status refers to Madison. The value is the announced budget for this project.",
+      "notes_ja": "マディソンの新本社・製造施設（17万5,000平方フィート）と、カリフォルニア州サウザンドオークスの既存施設の改修を含む。州別の内訳は非公表。新設の主拠点であるマディソンに全額を配分し、稼働状況も同拠点に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1595,8 +1598,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The January announcement identified Wisconsin; Jefferson was confirmed in April. The plant opened September 18, 2026. The $560 million is a ten-year plan.",
-      "notes_ja": "1月の発表ではウィスコンシン州とされ、4月にジェファーソンに決定。工場は2026年9月18日に開所。5億6,000万ドルは10年間の投資計画額。",
+      "notes": "The January announcement identified Wisconsin; Jefferson was confirmed in April. The plant opened September 18, 2026. The $560 million is a ten-year plan. The value is the announced budget for this project.",
+      "notes_ja": "1月の発表ではウィスコンシン州とされ、4月にジェファーソンに決定。工場は2026年9月18日に開所。5億6,000万ドルは10年間の投資計画額。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1720,8 +1723,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The statewide program covers the operating Jefferson plant and the Walworth expansion. The state disclosed at least $800 million in aggregate. Kikkoman provided a $560 million Jefferson estimate, but no final standalone Walworth budget was corroborated. Jefferson is the program’s main site. Operating status refers to Jefferson.",
-      "notes_ja": "稼働済みのジェファーソン新工場とウォルワース工場の増強を含む州内投資計画。州の発表による総額は8億ドル以上。キッコーマンはジェファーソン分を5億6,000万ドルとしたが、ウォルワース単独の最終予算は確認できなかった。主拠点のジェファーソンに配分し、稼働状況も同拠点に基づく。",
+      "notes": "The statewide program covers the operating Jefferson plant and the Walworth expansion. The state disclosed at least $800 million in aggregate. Kikkoman provided a $560 million Jefferson estimate, but no final standalone Walworth budget was corroborated. Jefferson is the program’s main site. Operating status refers to Jefferson. The value is the announced budget for this project.",
+      "notes_ja": "稼働済みのジェファーソン新工場とウォルワース工場の増強を含む州内投資計画。州の発表による総額は8億ドル以上。キッコーマンはジェファーソン分を5億6,000万ドルとしたが、ウォルワース単独の最終予算は確認できなかった。主拠点のジェファーソンに配分し、稼働状況も同拠点に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

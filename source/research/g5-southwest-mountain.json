@@ -323,8 +323,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The initial commitment was approximately $417 million. Later sources give different figures for the same campus. A distinct restatement is unverified.",
-      "notes_ja": "当初発表は約4億1,700万ドル。後年の資料では同じ施設に異なる金額が示されるが、改定発表の有無は未確認。",
+      "notes": "The initial commitment was approximately $417 million. Later sources give different figures for the same campus. A distinct restatement is unverified. The value is the announced budget for this project.",
+      "notes_ja": "当初発表は約4億1,700万ドル。後年の資料では同じ施設に異なる金額が示されるが、改定発表の有無は未確認。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -644,8 +644,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The April 2019 U.S. manufacturing announcement did not yet name the site. Cibolo was identified in September. Aisin’s estimate was up to $400 million. The Japanese consulate identified the opened plant as a $400 million investment, and the local development agency subsequently reported spending above that figure.",
-      "notes_ja": "2019年4月の米国生産計画発表では立地は未公表で、同年9月にシボロと公表された。当初の投資上限は4億ドル。在ヒューストン日本国総領事館は開所時に4億ドル規模とし、地元の経済開発機関はその後、投資額が4億ドルを超えたと報告した。",
+      "notes": "The April 2019 U.S. manufacturing announcement did not yet name the site. Cibolo was identified in September. Aisin’s estimate was up to $400 million. The Japanese consulate identified the opened plant as a $400 million investment, and the local development agency subsequently reported spending above that figure. The value is the announced budget for this project.",
+      "notes_ja": "2019年4月の米国生産計画発表では立地は未公表で、同年9月にシボロと公表された。当初の投資上限は4億ドル。在ヒューストン日本国総領事館は開所時に4億ドル規模とし、地元の経済開発機関はその後、投資額が4億ドルを超えたと報告した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -741,8 +741,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Modernization of the existing truck assembly line.",
-      "notes_ja": "既存トラック組立ラインの近代化。",
+      "notes": "Modernization of the existing truck assembly line. The value is the announced budget for this project.",
+      "notes_ja": "既存トラック組立ラインの近代化。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -797,7 +797,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.tpr.org/economy-and-labor/2026-07-06/toyota-brings-tacoma-production-back-to-san-antonio-accepts-303m-incentive-package-for-expansion?_amp=true",
@@ -839,6 +844,26 @@
           ],
           "archived_url": null,
           "language": "en"
+        },
+        {
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-toyota-expansion-in-san-antonio",
+          "title": "Governor Abbott Announces Toyota Expansion In San Antonio",
+          "publisher": "Office of the Texas Governor",
+          "date": "2026-07-06",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
@@ -1082,8 +1107,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "NIPPN disclosed a $25 million subscription for 25% in May 2023. The $100 million full mill budget was disclosed in July and corroborated by the Idaho Wheat Commission. Utah’s $57 million is the incentive agreement’s projected investment. The Japanese subscription is embedded in this site project and does not add to its total.",
-      "notes_ja": "ニップンは2023年5月、2,500万ドルを出資して25％の持分を取得すると公表した。製粉工場の事業総額1億ドルは同年7月に公表され、アイダホ州小麦委員会も確認している。ユタ州の5,700万ドルは優遇措置契約上の投資見込額。出資額は工場事業費と重複するため合計には加えない。",
+      "notes": "NIPPN disclosed a $25 million subscription for 25% in May 2023. The $100 million full mill budget was disclosed in July and corroborated by the Idaho Wheat Commission. Utah’s $57 million is the incentive agreement’s projected investment. The Japanese subscription is embedded in this site project and does not add to its total. The value is the announced budget for this project.",
+      "notes_ja": "ニップンは2023年5月、2,500万ドルを出資して25％の持分を取得すると公表した。製粉工場の事業総額1億ドルは同年7月に公表され、アイダホ州小麦委員会も確認している。ユタ州の5,700万ドルは優遇措置契約上の投資見込額。出資額は工場事業費と重複するため合計には加えない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1193,8 +1218,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Estimated investment at the Bloomfield site over ten years. The asset purchase price was not disclosed separately.",
-      "notes_ja": "ブルームフィールド拠点での10年間の投資見込額。資産取得価格の個別公表はない。",
+      "notes": "Estimated investment at the Bloomfield site over ten years. The asset purchase price was not disclosed separately. The value is the announced budget for this project.",
+      "notes_ja": "ブルームフィールド拠点での10年間の投資見込額。資産取得価格の個別公表はない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1724,14 +1749,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation. The recorded value rests on one source (Kyoei Steel, 2025-01-31); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。計上額の根拠は1件の資料（Kyoei Steel、2025年1月31日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "Revised company scope. The later state incentive release gives $229 million on its own basis. The Japanese release resolves an incorrect year in the English translation. The recorded value rests on one source (Kyoei Steel, 2025-01-31); a second search for an independent source giving the same value found none.",
+      "notes_ja": "会社が投資計画を改定。後日の州の優遇措置発表額は2億2,900万ドル。公表年は英訳の誤記を日本語原文で確認。計上額の根拠は1件の資料（Kyoei Steel、2025年1月31日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated source support, dates, or available archive links."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tx-kyoei-vinton-2026",
@@ -1745,8 +1771,8 @@
       "lat": 31.959455,
       "lon": -106.593517,
       "geo_precision": "city",
-      "project_en": "Vinton steel mill modernization, 2026 revision",
-      "project_ja": "ビントン製鋼・圧延設備更新の2026年改定計画",
+      "project_en": "Vinton steel mill upgrade, January 2026 revision",
+      "project_ja": "ヴィントン製鉄所の設備更新（2026年1月改定）",
       "sector_naics2": "33",
       "record_kind": "expansion",
       "value_usd_m": 327,
@@ -1918,14 +1944,85 @@
         }
       ],
       "confidence": "high",
-      "notes": "The state projected $51 million in capital investment and at least 344 new jobs.",
-      "notes_ja": "州の発表では、設備投資5,100万ドル、新規雇用344人以上を見込む。",
+      "notes": "The state projected $51 million in capital investment and at least 344 new jobs. The value is the announced budget for this project.",
+      "notes_ja": "州の発表では、設備投資5,100万ドル、新規雇用344人以上を見込む。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
         "changes": "Reviewed the linked source evidence and retained the existing fields."
       }
+    },
+    {
+      "id": "tx-kyoei-vinton-july-2026",
+      "parent_en": "Kyoei Steel Ltd.",
+      "parent_ja": "共英製鋼株式会社",
+      "investing_entity": "Vinton Steel LLC",
+      "target": null,
+      "partners": null,
+      "state_code": "TX",
+      "city": "Vinton",
+      "lat": 31.959455,
+      "lon": -106.593517,
+      "geo_precision": "city",
+      "project_en": "Vinton steel mill upgrade, July 2026 revision",
+      "project_ja": "ヴィントン製鉄所の設備更新（2026年7月改定）",
+      "sector_naics2": "33",
+      "record_kind": "expansion",
+      "value_usd_m": 437,
+      "value_basis": "announced_total",
+      "value_qualifier": "exact",
+      "orig_currency": null,
+      "orig_value_m": null,
+      "fx_rate": null,
+      "fx_date": null,
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 437,
+      "announce_date": "2026-07-31",
+      "date_precision": "day",
+      "status": "under_construction",
+      "status_date": "2026-07-31",
+      "status_source": "https://fs2.magicalir.net/tdnet/2026/5440/20260731504908.pdf#page=2",
+      "jobs_announced": null,
+      "supersedes": "tx-kyoei-vinton-2026",
+      "allocation_rule": "site",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://fs2.magicalir.net/tdnet/2026/5440/20260731504908.pdf#page=2",
+          "title": "Notice Regarding Changes to the Capital Investment Plan at Our U.S. Subsidiary",
+          "publisher": "Kyoei Steel",
+          "date": "2026-07-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status",
+            "jp_share"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status",
+            "jp_share"
+          ],
+          "archived_url": null
+        }
+      ],
+      "confidence": "high",
+      "notes": "The July revision raises the announced project budget from USD 327 million to USD 437 million, USD 182 million above the 2025 revision. Kyoei Steel reported foundation and other preliminary construction completed. The Texas incentive filing lists USD 327 million. Independent corroboration of the July figure was not located.",
+      "notes_ja": "7月の改定で公表予算は3億2,700万米ドルから4億3,700万米ドルとなり、2025年改定時より1億8,200万米ドル増加した。共英製鋼によると基礎工事などの先行工事は完了している。テキサス州の優遇措置資料には3億2,700万米ドルと記載され、7月改定額を裏付ける独立資料は確認できなかった。",
+      "audit": {
+        "audited_by": "gpt-6.2-sol",
+        "date": "2026-11-28",
+        "result": "confirmed",
+        "changes": "Reviewed the linked source evidence and retained the existing fields."
+      },
+      "single_source_searched": 1
     }
   ],
   "exclusions": [

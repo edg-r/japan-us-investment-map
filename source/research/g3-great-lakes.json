@@ -113,11 +113,49 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.jobsohio.com/newsroom/news-press/statement-on-jobsohio-support-for-honda-and-lg-energy-solution",
+          "title": "JobsOhio Agreement With Honda & LG Energy Solution",
+          "publisher": "JobsOhio",
+          "date": "2023-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2022-new/10/c221011aeng_link.pdf#page=1",
+          "title": "Honda and LG Energy Solution Announce Ohio Battery Plant",
+          "publisher": "Honda Motor Co., Ltd. and LG Energy Solution",
+          "date": "2022-10-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Full joint-venture value recorded; Honda holds 49% and LG Energy Solution 51% (Honda release, 13 Jan 2023). The companies committed USD 3.5 billion and projected total JV investment of USD 4.4 billion; the firm commitment is recorded as a lower bound. Ohio's combined USD 4.2 billion figure adds Honda's separate USD 700 million plant retooling (recorded separately). Mass production began in July 2026, initially of energy-storage (ESS) cells rather than EV cells.",
-      "notes_ja": "合弁事業の総額を計上。出資比率は本田技研工業49%、LGエナジーソリューション51%（2023年1月13日付ホンダ発表）。両社は35億ドルの投資を決定し、合弁関連の総投資額は44億ドルに達する見込みとしたため、確定額を下限値として計上した。オハイオ州発表の総額42億ドルにはホンダ既存工場の改修費7億ドル（別レコード）が含まれる。2026年7月に量産を開始し、当初はEV用ではなく定置用蓄電池（ESS）セルを生産。",
+      "notes": "Full joint-venture value recorded; Honda holds 49% and LG Energy Solution 51% (Honda release, 13 Jan 2023). The companies committed USD 3.5 billion and projected total JV investment of USD 4.4 billion; the firm commitment is recorded as a lower bound. Ohio's combined USD 4.2 billion figure adds Honda's separate USD 700 million plant retooling (recorded separately). Mass production began in July 2026, initially of energy-storage (ESS) cells rather than EV cells. The value is the announced budget for this project. The recorded USD 3.5 billion is the investment commitment in the JobsOhio agreement. The companies projected a broader USD 4.4 billion investment related to the joint venture.",
+      "notes_ja": "合弁事業の総額を計上。出資比率は本田技研工業49%、LGエナジーソリューション51%（2023年1月13日付ホンダ発表）。両社は35億ドルの投資を決定し、合弁関連の総投資額は44億ドルに達する見込みとしたため、確定額を下限値として計上した。オハイオ州発表の総額42億ドルにはホンダ既存工場の改修費7億ドル（別レコード）が含まれる。2026年7月に量産を開始し、当初はEV用ではなく定置用蓄電池（ESS）セルを生産。記載額は当該事業の公表予算である。記載額の35億米ドルはジョブズオハイオとの協定で約束された投資額である。両社は合弁事業に関連する投資全体を44億米ドルと見込んだ。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -353,7 +391,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
@@ -392,6 +437,26 @@
             "value",
             "date",
             "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/honda-to-boost-us-hybrid-production-with-new-3-billion-us-auto-plant-and-investments-in-multiple-facilities",
+          "title": "Honda to Boost U.S. Hybrid Production with New $3 Billion U.S. Auto Plant",
+          "publisher": "Honda Motor Co., Ltd.",
+          "date": "2026-11-09",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
           ],
           "archived_url": null
         }
@@ -577,8 +642,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Trade reporting on February 12, 2015 is the earliest source located for the $85 million project. Honda confirmed that Acura MDX production began on May 31, 2017.",
-      "notes_ja": "8,500万ドルの投資を確認できる最も早い資料は2015年2月12日付の業界報道。ホンダによると、アキュラMDXの生産は2017年5月31日に始まった。",
+      "notes": "Trade reporting on February 12, 2015 is the earliest source located for the $85 million project. Honda confirmed that Acura MDX production began on May 31, 2017. The value is the announced budget for this project.",
+      "notes_ja": "8,500万ドルの投資を確認できる最も早い資料は2015年2月12日付の業界報道。ホンダによると、アキュラMDXの生産は2017年5月31日に始まった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -759,8 +824,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "First phase of a plant modernization program; the January 2020 USD 700 million announcement is an additional investment that completed the program (separate record), not a restatement.",
-      "notes_ja": "工場近代化計画の第1段階。2020年1月の7億ドルは同計画を完了させる追加投資（別レコード）であり、修正発表ではない。",
+      "notes": "First phase of a plant modernization program; the January 2020 USD 700 million announcement is an additional investment that completed the program (separate record), not a restatement. The value is the announced budget for this project.",
+      "notes_ja": "工場近代化計画の第1段階。2020年1月の7億ドルは同計画を完了させる追加投資（別レコード）であり、修正発表ではない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -842,8 +907,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The $700 million is additional to $600 million announced in 2017. Indiana announced the investment at the production launch of the 2020 Highlander and said it completed the modernization program.",
-      "notes_ja": "2017年発表の6億ドルに加え、7億ドルを追加投資。州は2020年型ハイランダーの生産開始を記念する式典で発表し、近代化計画の最終段階に当たると説明した。",
+      "notes": "The $700 million is additional to $600 million announced in 2017. Indiana announced the investment at the production launch of the 2020 Highlander and said it completed the modernization program. The value is the announced budget for this project.",
+      "notes_ja": "2017年発表の6億ドルに加え、7億ドルを追加投資。州は2020年型ハイランダーの生産開始を記念する式典で発表し、近代化計画の最終段階に当たると説明した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -952,8 +1017,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Both vehicles (Grand Highlander and Lexus TX) are in production at Princeton per Toyota's March 2026 release.",
-      "notes_ja": "2026年3月のトヨタ発表によれば、両車種（グランドハイランダー、レクサスTX）はプリンストン工場で生産中。",
+      "notes": "Both vehicles (Grand Highlander and Lexus TX) are in production at Princeton per Toyota's March 2026 release. The value is the announced budget for this project.",
+      "notes_ja": "2026年3月のトヨタ発表によれば、両車種（グランドハイランダー、レクサスTX）はプリンストン工場で生産中。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1241,8 +1306,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Original IEDC page now returns 404; archived copy used. Subaru's 2018 release confirms the plant's expanded output including Impreza production moved from Japan.",
-      "notes_ja": "IEDCの元ページは現在404のため、アーカイブ版を使用。2018年のスバル発表により、日本から移管されたインプレッサを含む増産体制が確認できる。",
+      "notes": "Original IEDC page now returns 404; archived copy used. Subaru's 2018 release confirms the plant's expanded output including Impreza production moved from Japan. The value is the announced budget for this project.",
+      "notes_ja": "IEDCの元ページは現在404のため、アーカイブ版を使用。2018年のスバル発表により、日本から移管されたインプレッサを含む増産体制が確認できる。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1325,8 +1390,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Announced at the plant's Ascent unveiling (trade press dated 1 December 2017); the state later described it as USD 140 million. Separate from the 2015 capacity investment.",
-      "notes_ja": "工場でのアセント披露式で発表（業界紙は2017年12月1日付）。州は後に1.4億ドルと説明。2015年の能力増強投資とは別。",
+      "notes": "Announced at the plant's Ascent unveiling (trade press dated 1 December 2017); the state later described it as USD 140 million. Separate from the 2015 capacity investment. The value is the announced budget for this project.",
+      "notes_ja": "工場でのアセント披露式で発表（業界紙は2017年12月1日付）。州は後に1.4億ドルと説明。2015年の能力増強投資とは別。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1635,8 +1700,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Announced value 'more than USD 87 million'; later local reports cited USD 130 million to over USD 140 million including equipment, which are not recorded as a separate event. Status is inferred: the Anderson plant was operating by 2017-2018 per later reporting; no single dated opening release was opened.",
-      "notes_ja": "発表額は「8,700万ドル超」。その後の地元報道では設備を含め1.3億～1.4億ドル超とされたが、別の事象としては計上しない。状況は推定で、後年の報道によればアンダーソン工場は2017～2018年までに稼働していたが、日付入りの開所発表は確認していない。",
+      "notes": "Announced value 'more than USD 87 million'; later local reports cited USD 130 million to over USD 140 million including equipment, which are not recorded as a separate event. Status is inferred: the Anderson plant was operating by 2017-2018 per later reporting; no single dated opening release was opened. The value is the announced budget for this project.",
+      "notes_ja": "発表額は「8,700万ドル超」。その後の地元報道では設備を含め1.3億～1.4億ドル超とされたが、別の事象としては計上しない。状況は推定で、後年の報道によればアンダーソン工場は2017～2018年までに稼働していたが、日付入りの開所発表は確認していない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1817,8 +1882,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Joint venture of two Japanese firms, with a combined Japanese share of 100%. The state incentive register lists about $73.56 million of expected qualified investment. Contemporary reports gave $73.5 million.",
-      "notes_ja": "日本企業2社の合弁事業で、日本側の持分は合計100％。州の優遇措置台帳では適格投資の見込額は約7,356万ドルで、発表当時の報道では7,350万ドル。",
+      "notes": "Joint venture of two Japanese firms, with a combined Japanese share of 100%. The state incentive register lists about $73.56 million of expected qualified investment. Contemporary reports gave $73.5 million. The value is the announced budget for this project.",
+      "notes_ja": "日本企業2社の合弁事業で、日本側の持分は合計100％。州の優遇措置台帳では適格投資の見込額は約7,356万ドルで、発表当時の報道では7,350万ドル。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2093,8 +2158,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Honda and GM each held 50% of the $85 million joint venture. Commercial production started in January 2024. Honda said in January 2026 that the partners would end production by year-end. The effective shutdown date was not verified by the cutoff.",
-      "notes_ja": "8,500万ドルの合弁事業でホンダとGMがそれぞれ50%を出資。2024年1月に商業生産を開始。ホンダは2026年1月、同年中に生産を終了すると発表した。基準日までに実際の終了日は確認できていない。",
+      "notes": "Honda and GM each held 50% of the $85 million joint venture. Commercial production started in January 2024. Honda said in January 2026 that the partners would end production by year-end. The effective shutdown date was not verified by the cutoff. The value is the announced budget for this project.",
+      "notes_ja": "8,500万ドルの合弁事業でホンダとGMがそれぞれ50%を出資。2024年1月に商業生産を開始。ホンダは2026年1月、同年中に生産を終了すると発表した。基準日までに実際の終了日は確認できていない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2465,8 +2530,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The North Campus opened in 2019 (FANUC's 2024 release refers to it as opened in 2019).",
-      "notes_ja": "ノースキャンパスは2019年に開設（2024年のファナック発表で言及）。",
+      "notes": "The North Campus opened in 2019 (FANUC's 2024 release refers to it as opened in 2019). The value is the announced budget for this project.",
+      "notes_ja": "ノースキャンパスは2019年に開設（2024年のファナック発表で言及）。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2778,14 +2843,15 @@
         }
       ],
       "confidence": "medium",
-      "notes": "v1 record re-verified. The USD 276 million is a program-year 2020 investment commitment in the state's certification table (USD 151.2 million reported spent by 31 May 2022; not additive). Under program rules the commitment may include eligible tenants' spending. No second source gives a dollar value; NTT has not published a campus cost. The CH1 building opened in March 2021; the campus is planned for over 200 MW. Tokyo Century's 2024 equity stake in the campus is a minority-stake event for the acquisition shards (handoff). The recorded value rests on one source (Illinois Department of Commerce and Economic Opportunity, 2022-07-01); a second search for an independent source giving the same value found none, so confidence is medium.",
-      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。計上額の根拠は1件の資料（Illinois Department of Commerce and Economic Opportunity、2022年7月1日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+      "notes": "v1 record re-verified. The USD 276 million is a program-year 2020 investment commitment in the state's certification table (USD 151.2 million reported spent by 31 May 2022; not additive). Under program rules the commitment may include eligible tenants' spending. No second source gives a dollar value; NTT has not published a campus cost. The CH1 building opened in March 2021; the campus is planned for over 200 MW. Tokyo Century's 2024 equity stake in the campus is a minority-stake event for the acquisition shards (handoff). The recorded value rests on one source (Illinois Department of Commerce and Economic Opportunity, 2022-07-01); a second search for an independent source giving the same value found none. The value is the announced budget for this project.",
+      "notes_ja": "v1レコードを再検証。2億7,600万ドルは州認定表における2020年度の投資計画額（2022年5月31日時点の実績報告1億5,120万ドルは加算しない）。制度上、適格テナントの支出を含み得る。金額を示す第2の資料はなく、NTTはキャンパスの総事業費を公表していない。CH1棟は2021年3月に開業し、キャンパスは200MW超を計画。東京センチュリーによる2024年の同キャンパスへの出資は少数持分事象として買収担当シャードへ引き継ぐ。計上額の根拠は1件の資料（Illinois Department of Commerce and Economic Opportunity、2022年7月1日）のみである。同額を示す独立した資料を再度探したが見つからなかった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Updated sources."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "MI-toyota-battery-lab-2023",
@@ -2874,8 +2940,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "v1 record re-verified; below the USD 50 million threshold (kept with below_threshold = 1). Toyota rounded the figure to nearly USD 50 million. Opened 1 October 2026.",
-      "notes_ja": "v1レコードを再検証。5,000万ドルの基準額未満（below_threshold=1で保持）。トヨタは約5,000万ドルと概算表示。2026年10月1日開所。",
+      "notes": "v1 record re-verified; below the USD 50 million threshold (kept with below_threshold = 1). Toyota rounded the figure to nearly USD 50 million. Opened 1 October 2026. The value is the announced budget for this project.",
+      "notes_ja": "v1レコードを再検証。5,000万ドルの基準額未満（below_threshold=1で保持）。トヨタは約5,000万ドルと概算表示。2026年10月1日開所。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2969,8 +3035,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Pledged before Nippon Steel completed its acquisition of U.S. Steel (June 2025). Superseded by the December 2025 full funding approval at USD 350 million; not counted in totals.",
-      "notes_ja": "日本製鉄によるUSスチール買収完了（2025年6月）前の表明。2025年12月の3.5億ドルの全額承認により置き換えられ、合計には算入しない。",
+      "notes": "Pledged before Nippon Steel completed its acquisition of U.S. Steel (June 2025). Superseded by the December 2025 full funding approval at USD 350 million; not counted in totals. The value is the announced budget for this project.",
+      "notes_ja": "日本製鉄によるUSスチール買収完了（2025年6月）前の表明。2025年12月の3.5億ドルの全額承認により置き換えられ、合計には算入しない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3065,8 +3131,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Part of Nippon Steel's USD 11 billion U.S. Steel commitment through 2028, of which USD 3.1 billion is earmarked for Gary (the earmark is not recorded as an event). The furnace returned to service on 3 September 2026. It is a reline of an existing furnace, recorded as an expansion/modernization.",
-      "notes_ja": "日本製鉄による2028年までのUSスチール向け110億ドル投資計画の一部（うちゲーリー向け31億ドルの配分枠は事象として計上しない）。2026年9月3日に高炉が再稼働。既存高炉の改修であり、拡張・近代化として計上。",
+      "notes": "Part of Nippon Steel's USD 11 billion U.S. Steel commitment through 2028, of which USD 3.1 billion is earmarked for Gary (the earmark is not recorded as an event). The furnace returned to service on 3 September 2026. It is a reline of an existing furnace, recorded as an expansion/modernization. The value is the announced budget for this project.",
+      "notes_ja": "日本製鉄による2028年までのUSスチール向け110億ドル投資計画の一部（うちゲーリー向け31億ドルの配分枠は事象として計上しない）。2026年9月3日に高炉が再稼働。既存高炉の改修であり、拡張・近代化として計上。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3440,8 +3506,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Honda announced $124 million on April 20, 2017. The HALO wind tunnel opened in March 2022.",
-      "notes_ja": "ホンダは2017年4月20日に1億2,400万ドルの投資を発表した。HALO風洞は2022年3月に開所した。",
+      "notes": "Honda announced $124 million on April 20, 2017. The HALO wind tunnel opened in March 2022. The value is the announced budget for this project.",
+      "notes_ja": "ホンダは2017年4月20日に1億2,400万ドルの投資を発表した。HALO風洞は2022年3月に開所した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3865,6 +3931,17 @@
         "result": "excluded",
         "changes": "Investor test not established. SB Energy’s November 19 registration statement says it does not expect to own or operate the gas facilities. The planned owner is a joint U.S.–Japan government investment vehicle with no verified Japanese voting percentage. The disclosed JBIC commitment is a loan. The separate data center and transmission work are distinct projects."
       }
+    },
+    {
+      "candidate": "PORTS-Pike electric transmission infrastructure (separate from power generation and data-center development)",
+      "parent_en": "SoftBank Group Corp. / SB Energy",
+      "state_code": "OH",
+      "value_usd_m": 4200,
+      "reason": "AEP Ohio says SB Energy will cover $4.2 billion of its transmission costs. SB Energy’s registration statement identifies AEP Ohio and its affiliates as the entities incurring the capital costs. No qualifying Japanese equity or ownership of the transmission assets was identified.",
+      "urls": [
+        "https://www.aep.com/news/stories/view/10823/",
+        "https://www.sec.gov/Archives/edgar/data/2133037/000162828026059639/sbenergy-sx1.htm"
+      ]
     }
   ],
   "handoffs": [

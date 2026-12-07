@@ -179,7 +179,7 @@
   }
   function coverageText() {
     return t(model.mode === "research" ? "coverageResearch" : "coverageV1",
-      { events: tn("events", agg.events), states: tn("states", agg.statesWithRecords), range: rangeText() });
+      { events: tn("events", agg.coverageEvents), states: tn("states", agg.coverageStates), range: rangeText() });
   }
   function focusSummary() {
     if (!document.body.classList.contains("context-view")) return null;
@@ -208,6 +208,10 @@
     document.getElementById("stat-value").textContent = focus && focus.qualifier ? focus.qualifier + " " + amount : amount;
     document.querySelector(".stat-label").hidden = !!focus;
     document.getElementById("stat-coverage").textContent = focus ? focus.coverage : coverageText();
+    const subtotals = model.valueSubtotals(focus?.records || agg.list);
+    document.getElementById("stat-subtotals").textContent = t("statSubtotals", {
+      paid: i18n.money(subtotals.paid, "headline"), budget: i18n.money(subtotals.budget, "headline"),
+    });
     document.getElementById("about-open").setAttribute("aria-label", t("aboutOpenLabel", { amount, coverage: coverageText() }));
     const methods = document.getElementById("methods-total");
     if (methods) methods.textContent = t("methodsTotal", { amount: agg.total == null ? formatLong(null) : formatLong(agg.total) });

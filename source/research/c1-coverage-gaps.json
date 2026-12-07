@@ -118,7 +118,13 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.manufacturingdive.com/news/otics-usa-147m-expansion-tennessee/645364/",
@@ -127,14 +133,31 @@
      "date": "2023-03",
      "type": "secondary",
      "supports": [
+      "parent"
+     ],
+     "archived_url": "http://web.archive.org/web/20260520103402/https://www.manufacturingdive.com/news/otics-usa-147m-expansion-tennessee/645364/",
+     "independent_supports": []
+    },
+    {
+     "url": "https://munihub.s3.us-west-1.amazonaws.com/wp-content/uploads/20240805043936/POS-Morristown-2024-GO.pdf#page=64",
+     "title": "Morristown, Tennessee preliminary official statement, General Obligation Bonds, Series 2024",
+     "publisher": "City of Morristown",
+     "date": "2024",
+     "type": "primary",
+     "supports": [
       "value",
+      "location",
+      "parent"
+     ],
+     "independent_supports": [
       "location"
      ],
-     "archived_url": "http://web.archive.org/web/20260520103402/https://www.manufacturingdive.com/news/otics-usa-147m-expansion-tennessee/645364/"
+     "archived_url": null
     }
    ],
-   "notes": "Fourth expansion of the Morristown plant, adding about 55,000 square feet to raise fuel pipe output. Listed by JETRO among 2023 Japanese parts-maker investments. A Citizen Tribune item reports completion, but it could not be dated, so status is left unconfirmed. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "モリスタウン工場の4回目の拡張で、約5万5,000平方フィートを増設し燃料配管の生産を拡大。JETROの2023年日系部品メーカー投資一覧にも記載。完成を伝える地元紙記事は日付を確認できず、状況は未確認とした。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes": "Fourth expansion of the Morristown plant, adding about 55,000 square feet to raise fuel pipe output. Listed by JETRO among 2023 Japanese parts-maker investments. A Citizen Tribune item reports completion, but it could not be dated, so status is left unconfirmed. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement. Manufacturing Dive attributes the $147 million to the state announcement. The municipal bond statement repeats the state account in near-identical language. The state’s incentive database is maintained by the same agency.",
+   "notes_ja": "モリスタウン工場の4回目の拡張で、約5万5,000平方フィートを増設し燃料配管の生産を拡大。JETROの2023年日系部品メーカー投資一覧にも記載。完成を伝える地元紙記事は日付を確認できず、状況は未確認とした。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。マニュファクチャリング・ダイブは1億4,700万米ドルの根拠として州の発表を挙げている。市の起債資料にも州とほぼ同じ記述があり、州の優遇措置データベースは同じ機関が管理している。",
+   "single_source_searched": 1
   },
   {
    "target": null,
@@ -212,8 +235,8 @@
      "archived_url": null
     }
    ],
-   "notes": "A separate USD 38.2 million Smyrna expansion announced in April 2017 is below threshold and is logged as an exclusion. The 2017 state release describes the 2015 facility as built.",
-   "notes_ja": "2017年4月に発表された別件のスマーナ拡張（3,820万ドル）は基準額未満のため除外。2017年の州発表は2015年計画の工場を建設済みとしている。"
+   "notes": "A separate USD 38.2 million Smyrna expansion announced in April 2017 is below threshold and is logged as an exclusion. The 2017 state release describes the 2015 facility as built. The value is the announced budget for this project.",
+   "notes_ja": "2017年4月に発表された別件のスマーナ拡張（3,820万ドル）は基準額未満のため除外。2017年の州発表は2015年計画の工場を建設済みとしている。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -961,8 +984,8 @@
      "archived_url": null
     }
    ],
-   "notes": "USD 65 million covers the first two phases; the state added a planned USD 30 million third phase (USD 95 million in all, the figure cited at the April 2016 ribbon cutting). Kuraray's own release gives about USD 25 million for phase one. MonoSol has been wholly owned by Kuraray since 2012.",
-   "notes_ja": "6,500万ドルは第1・2期分。州は第3期3,000万ドルを別途計画と発表（合計9,500万ドル、2016年4月の開所式でもこの額）。クラレ発表では第1期は約2,500万ドル。モノソルは2012年からクラレの完全子会社。"
+   "notes": "USD 65 million covers the first two phases; the state added a planned USD 30 million third phase (USD 95 million in all, the figure cited at the April 2016 ribbon cutting). Kuraray's own release gives about USD 25 million for phase one. MonoSol has been wholly owned by Kuraray since 2012. The value is the announced budget for this project.",
+   "notes_ja": "6,500万ドルは第1・2期分。州は第3期3,000万ドルを別途計画と発表（合計9,500万ドル、2016年4月の開所式でもこの額）。クラレ発表では第1期は約2,500万ドル。モノソルは2012年からクラレの完全子会社。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1051,8 +1074,8 @@
      "archived_url": null
     }
    ],
-   "notes": "USD 128.59 million, of which about USD 116.7 million is equipment. The December 2018 release describes the enlarged 436,700-square-foot plant in operation and announces a further USD 24 million expansion (below threshold).",
-   "notes_ja": "1億2,859万ドルのうち約1億1,670万ドルが設備。2018年12月の州発表は拡張後の43万6,700平方フィート工場の稼働を示し、さらに2,400万ドルの追加拡張（基準額未満）を発表。"
+   "notes": "USD 128.59 million, of which about USD 116.7 million is equipment. The December 2018 release describes the enlarged 436,700-square-foot plant in operation and announces a further USD 24 million expansion (below threshold). The value is the announced budget for this project.",
+   "notes_ja": "1億2,859万ドルのうち約1億1,670万ドルが設備。2018年12月の州発表は拡張後の43万6,700平方フィート工場の稼働を示し、さらに2,400万ドルの追加拡張（基準額未満）を発表。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1087,7 +1110,7 @@
    "sector_naics2": "33",
    "record_kind": "expansion",
    "value_usd_m": 52,
-   "announce_date": "2016-03-22",
+   "announce_date": "2016-01-11",
    "status": "operating",
    "sources": [
     {
@@ -1098,7 +1121,6 @@
      "type": "primary",
      "supports": [
       "value",
-      "date",
       "location",
       "parent"
      ],
@@ -1112,7 +1134,6 @@
      "type": "primary",
      "supports": [
       "value",
-      "date",
       "location",
       "parent"
      ],
@@ -1140,10 +1161,80 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/honda-to-add-production-of-best-selling-cr-v-in-indiana-300202297.html",
+     "title": "Honda to Add Production of Best-selling CR-V in Indiana",
+     "publisher": "American Honda Motor Co.",
+     "date": "2016-01-11",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.manufacturing.net/home/news/13104157/honda-to-move-crv-production-to-indiana-assembly-plant",
+     "title": "Honda to move CR-V production to Indiana assembly plant",
+     "publisher": "Associated Press",
+     "date": "2016-01-11",
+     "type": "secondary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "independent_supports": [],
+     "archived_url": null
+    },
+    {
+     "url": "https://hondanews.com/en-US/honda-corporate/releases/release-9bf04a3727ea4024806197c1cfd8ae94-honda-investing-52-million-and-boosting-employment-at-indiana-plant",
+     "title": "Honda Investing $52 Million and Boosting Employment at Indiana Plant",
+     "publisher": "American Honda Motor Co.",
+     "date": "2016-03-22",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ibj.com/articles/70085-honda-at-10",
+     "title": "After 10 years, Greensburg’s Honda plant has had broad but sometimes subtle impact",
+     "publisher": "Indianapolis Business Journal",
+     "date": "2018",
+     "type": "secondary",
+     "supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
     }
    ],
-   "notes": "About USD 40 million for CR-V production flexibility and about USD 12 million for a career development center. CR-V production began in February 2017.",
-   "notes_ja": "約4,000万ドルがCR-V生産対応、約1,200万ドルが人材育成センター。CR-Vの生産は2017年2月に開始。"
+   "notes": "Honda announced the addition of CR-V production on January 11, 2016. On March 22 it disclosed the $52 million budget, including about $40 million for CR-V production flexibility and about $12 million for a career development center. CR-V production began in February 2017. The Indianapolis Business Journal’s retrospective confirms the $52 million using its own reporting on the state incentive package. The value is the announced budget for this project.",
+   "notes_ja": "ホンダは2016年1月11日にCR-Vの生産追加を発表した。3月22日に公表した5,200万米ドルの予算には、CR-Vの生産対応に向けた設備改修約4,000万米ドルと人材育成センター約1,200万米ドルが含まれる。CR-Vの生産は2017年2月に始まった。インディアナポリス・ビジネス・ジャーナルは後年、州の優遇措置を独自に取材し、5,200万米ドルの投資額を確認した。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1231,8 +1322,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Nippon Steel announced the company on 27 January 2016 without an amount; the USD 50 million value was first disclosed at the Indiana announcement on 21 June 2016. Co-investors are all Japanese (Matsubishi Metal, Nippon Steel & Sumikin Steel Processing, Miyazaki Seiko, Sanyu, Toyota Tsusho, Nippon Steel & Sumikin Bussan, Metal One, Sumitomo Corporation), so the Japanese share is 100 percent. Exactly at the USD 50 million threshold.",
-   "notes_ja": "2016年1月27日に新日鐵住金が金額非開示で設立を発表し、5,000万ドルの投資額は同年6月21日のインディアナ州発表で初めて開示。共同出資者（松菱金属工業、日鉄住金スチール加工、宮崎精鋼、三友、豊田通商、日鉄住金物産、メタルワン、住友商事）はすべて日本企業で、日本側比率は100%。基準額ちょうど。"
+   "notes": "Nippon Steel announced the company on 27 January 2016 without an amount; the USD 50 million value was first disclosed at the Indiana announcement on 21 June 2016. Co-investors are all Japanese (Matsubishi Metal, Nippon Steel & Sumikin Steel Processing, Miyazaki Seiko, Sanyu, Toyota Tsusho, Nippon Steel & Sumikin Bussan, Metal One, Sumitomo Corporation), so the Japanese share is 100 percent. Exactly at the USD 50 million threshold. The value is the announced budget for this project.",
+   "notes_ja": "2016年1月27日に新日鐵住金が金額非開示で設立を発表し、5,000万ドルの投資額は同年6月21日のインディアナ州発表で初めて開示。共同出資者（松菱金属工業、日鉄住金スチール加工、宮崎精鋼、三友、豊田通商、日鉄住金物産、メタルワン、住友商事）はすべて日本企業で、日本側比率は100%。基準額ちょうど。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1598,8 +1689,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Ribbon cutting on 16 July 2020. MonoSol is a wholly owned Kuraray subsidiary.",
-   "notes_ja": "2020年7月16日に開所式。モノソルはクラレの完全子会社。"
+   "notes": "Ribbon cutting on 16 July 2020. MonoSol is a wholly owned Kuraray subsidiary. The value is the announced budget for this project.",
+   "notes_ja": "2020年7月16日に開所式。モノソルはクラレの完全子会社。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1690,8 +1781,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Announced at the 29 May 2024 groundbreaking as a nearly USD 100 million plant on the Columbus campus; it opened on 5 August 2026. Jobs were 85 in 2024 and more than 140 at the opening. Toyota Material Handling North America belongs to Toyota Industries.",
-   "notes_ja": "2024年5月29日の起工時に約1億ドルの工場として発表され、2026年8月5日に開所。雇用は2024年時点で85人、開所時に140人超。トヨタ・マテリアル・ハンドリング・ノースアメリカは豊田自動織機グループ。"
+   "notes": "Announced at the 29 May 2024 groundbreaking as a nearly USD 100 million plant on the Columbus campus; it opened on 5 August 2026. Jobs were 85 in 2024 and more than 140 at the opening. Toyota Material Handling North America belongs to Toyota Industries. The value is the announced budget for this project.",
+   "notes_ja": "2024年5月29日の起工時に約1億ドルの工場として発表され、2026年8月5日に開所。雇用は2024年時点で85人、開所時に140人超。トヨタ・マテリアル・ハンドリング・ノースアメリカは豊田自動織機グループ。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,

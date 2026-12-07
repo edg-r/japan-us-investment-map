@@ -55,6 +55,9 @@
     if (r.status === "canceled") return t("reasonCanceled");
     if (r.status === "withdrawn") return t("reasonWithdrawn");
     if (r.superseded_by) return t("reasonSuperseded");
+    if (r.not_counted === "single independent source") return t("reasonSingleSource");
+    if (r.not_counted === "independence review pending") return t("reasonEvidencePending");
+    if (r.not_counted === "voting power under 10% or unverified") return t("reasonVoting");
     if (r.confidence === "low") return t("reasonLow");
     return t("notInTotal");
   }
@@ -64,6 +67,7 @@
     const out = [{ text: statusLabel(r), cls: "status stage-" + model.stageOf(r) }];
     out.push({ text: basisLabel(r), cls: "basis" });
     out.push({ text: kindLabel(r), cls: r.alloc === "target_hq" ? "kind hq" : "kind" });
+    if (r.fullValue != null) out.push({ text: t("revisionAmount", { amount: money(r.fullValue) }) });
     if (r.year) out.push({ text: t("chipYear", { year: r.year }) });
     if (r.jp_share != null) {
       out.push({ text: r.jp_value != null && r.jp_share < 100

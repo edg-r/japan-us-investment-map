@@ -225,15 +225,15 @@
    "project_ja": "Protective Life Corporationの買収",
    "sector_naics2": "52",
    "record_kind": "acquisition",
-   "value_usd_m": 5708,
+   "value_usd_m": 5554,
    "value_basis": "transaction_equity",
-   "value_qualifier": "about",
+   "value_qualifier": "exact",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
    "jp_share_pct": 100,
-   "jp_value_usd_m": 5708,
+   "jp_value_usd_m": 5554,
    "announce_date": "2014-06-03",
    "date_precision": "day",
    "status": "closed_deal",
@@ -251,7 +251,6 @@
      "date": "2014-06-03",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "location",
       "parent"
@@ -265,7 +264,6 @@
      "date": "2014-06-04",
      "type": "primary",
      "supports": [
-      "value",
       "location",
       "parent"
      ],
@@ -291,7 +289,6 @@
      "date": "2015-02-13",
      "type": "primary",
      "supports": [
-      "value",
       "status",
       "parent"
      ],
@@ -307,17 +304,38 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.dai-ichi-life.co.jp/english/investor/financial/results/2014/pdf/index_014.pdf#page=10",
+     "title": "Dai-ichi Life 2014 fiscal-year third-quarter financial results",
+     "publisher": "Dai-ichi Life Insurance",
+     "date": "2015-02-13",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "jp_share",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "jp_share",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "The U.S. announcement was June 3 and the Japanese announcement was June 4. The announced cash consideration was $5.708 billion. Dai-ichi reported a $5.554 billion acquisition price at closing.",
-   "notes_ja": "米国での発表日は6月3日、日本での発表日は6月4日。発表時の現金対価は57億800万ドル。第一生命は買収完了時の取得価額を55億5,400万ドルと報告。",
+   "notes": "The U.S. announcement was June 3 and the Japanese announcement was June 4. The announced cash consideration was $5.708 billion. Dai-ichi reported a $5.554 billion acquisition price at closing. The ledger uses the closing price reported in Dai-ichi’s results. Protective’s announcement described the earlier estimate. An independent source for the same closing price was not located.",
+   "notes_ja": "米国での発表日は6月3日、日本での発表日は6月4日。発表時の現金対価は57億800万ドル。第一生命は買収完了時の取得価額を55億5,400万ドルと報告。台帳は第一生命の決算資料に記載された取得完了時の価格を採用した。プロテクティブの発表は当初の見積額を示しており、同じ完了時価格を裏付ける独立資料は確認できなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Added source evidence for status, location, parent. Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-murata-peregrine-2014",
@@ -409,14 +427,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The joint announcement values the shares Murata did not already own at $465 million. The $471 million headline includes Murata’s existing shares. Murata paid the entire incremental consideration and owned 100% of Peregrine after closing. The independent closing coverage reports the headline value. The recorded value rests on one source (Murata and Peregrine, 2014-08-22); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "共同発表によると、村田製作所の既保有分を除く株式の取得対価は4億6,500万ドル。公表総額4億7,100万ドルには既保有株式も含まれる。今回の取得対価は全額を村田製作所が負担し、買収後の持分は100％となった。第三者の買収完了報道は公表総額を伝えている。計上額の根拠は1件の資料（Murata and Peregrine、2014年8月22日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "The joint announcement values the shares Murata did not already own at $465 million. The $471 million headline includes Murata’s existing shares. Murata paid the entire incremental consideration and owned 100% of Peregrine after closing. The independent closing coverage reports the headline value. The recorded value rests on one source (Murata and Peregrine, 2014-08-22); a second search for an independent source giving the same value found none.",
+   "notes_ja": "共同発表によると、村田製作所の既保有分を除く株式の取得対価は4億6,500万ドル。公表総額4億7,100万ドルには既保有株式も含まれる。今回の取得対価は全額を村田製作所が負担し、買収後の持分は100％となった。第三者の買収完了報道は公表総額を伝えている。計上額の根拠は1件の資料（Murata and Peregrine、2014年8月22日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Added source evidence for value, date, location, parent. Recorded the Japanese share of the incremental price and distinguished resulting ownership. Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-rakuten-ebates-2014",
@@ -967,7 +986,7 @@
    "project_en": "Sony Music purchase of the remaining 49% of The Orchard",
    "project_ja": "The Orchardの残存持分49％取得",
    "sector_naics2": "51",
-   "record_kind": "minority_stake",
+   "record_kind": "acquisition",
    "value_usd_m": 200,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
@@ -1051,6 +1070,26 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sony.net/SonyInfo/IR/library/FY2016_20F_PDF.pdf#page=195",
+     "title": "Sony Annual Report on Form 20-F, acquisition of The Orchard",
+     "publisher": "Sony",
+     "date": "2017",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
@@ -1061,7 +1100,8 @@
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "oh-rakuten-overdrive-2015",
@@ -1357,7 +1397,13 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.tokiomarinehd.com/newsroom/release/20151028.html",
@@ -1383,11 +1429,32 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.tokiomarinehd.com/en/ir/event/presentation/2015/h10q7e00000027ug-att/20150610_Tokio_Marine_Holdings.pdf#page=2",
+     "title": "Notice Regarding Acquisition of HCC Insurance Holdings, Inc.",
+     "publisher": "Tokio Marine Holdings",
+     "date": "2015-06-10",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "jp_share"
+     ],
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent",
+      "jp_share"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "HCC's principal executive offices were in Houston. Delaware was its legal domicile.",
-   "notes_ja": "HCCの主たる事業所はヒューストン。法人登記地はデラウェア州。",
+   "notes": "HCC reported approximately USD 7.5 billion at closing, matching Tokio Marine’s separately issued purchase-price disclosure. The amount excludes advisory fees. HCC’s principal executive offices were in Houston. Delaware was its legal domicile.",
+   "notes_ja": "HCCが公表した取得完了時の対価は約75億米ドルで、東京海上が別途開示した取得価格と一致する。助言手数料は含まない。HCCの主たる経営拠点はヒューストン、法人登記地はデラウェア州だった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -1900,14 +1967,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The first signed amendment raised consideration to $15.50 per share. The December 24 amendment superseded it. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. Reuters corroborates the $15.50 per-share price. The aggregate is an estimate. The recorded value rests on one source (Bridgestone, 2015-12); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "最初の契約改定で取得対価を1株15.50ドルに引き上げ。12月24日の改定により更新。ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。ロイターは1株当たり15.50ドルと報道しており、総額は概算である。計上額の根拠は1件の資料（Bridgestone、2015年12月）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "The first signed amendment raised consideration to $15.50 per share. The December 24 amendment superseded it. Bridgestone ended discussions on December 29. Pep Boys formally terminated the merger agreement on December 30. Reuters corroborates the $15.50 per-share price. The aggregate is an estimate. The recorded value rests on one source (Bridgestone, 2015-12); a second search for an independent source giving the same value found none.",
+   "notes_ja": "最初の契約改定で取得対価を1株15.50ドルに引き上げ。12月24日の改定により更新。ブリヂストンは12月29日に協議を打ち切り、ペップ・ボーイズは12月30日に合併契約を正式に解除した。ロイターは1株当たり15.50ドルと報道しており、総額は概算である。計上額の根拠は1件の資料（Bridgestone、2015年12月）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
     "changes": "Distinguished December 29 withdrawal from December 30 formal termination. Added source evidence for date, parent. Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content. Reuters corroborates the $15.50 per-share price. The aggregate is an estimate."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "mo-nomura-americancentury-2015",
@@ -1985,17 +2053,37 @@
       "location"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/872825/000168035917000174/amercentexemptapp04282017.htm",
+     "title": "American Century application for exemption, describing Nomura voting rights",
+     "publisher": "American Century",
+     "date": "2017-04-28",
+     "type": "primary",
+     "supports": [
+      "voting_power",
+      "jp_share",
+      "parent"
+     ],
+     "independent_supports": [
+      "voting_power",
+      "jp_share",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing. Ownership of the target: this event bought 10.1% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
-   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。対象会社の持分：本件で対象会社の10.1％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
+   "notes": "The shares represent a 41% economic interest and 10.1% voting rights. The initial agreement was approximately $1 billion. CIBC reported $1.045 billion in proceeds at closing. Ownership of the target: this event bought 10.1% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%. The SEC application verifies the 10.1% voting power. The closing proceeds are supported by the seller’s report.",
+   "notes_ja": "取得した株式は経済的持分の41％、議決権の10.1％。発表時の対価は約10億ドル。売り手のCIBCは完了時の受取額を10億4,500万ドルと報告。対象会社の持分：本件で対象会社の10.1％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。米証券取引委員会への申請書で10.1％の議決権を確認した。取得完了時の受取額は売り手が開示した。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
-   }
+   },
+   "target_voting_pct": 10.1,
+   "single_source_searched": 1
   },
   {
    "id": "mo-panasonic-hussmann-2015",
@@ -2311,7 +2399,7 @@
    "project_en": "Sony purchase of remaining 50% of Sony/ATV",
    "project_ja": "ソニーATVの残存持分50％取得",
    "sector_naics2": "51",
-   "record_kind": "minority_stake",
+   "record_kind": "acquisition",
    "value_usd_m": 733,
    "value_basis": "transaction_equity",
    "value_qualifier": "about",
@@ -2382,6 +2470,26 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sony.com/en/SonyInfo/IR/library/er/16q4_sony.pdf#page=19",
+     "title": "Sony consolidated fiscal 2016 results",
+     "publisher": "Sony",
+     "date": "2017-04",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
@@ -2392,7 +2500,8 @@
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage. Added September 30 closing date and a working copy of the joint announcement confirming $733 million plus separately committed distributions."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "tx-ntt-dellservices-2016",
@@ -2768,14 +2877,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The announced $2.891 billion equity price differs from $3.7 billion including debt. Komatsu reported $2.820 billion in common-share consideration at closing. Komatsu’s initial release gives the aggregate equity estimate. Joy Global confirms the per-share terms and separately gives the debt-inclusive figure. The recorded value rests on one source (Komatsu, 2016-07-21); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "発表時の株式取得対価は約28億9,100万ドル。債務を含む取引総額は約37億ドル。コマツは買収完了時の普通株式取得対価を約28億2,000万ドルと報告。小松製作所の当初発表に株式取得額の総額見積もりがある。ジョイ・グローバルは1株当たりの価格と、債務を含む取引額を公表した。計上額の根拠は1件の資料（Komatsu、2016年7月21日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "The announced $2.891 billion equity price differs from $3.7 billion including debt. Komatsu reported $2.820 billion in common-share consideration at closing. Komatsu’s initial release gives the aggregate equity estimate. Joy Global confirms the per-share terms and separately gives the debt-inclusive figure. The recorded value rests on one source (Komatsu, 2016-07-21); a second search for an independent source giving the same value found none.",
+   "notes_ja": "発表時の株式取得対価は約28億9,100万ドル。債務を含む取引総額は約37億ドル。コマツは買収完了時の普通株式取得対価を約28億2,000万ドルと報告。小松製作所の当初発表に株式取得額の総額見積もりがある。ジョイ・グローバルは1株当たりの価格と、債務を含む取引額を公表した。計上額の根拠は1件の資料（Komatsu、2016年7月21日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Added source evidence for status, parent, location. Could not independently reopen two sources tagged for the recorded value. Komatsu’s initial release gives the aggregate equity estimate. Joy Global confirms the per-share terms and separately gives the debt-inclusive figure."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "md-dentsu-merkle-2016",
@@ -3481,14 +3591,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "The tender filing estimates $4.899 billion for common shares and equity awards, using the announced $24 cash offer and January 13 share and award counts. The $5.4 billion funding figure includes convertible-note obligations. The parties announced the deal publicly January 9 and reported closing February 16. The tender fee table is the only source used for the fully diluted equity estimate. The recorded value rests on one source (Takeda, 2017-01-19); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "公開買付届出書は、公表価格の1株24ドルと1月13日時点の株式・株式報酬の数量を基に、株式等取得額を約48億9,900万ドルと見積もった。54億ドルの必要資金には転換社債に係る支払いが含まれる。両社は1月9日に買収を発表し、2月16日に完了した。希薄化後の株式取得額は公開買付手数料の算定表に基づく。計上額の根拠は1件の資料（Takeda、2017年1月19日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "The tender filing estimates $4.899 billion for common shares and equity awards, using the announced $24 cash offer and January 13 share and award counts. The $5.4 billion funding figure includes convertible-note obligations. The parties announced the deal publicly January 9 and reported closing February 16. The tender fee table is the only source used for the fully diluted equity estimate. The recorded value rests on one source (Takeda, 2017-01-19); a second search for an independent source giving the same value found none.",
+   "notes_ja": "公開買付届出書は、公表価格の1株24ドルと1月13日時点の株式・株式報酬の数量を基に、株式等取得額を約48億9,900万ドルと見積もった。54億ドルの必要資金には転換社債に係る支払いが含まれる。両社は1月9日に買収を発表し、2月16日に完了した。希薄化後の株式取得額は公開買付手数料の算定表に基づく。計上額の根拠は1件の資料（Takeda、2017年1月19日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Added source evidence for date, location, parent. Added source evidence for value, location, parent. Added source evidence for status, parent, location. Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. The tender fee table is the only source used for the fully diluted equity estimate."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "in-toyotaindustries-bastian-2017",
@@ -3894,23 +4005,23 @@
    "target": "Sunoco LP retail business (selected stores)",
    "partners": null,
    "state_code": "TX",
-   "city": "Dallas",
-   "lat": 32.7767,
-   "lon": -96.797,
-   "geo_precision": "city",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "geo_precision": "state",
    "project_en": "Sunoco LP retail business (selected stores) acquisition",
    "project_ja": "スノコの燃料小売事業の一部取得",
    "sector_naics2": "44",
    "record_kind": "acquisition",
-   "value_usd_m": 3300,
+   "value_usd_m": 3114,
    "value_basis": "transaction_enterprise",
-   "value_qualifier": "about",
+   "value_qualifier": "exact",
    "orig_currency": null,
    "orig_value_m": null,
    "fx_rate": null,
    "fx_date": null,
-   "jp_share_pct": null,
-   "jp_value_usd_m": null,
+   "jp_share_pct": 100,
+   "jp_value_usd_m": 3114,
    "announce_date": "2017-04-06",
    "date_precision": "day",
    "status": "closed_deal",
@@ -3928,7 +4039,6 @@
      "date": "2017-04-06",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "parent"
      ],
@@ -3941,11 +4051,14 @@
      "date": "2017-04-06",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "parent"
+     ]
     },
     {
      "url": "https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/20180124_01_en.pdf",
@@ -3978,7 +4091,6 @@
      "date": "2018-01-29",
      "type": "primary",
      "supports": [
-      "value",
       "date",
       "parent"
      ],
@@ -3991,21 +4103,85 @@
      "date": "2018-01",
      "type": "primary",
      "supports": [
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.ftc.gov/system/files/documents/commission_decision_volumes/volume-165/ftc_volume_decision_165_jan_-_jun_2018pages_253-497.pdf#page=206",
+     "title": "Seven & i Holdings, final Decision and Order",
+     "publisher": "Federal Trade Commission",
+     "date": "2018",
+     "type": "primary",
+     "supports": [
       "location",
+      "parent"
+     ],
+     "independent_supports": [
+      "location",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.7andi.com/library/en/corporateprofile_2024/assets/pdf/corporateProfile_2024-2025.pdf#page=5",
+     "title": "Corporate Profile 2024–2025",
+     "publisher": "Seven & i Holdings",
+     "date": "2024",
+     "type": "primary",
+     "supports": [
+      "parent",
+      "jp_share"
+     ],
+     "independent_supports": [
+      "parent",
+      "jp_share"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.7andi.com/library/dbps_data/_template_/_res/en/ir/library/ks/pdf/2018_0219kse_01.pdf#page=16",
+     "title": "Acquisition of Part of the Business from Sunoco LP: Overview of the Transaction",
+     "publisher": "Seven & i Holdings",
+     "date": "2018-02-19",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "parent"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1552275/000155227518000013/sun-12312017x10k.htm",
+     "title": "Sunoco LP 2017 Form 10-K",
+     "publisher": "Sunoco LP",
+     "date": "2018-02-23",
+     "type": "primary",
+     "supports": [
+      "status",
+      "parent"
+     ],
+     "independent_supports": [
+      "status",
       "parent"
      ],
      "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "The initial $3.3 billion asset purchase covered 1,108 stores. The modified transaction closed on 1,030 stores for a buyer-reported $3.114 billion. The buyer also entered a separate long-term fuel supply agreement. Allocation uses the seller's Dallas headquarters for the multistate business unit.",
-   "notes_ja": "当初発表の資産取得額は33億ドル、対象は1,108店舗。条件変更後、買い手は1,030店舗を31億1,400万ドルで取得したと報告。別途、長期の燃料供給契約を締結。複数州にまたがる事業のため、売り手の本社所在地であるダラスに配分。",
+   "notes": "Seven & i reported a USD 3.114 billion price for 1,030 stores at closing, down from USD 3.305 billion for 1,108 stores at announcement. Sunoco reported approximately USD 3.2 billion. The multi-state carve-out had no verified standalone headquarters. Texas is retained as a state-level proxy because the Federal Trade Commission identifies Dallas as the headquarters of Stripes LLC, one of the acquired retail operations. No city is assigned.",
+   "notes_ja": "セブン＆アイによると、当初は1,108店舗を33億500万米ドルで取得する計画だったが、最終的に1,030店舗を31億1,400万米ドルで取得した。スノコの公表額は約32億米ドル。複数州にまたがる取得事業全体の独立した本社は確認できなかった。米連邦取引委員会が取得事業の一つであるストライプスの本社をダラスとしているため、州単位ではテキサス州を用い、都市は特定しない。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Translated the acquired business unit name. Seller and regulator substantiate the cash price and date. The seller’s release dates from Dallas, but the carved-out unit had no separately verified headquarters address. The regulator directly confirms Dallas as the seller headquarters used for the acquired portfolio."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "il-hitachi-sullair-2017",

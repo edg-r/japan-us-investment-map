@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://edg-r.github.io/japan-us-investment-map/source/schema.json",
-  "title": "Japanese investment in U.S. states: one investment event (version 2)",
-  "description": "One record per data/METHODOLOGY.md section 4. scripts/build_data.py validates every research record against this schema, then applies the cross-record rules of sections 3, 6 and 7 (two independent publishers, one primary source, threshold flag, supersedes targets, counted-in-total logic).",
+  "title": "Japanese investment in U.S. states: one investment event (version 3)",
+  "description": "One investment event. The build checks the evidence, allocates values by year, and derives confidence and counted status.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -356,7 +356,7 @@
     },
     "sources": {
       "type": "array",
-      "minItems": 2,
+      "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -405,7 +405,10 @@
                 "date",
                 "location",
                 "parent",
-                "status"
+                "status",
+                "voting_power",
+                "jp_share",
+                "fx_rate"
               ]
             }
           },
@@ -426,6 +429,24 @@
               "ja",
               null
             ]
+          },
+          "independent_supports": {
+            "description": "Fields independently established by this publisher. Add only after directly checking the document and its provenance.",
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "value",
+                "date",
+                "location",
+                "parent",
+                "status",
+                "voting_power",
+                "jp_share",
+                "fx_rate"
+              ]
+            }
           }
         }
       }
@@ -473,6 +494,31 @@
         "audited_by",
         "date",
         "result"
+      ]
+    },
+    "target_voting_pct": {
+      "description": "Percentage of total target voting power obtained or held as a result of the event, verified by a source.",
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "fund_investment": {
+      "description": "1 for an investment by a fund, which requires verification of target voting power.",
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "single_source_searched": {
+      "description": "1 when a documented search found only one independent source for the selected value.",
+      "type": "integer",
+      "enum": [
+        0,
+        1
       ]
     }
   }

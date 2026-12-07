@@ -79,8 +79,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Toyota announced USD 100 million and 300 jobs to add Highlander assembly to the East Plant by summer 2016, bringing the plant total to USD 4 billion. The state incentive contract records the same USD 100 million and 300 jobs. Status \"operating\" rests on the release's 2016 target and later Toyota statements that both Princeton plants build the Highlander line; no dated completion notice was found.",
-   "notes_ja": "トヨタは2016年夏までに東棟にハイランダー組立を追加し、1億ドルを投じて300人を雇用すると発表（同工場の累計投資は40億ドル）。州のインセンティブ契約記録も同額・同雇用数。稼働は発表の2016年目標とその後の生産実績に基づくもので、完了を示す日付入り資料は未確認。"
+   "notes": "Toyota announced USD 100 million and 300 jobs to add Highlander assembly to the East Plant by summer 2016, bringing the plant total to USD 4 billion. The state incentive contract records the same USD 100 million and 300 jobs. Status \"operating\" rests on the release's 2016 target and later Toyota statements that both Princeton plants build the Highlander line; no dated completion notice was found. The value is the announced budget for this project.",
+   "notes_ja": "トヨタは2016年夏までに東棟にハイランダー組立を追加し、1億ドルを投じて300人を雇用すると発表（同工場の累計投資は40億ドル）。州のインセンティブ契約記録も同額・同雇用数。稼働は発表の2016年目標とその後の生産実績に基づくもので、完了を示す日付入り資料は未確認。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -250,8 +250,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Chiyoda USA (owned by Chiyoda Manufacturing of Ota, Gunma) announced a 90,000-square-foot paint-line building and equipment for Subaru work, with up to 300 jobs by 2017. The announcement gave no amount; the USD 56.1 million value comes only from the IEDC incentive contracts (SEF and EDGE), so confidence is medium. Status: later Banner-Graphic coverage of further Chiyoda abatements implies the building operates, but no dated opening was opened; status_date is the construction start reported in June 2015. parent_ja is the Ota company name on cydnet.com; that site does not itself list the U.S. subsidiary.",
-   "notes_ja": "群馬県太田市の千代田工業が所有するChiyoda USAが、スバル向けに9万平方フィートの塗装ライン棟と設備を整備し、2017年までに最大300人を雇用すると発表。発表に金額はなく、5,610万ドルは州経済開発公社のインセンティブ契約記録のみによるため信頼度は中。稼働開始日は未確認。親会社名は同社サイトによるが、同サイトに米国子会社の記載はない。"
+   "notes": "Chiyoda USA (owned by Chiyoda Manufacturing of Ota, Gunma) announced a 90,000-square-foot paint-line building and equipment for Subaru work, with up to 300 jobs by 2017. The announcement gave no amount; the USD 56.1 million value comes only from the IEDC incentive contracts (SEF and EDGE), so confidence is medium. Status: later Banner-Graphic coverage of further Chiyoda abatements implies the building operates, but no dated opening was opened; status_date is the construction start reported in June 2015. parent_ja is the Ota company name on cydnet.com; that site does not itself list the U.S. subsidiary. The value is the announced budget for this project.",
+   "notes_ja": "群馬県太田市の千代田工業が所有するChiyoda USAが、スバル向けに9万平方フィートの塗装ライン棟と設備を整備し、2017年までに最大300人を雇用すると発表。発表に金額はなく、5,610万ドルは州経済開発公社のインセンティブ契約記録のみによるため信頼度は中。稼働開始日は未確認。親会社名は同社サイトによるが、同サイトに米国子会社の記載はない。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -339,8 +339,8 @@
      "archived_url": null
     }
    ],
-   "notes": "SMC Corporation of America, a subsidiary of SMC Corporation of Japan, estimated USD 67.8 million (about USD 50 million building, USD 18 million equipment) for a 1.0 million square-foot warehouse, with 92 jobs over five years. The IEDC contract records USD 61.0 million and 250 jobs over a longer horizon. Inside Indiana Business (6 December 2022) reported that SMC spent nearly USD 50 million on the building, which opened in May 2019, plus USD 18 million of equipment.",
-   "notes_ja": "SMC株式会社の米国子会社が、100万平方フィートの倉庫新設に約6,780万ドル（建物約5,000万ドル、設備約1,800万ドル）を投じ、5年で92人を雇用すると発表。州の契約記録は6,100万ドル・250人。2022年12月の報道によれば、建物（約5,000万ドル）は2019年5月に開設し、設備に1,800万ドルを投じた。"
+   "notes": "SMC Corporation of America, a subsidiary of SMC Corporation of Japan, estimated USD 67.8 million (about USD 50 million building, USD 18 million equipment) for a 1.0 million square-foot warehouse, with 92 jobs over five years. The IEDC contract records USD 61.0 million and 250 jobs over a longer horizon. Inside Indiana Business (6 December 2022) reported that SMC spent nearly USD 50 million on the building, which opened in May 2019, plus USD 18 million of equipment. The value is the announced budget for this project.",
+   "notes_ja": "SMC株式会社の米国子会社が、100万平方フィートの倉庫新設に約6,780万ドル（建物約5,000万ドル、設備約1,800万ドル）を投じ、5年で92人を雇用すると発表。州の契約記録は6,100万ドル・250人。2022年12月の報道によれば、建物（約5,000万ドル）は2019年5月に開設し、設備に1,800万ドルを投じた。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -417,8 +417,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Teijin Automotive Technologies (formerly Continental Structural Plastics, wholly owned by Teijin) broke ground on a 164,400-square-foot top-coat and assembly building across Highway 9 from its existing plant, investing more than USD 100 million including land, building and equipment. Inside Indiana Business reported USD 110 million and up to 225 jobs; the IEDC contract lists USD 94.0 million and 244 jobs. The company announced the opening in May 2024 (Ford Bronco painted roof program).",
-   "notes_ja": "帝人の完全子会社Teijin Automotive Technologies（旧CSP）が、既存工場の向かいに16万4,400平方フィートの上塗り・組立棟を着工。土地・建物・設備を含め1億ドル超を投資。地元報道は1億1,000万ドル・最大225人、州契約記録は9,400万ドル・244人。2024年5月に開所を発表。"
+   "notes": "Teijin Automotive Technologies (formerly Continental Structural Plastics, wholly owned by Teijin) broke ground on a 164,400-square-foot top-coat and assembly building across Highway 9 from its existing plant, investing more than USD 100 million including land, building and equipment. Inside Indiana Business reported USD 110 million and up to 225 jobs; the IEDC contract lists USD 94.0 million and 244 jobs. The company announced the opening in May 2024 (Ford Bronco painted roof program). The value is the announced budget for this project.",
+   "notes_ja": "帝人の完全子会社Teijin Automotive Technologies（旧CSP）が、既存工場の向かいに16万4,400平方フィートの上塗り・組立棟を着工。土地・建物・設備を含め1億ドル超を投資。地元報道は1億1,000万ドル・最大225人、州契約記録は9,400万ドル・244人。2024年5月に開所を発表。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -721,8 +721,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Lafayette approved abatements on USD 5 million of real property and USD 59.56 million of personal property (together USD 64.56 million) for a strong-hybrid Forester line with 100 new jobs; the IEDC contract records the same USD 64.56 million and 100 jobs. The company filing with the Redevelopment Commission in May 2024 came first; the council approval report (4 June 2024) is the earliest dated source opened. Subaru began Forester Hybrid production on 3 February 2026.",
-   "notes_ja": "ラファイエット市は、フォレスター・ストロングハイブリッド生産ライン（新規100人）のため、不動産500万ドル・動産5,956万ドル（計6,456万ドル）の税減免を承認。州契約記録も同額・100人。2026年2月3日にハイブリッド生産を開始。"
+   "notes": "Lafayette approved abatements on USD 5 million of real property and USD 59.56 million of personal property (together USD 64.56 million) for a strong-hybrid Forester line with 100 new jobs; the IEDC contract records the same USD 64.56 million and 100 jobs. The company filing with the Redevelopment Commission in May 2024 came first; the council approval report (4 June 2024) is the earliest dated source opened. Subaru began Forester Hybrid production on 3 February 2026. The value is the announced budget for this project.",
+   "notes_ja": "ラファイエット市は、フォレスター・ストロングハイブリッド生産ライン（新規100人）のため、不動産500万ドル・動産5,956万ドル（計6,456万ドル）の税減免を承認。州契約記録も同額・100人。2026年2月3日にハイブリッド生産を開始。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -956,8 +956,8 @@
      "archived_url": null
     }
    ],
-   "notes": "CMWA, a joint venture of Central Motor Wheel Co. (Chuo Seiki) and Toyota Tsusho (both Japanese, so the Japanese share is 100%), enlarged a late-2015 USD 45.5 million, 85-job project (below threshold, not in the ledger) to USD 111.9 million and 145 jobs, adding 270,000 square feet. The 275,000-square-foot PROACE plant opened in October 2021. The USD 111.9 million includes the earlier USD 45.5 million.",
-   "notes_ja": "中央精機と豊田通商の合弁CMWA（日本側100%）が、2015年末発表の4,550万ドル・85人の計画（閾値未満）を1億1,190万ドル・145人に拡大し、27万平方フィートを増設。PROACE工場は2021年10月に生産開始。1億1,190万ドルには当初の4,550万ドルを含む。"
+   "notes": "CMWA, a joint venture of Central Motor Wheel Co. (Chuo Seiki) and Toyota Tsusho (both Japanese, so the Japanese share is 100%), enlarged a late-2015 USD 45.5 million, 85-job project (below threshold, not in the ledger) to USD 111.9 million and 145 jobs, adding 270,000 square feet. The 275,000-square-foot PROACE plant opened in October 2021. The USD 111.9 million includes the earlier USD 45.5 million. The value is the announced budget for this project.",
+   "notes_ja": "中央精機と豊田通商の合弁CMWA（日本側100%）が、2015年末発表の4,550万ドル・85人の計画（閾値未満）を1億1,190万ドル・145人に拡大し、27万平方フィートを増設。PROACE工場は2021年10月に生産開始。1億1,190万ドルには当初の4,550万ドルを含む。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1112,8 +1112,8 @@
      "archived_url": null
     }
    ],
-   "notes": "A new Hitachi subsidiary, set up in March 2020 and part of Hitachi Astemo from January 2021 (Hitachi about two-thirds, Honda one-third), announced a 200-job EV motor operation supplying Honda in part of the Hitachi Berea plant. The release gives no amount; USD 94.8 million (162 jobs, dated 2020/06) comes only from the state project database, so confidence is medium. The July 2023 USD 153 million expansion (g2 record ky-astemo-berea-2023) describes this operation as producing, so status is operating. This is a separate, earlier event from the 2023 and 2026 Berea records.",
-   "notes_ja": "2020年3月設立の日立の新子会社（2021年1月から日立Astemo傘下、日立約3分の2・ホンダ約3分の1）が、ベリア工場の一部でホンダ向けEVモーターを生産する200人規模の拠点を発表。発表に金額はなく、9,480万ドルは州のプロジェクトデータベースのみによるため信頼度は中。2023年の拡張発表で稼働が確認できる。"
+   "notes": "A new Hitachi subsidiary, set up in March 2020 and part of Hitachi Astemo from January 2021 (Hitachi about two-thirds, Honda one-third), announced a 200-job EV motor operation supplying Honda in part of the Hitachi Berea plant. The release gives no amount; USD 94.8 million (162 jobs, dated 2020/06) comes only from the state project database, so confidence is medium. The July 2023 USD 153 million expansion (g2 record ky-astemo-berea-2023) describes this operation as producing, so status is operating. This is a separate, earlier event from the 2023 and 2026 Berea records. The value is the announced budget for this project.",
+   "notes_ja": "2020年3月設立の日立の新子会社（2021年1月から日立Astemo傘下、日立約3分の2・ホンダ約3分の1）が、ベリア工場の一部でホンダ向けEVモーターを生産する200人規模の拠点を発表。発表に金額はなく、9,480万ドルは州のプロジェクトデータベースのみによるため信頼度は中。2023年の拡張発表で稼働が確認できる。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1204,8 +1204,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Topre disclosed on 15 March 2017 that wholly owned Topre America would build a new Springfield plant (about 15,000 square metres on 109,000 square metres of land, large presses) for about JPY 6 billion, start-up October 2018. Converted at the H.10 rate of 114.66 yen per dollar, that is about USD 52.3 million; U.S. reports gave USD 55 million or USD 60 million, and 85 jobs. The plan grew from a USD 10 million, 20-job plant decided in late 2016. JobsOhio says the 174,000-square-foot plant opened in November 2017. The same disclosure added about JPY 4 billion at Smyrna, Tennessee (below threshold; c1 exclusion).",
-   "notes_ja": "東プレは2017年3月15日、完全子会社Topre Americaがスプリングフィールドに新工場（建屋約1万5,000㎡、土地約10万9,000㎡、大型プレス機）を約60億円で設立し、2018年10月に稼働すると開示。H.10レート（1ドル＝114.66円）で約5,230万ドル。米国報道では5,500万～6,000万ドル、雇用85人。JobsOhioによれば17万4,000平方フィートの工場は2017年11月に開所。"
+   "notes": "Topre disclosed on 15 March 2017 that wholly owned Topre America would build a new Springfield plant (about 15,000 square metres on 109,000 square metres of land, large presses) for about JPY 6 billion, start-up October 2018. Converted at the H.10 rate of 114.66 yen per dollar, that is about USD 52.3 million; U.S. reports gave USD 55 million or USD 60 million, and 85 jobs. The plan grew from a USD 10 million, 20-job plant decided in late 2016. JobsOhio says the 174,000-square-foot plant opened in November 2017. The same disclosure added about JPY 4 billion at Smyrna, Tennessee (below threshold; c1 exclusion). The value is the announced budget for this project.",
+   "notes_ja": "東プレは2017年3月15日、完全子会社Topre Americaがスプリングフィールドに新工場（建屋約1万5,000㎡、土地約10万9,000㎡、大型プレス機）を約60億円で設立し、2018年10月に稼働すると開示。H.10レート（1ドル＝114.66円）で約5,230万ドル。米国報道では5,500万～6,000万ドル、雇用85人。JobsOhioによれば17万4,000平方フィートの工場は2017年11月に開所。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,
@@ -1586,8 +1586,8 @@
      "archived_url": null
     }
    ],
-   "notes": "Toyota announced USD 126 million to expand powertrain operations on its Ann Arbor campus and consolidate vehicle development in a new York Township facility, relocating about 85 jobs from California by end-2016. The Michigan Strategic Fund approval (January 2015) cites USD 75.15 million and 85 jobs for the Ann Arbor Charter Township part. Both sites are in Washtenaw County, so one record. Facilities were due to open in late 2016 or early 2017 (groundbreaking 11 June 2015); status \"operating\" rests on that schedule and the later York Township campus records, not on a dated opening notice. Separate from the 2023 York Township battery lab (g3 record MI-toyota-battery-lab-2023).",
-   "notes_ja": "トヨタは、アナーバー拠点のパワートレイン部門拡張とヨーク郡区の新施設への車両開発集約に1億2,600万ドルを投じ、2016年末までにカリフォルニアから約85人を移すと発表。州承認（2015年1月）はアナーバー郡区分を7,515万ドル・85人とする。両拠点ともウォッシュテノー郡のため1件として計上。稼働は2016年末～2017年初の予定に基づく。"
+   "notes": "Toyota announced USD 126 million to expand powertrain operations on its Ann Arbor campus and consolidate vehicle development in a new York Township facility, relocating about 85 jobs from California by end-2016. The Michigan Strategic Fund approval (January 2015) cites USD 75.15 million and 85 jobs for the Ann Arbor Charter Township part. Both sites are in Washtenaw County, so one record. Facilities were due to open in late 2016 or early 2017 (groundbreaking 11 June 2015); status \"operating\" rests on that schedule and the later York Township campus records, not on a dated opening notice. Separate from the 2023 York Township battery lab (g3 record MI-toyota-battery-lab-2023). The value is the announced budget for this project.",
+   "notes_ja": "トヨタは、アナーバー拠点のパワートレイン部門拡張とヨーク郡区の新施設への車両開発集約に1億2,600万ドルを投じ、2016年末までにカリフォルニアから約85人を移すと発表。州承認（2015年1月）はアナーバー郡区分を7,515万ドル・85人とする。両拠点ともウォッシュテノー郡のため1件として計上。稼働は2016年末～2017年初の予定に基づく。記載額は当該事業の公表予算である。"
   },
   {
    "target": null,

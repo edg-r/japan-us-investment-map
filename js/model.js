@@ -82,6 +82,7 @@
   }
   function matches(r, f) {
     if (!passesNonYear(r, f)) return false;
+    if (r.year_allocations) return Object.keys(r.year_allocations).some((year) => year >= f.from && year <= f.to);
     if (r.year == null) return fullYears(f);
     return r.year >= f.from && r.year <= f.to;
   }
@@ -90,8 +91,11 @@
       year: YEAR_MIN + index, total: 0,
     }));
     for (const r of records) {
-      const bucket = r.year == null ? null : totals[r.year - YEAR_MIN];
-      if (bucket && r.counted && passesNonYear(r, f)) bucket.total += r.value;
+      if (!r.counted || !passesNonYear(r, f)) continue;
+      for (const [year, amount] of Object.entries(r.year_allocations || { [r.year]: r.value })) {
+        const bucket = totals[year - YEAR_MIN];
+        if (bucket) bucket.total += amount;
+      }
     }
     return totals;
   }
@@ -105,7 +109,16 @@
 
   function aggregate(f) {
     f = normalizeFilters(f);
-    const list = records.filter((r) => matches(r, f));
+    const list = records.filter((r) => matches(r, f)).map((r) => {
+      if (!r.year_allocations || fullYears(f)) return r;
+      const amount = Object.entries(r.year_allocations)
+        .filter(([year]) => year >= f.from && year <= f.to)
+        .reduce((sum, [, value]) => sum + value, 0);
+      if (Math.abs(amount - r.value) < 1e-7) return r;
+      // Inherit evidence that can be loaded asynchronously after aggregation.
+      return Object.assign(Object.create(r), { value: amount, fullValue: r.value,
+        jp_value: r.jp_share == null ? null : amount * r.jp_share / 100 });
+    });
     const byState = new Map(states.map((s) => [s.code, { code: s.code, name: s.name, records: [], total: null, counted: 0, unpriced: 0 }]));
     const companyMap = new Map();
     let total = 0;
@@ -130,10 +143,13 @@
         ...c.records.flatMap((r) => [r.parent_en, r.parent_ja, r.entity, r.target])].filter(Boolean).join(" "));
     }
     const largest = list.filter((r) => r.counted).sort(byValue)[0] || null;
+    const coverage = raw.mode === "research" ? list.filter((r) => r.counted && !r.below) : list;
     return {
       filters: f, list, byState, companies, total: list.some((r) => r.counted) ? total : null,
       companyByName: companyMap, companyBySlug: new Map(companies.map((c) => [c.slug, c])),
       events: list.length,
+      coverageEvents: coverage.length,
+      coverageStates: new Set(coverage.map((r) => r.state)).size,
       statesWithRecords: [...byState.values()].filter((s) => s.records.length).length,
       statesWithTotal: [...byState.values()].filter((s) => s.total != null).length,
       undatedHidden: fullYears(f) ? 0 : records.filter((r) => r.year == null && passesNonYear(r, f)).length,
@@ -148,6 +164,17 @@
   const domain = { min: Math.min(...stateTotals, Infinity), max: Math.max(...stateTotals, 0) };
   if (!Number.isFinite(domain.min)) { domain.min = 1; domain.max = 10; }
   if (domain.max <= domain.min) domain.max = domain.min * 10;
+
+  function valueSubtotals(list) {
+    let paid = 0;
+    let budget = 0;
+    for (const r of list) {
+      if (!r.counted) continue;
+      if (r.value_class === "announced budget") budget += r.value;
+      if (r.value_class === "paid or reported spent") paid += r.value;
+    }
+    return { paid, budget };
+  }
 
   // Status keys separate facility stages from deal stages.
   function statusKey(r) {
@@ -229,6 +256,6 @@
     YEAR_MIN, YEAR_MAX, DEFAULTS, states, stateByCode, records, all, byId, sectors, sectorsClean,
     domain, baseline, COMPANY_KINDS,
     normalizeFilters, fullYears, activeCount, sameFilters, matches, annualTotals, aggregate, slug, loadDetails,
-    statusKey, stageOf, summarize, sharedQualifier, parseHash, filterHash,
+    statusKey, stageOf, summarize, sharedQualifier, valueSubtotals, parseHash, filterHash,
   };
 })();

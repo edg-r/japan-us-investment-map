@@ -102,8 +102,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Superseded by al-mazda-toyota-huntsville-2311 (August 2020 restatement to $2.311 billion). Not counted in totals. The two Japanese parents fund the joint venture equally.",
-      "notes_ja": "2020年8月の総額23億1,100万ドルへの上方修正（al-mazda-toyota-huntsville-2311）により置き換え済み。合計には含めない。日本の親会社2社が折半出資。",
+      "notes": "Superseded by al-mazda-toyota-huntsville-2311 (August 2020 restatement to $2.311 billion). Not counted in totals. The two Japanese parents fund the joint venture equally. The value is the announced budget for this project.",
+      "notes_ja": "2020年8月の総額23億1,100万ドルへの上方修正（al-mazda-toyota-huntsville-2311）により置き換え済み。合計には含めない。日本の親会社2社が折半出資。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -236,8 +236,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The August 2020 restatement first publicly stated $2.311 billion, which the operator continues to publish. The announcement separately described an $830 million addition and the earlier rounded $1.6 billion commitment. The published restated total is counted once. The two Japanese partners hold the venture equally.",
-      "notes_ja": "2020年8月の改定発表で総額23億1,100万ドルが初めて公表され、運営会社も同額を掲載している。発表は追加投資8億3,000万ドルと、当初の概数16億ドルも別に示した。集計には改定後の公表総額を一度だけ計上する。日本企業2社が折半出資。",
+      "notes": "The August 2020 restatement first publicly stated $2.311 billion, which the operator continues to publish. The announcement separately described an $830 million addition and the earlier rounded $1.6 billion commitment. The published restated total is counted once. The two Japanese partners hold the venture equally. The value is the announced budget for this project.",
+      "notes_ja": "2020年8月の改定発表で総額23億1,100万ドルが初めて公表され、運営会社も同額を掲載している。発表は追加投資8億3,000万ドルと、当初の概数16億ドルも別に示した。集計には改定後の公表総額を一度だけ計上する。日本企業2社が折半出資。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -344,8 +344,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Announced as 'more than $100 million'. Opening coverage in March 2018 reported $110 million; the announced figure is kept.",
-      "notes_ja": "発表時の金額は「1億ドル超」。2018年3月の開所時の報道では1億1,000万ドルとされたが、発表時の金額を採用。",
+      "notes": "Announced as 'more than $100 million'. Opening coverage in March 2018 reported $110 million; the announced figure is kept. The value is the announced budget for this project.",
+      "notes_ja": "発表時の金額は「1億ドル超」。2018年3月の開所時の報道では1億1,000万ドルとされたが、発表時の金額を採用。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -457,8 +457,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "DaikyoNishikawa reported that the Alabama plant began operating in 2021. The parent described the announced value as approximately $110 million.",
-      "notes_ja": "ダイキョーニシカワによると、アラバマ工場は2021年に稼働を開始した。発表時の予定投資額は約1億1,000万ドル。",
+      "notes": "DaikyoNishikawa reported that the Alabama plant began operating in 2021. The parent described the announced value as approximately $110 million. The value is the announced budget for this project.",
+      "notes_ja": "ダイキョーニシカワによると、アラバマ工場は2021年に稼働を開始した。発表時の予定投資額は約1億1,000万ドル。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -554,8 +554,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Toyotetsu owns 34%. Keylex Y-tec International, a joint venture of the two other Japanese partners, owns 66%. The facility was in operation by 2022, when it received a state manufacturing award.",
-      "notes_ja": "豊田鉄工が34％、キーレックスとワイテックの合弁会社であるキーレックス・ワイテック・インターナショナルが66％を保有する。2022年に州の製造業賞を受賞した時点で工場は操業していた。",
+      "notes": "Toyotetsu owns 34%. Keylex Y-tec International, a joint venture of the two other Japanese partners, owns 66%. The facility was in operation by 2022, when it received a state manufacturing award. The value is the announced budget for this project.",
+      "notes_ja": "豊田鉄工が34％、キーレックスとワイテックの合弁会社であるキーレックス・ワイテック・インターナショナルが66％を保有する。2022年に州の製造業賞を受賞した時点で工場は操業していた。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -792,8 +792,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Toyota Boshoku America held 50% and AKI USA, the U.S. joint venture of Japan’s Delta Kogyo and Toyo Seat, held 50%. Business Alabama reports the Athens plant was producing Corolla Cross seat components by February 2022. Alabama announced more than $50 million. The joint facility held its grand opening in September 2022. Alabama’s subsequent investment report listed $55 million.",
-      "notes_ja": "トヨタ紡織アメリカが50%、デルタ工業と東洋シートの米国合弁会社AKI USAが50%を出資。Business Alabamaによると、2022年2月までにアセンズ工場でカローラ クロス向けシート部品を生産していた。州発表の投資額は5,000万ドル超。共同施設は2022年9月に開所式を開いた。州が後に公表した投資報告書では5,500万ドル。",
+      "notes": "Toyota Boshoku America held 50% and AKI USA, the U.S. joint venture of Japan’s Delta Kogyo and Toyo Seat, held 50%. Business Alabama reports the Athens plant was producing Corolla Cross seat components by February 2022. Alabama announced more than $50 million. The joint facility held its grand opening in September 2022. Alabama’s subsequent investment report listed $55 million. The value is the announced budget for this project.",
+      "notes_ja": "トヨタ紡織アメリカが50%、デルタ工業と東洋シートの米国合弁会社AKI USAが50%を出資。Business Alabamaによると、2022年2月までにアセンズ工場でカローラ クロス向けシート部品を生産していた。州発表の投資額は5,000万ドル超。共同施設は2022年9月に開所式を開いた。州が後に公表した投資報告書では5,500万ドル。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1097,8 +1097,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Alabama reports that the new four-cylinder engine line opened in September 2018.",
-      "notes_ja": "アラバマ州によると、新しい4気筒エンジンの生産ラインは2018年9月に稼働した。",
+      "notes": "Alabama reports that the new four-cylinder engine line opened in September 2018. The value is the announced budget for this project.",
+      "notes_ja": "アラバマ州によると、新しい4気筒エンジンの生産ラインは2018年9月に稼働した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1206,8 +1206,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Completion of the project was marked in October 2021.",
-      "notes_ja": "2021年10月に事業完了。",
+      "notes": "Completion of the project was marked in October 2021. The value is the announced budget for this project.",
+      "notes_ja": "2021年10月に事業完了。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1301,8 +1301,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Alabama share of a $383 million four-plant Toyota program; the per-state amount is stated in the sources. Production on the new line began in February 2024.",
-      "notes_ja": "トヨタの4工場・総額3億8,300万ドルの計画のうちアラバマ分（州別金額は資料に明記）。新ラインは2024年2月に生産開始。",
+      "notes": "Alabama share of a $383 million four-plant Toyota program; the per-state amount is stated in the sources. Production on the new line began in February 2024. The value is the announced budget for this project.",
+      "notes_ja": "トヨタの4工場・総額3億8,300万ドルの計画のうちアラバマ分（州別金額は資料に明記）。新ラインは2024年2月に生産開始。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1399,8 +1399,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Toyota confirmed in June 2026 that the $282 million project added three differential production lines in 2025.",
-      "notes_ja": "トヨタは2026年6月、2億8,200万ドルの投資により、2025年にディファレンシャルの生産ライン3本を増設したと発表した。",
+      "notes": "Toyota confirmed in June 2026 that the $282 million project added three differential production lines in 2025. The value is the announced budget for this project.",
+      "notes_ja": "トヨタは2026年6月、2億8,200万ドルの投資により、2025年にディファレンシャルの生産ライン3本を増設したと発表した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1495,8 +1495,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "First phase of a multi-phase project. New logistics buildings opened 2 August 2018.",
-      "notes_ja": "複数期計画の第1期。2018年8月2日に新物流棟が開所。",
+      "notes": "First phase of a multi-phase project. New logistics buildings opened 2 August 2018. The value is the announced budget for this project.",
+      "notes_ja": "複数期計画の第1期。2018年8月2日に新物流棟が開所。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1790,8 +1790,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "ArcelorMittal first announced the plan on 12 August 2020; the definitive agreement with Nippon Steel was signed 22 December 2020. Full value is the joint venture's; Nippon Steel held 50% at announcement. A secondary source (Global Energy Monitor, not counted) reports the cost rose to about $1 billion. Nippon Steel sold its 50% stake to ArcelorMittal in June 2025, the month the furnace made its first heat, so the plant is no longer Japanese-owned.",
-      "notes_ja": "アルセロール・ミタルが2020年8月12日に計画を初公表し、同年12月22日に日本製鉄と正式契約を締結。金額は合弁事業全体の額で、発表時の日本製鉄の持分は50%。二次資料（Global Energy Monitor、根拠には不採用）では総工費が約10億ドルに増加。日本製鉄は電気炉の初出鋼と同じ2025年6月に持分50%をアルセロール・ミタルへ売却しており、現在は日本資本ではない。",
+      "notes": "ArcelorMittal first announced the plan on 12 August 2020; the definitive agreement with Nippon Steel was signed 22 December 2020. Full value is the joint venture's; Nippon Steel held 50% at announcement. A secondary source (Global Energy Monitor, not counted) reports the cost rose to about $1 billion. Nippon Steel sold its 50% stake to ArcelorMittal in June 2025, the month the furnace made its first heat, so the plant is no longer Japanese-owned. The value is the announced budget for this project.",
+      "notes_ja": "アルセロール・ミタルが2020年8月12日に計画を初公表し、同年12月22日に日本製鉄と正式契約を締結。金額は合弁事業全体の額で、発表時の日本製鉄の持分は50%。二次資料（Global Energy Monitor、根拠には不採用）では総工費が約10億ドルに増加。日本製鉄は電気炉の初出鋼と同じ2025年6月に持分50%をアルセロール・ミタルへ売却しており、現在は日本資本ではない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2040,9 +2040,9 @@
       "orig_value_m": null,
       "fx_rate": null,
       "fx_date": null,
-      "jp_share_pct": null,
-      "jp_value_usd_m": null,
-      "announce_date": "2026-10-23",
+      "jp_share_pct": 100,
+      "jp_value_usd_m": 490,
+      "announce_date": "2026-10-22",
       "date_precision": "day",
       "status": "announced",
       "status_date": "2026-10-23",
@@ -2062,9 +2062,17 @@
             "value",
             "date",
             "location",
-            "parent"
+            "parent",
+            "jp_share"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "jp_share"
+          ]
         },
         {
           "url": "https://gov.georgia.gov/press-releases/2026-10-23/gov-kemp-mitsubishi-power-doubles-footprint-chatham-county",
@@ -2077,7 +2085,11 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://www.mhi.com/jp/company/overview/profile",
@@ -2093,7 +2105,7 @@
       ],
       "confidence": "high",
       "notes": "Kept from version 1 and confirmed. The company release says the $490 million is an investment from MHI. Completion is expected in 2029. Separate Florida headquarters expansions mentioned in the release carry no dollar value. parent_ja is the official name; the MHI Japanese outline page did not load at check time.",
-      "notes_ja": "第1版から継続し内容を確認。会社発表では4億9,000万ドルは三菱重工業からの投資と明記。2029年完成予定。同発表にあるフロリダ本社の拡張は金額の記載なし。日本語社名の会社ページは確認時に読込不可。",
+      "notes_ja": "第1版から継続し内容を確認。会社発表では4億9,000万ドルは三菱重工業からの投資と明記。2029年完成予定。同発表にあるフロリダ本社の拡張は金額の記載なし。三菱パワーの米国法人が実施し、投資額は三菱重工業が負担する。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2187,8 +2199,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Kept from version 1 and confirmed. Grand opening held 24 June 2025; local coverage of the opening describes a $190 million plant, above the $140 million announced. The announced figure is kept because no company restatement was found.",
-      "notes_ja": "第1版から継続し内容を確認。2025年6月24日に開所式。開所時の地元報道では1億9,000万ドルの工場とされ、発表額1億4,000万ドルを上回るが、会社による修正発表が見当たらないため発表額を採用。",
+      "notes": "Kept from version 1 and confirmed. Grand opening held 24 June 2025; local coverage of the opening describes a $190 million plant, above the $140 million announced. The announced figure is kept because no company restatement was found. The value is the announced budget for this project.",
+      "notes_ja": "第1版から継続し内容を確認。2025年6月24日に開所式。開所時の地元報道では1億9,000万ドルの工場とされ、発表額1億4,000万ドルを上回るが、会社による修正発表が見当たらないため発表額を採用。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2282,8 +2294,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Status assumes the April 2017 grand opening of Kubota Manufacturing of America's Gainesville expansion is the completion of this 2014 project; the 2017 release does not restate the dollar amount.",
-      "notes_ja": "2017年4月のゲインズビル拡張の開所式を本件（2014年発表）の完了とみなした。2017年の発表に金額の記載はない。",
+      "notes": "Status assumes the April 2017 grand opening of Kubota Manufacturing of America's Gainesville expansion is the completion of this 2014 project; the 2017 release does not restate the dollar amount. The value is the announced budget for this project.",
+      "notes_ja": "2017年4月のゲインズビル拡張の開所式を本件（2014年発表）の完了とみなした。2017年の発表に金額の記載はない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2474,8 +2486,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "New building on Toyota Industries' existing Pendergrass campus, so coded as expansion. The status source reports the contractor delivered the building; the exact date of first production is not stated.",
-      "notes_ja": "既存のペンダーグラス拠点内での新棟建設のため拡張に分類。状況資料は施工会社による建物引渡しの報道で、生産開始日は明記されていない。",
+      "notes": "New building on Toyota Industries' existing Pendergrass campus, so coded as expansion. The status source reports the contractor delivered the building; the exact date of first production is not stated. The value is the announced budget for this project.",
+      "notes_ja": "既存のペンダーグラス拠点内での新棟建設のため拡張に分類。状況資料は施工会社による建物引渡しの報道で、生産開始日は明記されていない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2583,8 +2595,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "State figure of $100 million used. Opening coverage gives the company figure of 10 billion yen ($91.5 million). The plant opened in early April 2016.",
-      "notes_ja": "州発表の1億ドルを採用。開所時の報道では会社発表の100億円（9,150万ドル）とされる。2016年4月初めに開所。",
+      "notes": "State figure of $100 million used. Opening coverage gives the company figure of 10 billion yen ($91.5 million). The plant opened in early April 2016. The value is the announced budget for this project.",
+      "notes_ja": "州発表の1億ドルを採用。開所時の報道では会社発表の100億円（9,150万ドル）とされる。2016年4月初めに開所。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2789,8 +2801,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The parent reported completion of the second Macon plant in October 2021. Nichiha USA said on October 6, 2025 that Plant 2 continued operating as it partially closed Plant 1. The quoted value is the original 2018 announcement.",
-      "notes_ja": "ニチハによると、メーコン第2工場は2021年10月に完成した。米国子会社は2025年10月6日、第1工場を一部閉鎖する一方で、第2工場は操業を継続すると発表した。投資額は2018年の発表時点のもの。",
+      "notes": "The parent reported completion of the second Macon plant in October 2021. Nichiha USA said on October 6, 2025 that Plant 2 continued operating as it partially closed Plant 1. The quoted value is the original 2018 announcement. The value is the announced budget for this project.",
+      "notes_ja": "ニチハによると、メーコン第2工場は2021年10月に完成した。米国子会社は2025年10月6日、第1工場を一部閉鎖する一方で、第2工場は操業を継続すると発表した。投資額は2018年の発表時点のもの。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3166,8 +3178,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Initial Georgia and YKK AP America releases stated a $125 million ceiling. The Japanese parent and the project designer list $125 million as the facility budget. The new building replaced existing Macon operations.",
-      "notes_ja": "州と米国法人の当初発表では上限1億2,500万ドル。日本の親会社と施設設計会社は同額を事業予算として記載した。新工場はメーコンの既存拠点を移転・拡張したもの。",
+      "notes": "Initial Georgia and YKK AP America releases stated a $125 million ceiling. The Japanese parent and the project designer list $125 million as the facility budget. The new building replaced existing Macon operations. The value is the announced budget for this project.",
+      "notes_ja": "州と米国法人の当初発表では上限1億2,500万ドル。日本の親会社と施設設計会社は同額を事業予算として記載した。新工場はメーコンの既存拠点を移転・拡張したもの。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3735,8 +3747,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Kept from version 1 and confirmed. $1 billion over about a decade (CHEManager reports $983 million through 2020). The version 1 state link (sccommerce.com/ko/node/6434) is now dead; the live state release and an archived copy were used. Status updated from 'announced' to 'operating': a July 2023 Toray release describes the Spartanburg plant producing from precursor to carbon fiber and prepreg and announces a further capacity expansion with no dollar value. Phases after 2014 are treated as part of this commitment, not added.",
-      "notes_ja": "第1版から継続し内容を確認。約10年間で10億ドル（CHEManagerは2020年までに9億8,300万ドルと報道）。第1版の州リンクは失効したため、現行の州発表とアーカイブ版を使用。状況を「発表」から「稼働」に更新：2023年7月の東レ発表で、スパータンバーグ工場がプリカーサーから炭素繊維・プリプレグまで生産していると記載（同発表の追加増強は金額非公表）。2014年以降の各期はこの投資計画の一部とみなし加算しない。",
+      "notes": "Kept from version 1 and confirmed. $1 billion over about a decade (CHEManager reports $983 million through 2020). The version 1 state link (sccommerce.com/ko/node/6434) is now dead; the live state release and an archived copy were used. Status updated from 'announced' to 'operating': a July 2023 Toray release describes the Spartanburg plant producing from precursor to carbon fiber and prepreg and announces a further capacity expansion with no dollar value. Phases after 2014 are treated as part of this commitment, not added. The value is the announced budget for this project.",
+      "notes_ja": "第1版から継続し内容を確認。約10年間で10億ドル（CHEManagerは2020年までに9億8,300万ドルと報道）。第1版の州リンクは失効したため、現行の州発表とアーカイブ版を使用。状況を「発表」から「稼働」に更新：2023年7月の東レ発表で、スパータンバーグ工場がプリカーサーから炭素繊維・プリプレグまで生産していると記載（同発表の追加増強は金額非公表）。2014年以降の各期はこの投資計画の一部とみなし加算しない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3842,8 +3854,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The live state release is gone (404); an archived copy was used. At announcement the parent was Mitsubishi Plastics within Mitsubishi Chemical Holdings; today's ultimate parent is Mitsubishi Chemical Group.",
-      "notes_ja": "州発表の現行ページは404のためアーカイブ版を使用。発表時の親会社は三菱ケミカルホールディングス傘下の三菱樹脂で、現在の最終親会社は三菱ケミカルグループ。",
+      "notes": "The live state release is gone (404); an archived copy was used. At announcement the parent was Mitsubishi Plastics within Mitsubishi Chemical Holdings; today's ultimate parent is Mitsubishi Chemical Group. The value is the announced budget for this project.",
+      "notes_ja": "州発表の現行ページは404のためアーカイブ版を使用。発表時の親会社は三菱ケミカルホールディングス傘下の三菱樹脂で、現在の最終親会社は三菱ケミカルグループ。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3937,8 +3949,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "$600 million planned through about 2030. Status is from a 2024 trade-press plant tour describing production. A single secondary research page (not counted) reports production was suspended from mid-January 2026; this could not be confirmed with a primary source and is flagged for follow-up.",
-      "notes_ja": "2030年頃までに6億ドルを計画。状況は2024年の業界誌による工場見学記事（生産中）に基づく。2026年1月中旬から生産停止との二次資料1件（根拠には不採用）があるが一次資料で未確認のため要追跡。",
+      "notes": "$600 million planned through about 2030. Status is from a 2024 trade-press plant tour describing production. A single secondary research page (not counted) reports production was suspended from mid-January 2026; this could not be confirmed with a primary source and is flagged for follow-up. The value is the announced budget for this project.",
+      "notes_ja": "2030年頃までに6億ドルを計画。状況は2024年の業界誌による工場見学記事（生産中）に基づく。2026年1月中旬から生産停止との二次資料1件（根拠には不採用）があるが一次資料で未確認のため要追跡。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4352,8 +4364,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Superseded by nc-toyota-liberty-2022 and then nc-toyota-liberty-13900. Not counted in totals.",
-      "notes_ja": "nc-toyota-liberty-2022、さらにnc-toyota-liberty-13900により置き換え済み。合計には含めない。",
+      "notes": "Superseded by nc-toyota-liberty-2022 and then nc-toyota-liberty-13900. Not counted in totals. The value is the announced budget for this project.",
+      "notes_ja": "nc-toyota-liberty-2022、さらにnc-toyota-liberty-13900により置き換え済み。合計には含めない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4461,8 +4473,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Additional $2.5 billion announced 31 August 2022, bringing the restated total to about $3.8 billion. Superseded by nc-toyota-liberty-13900. Not counted in totals. The cumulative amount rounds the original $1.29 billion plus the approximately $2.5 billion increment; the release directly quotes the increment.",
-      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。累計額は当初の12億9,000万ドルに今回発表の約25億ドルを加えた概算値。",
+      "notes": "Additional $2.5 billion announced 31 August 2022, bringing the restated total to about $3.8 billion. Superseded by nc-toyota-liberty-13900. Not counted in totals. The cumulative amount rounds the original $1.29 billion plus the approximately $2.5 billion increment; the release directly quotes the increment. The value is the announced budget for this project.",
+      "notes_ja": "2022年8月31日に25億ドルの追加投資を発表し総額約38億ドル。nc-toyota-liberty-13900により置き換え済み。合計には含めない。累計額は当初の12億9,000万ドルに今回発表の約25億ドルを加えた概算値。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4526,9 +4538,15 @@
           "type": "primary",
           "supports": [
             "value",
-            "status"
+            "status",
+            "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -4553,12 +4571,18 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
-      "notes": "Kept from version 1 (id unchanged). Announcement date corrected from the November 2025 opening to 31 October 2023, when the nearly $8 billion addition brought the total to about $13.9 billion; earlier announcements are kept as superseded records and not added. The investing company is a Toyota and Toyota Tsusho venture; both are Japanese. Opening does not prove the whole planned total was spent. The separate 'up to $10 billion' U.S.-wide pledge made at the opening is not allocated to North Carolina.",
-      "notes_ja": "第1版から継続（ID変更なし）。発表日を2025年11月の開所から、約80億ドルの追加で総額約139億ドルとなった2023年10月31日に修正。以前の発表は置き換え済みレコードとして残し、加算しない。投資主体はトヨタと豊田通商（いずれも日本企業）の合弁。開所は計画総額の全額支出を意味しない。開所時に表明した米国全体で最大100億ドルの追加投資はノースカロライナ州に配分しない。",
+      "notes": "Kept from version 1 (id unchanged). Announcement date corrected from the November 2025 opening to 31 October 2023, when the nearly $8 billion addition brought the total to about $13.9 billion; earlier announcements are kept as superseded records and not added. The investing company is a Toyota and Toyota Tsusho venture; both are Japanese. Opening does not prove the whole planned total was spent. The separate 'up to $10 billion' U.S.-wide pledge made at the opening is not allocated to North Carolina. The reported figure is the announced cumulative budget. The 2021 and 2022 totals remain assigned to their respective announcement years, and the balance goes to 2023.",
+      "notes_ja": "第1版から継続（ID変更なし）。発表日を2025年11月の開所から、約80億ドルの追加で総額約139億ドルとなった2023年10月31日に修正。以前の発表は置き換え済みレコードとして残し、加算しない。投資主体はトヨタと豊田通商（いずれも日本企業）の合弁。開所は計画総額の全額支出を意味しない。開所時に表明した米国全体で最大100億ドルの追加投資はノースカロライナ州に配分しない。記載額は公表された累計予算である。2021年および2022年の公表額はそれぞれの年に配分し、残額は2023年に計上する。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4666,8 +4690,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The company 'expressed its intent' to invest $2 billion. Superseded by nc-fujifilm-holly-springs-3200. Not counted in totals.",
-      "notes_ja": "会社は20億ドルの投資意向を表明。nc-fujifilm-holly-springs-3200により置き換え済み。合計には含めない。",
+      "notes": "The company 'expressed its intent' to invest $2 billion. Superseded by nc-fujifilm-holly-springs-3200. Not counted in totals. The value is the announced budget for this project.",
+      "notes_ja": "会社は20億ドルの投資意向を表明。nc-fujifilm-holly-springs-3200により置き換え済み。合計には含めない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4722,7 +4746,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.wake.gov/news/fujifilm-diosynth-biotechnologies-expanding-manufacturing-operations-holly-springs",
@@ -4759,11 +4788,49 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.commerce.nc.gov/grants-incentives/competitive-incentives",
+          "title": "Competitive Incentives: Fujifilm Job Development Investment Grant",
+          "publisher": "North Carolina Department of Commerce",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-to-invest-additional-1-2-billion-to-expand-its-large-scale-cell-culture-cdmo-business-in-north-carolina/",
+          "title": "Fujifilm to Invest Additional $1.2 Billion in North Carolina",
+          "publisher": "Fujifilm",
+          "date": "2024-04-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Kept from version 1 (id unchanged). Announcement date corrected to 11 April 2024, when the $1.2 billion addition brought the site total to 'over $3.2 billion'. The first phase opened in September 2025; the second phase is under way. Do not add the $2 billion and $1.2 billion separately. Jobs are 725 (2021) plus 680 (2024). Customer contracts are not Japanese investment and are excluded.",
-      "notes_ja": "第1版から継続（ID変更なし）。発表日を、12億ドルの追加で拠点総額が「32億ドル超」となった2024年4月11日に修正。第1期は2025年9月に開所し、第2期は進行中。20億ドルと12億ドルを別々に加算しない。雇用は725人（2021年）と680人（2024年）の合計。顧客との受託契約は日本からの投資ではないため除外。",
+      "notes": "The announced campus budget is over USD 3.2 billion. The year allocation credits USD 2 billion to the original 2021 project and USD 1.2 billion to the 2024 expansion. Phase one opened in September 2025, and phase two remained underway at the cutoff. The record measures the budget across both phases.",
+      "notes_ja": "発表された施設全体の予算は32億米ドル超。2021年の当初計画に20億米ドル、2024年の拡張に12億米ドルを配分する。第1期施設は2025年9月に開業し、調査基準日時点で第2期の工事が進行中だった。記載額は両期を合わせた予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -5085,8 +5152,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "State figure $136 million; the company release cited about $130 million. Ribbon cutting 21 April 2026; full operation expected by October 2026.",
-      "notes_ja": "州発表は1億3,600万ドル、会社発表は約1億3,000万ドル。2026年4月21日に開所式、同年10月までに本格稼働予定。",
+      "notes": "State figure $136 million; the company release cited about $130 million. Ribbon cutting 21 April 2026; full operation expected by October 2026. The value is the announced budget for this project.",
+      "notes_ja": "州発表は1億3,600万ドル、会社発表は約1億3,000万ドル。2026年4月21日に開所式、同年10月までに本格稼働予定。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

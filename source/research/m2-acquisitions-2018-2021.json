@@ -7,7 +7,7 @@
    "id": "oh-seven-i-speedway-2020",
    "parent_en": "Seven & i Holdings Co., Ltd.",
    "parent_ja": "株式会社セブン＆アイ・ホールディングス",
-   "investing_entity": "7-Eleven, Inc.",
+   "investing_entity": "SEI Speedway Holdings, LLC",
    "target": "Speedway LLC (Marathon Petroleum's retail segment)",
    "partners": null,
    "state_code": "OH",
@@ -49,7 +49,12 @@
       "date",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "parent"
+     ]
     },
     {
      "url": "https://www.axios.com/2020/08/03/marathon-speedway-7-eleven-gas-stations-sale",
@@ -74,7 +79,11 @@
       "location",
       "status"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "location",
+      "status"
+     ]
     },
     {
      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001510295/4028f5fd-a3c7-45c7-875e-25e1e5450b3d.pdf",
@@ -100,11 +109,49 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/2021_0515_ir01en.pdf#page=2",
+     "title": "Notice Regarding Completion of the Acquisition of Speedway",
+     "publisher": "Seven & i Holdings",
+     "date": "2021-05-15",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "parent",
+      "jp_share"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029521000076/ex991pressreleasemay14.htm",
+     "title": "Marathon Petroleum Announces Close of $21 Billion Speedway Sale",
+     "publisher": "Marathon Petroleum",
+     "date": "2021-05-14",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "high",
-   "notes": "All-cash purchase price of $21 billion for Speedway, headquartered in Enon, Ohio, with about 3,800 stores in 36 states. Credited to Ohio under the headquarters rule. The Federal Trade Commission initially required divestiture in 293 local markets after closing. The final order calls for 292 outlet divestitures.",
-   "notes_ja": "公表現金対価は210億ドル。スピードウェイはオハイオ州イーノンに本社を置き、36州で約3,800店舗を展開していた。本社所在地のオハイオ州に配分した。米連邦取引委員会は買収後、最終命令で292店舗の売却を求めた。",
+   "notes": "All-cash purchase price of $21 billion for Speedway, headquartered in Enon, Ohio, with about 3,800 stores in 36 states. Credited to Ohio under the headquarters rule. The Federal Trade Commission initially required divestiture in 293 local markets after closing. The final order calls for 292 outlet divestitures. The buyer and the seller separately disclosed the USD 21 billion consideration at closing.",
+   "notes_ja": "公表現金対価は210億ドル。スピードウェイはオハイオ州イーノンに本社を置き、36州で約3,800店舗を展開していた。本社所在地のオハイオ州に配分した。米連邦取引委員会は買収後、最終命令で292店舗の売却を求めた。買い手と売り手がそれぞれ、取得完了時の対価を210億米ドルと公表した。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
@@ -375,17 +422,52 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://news.panasonic.com/global/press/data/2020/10/en201029-3/en201029-3-1.pdf#page=3",
+     "title": "Panasonic fiscal 2021 second-quarter consolidated financial results",
+     "publisher": "Panasonic",
+     "date": "2020-10-29",
+     "type": "primary",
+     "supports": [
+      "voting_power",
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "voting_power",
+      "parent",
+      "status"
+     ],
+     "archived_url": null
+    },
+    {
+     "url": "https://holdings.panasonic/global/corporate/investors/pdf/2021_2q/2q_financial_results_note_e.pdf#page=8",
+     "title": "Panasonic fiscal 2022 second-quarter financial results, Blue Yonder consideration",
+     "publisher": "Panasonic",
+     "date": "2021",
+     "type": "primary",
+     "supports": [
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "parent",
+      "status"
+     ],
+     "archived_url": null
     }
    ],
    "confidence": "medium",
-   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record). Ownership of the target: this event bought 20% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%.",
-   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。対象会社の持分：本件で対象会社の20％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。",
+   "notes": "Secondary purchase of 20% of Blue Yonder (formerly JDA Software), Scottsdale, Arizona, at an enterprise value of $5.5 billion. Panasonic's release does not state the price; the $800 million figure comes from press reports. Panasonic later said it acquired the 20% in July 2020, then bought the remaining 80% in 2021 (separate record). Ownership of the target: this event bought 20% of the target. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%. Panasonic’s filings verify 20% voting power and report JPY 87.3 billion of consideration. The independently reported USD 800 million is an approximate figure.",
+   "notes_ja": "アリゾナ州スコッツデールのブルーヨンダー（旧JDAソフトウェア）の株式20%を、企業価値55億ドルを前提に既存株主から取得。パナソニックの発表は価格を明示しておらず、8億ドルは報道による金額。パナソニックは後に2020年7月に20%を取得したと説明し、2021年に残る80%を取得（別レコード）。対象会社の持分：本件で対象会社の20％を取得。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。パナソニックの決算資料によると、取得した議決権は20％、対価は873億円だった。報道された8億米ドルは概算である。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
-   }
+   },
+   "target_voting_pct": 20
   },
   {
    "id": "AZ-panasonic-blueyonder-2021-unallocated",
@@ -1892,14 +1974,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Otsuka announced $430 million in agreed enterprise value for Visterra, headquartered in Waltham. Its financial statements disclose actual cash consideration of ¥47.813 billion for all voting shares, equivalent to roughly $428.7 million at the July 11 announcement-date rate. The acquisition closed August 31, 2018. The recorded value rests on one source (Otsuka Holdings, 2019-03); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "大塚製薬は、ウォルサムに本社を置くビステラの企業価値を4億3,000万ドルと発表した。決算資料で示した全議決権株式の現金取得対価は478億1,300万円で、発表日である7月11日の為替レートでは約4億2,870万ドルに相当する。買収は2018年8月31日に完了した。計上額の根拠は1件の資料（Otsuka Holdings、2019年3月）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "Otsuka announced $430 million in agreed enterprise value for Visterra, headquartered in Waltham. Its financial statements disclose actual cash consideration of ¥47.813 billion for all voting shares, equivalent to roughly $428.7 million at the July 11 announcement-date rate. The acquisition closed August 31, 2018. The recorded value rests on one source (Otsuka Holdings, 2019-03); a second search for an independent source giving the same value found none.",
+   "notes_ja": "大塚製薬は、ウォルサムに本社を置くビステラの企業価値を4億3,000万ドルと発表した。決算資料で示した全議決権株式の現金取得対価は478億1,300万円で、発表日である7月11日の為替レートでは約4億2,870万ドルに相当する。買収は2018年8月31日に完了した。計上額の根拠は1件の資料（Otsuka Holdings、2019年3月）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
     "changes": "Used the disclosed cash equity amount in place of the announced enterprise value. Only the financial statement gives the equity amount."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-softbank-cruise-2018",
@@ -1988,14 +2071,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented. Ownership of the target: the paid tranche bought 10.9% of Cruise. SoftBank Group's share of SoftBank Vision Fund 1 capital behind this investment is not disclosed, so the Japanese share of the event and the implied Japanese value are left blank.",
-   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。対象会社の持分：払込済みトランシェでクルーズの10.9％を取得。本件出資に占めるソフトバンクグループのビジョン・ファンド1への出資割合は開示されていないため、本件の日本側比率と日本側金額は空欄とする。",
+   "notes": "Announced as a $2.25 billion commitment for 19.6% of Cruise (San Francisco) at an $11.5 billion valuation. Only the first tranche, $900 million for 10.9% at the June 2018 closing, was paid; the $1.35 billion second tranche was never invested, and GM bought out SoftBank's stake for about $2.1 billion in March 2022. The paid tranche is recorded. SoftBank Vision Fund is a fund managed by a SoftBank Group subsidiary, with SoftBank Group the largest limited partner; it is treated here as Japanese-parented. Ownership of the target: the paid tranche bought 10.9% of Cruise. SoftBank Group's share of SoftBank Vision Fund 1 capital behind this investment is not disclosed, so the Japanese share of the event and the implied Japanese value are left blank. The disclosed 10.9% is fully diluted equity. The voting power in the funded tranche is unverified.",
+   "notes_ja": "クルーズ（サンフランシスコ）の19.6%を評価額115億ドルで取得する22億5,000万ドルの出資として発表。実際に払い込まれたのは2018年6月のクロージング時の第1トランシェ9億ドル（10.9%）のみで、13億5,000万ドルの第2トランシェは実行されず、2022年3月にGMがソフトバンクの持分を約21億ドルで買い取った。払込済み額を計上。ソフトバンク・ビジョン・ファンドはソフトバンクグループ子会社が運用し、同グループが最大の出資者であるため、日本企業傘下として扱う。対象会社の持分：払込済みトランシェでクルーズの10.9％を取得。本件出資に占めるソフトバンクグループのビジョン・ファンド1への出資割合は開示されていないため、本件の日本側比率と日本側金額は空欄とする。公表された10.9％は完全希薄化後の持分比率であり、実際に払い込まれた持分に対応する議決権比率は確認できていない。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
-   }
+   },
+   "fund_investment": 1
   },
   {
    "id": "pa-toyota-denso-softbank-uber-atg-2019",
@@ -2101,7 +2185,8 @@
     "date": "2026-11-28",
     "result": "downgraded",
     "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage. Added fund-level commitment evidence and documented that the 13.8% figure measures fully diluted ownership. The voting share remains unverified. Excluded from totals pending voting-equity evidence and cleared the unverified Japanese capital attribution."
-   }
+   },
+   "fund_investment": 1
   },
   {
    "id": "ny-softbank-wework-tender-2019",
@@ -2723,14 +2808,15 @@
     }
    ],
    "confidence": "medium",
-   "notes": "JSR already held 21.3% of Inpria and acquired the remaining 78.7% on October 29, 2021. The announced $514 million was business value. Only JSR’s closing disclosure supports the approximately $421 million paid for the additional stake. The recorded value rests on one source (JSR, 2021-10-29); a second search for an independent source giving the same value found none, so confidence is medium.",
-   "notes_ja": "JSRはインプリアの株式21.3％を保有しており、2021年10月29日に残り78.7％を取得した。発表時の5億1,400万ドルは事業価値を示す。追加取得の対価約4億2,100万ドルは、JSRの買収完了時の開示で確認できる。計上額の根拠は1件の資料（JSR、2021年10月29日）のみである。同額を示す独立した資料を再度探したが見つからなかったため、信頼度は中とする。",
+   "notes": "JSR already held 21.3% of Inpria and acquired the remaining 78.7% on October 29, 2021. The announced $514 million was business value. Only JSR’s closing disclosure supports the approximately $421 million paid for the additional stake. The recorded value rests on one source (JSR, 2021-10-29); a second search for an independent source giving the same value found none.",
+   "notes_ja": "JSRはインプリアの株式21.3％を保有しており、2021年10月29日に残り78.7％を取得した。発表時の5億1,400万ドルは事業価値を示す。追加取得の対価約4億2,100万ドルは、JSRの買収完了時の開示で確認できる。計上額の根拠は1件の資料（JSR、2021年10月29日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
     "changes": "Added source evidence for status, value, location, parent. Clarified the exact voting stake acquired and the single-source price. Could not independently reopen two sources tagged for the recorded value."
-   }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "tx-santen-eyevance-2020",

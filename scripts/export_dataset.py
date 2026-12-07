@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the version 2 ledger as CSV, Excel, Stata, GeoPackage and a ZIP.
+"""Export the version 3 ledger as CSV, Excel, Stata, GeoPackage and a ZIP.
 
 Run from anywhere, after scripts/build_data.py:
     python3 -I scripts/export_dataset.py
@@ -39,13 +39,13 @@ URL = "https://edg-r.github.io/japan-us-investment-map/"
 NUMERIC = {"lat", "lon", "value_usd_m", "orig_value_m", "fx_rate", "jp_share_pct", "jp_value_usd_m",
            "origin_lon", "origin_lat", "documented_total_usd_million", "greenfield_total_usd_million",
            "announced_total_usd_million", "reported_cost_usd_million", "equity_value_usd_million",
-           "enterprise_value_usd_million", "value_usd_m_excluded"}
-INTEGER = {"year", "jobs_announced", "below_threshold", "counted_in_total", "source_count",
+           "enterprise_value_usd_million", "paid_spent_usd_million", "target_voting_pct", "value_usd_m_excluded"}
+INTEGER = {"year", "original_year", "fund_investment", "jobs_announced", "below_threshold", "counted_in_total", "source_count",
            "primary_source_count", "source_n", "record_count", "counted_record_count",
            "not_counted_record_count", "operating_count", "under_construction_count", "announced_count",
            "closed_deal_count", "unconfirmed_count", "canceled_withdrawn_count", "no_state_total"}
-FLAGS = {"below_threshold", "counted_in_total", "no_state_total"}
-CATEGORICAL = {"geo_precision", "sector_naics2", "record_kind", "value_basis", "value_qualifier",
+FLAGS = {"below_threshold", "fund_investment", "counted_in_total", "no_state_total"}
+CATEGORICAL = {"geo_precision", "sector_naics2", "record_kind", "value_basis", "value_class", "value_qualifier",
                "date_precision", "status", "allocation_rule", "confidence", "type", "shard"}
 
 DEFINITIONS = {
@@ -70,6 +70,13 @@ DEFINITIONS = {
     "record_kind": "greenfield, expansion, joint_venture, acquisition, minority_stake or real_estate.",
     "value_usd_m": "Event value, USD millions, nominal. Blank = undisclosed, not zero.",
     "value_basis": "announced_total, reported_cost, transaction_equity, transaction_enterprise or undisclosed.",
+    "value_class": "Announced budget or paid or reported spent, derived from value_basis.",
+    "target_voting_pct": "Verified target voting power held after this transaction, percent.",
+    "fund_investment": "1 if the investor is an investment fund and the voting-power test applies.",
+    "original_year": "Announcement year of the first record in the revision chain.",
+    "year_allocations": "JSON object mapping each credited year to USD millions. Blank for uncounted records.",
+    "independent_supports": "Fields independently established by this publisher, after human review.",
+    "paid_spent_usd_million": "Counted transaction equity, enterprise value and reported spending.",
     "value_qualifier": "exact, at_least, about or up_to.",
     "orig_currency": "Currency of the reported value when not U.S. dollars.",
     "orig_value_m": "Reported value in orig_currency, millions.",
@@ -79,7 +86,7 @@ DEFINITIONS = {
     "jp_value_usd_m": "Implied Japanese value, USD millions, when disclosed.",
     "announce_date": "First public announcement: YYYY-MM-DD, YYYY-MM or YYYY (see date_precision).",
     "date_precision": "day, month or year.",
-    "year": "Announcement year; the map's year filter uses it.",
+    "year": "This record’s announcement year. The map filters by year_allocations for revisions.",
     "status": "Status as of the cutoff: announced, under_construction, operating, closed_deal, canceled, withdrawn or unconfirmed.",
     "status_date": "Date of the latest evidence for status.",
     "status_source": "URL of the latest evidence for status.",
@@ -88,7 +95,7 @@ DEFINITIONS = {
     "superseded_by": "id of the later record that restates this one; superseded records are not counted.",
     "allocation_rule": "site (physical location) or target_hq (credited to the target's headquarters state).",
     "below_threshold": "1 if value_usd_m is under USD 50 million.",
-    "confidence": "high, medium, low, or v1_unverified (version 1 record not yet re-verified).",
+    "confidence": "Derived field-level corroboration grade. See METHODOLOGY section 7.",
     "counted_in_total": "1 if the record counts in totals (METHODOLOGY section 6).",
     "not_counted_reason": "Why a record is not counted, when it is not.",
     "source_count": "Number of sources in Sources for this record.",
@@ -122,7 +129,7 @@ DEFINITIONS = {
     "publisher": "Source publisher.",
     "date": "Source publication date.",
     "type": "primary or secondary.",
-    "supports": "Variables the source supports, separated by semicolons.",
+    "supports": "Variables addressed by the source, separated by semicolons.",
     "archived_url": "Archived copy (Wayback Machine), when available.",
     "language": "Source language, when recorded.",
 }
@@ -298,8 +305,14 @@ def excel(tables, book, notes, total):
     for name, (rows, fields) in sheets.items():
         check(back[name].max_row - 1 == len(rows), "Excel row count: " + name)
     rows = list(back["States"].values)
-    index = rows[0].index("documented_total_usd_million")
-    check(close(sum(r[index] or 0 for r in rows[1:]), total), "Excel state total")
+    for field in ("documented_total_usd_million", "announced_total_usd_million", "paid_spent_usd_million"):
+        index = rows[0].index(field)
+        expected = sum(r[field] or 0 for r in tables["states"][0])
+        check(close(sum(r[index] or 0 for r in rows[1:]), expected), "Excel state subtotal: " + field)
+    rows = list(back["Records"].values)
+    flag = rows[0].index("counted_in_total")
+    value = rows[0].index("value_usd_m")
+    check(close(sum(r[value] or 0 for r in rows[1:] if r[flag]), total), "Excel record total")
 
 
 def main():
@@ -326,7 +339,20 @@ def main():
         check(row["source_count"] == len(record["sources"]), "Source count mismatch: " + rid)
     check(all(s["id"] in by_id for s in sources), "Source rows without a record")
     check(sum(1 for _ in sources) == sum(r["source_count"] for r in ledger), "Sources table length")
-    total = sum(r["value_usd_m"] for r in ledger if r["counted_in_total"])
+    counted_ledger = [r for r in ledger if r["counted_in_total"]]
+    totals_by_year = {}
+    for row in counted_ledger:
+        allocations = json.loads(row["year_allocations"])
+        latest = site[row["id"]]
+        browser_allocations = latest.get("year_allocations") or {str(latest["year"]): latest["value"]}
+        check(allocations == browser_allocations, "Year allocation mismatch: " + row["id"])
+        check(close(sum(allocations.values()), row["value_usd_m"]), "Year allocations do not sum: " + row["id"])
+        for year, amount in allocations.items():
+            if year not in totals_by_year:
+                totals_by_year[year] = {"usd_million": 0, "states": set()}
+            totals_by_year[year]["usd_million"] += amount
+            totals_by_year[year]["states"].add(row["state_code"])
+    total = sum(r["value_usd_m"] for r in counted_ledger)
     check(close(total, data["total"]), "National total differs from js/data.js")
 
     record_fields = ["id", "state_code", "state_fips", "state_name"] + [k for k in read_csv(SOURCE / "ledger.csv")[0] if k not in {"id", "state_code"}] + ["as_of"]
@@ -343,6 +369,7 @@ def main():
             "documented_total_usd_million": amount(counted),
             "greenfield_total_usd_million": amount([r for r in counted if r["allocation_rule"] == "site"]),
             "announced_total_usd_million": amount([r for r in counted if r["value_basis"] == "announced_total"]),
+            "paid_spent_usd_million": amount([r for r in counted if r["value_class"] == "paid or reported spent"]),
             "reported_cost_usd_million": amount([r for r in counted if r["value_basis"] == "reported_cost"]),
             "equity_value_usd_million": amount([r for r in counted if r["value_basis"] == "transaction_equity"]),
             "enterprise_value_usd_million": amount([r for r in counted if r["value_basis"] == "transaction_enterprise"]),
@@ -354,6 +381,9 @@ def main():
         })
     state_fields = list(states[0])
     check(close(sum(s["documented_total_usd_million"] or 0 for s in states), total), "State totals do not sum to the national total")
+    budget = sum(s["announced_total_usd_million"] or 0 for s in states)
+    paid = sum(s["paid_spent_usd_million"] or 0 for s in states)
+    check(close(paid + budget, total), "Value classes do not reconcile to the gross total")
     source_fields = list(read_csv(SOURCE / "sources.csv")[0]) if sources else ["id", "source_n", "url"]
     for key in exclusion_fields:
         DEFINITIONS.setdefault(key, "Exclusion field written by the research shard.")
@@ -364,11 +394,13 @@ def main():
     counted_n = sum(r["counted_in_total"] for r in ledger)
     notes = {
         "Title": "Japanese investment in U.S. states, 2014 to " + datetime.fromisoformat(data["asOf"]).strftime("%B %Y"),
-        "Release": ("Version 1 records converted to the version 2 format (confidence v1_unverified). They predate the two-source rule, "
+        "Release": ("Version 1 records converted to the version 3 format (confidence v1_unverified). They predate the two-source rule, "
                     "include events below USD 50 million and are not a census." if mode == "v1" else
-                    "Version 2 research ledger: a census of events of USD 50 million or more, each with two independent sources."),
+                    "Version 3 research ledger. Counted values require two independent sources, including at least one primary source."),
         "Coverage": f"{len(records)} records, {counted_n} counted in totals, {sum(not s['no_state_total'] for s in states)} states with a total. Cutoff {data['asOf']}.",
         "Documented subtotal": f"{total:,.3f} USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.",
+        "Value classes": f"Paid or reported spent: {paid:,.3f} USD millions. Announced budgets: {budget:,.3f} USD millions.",
+        "Year allocation": "Use year_allocations to sum each year. A revision credits the increase to its own year, keeping the original amount in its announcement year.",
         "Method": "See METHODOLOGY.md: unit of observation, universe, variables, allocation, value rules and verification standard.",
         "Allocation": "Site events count in the site's state. Acquisitions and stakes (allocation_rule target_hq) count in the target's headquarters state; greenfield_total_usd_million drops them.",
         "Sources": "Sources holds one row per source link, keyed by id. Exclusions lists candidate events the researchers left out, with reasons.",
@@ -376,7 +408,7 @@ def main():
         "Geography": "EPSG:4326. States from bundled us-atlas states-10m (Census / Natural Earth). Project points use ledger coordinates at geo_precision; records without coordinates keep a null geometry.",
         "License": "Data compilation: CC BY 4.0. Source material and trademarks keep their own rights.",
         "Citation": f"Agunias, E. (2026). Japanese investment in U.S. states, 2014 to {datetime.fromisoformat(data['asOf']).strftime('%B %Y')} [Data set]. {URL}",
-        "Reproduce": "python3 -I scripts/build_data.py [--v1], then python3 -I scripts/export_dataset.py. Any mismatch between the ledger, js/data.js and the exports aborts the export.",
+        "Reproduce": "From the reproduction folder: python3 -I scripts/build_data.py [--v1], then python3 -I scripts/export_dataset.py. Any mismatch between the ledger, js/data.js and the exports aborts the export.",
     }
     OUT.mkdir(exist_ok=True)
     for name, (rows, fields) in tables.items():
@@ -412,6 +444,9 @@ def main():
             frame.to_file(path, layer=name, driver="GPKG", mode="w" if name == "states" else "a")
             back = gpd.read_file(path, layer=name)
             check(len(back) == len(items) and back.crs.to_epsg() == 4326, "GeoPackage readback: " + name)
+            back_total = (back["documented_total_usd_million"].sum() if name == "states"
+                          else back.loc[back["counted_in_total"] == 1, "value_usd_m"].sum())
+            check(close(back_total, total), "GeoPackage total: " + name)
             check(back.geometry.isna().sum() == sum(g is None for _, g in items), "GeoPackage null geometry count")
     else:
         for name, items in features.items():
@@ -430,8 +465,12 @@ def main():
     (OUT / "LICENSE.md").write_text("# Data license\n\nCopyright 2026 Edgar Agunias. The data compilation is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Source documents and company trademarks retain their own rights. Bundled us-atlas geometry is under the ISC license; its Census / Natural Earth source data is public domain.\n\nSuggested citation: " + notes["Citation"] + "\n", encoding="utf-8")
     inputs = [SOURCE / "ledger.csv", SOURCE / "sources.csv", SOURCE / "exclusions.csv", SOURCE / "schema.json", ROOT / "js/data.js", ROOT / "js/atlas.js"]
     report = {"as_of": data["asOf"], "mode": mode, "record_count": len(records), "counted_records": counted_n,
+              "counted_groups": len({r["group_en"] for r in counted_ledger}),
               "source_rows": len(sources), "exclusion_rows": len(exclusion_rows), "state_count": len(states),
               "total_usd_million": round(total, 6), "states_with_total": sum(not s["no_state_total"] for s in states),
+              "paid_spent_usd_million": round(paid, 6), "announced_budget_usd_million": round(budget, 6),
+              "totals_by_year": {year: {"usd_million": round(entry["usd_million"], 6), "state_count": len(entry["states"])}
+                                 for year, entry in sorted(totals_by_year.items())},
               "points_with_coordinates": sum(r["lat"] is not None for r in records), "geometry_repairs": repairs,
               "stata_118": dta, "geopackage": gpkg,
               "verified_readback": ["CSV", "Excel"] + (["Stata"] if dta else []) + (["GeoPackage"] if gpkg else ["GeoJSON"]),
@@ -444,11 +483,13 @@ def main():
     with zipfile.ZipFile(OUT / f"{PREFIX}_data.zip", "w", zipfile.ZIP_DEFLATED) as archive:
         for path in files:
             archive.write(path, path.name)
-        for path in [Path(__file__), ROOT / "scripts/build_data.py"]:
-            archive.write(path, "scripts/" + path.name)
-        # Also what build_data.py --v1 reads, so the ledger itself can be rebuilt.
-        extra = [ROOT / "js/i18n.js"] + sorted((SOURCE / "v1").glob("*"))
-        for path in inputs + extra:
+        reproduction = inputs + [
+            Path(__file__), ROOT / "scripts/build_data.py", ROOT / "js/i18n.js",
+            ROOT / "README.md", OUT / "METHODOLOGY.md", SOURCE / "validation.json",
+        ]
+        for folder in ("v1", "research", "search-log", "audit"):
+            reproduction.extend(p for p in sorted((SOURCE / folder).rglob("*")) if p.is_file())
+        for path in reproduction:
             archive.write(path, "reproduction/" + str(path.relative_to(ROOT)))
     manifest = {p.name: {"bytes": p.stat().st_size} for p in sorted(OUT.iterdir()) if p.is_file() and p.name != "manifest.json"}
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

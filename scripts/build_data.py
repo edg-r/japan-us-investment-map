@@ -18,15 +18,16 @@ Outputs
   js/data.js              complete records for exports and on-demand evidence
   js/map-index.js         compact records for the initial map
 
-Rules applied beyond the schema: two sources from distinct publishers, at least
-one primary source, below_threshold consistency, value basis consistency,
-allocation rule by record kind, supersedes targets, likely duplicate events
+Rules applied beyond the schema: independent evidence by field, a primary
+source, voting power for stakes and funds, threshold and value-basis
+consistency, allocation rule, revision chains and likely duplicate events
 across shards (same parent, state and year, values within 10%), and the
 counted-in-total logic of METHODOLOGY.md section 6. Records with errors are
 left out of every output except validation.json. Standard library only; no
 network access. The output is deterministic for the same inputs.
 """
 import argparse
+from collections import defaultdict
 import csv
 import hashlib
 import json
@@ -48,7 +49,6 @@ MAP_INDEX_JS = ROOT / "js" / "map-index.js"
 START = "2014-01-01"
 CUTOFF = "2026-11-27"
 THRESHOLD = 50
-COUNTED_CONFIDENCE = {"high", "medium", "v1_unverified"}
 NOT_COUNTED_STATUS = {"canceled", "withdrawn"}
 COMPANY_KINDS = {"acquisition", "minority_stake"}
 
@@ -69,16 +69,16 @@ STATES = {
 LEDGER_FIELDS = [
     "id", "parent_en", "parent_ja", "group_en", "group_ja", "investing_entity", "target", "partners",
     "state_code", "city", "lat", "lon", "geo_precision", "project_en", "project_ja",
-    "sector_naics2", "record_kind", "value_usd_m", "value_basis", "value_qualifier",
-    "orig_currency", "orig_value_m", "fx_rate", "fx_date", "jp_share_pct", "jp_value_usd_m",
-    "announce_date", "date_precision", "year", "status", "status_date", "status_source",
+    "sector_naics2", "record_kind", "value_usd_m", "value_basis", "value_class", "value_qualifier",
+    "orig_currency", "orig_value_m", "fx_rate", "fx_date", "jp_share_pct", "jp_value_usd_m", "target_voting_pct", "fund_investment",
+    "announce_date", "date_precision", "year", "original_year", "year_allocations", "status", "status_date", "status_source",
     "jobs_announced", "supersedes", "superseded_by", "allocation_rule", "below_threshold",
     "confidence", "counted_in_total", "not_counted_reason", "source_count",
     "primary_source_count", "notes", "notes_ja", "origin_lon", "origin_lat", "origin_label",
     "shard",
 ]
 SOURCE_FIELDS = ["id", "source_n", "url", "title", "publisher", "date", "type", "supports",
-                 "archived_url", "language"]
+                 "archived_url", "language", "independent_supports"]
 OPTIONAL_NULL = ["target", "partners", "city_ja", "orig_currency", "orig_value_m", "fx_rate",
                  "fx_date", "jp_share_pct", "jp_value_usd_m", "status_date", "status_source",
                  "jobs_announced", "supersedes"]
@@ -385,25 +385,13 @@ def rule_check(rec, errors, warnings, legacy=False):
     """Cross-field rules from METHODOLOGY.md sections 3, 5, 6 and 7."""
     add = warnings.append if legacy else errors.append
     sources = [s for s in rec.get("sources") or [] if isinstance(s, dict)]
-    publishers = {publisher_key(s.get("publisher")) for s in sources} - {""}
-    if len(publishers) < 2:
-        add(f"sources: {len(publishers)} independent publisher(s); two are required")
-    if not any(s.get("type") == "primary" for s in sources):
-        add("sources: no primary source")
     urls = [s.get("url") for s in sources]
     if len(set(urls)) < len(urls):
         warnings.append("sources: the same URL is listed twice")
-    supported = {item for s in sources for item in (s.get("supports") or [])}
+    for source in sources:
+        if not set(source.get("independent_supports") or []) <= set(source["supports"]):
+            add("sources: independent_supports must be a subset of supports")
     value = rec.get("value_usd_m")
-    needed = {"date", "location", "parent"} | ({"value"} if value is not None else set())
-    missing = sorted(needed - supported)
-    if missing:
-        add("sources: nothing supports " + ", ".join(missing))
-    # METHODOLOGY 4 and 7: a value resting on one source is allowed at medium
-    # confidence (explained in notes), so it is flagged only for high confidence.
-    if (value is not None and len(sources) >= 2 and rec.get("confidence") == "high"
-            and sum("value" in (s.get("supports") or []) for s in sources) < 2):
-        warnings.append("sources: value is supported by only one source (confidence high)")
     below = rec.get("below_threshold")
     if value is not None and below != int(value < THRESHOLD):
         errors.append(f"below_threshold is {below} but value is {value}")
@@ -441,7 +429,7 @@ def rule_check(rec, errors, warnings, legacy=False):
     if rec.get("geo_precision") != "state" and not rec.get("city"):
         warnings.append("city is blank but geo_precision is not state")
     if rec.get("notes") and not rec.get("notes_ja") and not legacy:
-        warnings.append("notes_ja is blank")
+        errors.append("notes_ja is blank")
     if rec.get("status") not in (None, "announced") and not rec.get("status_source") and not legacy:
         warnings.append("status_source is blank")
     rid = rec.get("id") or ""
@@ -474,16 +462,92 @@ SECTOR_RANGE = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45"
                 "48": "48-49", "49": "48-49"}
 
 
-def counted(rec, superseded):
+def evidence(rec):
+    """Count attested original reporting by field, never publisher labels alone."""
+    publishers = defaultdict(set)
+    primary = False
+    all_publishers = set()
+    voting_evidence = False
+    for source in rec["sources"]:
+        publisher = publisher_key(source["publisher"])
+        fields = source.get("independent_supports", [])
+        if not publisher or not fields:
+            continue
+        all_publishers.add(publisher)
+        primary |= source["type"] == "primary"
+        voting_evidence |= "voting_power" in fields
+        for field in fields:
+            publishers[field].add(publisher)
+    required = {"value", "date", "location", "parent"}
+    corroborated = (primary and len(all_publishers) >= 2 and
+                    all(publishers[field] for field in required) and
+                    len(publishers["value"]) >= 2)
+    return publishers, corroborated, voting_evidence
+
+
+def assess(rec, superseded):
+    if rec["confidence"] == "v1_unverified":
+        return False, "confidence v1_unverified"
+    publishers, corroborated, voting_evidence = evidence(rec)
+    low = rec["confidence"] == "low"
+    needs_vote = rec["record_kind"] == "minority_stake" or rec.get("fund_investment")
+    voting_ok = not needs_vote or (voting_evidence and (rec.get("target_voting_pct") or 0) >= 10)
+    if rec.get("fund_investment"):
+        voting_ok = voting_ok and bool(publishers["jp_share"]) and (rec.get("jp_share_pct") or 0) >= 10
+    high = all(len(publishers[field]) >= 2 for field in ("value", "date", "location"))
+    rec["confidence"] = ("high" if high else "medium") if corroborated and voting_ok and not low else "low"
     if rec.get("value_usd_m") is None:
         return False, "value undisclosed"
     if rec["id"] in superseded:
         return False, "superseded by " + superseded[rec["id"]]
     if rec.get("status") in NOT_COUNTED_STATUS:
         return False, "status " + rec["status"]
-    if rec.get("confidence") not in COUNTED_CONFIDENCE:
-        return False, "confidence " + str(rec.get("confidence"))
+    if not voting_ok:
+        return False, "voting power under 10% or unverified"
+    if not corroborated:
+        return False, "single independent source" if rec.get("single_source_searched") else "independence review pending"
+    if low:
+        return False, "confidence low"
+    if rec.get("value_qualifier") == "up_to":
+        return False, "maximum contingent value"
     return True, None
+
+
+VALUE_CLASSES = {
+    "announced_total": "announced budget",
+    "reported_cost": "paid or reported spent",
+    "transaction_equity": "paid or reported spent",
+    "transaction_enterprise": "paid or reported spent",
+}
+
+
+def allocate_years(rec, by_id):
+    """Allocate a record's final value over all announcement years in its chain."""
+    chain = [rec]
+    while chain[-1].get("supersedes"):
+        chain.append(by_id[chain[-1]["supersedes"]])
+    if rec.get("value_usd_m") == 0:
+        return chain[-1].get("year"), {rec["year"]: 0}
+    buckets = {}
+    previous = 0
+    for version in reversed(chain):
+        if version.get("value_usd_m") is None:
+            continue
+        amount = version["value_usd_m"]
+        delta = amount - previous
+        if delta > 0:
+            year = version["year"]
+            buckets[year] = buckets.get(year, 0) + delta
+        else:
+            remaining = -delta
+            for year in reversed(buckets):
+                reduction = min(buckets[year], remaining)
+                buckets[year] -= reduction
+                remaining -= reduction
+                if remaining <= 0:
+                    break
+        previous = amount
+    return chain[-1].get("year"), {year: round(amount, 8) for year, amount in buckets.items() if amount > 1e-8}
 
 
 def link_supersedes(records, report, legacy=False):
@@ -497,6 +561,10 @@ def link_supersedes(records, report, legacy=False):
             rec["_errors"].append("supersedes itself")
         elif target not in by_id:
             rec["_errors"].append(f"supersedes {target!r}, which is not in the ledger")
+        elif target in superseded:
+            rec["_errors"].append(f"supersedes {target!r}, which already has a successor")
+        elif rec.get("announce_date", "") < by_id[target].get("announce_date", ""):
+            rec["_errors"].append(f"supersedes {target!r}, which has a later announcement")
         else:
             superseded[target] = rec["id"]
     for start in list(superseded):
@@ -507,7 +575,15 @@ def link_supersedes(records, report, legacy=False):
                 break
             seen.add(node)
             node = superseded[node]
-    return superseded
+    invalid = {rec["id"] for rec in records if rec["_errors"]}
+    while True:
+        dependents = [rec for rec in records if rec["id"] not in invalid and rec.get("supersedes") in invalid]
+        if not dependents:
+            break
+        for rec in dependents:
+            rec["_errors"].append("supersedes an invalid record")
+            invalid.add(rec["id"])
+    return {old: new for old, new in superseded.items() if old not in invalid and new not in invalid}
 
 
 def likely_duplicates(records):
@@ -634,7 +710,7 @@ def convert_v1(report):
 # ---------------------------------------------------------------- main build
 def build(force_v1=False):
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-    report = {"build": "scripts/build_data.py", "methodology": "data/METHODOLOGY.md (version 2)",
+    report = {"build": "scripts/build_data.py", "methodology": "data/METHODOLOGY.md (version 3)",
               "cutoff": CUTOFF, "threshold_usd_m": THRESHOLD, "shards": [], "errors": [],
               "warnings": [], "duplicate_ids": [], "likely_duplicate_events": [],
               "open_questions": [], "handoffs": []}
@@ -709,11 +785,19 @@ def build(force_v1=False):
                        group_kana=known[1] if known else None)
         report["inputs"] = {str(p.relative_to(ROOT)): sha256(p) for p in sorted(RESEARCH.glob("*.json"))}
     report["mode"] = mode
+    by_id = {r["id"]: r for r in records}
     for rec in records:
-        ok, reason = counted(rec, superseded)
+        ok, reason = assess(rec, superseded)
+        rec["value_class"] = VALUE_CLASSES.get(rec["value_basis"])
+        original, allocations = allocate_years(rec, by_id)
+        rec["original_year"] = original
+        rec["_year_allocations"] = allocations if ok else {}
+        rec["year_allocations"] = json.dumps(rec["_year_allocations"], separators=(",", ":")) if ok else None
         rec["counted_in_total"] = int(ok)
         rec["not_counted_reason"] = reason
         rec["superseded_by"] = superseded.get(rec["id"])
+    for rec in records:
+        rec["fund_investment"] = int(rec.get("fund_investment", 0))
     report["likely_duplicate_events"] = likely_duplicates(records)
     for rec in candidates + (records if mode == "v1" else []):
         if rec["_errors"]:
@@ -731,6 +815,9 @@ def build(force_v1=False):
         "total_usd_m": round(sum(totals), 6),
         "states_with_records": len({r["state_code"] for r in records}),
         "states_with_total": len({r["state_code"] for r in records if r["counted_in_total"]}),
+        "counted_groups": len({r["group_en"] for r in records if r["counted_in_total"]}),
+        "independence_review_pending_records": sum(r["not_counted_reason"] == "independence review pending" for r in records),
+        "single_independent_source_records": sum(r["not_counted_reason"] == "single independent source" for r in records),
         "below_threshold_records": sum(r["below_threshold"] for r in records),
         "exclusions": len(exclusions),
         "research_candidates": len(candidates), "research_valid": len(research_valid),
@@ -761,6 +848,8 @@ def map_record(rec):
         "basis": rec["value_basis"], "qualifier": rec["value_qualifier"],
         "jp_share": rec.get("jp_share_pct"), "jp_value": rec.get("jp_value_usd_m"),
         "date": rec.get("announce_date"), "year": rec.get("year"), "status": rec["status"],
+        "value_class": rec.get("value_class"),
+        "year_allocations": rec["_year_allocations"] if rec.get("supersedes") and rec["counted_in_total"] else None,
         "status_date": rec.get("status_date"), "alloc": rec["allocation_rule"],
         "below": rec["below_threshold"], "supersedes": rec.get("supersedes"),
         "superseded_by": rec.get("superseded_by"), "confidence": rec["confidence"],
@@ -786,7 +875,8 @@ def main():
                        primary_source_count=sum(s.get("type") == "primary" for s in r["sources"])) for r in records]
         write_csv(SOURCE / "ledger.csv", LEDGER_FIELDS, ledger)
         write_csv(SOURCE / "sources.csv", SOURCE_FIELDS, [
-            dict(s, id=r["id"], source_n=n, supports=";".join(s.get("supports") or []))
+            dict(s, id=r["id"], source_n=n, supports=";".join(s.get("supports") or []),
+                 independent_supports=";".join(s.get("independent_supports") or []))
             for r in records for n, s in enumerate(r["sources"], 1)])
         ex_fields = ["shard"] + sorted({k for row in exclusions for k in row} - {"shard"})
         if len(ex_fields) == 1:
@@ -794,7 +884,7 @@ def main():
         write_csv(SOURCE / "exclusions.csv", ex_fields, exclusions)
         report["outputs"] = {}
         payload = {
-            "version": 2, "mode": mode, "asOf": as_of, "cutoff": CUTOFF, "start": START,
+            "version": 3, "mode": mode, "asOf": as_of, "cutoff": CUTOFF, "start": START,
             "threshold": THRESHOLD, "yearMin": 2014, "yearMax": int(CUTOFF[:4]),
             "total": summary["total_usd_m"], "recordCount": summary["records"],
             "states": [{"code": c, "name": n} for c, n in STATES.items()],
@@ -802,7 +892,7 @@ def main():
         }
         body = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
         DATA_JS.write_text("// Generated by scripts/build_data.py from " +
-                           ("source/v1 (version 1 records in the version 2 shape)" if mode == "v1" else "source/research") +
+                           ("source/v1 (version 1 records in the version 3 shape)" if mode == "v1" else "source/research") +
                            f". {summary['records']} records, {summary['counted_records']} in the total, "
                            f"USD {summary['total_usd_m']:,} million. Do not edit by hand.\nwindow.MAP_DATA = " + body + ";\n",
                            encoding="utf-8")
@@ -811,7 +901,7 @@ def main():
         index = dict(payload, detailsVersion=sha256(DATA_JS)[:16], records=[
             {key: value for key, value in record.items()
              if value is not None and key not in {"notes", "notes_ja", "sources", "city", "city_ja", "geo",
-                                                  "date", "status_date", "supersedes", "not_counted", "jobs", "origin_label"}}
+                                                  "date", "status_date", "supersedes", "jobs", "origin_label"}}
             for record in payload["records"]
         ])
         MAP_INDEX_JS.write_text("// Generated by scripts/build_data.py. Do not edit by hand.\nwindow.MAP_INDEX = " +

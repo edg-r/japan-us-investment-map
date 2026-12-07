@@ -92,8 +92,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Whole mill installation value. Yamato Kogyo holds 49% of the operator. The implied Japanese share is calculated from ownership. Nucor’s 2016 annual filing reports that the joint venture began shipping steel from the new line.",
-      "notes_ja": "設備導入の総額。大和工業は運営会社の49％を保有。日本側金額は持分比率から算出。ニューコアの2016年年次報告書によると、合弁会社は新ラインで生産した鋼材の出荷を開始した。",
+      "notes": "Whole mill installation value. Yamato Kogyo holds 49% of the operator. The implied Japanese share is calculated from ownership. Nucor’s 2016 annual filing reports that the joint venture began shipping steel from the new line. The value is the announced budget for this project.",
+      "notes_ja": "設備導入の総額。大和工業は運営会社の49％を保有。日本側金額は持分比率から算出。ニューコアの2016年年次報告書によると、合弁会社は新ラインで生産した鋼材の出荷を開始した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -288,8 +288,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The partners announced the $150 million venture in January and chose Bowling Green on May 9. UACJ's group held 49% at announcement. The plant opened in 2016.",
-      "notes_ja": "1月に総額1億5,000万ドルの合弁事業を発表し、5月9日にボーリンググリーンへの立地を公表。発表時のUACJ側持分は49％。工場は2016年に開業。",
+      "notes": "The partners announced the $150 million venture in January and chose Bowling Green on May 9. UACJ's group held 49% at announcement. The plant opened in 2016. The value is the announced budget for this project.",
+      "notes_ja": "1月に総額1億5,000万ドルの合弁事業を発表し、5月9日にボーリンググリーンへの立地を公表。発表時のUACJ側持分は49％。工場は2016年に開業。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -507,8 +507,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Includes the earlier Reborn paint shop. Toyota announced the next advanced paint facility separately in 2024. Production of the new Camry began on June 28, 2017.",
-      "notes_ja": "先行するリボーン塗装棟を含む。次の新塗装棟は2024年に別途発表。新型カムリの生産は2017年6月28日に始まった。",
+      "notes": "Includes the earlier Reborn paint shop. Toyota announced the next advanced paint facility separately in 2024. Production of the new Camry began on June 28, 2017. The value is the announced budget for this project.",
+      "notes_ja": "先行するリボーン塗装棟を含む。次の新塗装棟は2024年に別途発表。新型カムリの生産は2017年6月28日に始まった。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -722,8 +722,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Kentucky portion of the March 2019 five-state package. Local reporting confirmed RAV4 Hybrid production in January 2020.",
-      "notes_ja": "2019年3月発表の5州投資のうちケンタッキー州分。地元報道が2020年1月にRAV4ハイブリッド車の生産を確認。",
+      "notes": "Kentucky portion of the March 2019 five-state package. Local reporting confirmed RAV4 Hybrid production in January 2020. The value is the announced budget for this project.",
+      "notes_ja": "2019年3月発表の5州投資のうちケンタッキー州分。地元報道が2020年1月にRAV4ハイブリッド車の生産を確認。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -829,8 +829,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The announcement also converted 1,400 existing indirect positions to direct employment. Toyota reported on November 18, 2025 that the Georgetown plant was in production, including a powertrain operation able to assemble up to 700,000 units a year; this plant-level evidence is the basis for the operating status of the upgraded plant.",
-      "notes_ja": "同時に既存の間接雇用1,400人を直接雇用に切り替えると発表。トヨタは2025年11月18日、ジョージタウン工場が生産中であり、パワートレイン部門は年間最大70万基を組み立てられると公表した。改修後の工場の稼働状況はこの工場単位の情報に基づく。",
+      "notes": "The announcement also converted 1,400 existing indirect positions to direct employment. Toyota reported on November 18, 2025 that the Georgetown plant was in production, including a powertrain operation able to assemble up to 700,000 units a year; this plant-level evidence is the basis for the operating status of the upgraded plant. The value is the announced budget for this project.",
+      "notes_ja": "同時に既存の間接雇用1,400人を直接雇用に切り替えると発表。トヨタは2025年11月18日、ジョージタウン工場が生産中であり、パワートレイン部門は年間最大70万基を組み立てられると公表した。改修後の工場の稼働状況はこの工場単位の情報に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -914,8 +914,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The new facility opened December 9, 2025.",
-      "notes_ja": "2025年12月9日に新工場を開所。",
+      "notes": "The new facility opened December 9, 2025. The value is the announced budget for this project.",
+      "notes_ja": "2025年12月9日に新工場を開所。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1011,8 +1011,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "September 2026 reporting identified the $153 million expansion as an earlier completed expansion. Astemo’s new $112 million Berea plan is a separate announcement. Startup dates of individual lines are unconfirmed.",
-      "notes_ja": "2026年9月の報道によると、1億5,300万ドルの拡張は実施済み。Astemoが新たに発表したベリアでの1億1,200万ドルの計画は別案件。各ラインの稼働開始日は未確認。",
+      "notes": "September 2026 reporting identified the $153 million expansion as an earlier completed expansion. Astemo’s new $112 million Berea plan is a separate announcement. Startup dates of individual lines are unconfirmed. The value is the announced budget for this project.",
+      "notes_ja": "2026年9月の報道によると、1億5,300万ドルの拡張は実施済み。Astemoが新たに発表したベリアでの1億1,200万ドルの計画は別案件。各ラインの稼働開始日は未確認。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1643,8 +1643,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The 2014 permit announcement concerned a feasibility study. The company announced the funded project in April 2015. The plant was commissioned by February 2020.",
-      "notes_ja": "2014年の許可申請発表時は事業化調査中。2015年4月に投資計画を発表し、2020年2月までに稼働。",
+      "notes": "The 2014 permit announcement concerned a feasibility study. The company announced the funded project in April 2015. The plant was commissioned by February 2020. The value is the announced budget for this project.",
+      "notes_ja": "2014年の許可申請発表時は事業化調査中。2015年4月に投資計画を発表し、2020年2月までに稼働。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1752,8 +1752,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The first phase added a new production train. The separate 2021 announcement expanded capacity further. Argus reports that first-phase capacity came online in late 2021.",
-      "notes_ja": "第1期は新たな生産系列を増設。2021年発表分で生産能力をさらに増強。第1期の増設設備は2021年末に稼働したとArgusが報じている。",
+      "notes": "The first phase added a new production train. The separate 2021 announcement expanded capacity further. Argus reports that first-phase capacity came online in late 2021. The value is the announced budget for this project.",
+      "notes_ja": "第1期は新たな生産系列を増設。2021年発表分で生産能力をさらに増強。第1期の増設設備は2021年末に稼働したとArgusが報じている。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1861,8 +1861,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The Plaquemine component expands the production train announced in 2018 with distinct incremental capacity. The Addis packaging expansion has its own budget. The annual report confirms that the second-phase facility was completed in 2024, and the parent reports operations began in late 2024.",
-      "notes_ja": "プラクミン分は2018年発表の生産系列への追加投資。アディスの包装設備拡張は別予算。年次報告書によると、第2期の施設は2024年に完成した。同社によると、同年末に稼働を開始した。",
+      "notes": "The Plaquemine component expands the production train announced in 2018 with distinct incremental capacity. The Addis packaging expansion has its own budget. The annual report confirms that the second-phase facility was completed in 2024, and the parent reports operations began in late 2024. The value is the announced budget for this project.",
+      "notes_ja": "プラクミン分は2018年発表の生産系列への追加投資。アディスの包装設備拡張は別予算。年次報告書によると、第2期の施設は2024年に完成した。同社によると、同年末に稼働を開始した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -2277,7 +2277,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.shinetsu.co.jp/en/news/news-release/shintech-announces-capital-investment-of-3-4-billion-to-bolster-pvc-and-caustic-soda-business/",
@@ -2290,7 +2295,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.miningweekly.com/article/shintech-plaquemine-integrated-production-expansion-project-us-2026-08-28",
@@ -2313,6 +2323,22 @@
           "type": "primary",
           "supports": [
             "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://admin.opportunitylouisiana.gov/wp-content/uploads/2026/10/CI-Agenda-PUBVer-OCT-29-2026-compressed.pdf#page=12",
+          "title": "Louisiana Board of Commerce and Industry, application 20260189-ITE",
+          "publisher": "Louisiana Board of Commerce and Industry",
+          "date": "2026-10-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
           ],
           "archived_url": null
         }
@@ -2413,8 +2439,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The spending covered replacement of production lines for the new Corolla. WCBI reported production in March 2019.",
-      "notes_ja": "新型カローラ向け生産ラインの更新。WCBIは2019年3月に生産開始を報道。",
+      "notes": "The spending covered replacement of production lines for the new Corolla. WCBI reported production in March 2019. The value is the announced budget for this project.",
+      "notes_ja": "新型カローラ向け生産ラインの更新。WCBIは2019年3月に生産開始を報道。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3352,8 +3378,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "DENSO confirmed expanded production and opened the training center in February 2020. The training center was part of the 2017 commitment.",
-      "notes_ja": "デンソーは2020年2月に生産拡大を報告し、技術研修センターを開設。同センターは2017年発表の投資計画に含まれる。",
+      "notes": "DENSO confirmed expanded production and opened the training center in February 2020. The training center was part of the 2017 commitment. The value is the announced budget for this project.",
+      "notes_ja": "デンソーは2020年2月に生産拡大を報告し、技術研修センターを開設。同センターは2017年発表の投資計画に含まれる。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3668,8 +3694,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The $9.9 million legacy record falls below the $50 million coverage threshold. Everest Group’s 2023 profile reports that the digital innovation center opened in 2021.",
-      "notes_ja": "従来版に収録された990万ドルの案件で、調査対象の5,000万ドルの基準を下回る。Everest Groupの2023年の調査によると、デジタルイノベーションセンターは2021年に開設された。",
+      "notes": "The $9.9 million legacy record falls below the $50 million coverage threshold. Everest Group’s 2023 profile reports that the digital innovation center opened in 2021. The value is the announced budget for this project.",
+      "notes_ja": "従来版に収録された990万ドルの案件で、調査対象の5,000万ドルの基準を下回る。Everest Groupの2023年の調査によると、デジタルイノベーションセンターは2021年に開設された。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -3889,8 +3915,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "Tennessee announced $65.2 million for the project. Kewpie disclosed $62 million initially. Local reporting corroborated $65.2 million at opening in May 2025. A 2026 chamber retrospective cites $85 million without specifying whether it reflects additional outlays. The $85 million figure describes the same project and is not counted separately.",
-      "notes_ja": "州は投資額を6,520万ドル、キユーピーは当初投資額を6,200万ドルと発表した。2025年5月の開所時の地元報道も6,520万ドルと報じた。商工会議所は2026年の回顧記事で8,500万ドルと記載したが、追加支出の有無は明らかにしていない。この8,500万ドルは本件と同一事業の数値であるため、別途計上していない。",
+      "notes": "Tennessee announced $65.2 million for the project. Kewpie disclosed $62 million initially. Local reporting corroborated $65.2 million at opening in May 2025. A 2026 chamber retrospective cites $85 million without specifying whether it reflects additional outlays. The $85 million figure describes the same project and is not counted separately. The value is the announced budget for this project.",
+      "notes_ja": "州は投資額を6,520万ドル、キユーピーは当初投資額を6,200万ドルと発表した。2025年5月の開所時の地元報道も6,520万ドルと報じた。商工会議所は2026年の回顧記事で8,500万ドルと記載したが、追加支出の有無は明らかにしていない。この8,500万ドルは本件と同一事業の数値であるため、別途計上していない。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4284,8 +4310,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The announced value covers VA3, the first building on the new campus.",
-      "notes_ja": "公表額は新キャンパスの第1棟に当たるVA3の建設費。",
+      "notes": "The announced value covers VA3, the first building on the new campus. The value is the announced budget for this project.",
+      "notes_ja": "公表額は新キャンパスの第1棟に当たるVA3の建設費。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4581,8 +4607,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The $111 million announced in 2019 funded incremental capacity, bringing the combined first-generation program to roughly $226 million. Toyota confirmed first output in June 2020 and described the two commitments as a combined $226 million program.",
-      "notes_ja": "2019年発表の1億1,100万ドルは追加の生産能力増強。合算した初期事業費は約2億2,600万ドル。トヨタは2020年6月に生産開始を確認し、2回の投資の合計を約2億2,600万ドルと説明した。",
+      "notes": "The $111 million announced in 2019 funded incremental capacity, bringing the combined first-generation program to roughly $226 million. Toyota confirmed first output in June 2020 and described the two commitments as a combined $226 million program. The value is the announced budget for this project.",
+      "notes_ja": "2019年発表の1億1,100万ドルは追加の生産能力増強。合算した初期事業費は約2億2,600万ドル。トヨタは2020年6月に生産開始を確認し、2回の投資の合計を約2億2,600万ドルと説明した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4701,8 +4727,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The $100 million is the initial site plan. At opening Hino reported $60 million for the move within a $100 million U.S. program. Hino was a Toyota subsidiary at announcement.",
-      "notes_ja": "1億ドルは当初の現地計画額。開所時に日野は米国全体の投資1億ドルのうち6,000万ドルを移転に充てたと説明。発表時の日野はトヨタの子会社。",
+      "notes": "The $100 million is the initial site plan. At opening Hino reported $60 million for the move within a $100 million U.S. program. Hino was a Toyota subsidiary at announcement. The value is the announced budget for this project.",
+      "notes_ja": "1億ドルは当初の現地計画額。開所時に日野は米国全体の投資1億ドルのうち6,000万ドルを移転に充てたと説明。発表時の日野はトヨタの子会社。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4801,8 +4827,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Incremental expansion to double planned capacity from 120,000 to 240,000 units. The combined roughly $226 million amount includes the 2017 commitment. Toyota confirmed first output under the combined program in June 2020.",
-      "notes_ja": "計画生産能力を年12万基から24万基に倍増する追加投資。合算額約2億2,600万ドルには2017年発表分を含む。トヨタは2020年6月に、両投資を合わせた事業での生産開始を確認した。",
+      "notes": "Incremental expansion to double planned capacity from 120,000 to 240,000 units. The combined roughly $226 million amount includes the 2017 commitment. Toyota confirmed first output under the combined program in June 2020. The value is the announced budget for this project.",
+      "notes_ja": "計画生産能力を年12万基から24万基に倍増する追加投資。合算額約2億2,600万ドルには2017年発表分を含む。トヨタは2020年6月に、両投資を合わせた事業での生産開始を確認した。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -4910,8 +4936,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "The investment expanded four-cylinder engine assembly and upgraded the six-cylinder production line. Toyota reported on November 18, 2025 that the Buffalo plant assembles more than one million engines, transmissions and hybrid transaxles a year; this plant-level evidence is the basis for the operating status.",
-      "notes_ja": "4気筒エンジンの組立能力増強と6気筒ラインの更新。トヨタは2025年11月18日、バッファロー工場がエンジン、トランスミッション、ハイブリッド用トランスアクスルを年間100万基超組み立てていると公表した。稼働状況はこの工場単位の情報に基づく。",
+      "notes": "The investment expanded four-cylinder engine assembly and upgraded the six-cylinder production line. Toyota reported on November 18, 2025 that the Buffalo plant assembles more than one million engines, transmissions and hybrid transaxles a year; this plant-level evidence is the basis for the operating status. The value is the announced budget for this project.",
+      "notes_ja": "4気筒エンジンの組立能力増強と6気筒ラインの更新。トヨタは2025年11月18日、バッファロー工場がエンジン、トランスミッション、ハイブリッド用トランスアクスルを年間100万基超組み立てていると公表した。稼働状況はこの工場単位の情報に基づく。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -5030,8 +5056,8 @@
         }
       ],
       "confidence": "medium",
-      "notes": "The dedicated line and the additional 2022 capacity announcement together supported fifth-generation transaxles.",
-      "notes_ja": "専用ラインと2022年発表の追加設備で第5世代トランスアクスルの生産に対応。",
+      "notes": "The dedicated line and the additional 2022 capacity announcement together supported fifth-generation transaxles. The value is the announced budget for this project.",
+      "notes_ja": "専用ラインと2022年発表の追加設備で第5世代トランスアクスルの生産に対応。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -5138,8 +5164,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "This amount was additional to the $240 million line. Toyota began fifth-generation transaxle production in 2024.",
-      "notes_ja": "2億4,000万ドルの専用ラインに対する追加投資。2024年に第5世代品の生産を開始。",
+      "notes": "This amount was additional to the $240 million line. Toyota began fifth-generation transaxle production in 2024. The value is the announced budget for this project.",
+      "notes_ja": "2億4,000万ドルの専用ラインに対する追加投資。2024年に第5世代品の生産を開始。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -5236,8 +5262,8 @@
         }
       ],
       "confidence": "high",
-      "notes": "Local reporting identified sixth-generation transaxles in production by October 2026. The $453 million announced later in 2025 was additional.",
-      "notes_ja": "地元報道によれば、2026年10月時点で第6世代トランスアクスルを生産。2025年後半に発表した4億5,300万ドルは追加投資。",
+      "notes": "Local reporting identified sixth-generation transaxles in production by October 2026. The $453 million announced later in 2025 was additional. The value is the announced budget for this project.",
+      "notes_ja": "地元報道によれば、2026年10月時点で第6世代トランスアクスルを生産。2025年後半に発表した4億5,300万ドルは追加投資。記載額は当該事業の公表予算である。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",

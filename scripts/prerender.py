@@ -63,6 +63,7 @@ SNAPSHOT_JS = r"""
     svg: out.outerHTML,
     stat: document.getElementById("stat-value").textContent,
     coverage: document.getElementById("stat-coverage").textContent,
+    subtotals: document.getElementById("stat-subtotals").textContent,
     headline: document.getElementById("headline").textContent,
   };
 }
@@ -106,6 +107,7 @@ def main():
     html = clean.replace("<!--prerender:start--><!--prerender:end-->", block)
     html = re.sub(r'(<span class="stat-value" id="stat-value">)[^<]*(</span>)', r"\g<1>" + desk["stat"] + r"\2", html)
     html = re.sub(r'(<span class="stat-coverage" id="stat-coverage">)[^<]*(</span>)', r"\g<1>" + desk["coverage"] + r"\2", html)
+    html = re.sub(r'(<span class="stat-coverage" id="stat-subtotals">)[^<]*(</span>)', r"\g<1>" + desk["subtotals"] + r"\2", html)
     html = re.sub(r'(<p class="headline" id="headline">)[^<]*(</p>)', r"\g<1>" + desk["headline"] + r"\2", html)
     INDEX.write_text(html)
     print("snapshot bytes: desktop", len(desk["svg"]), "phone", len(phone["svg"]), "index.html", len(html))
