@@ -158,7 +158,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?p=62144",
@@ -194,9 +200,17 @@
           "type": "primary",
           "supports": [
             "value",
-            "status"
+            "status",
+            "location",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.mazda.com/ja/about/outline/",
@@ -242,7 +256,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Both the project operator and the state state $2.311 billion. Removed the misleading arithmetic implying $1.6 billion plus $830 million equals $2.311 billion."
+        "changes": "Both the project operator and the state state $2.311 billion. Removed the misleading arithmetic implying $1.6 billion plus $830 million equals $2.311 billion.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 2311m. Reviewed USD 2311m (announced_total). State and joint-venture production report both establish total Huntsville facility budget of $2.311bn. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -350,7 +370,19 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 100m. Reviewed USD 100m (announced_total). Alabama initially reported over $100m and later reported $110m at opening. Yorozu lists $132m as current capital, a different measure. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://www.yorozu-corp.co.jp/en/about/global/%E3%83%A8%E3%83%AD%E3%82%BA%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%83%96%E3%82%A2%E3%83%A9%E3%83%90%E3%83%9E%E7%A4%BEyaa/",
+              "finding": "Primary parent disclosure reporting $132M capital for YAA in Jasper, AL, corroborating Made in Alabama >$100M."
+            }
+          ]
+        }
       }
     },
     {
@@ -400,7 +432,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://governor.alabama.gov/newsroom/2019/08/gov-ivey-marks-construction-start-on-auto-supplier-daikyonishikawas-110-million-alabama-plant/",
@@ -440,7 +478,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.daikyonishikawa.co.jp/Portals/0/news/jp/2022/20220921142615549s.pdf",
@@ -463,7 +507,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated value_qualifier, status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated status_date, status_source, sources."
+        "changes": "Updated value_qualifier, status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated status_date, status_source, sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 110m. Reviewed USD 110m (announced_total). State announcement and company Japanese release each report $110m planned for the Huntsville plant. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -513,7 +563,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.areadevelopment.com/newsItems/5-24-2019/y-tec-keylex-toyotetsu-manufacturing-huntsville-alabama.shtml",
@@ -535,9 +591,17 @@
           "type": "primary",
           "supports": [
             "parent",
-            "location"
+            "location",
+            "value",
+            "jp_share"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "jp_share"
+          ]
         },
         {
           "url": "https://yktal.net/about-ykta/",
@@ -560,7 +624,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Verified Japanese ownership structure and operations by 2022."
+        "changes": "Verified Japanese ownership structure and operations by 2022.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 220m. Reviewed USD 220m (announced_total). State and Japanese partner Keylex each say $220m. Keylex separately lists $100m capitalization. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -590,9 +660,9 @@
       "jp_value_usd_m": null,
       "announce_date": "2019-08-21",
       "date_precision": "day",
-      "status": "unconfirmed",
-      "status_date": "2019-08-21",
-      "status_source": "https://governor.alabama.gov/newsroom/2019/08/gov-ivey-announces-auto-supplier-vuteq-to-create-200-jobs-at-alabama-plant/",
+      "status": "operating",
+      "status_date": "2021-08-27",
+      "status_source": "https://www.vuteq.co.jp/news_eng/start-of-production-at-vuteq-usa-alabama-off-site-plant",
       "jobs_announced": 200,
       "supersedes": null,
       "allocation_rule": "site",
@@ -656,17 +726,70 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.vuteq.co.jp/373",
+          "title": "アメリカ アラバマ州マディソン市にて新工場の開所式を開催いたしました",
+          "publisher": "VUTEQ Corporation",
+          "date": "2021-02-15",
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "ja",
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://test.governor.alabama.gov/assets/2020/04/DCOM-0440-2020_New_and_Expanding_Business_Report-FINAL.pdf#page=22",
+          "title": "2019 New and Expanding Industry Announcements",
+          "publisher": "Alabama Department of Commerce",
+          "date": "2020",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
+        },
+        {
+          "url": "https://www.vuteq.co.jp/news_eng/start-of-production-at-vuteq-usa-alabama-off-site-plant",
+          "title": "Start of Production at Vuteq USA Alabama Off-Site Plant",
+          "publisher": "Vuteq Corporation",
+          "date": "2021-11-15",
+          "type": "primary",
+          "supports": [
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
-      "notes": "Announced as 'more than $60 million'. The release mentions a separate Diversity Vuteq minority joint venture inside the same facility with no separate value. parent_ja left blank: the official Japanese name could not be read from the loaded company page.",
-      "notes_ja": "発表時の金額は「6,000万ドル超」。同一施設内のマイノリティ合弁Diversity Vuteqは金額の記載なし。日本語社名は会社サイトで確認できなかったため空欄。",
+      "notes": "Announced as 'more than $60 million'. The release mentions a separate Diversity Vuteq minority joint venture inside the same facility with no separate value. parent_ja left blank: the official Japanese name could not be read from the loaded company page. The Alabama announcement describes the injection molding site outside the Mazda Toyota campus. Vuteq reports the matching off-site plant delivered its first parts on August 27, 2021. Alabama Commerce later listed a $65.7 million project figure, which still needs independent corroboration.",
+      "notes_ja": "発表時の金額は「6,000万ドル超」。同一施設内のマイノリティ合弁Diversity Vuteqは金額の記載なし。日本語社名は会社サイトで確認できなかったため空欄。アラバマ州の発表はマツダ・トヨタ工場の敷地外にある射出成形拠点を対象としている。ビューテックによると、同拠点は2021年8月27日に初出荷した。州商務局が後に示した6,570万米ドルは独立した資料による確認が必要。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Verified the Japanese company name and Alabama subsidiary from corporate sources."
-      }
+        "changes": "Verified the Japanese company name and Alabama subsidiary from corporate sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 60m. Reviewed USD 60m (announced_total). Governor gives over $60m. Company independently confirms opening and site. Local article tracks the governor announcement for price. Prior pass: fix_field, added_source, uncount.",
+          "prior_verdict": "fix_field",
+          "reconciliation": "Vuteq’s production notice matches the off-site injection molding plant described in the state announcement and dates first delivery August 27, 2021. The state’s later $65.7m figure has no verified second origin."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-toyota-boshoku-athens-2019",
@@ -798,7 +921,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated investing_entity, record_kind, jp_share_pct, jp_value_usd_m, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+        "changes": "Updated investing_entity, record_kind, jp_share_pct, jp_value_usd_m, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 50m. Reviewed USD 50m (announced_total). Governor reports over $50m, state annual project report lists $55m, and the company joint-venture release establishes the site and ownership. Different budget or capitalization figures cannot verify $50m as exact. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -990,8 +1119,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corroborated the parent name and restored independent access to local coverage of the amount."
-      }
+        "changes": "Corroborated the parent name and restored independent access to local coverage of the amount.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 500m. Reviewed USD 500m (announced_total). WAFF attributes details to Alabama Commerce. Area Development covers the same disclosure. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-toyota-huntsville-engine-2017",
@@ -1103,8 +1239,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
-      }
+        "changes": "Updated status, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 106m. Reviewed USD 106m (announced_total). City quotes Toyota Alabama president at the announcement and reproduces the same release details. Wards covers the Toyota package. Need distinct record for the $106m. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-toyota-huntsville-engine-2019",
@@ -1153,7 +1296,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.areadevelopment.com/newsitems/3-15-2019/toyota-assembly-plant-huntsville-alabama.shtml",
@@ -1203,6 +1352,27 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-solidifies-its-substantial-and-growing-investment-in-us/",
+          "title": "Toyota nationwide allocation table",
+          "publisher": "Toyota Motor North America",
+          "date": "2019-03-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1212,7 +1382,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 288m. Reviewed USD 288m (announced_total). State manufacturing development report and Toyota's five-state breakdown independently give $288m. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1262,7 +1438,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.areadevelopment.com/Print/newsitems/4-25-2022/toyota-huntsville-alabama.shtml",
@@ -1298,6 +1480,27 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-invests-383-million-in-us-production/",
+          "title": "Toyota four-plant manufacturing investments",
+          "publisher": "Toyota Motor North America",
+          "date": "2022-04-19",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1307,7 +1510,19 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 222m. Reviewed USD 222m (announced_total). Alabama Commerce and company allocation independently report $222m. The national $383m total is distinct. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://huntsvillebusinessjournal.com/news/2022/04/20/toyota-manufacturing-announces-222-million-investment-in-huntsville-facility-to-develop-new-line-of-four-cylinder-engines/",
+              "finding": "Independent local reporting from the Huntsville Chamber of Commerce announcement event corroborating Made in Alabama $222M figure."
+            }
+          ]
+        }
       }
     },
     {
@@ -1354,9 +1569,16 @@
           "supports": [
             "value",
             "date",
-            "location"
+            "location",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -1395,7 +1617,12 @@
             "location",
             "parent"
           ],
-          "archived_url": "http://web.archive.org/web/20260720080052/https://pressroom.toyota.com/?generate_pdf=115162"
+          "archived_url": "http://web.archive.org/web/20260720080052/https://pressroom.toyota.com/?generate_pdf=115162",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1405,7 +1632,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 282m. Reviewed USD 282m (announced_total). State release and Toyota retrospective each specify the $282m Huntsville project. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1433,7 +1666,7 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2017-03-28",
+      "announce_date": "2017-03-27",
       "date_precision": "day",
       "status": "operating",
       "status_date": "2018-08-02",
@@ -1455,7 +1688,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.automotive-fleet.com/news/honda-invests-heavily-in-ala-plant",
@@ -1492,6 +1730,27 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://hondanews.com/en-US/releases/release-98686a0b2efd40ca991ed1fabe963d15-honda-to-invest-85-million-in-alabama-plant-to-advance-production-flexibility",
+          "title": "Honda to Invest $85 Million in Alabama Plant to Advance Production Flexibility",
+          "publisher": "American Honda Motor Co.",
+          "date": "2017-03-27",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1501,7 +1760,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 85m. Reviewed USD 85m (announced_total). State Commerce and Honda independently give $85m. Honda released its announcement March 27. Prior pass: fix_field, added_source.",
+          "prior_verdict": "fix_field",
+          "reconciliation": "Honda announced the Lincoln project on March 27. State reporting followed March 28."
+        }
       }
     },
     {
@@ -1584,8 +1850,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 54.8m. Reviewed USD 54.8m (announced_total). Area Development reproduces state-sourced project details. No original second amount established. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-honda-lincoln-2026",
@@ -1667,8 +1940,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 462m. Reviewed USD 462m (announced_total). Manufacturing Dive attributes the $462m to Honda. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "al-amns-calvert-eaf-2020",
@@ -1714,9 +1994,16 @@
           "supports": [
             "value",
             "location",
-            "parent"
+            "parent",
+            "jp_share"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "jp_share"
+          ]
         },
         {
           "url": "https://www.zawya.com/en/business/arcelormittal-nippon-steel-sign-deal-to-build-775mln-electric-arc-furnace-tuda4mx7",
@@ -1763,7 +2050,11 @@
             "date",
             "location"
           ],
-          "archived_url": "http://web.archive.org/web/20260412190512/https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-intention-to-build-an-eaf-at-amns-calvert"
+          "archived_url": "http://web.archive.org/web/20260412190512/https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-intention-to-build-an-eaf-at-amns-calvert",
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://corporate-arcelormittal.com/media/3z1ozw5h/arcelor-mittal-fact-book-2021.pdf",
@@ -1787,6 +2078,25 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.madeinalabama.com/2021/02/am-ns-calvert-kicks-off-construction-on-775-million-steelmaking-facility/",
+          "title": "AM/NS Calvert kicks off construction on $775 million steelmaking facility",
+          "publisher": "Alabama Department of Commerce (Made in Alabama)",
+          "date": "2021-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -1796,7 +2106,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 775m. Reviewed USD 775m (announced_total). Nippon Steel agreement and Alabama Commerce construction report independently give the $775m Calvert furnace budget. Prior pass: added_source.",
+          "prior_verdict": "added_source"
+        }
       }
     },
     {
@@ -1846,7 +2162,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://worldoil.com/news/2026/6/24/u-s-steel-invests-475-million-to-expand-octg-production-capacity/",
@@ -1884,7 +2205,11 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.nipponsteel.com/company/about/index.html",
@@ -1896,6 +2221,22 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.nipponsteel.com/en/ir/library/settlement/pdf/20260804_200.pdf#page=25",
+          "title": "Nippon Steel first-quarter results, U.S. Steel capital plan",
+          "publisher": "Nippon Steel Corporation",
+          "date": "2026-08-04",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1905,7 +2246,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 475m. Reviewed USD 475m (announced_total). U.S. Steel budget and broadcaster's original onsite groundbreaking report corroborate $475m for the quench and tempering line. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Nippon Steel’s results establish the project and parent. The parent and subsidiary share a reporting origin for this amount. Local coverage confirms the site and construction, with independent access to the budget still unverified."
+        }
       }
     },
     {
@@ -2014,8 +2362,21 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated value_qualifier, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status, notes, notes_ja. Follow-up evidence updated sources. Outstanding: installation complete; cutoff production milestone remains unconfirmed."
-      }
+        "changes": "Updated value_qualifier, status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated status, notes, notes_ja. Follow-up evidence updated sources. Outstanding: installation complete; cutoff production milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 75m. Reviewed USD 75m (announced_total). Bham Now attributes its $75m premium thread line figure to the same sponsor announcement in its later groundbreaking coverage. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://bhamnow.com/2026/09/21/u-s-steel-invests-475-million-in-a-generational-project-in-fairfield-facility/",
+              "finding": "Independent local reporting confirming separate $75M Premium Thread Line at Fairfield Tubular Operations."
+            }
+          ]
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ga-mhi-pooler-2026",
@@ -2042,7 +2403,7 @@
       "fx_date": null,
       "jp_share_pct": 100,
       "jp_value_usd_m": 490,
-      "announce_date": "2026-10-22",
+      "announce_date": "2026-10-23",
       "date_precision": "day",
       "status": "announced",
       "status_date": "2026-10-23",
@@ -2083,12 +2444,15 @@
           "supports": [
             "value",
             "date",
-            "location"
+            "location",
+            "parent"
           ],
           "archived_url": null,
           "independent_supports": [
             "value",
-            "location"
+            "location",
+            "date",
+            "parent"
           ]
         },
         {
@@ -2110,7 +2474,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 490m. Reviewed USD 490m (announced_total). Mitsubishi Power and Georgia independently give $490m for the existing-site expansion. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Both primary releases give October 23. The digits in the company URL do not establish the date."
+        }
       }
     },
     {
@@ -2205,7 +2576,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 140m. Reviewed USD 140m (announced_total). Kubota describes $140m announced. KHL reports the announcement. Gainesville Times $190m relates to opening. Compare scope and revision treatment. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2300,8 +2677,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 100m. Reviewed USD 100m (announced_total). Georgia provides $100m, Area Development repeats wording, Kubota opening release does not establish same amount. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ga-yakult-bartow-2023",
@@ -2458,7 +2842,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://rebusinessonline.com/shimizu-north-america-opens-69m-toyota-electronics-manufacturing-facility-in-pendergrass-georgia/",
@@ -2469,9 +2859,16 @@
           "supports": [
             "value",
             "location",
-            "status"
+            "status",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.toyota-shokki.co.jp/company/outline/",
@@ -2492,7 +2889,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 69m. Reviewed USD 69m (announced_total). Georgia gives $69m and independent delivery reporting attributes built $69m facility to contractor Shimizu. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2601,7 +3004,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 100m. Reviewed USD 100m (announced_total). Georgia reports $100m. Toppan's ¥10bn is a rounded company budget and materially different at the ledger rate. Independent evidence of the event itself is strong. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2698,8 +3107,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 138.9m. Reviewed USD 138.9m (announced_total). GPB and Savannah CEO repeat Georgia economic development $138.9m package. Norcross and Carrollton both covered. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ga-nichiha-macon-2018",
@@ -2807,7 +3223,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 120m. Reviewed USD 120m (announced_total). State gives $120m. Macon Telegraph direct access blocked, so its provenance cannot be confirmed. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Governor of Georgia (2018-08-01) is the only accessible independent source for $120M; Macon Telegraph timed out and MBCIA reprints the governor release."
+        }
       }
     },
     {
@@ -2904,7 +3327,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources, notes, notes_ja. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 150m. Reviewed USD 150m (announced_total). Industrial authority reports $150m. Georgia Trend's Macon development overview repeats the announced project, with price's independent origin unclear. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2990,7 +3419,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated sources, confidence. Follow-up evidence updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources, confidence. Follow-up evidence updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 50m. Reviewed USD 50m (announced_total). State $50m and Japanese parent ¥5bn cumulative through 2024 use different currency and timing. Check acquisition-date equivalent and scope. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -3073,7 +3508,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 138m. Reviewed USD 138m (announced_total). State and local reporting give $138m. Verify local source of amount and preserve over qualifier. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -3137,7 +3578,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://mbcia.com/successstories1/ykk-ap/",
@@ -3162,7 +3608,12 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.ssoe.com/project/greenfield-manufacturing-facility/",
@@ -3174,7 +3625,11 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "medium",
@@ -3184,7 +3639,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The sources on this record describe a ceiling. Excluded the ceiling from totals pending verification of a countable amount. Japanese parent and independent project designer cite $125 million as the project budget."
+        "changes": "The sources on this record describe a ceiling. Excluded the ceiling from totals pending verification of a countable amount. Japanese parent and independent project designer cite $125 million as the project budget.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 125m. Reviewed USD 125m (announced_total). Company and architecture/engineering partner report $125m. State also reports up to $125m. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "The US release gives a ceiling. The Japanese parent budget table and project designer support the selected facility budget."
+        }
       }
     },
     {
@@ -3365,7 +3827,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 100m. Reviewed USD 100m (reported_cost). Honda and trade title give $100m for line/changes. REBusinessOnline's separate access to the figure is unclear. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -3448,7 +3916,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources."
+        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 39.3m. Reviewed USD 39.3m (announced_total). Local coverage describes $39.3m from commissioner information. County resolution unavailable on direct retrieval. Determine whether county record is same origin. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Miami-Dade County PDF returns HTTP 403, leaving only Miami Today ($39.3M) accessible."
+        }
       }
     },
     {
@@ -3645,7 +4120,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated investing_entity, value_usd_m, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated value_basis, sources."
+        "changes": "Updated sources. Follow-up evidence updated investing_entity, value_usd_m, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated value_basis, sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 88.75m. Reviewed USD 88.75m (reported_cost). Developer reports county deeds confirmed $88.75m and Bisnow gives $88.8m rounded. Investor announces the sale, omitting the original acquisition price. Recover recorded deed as primary. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -3753,7 +4234,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "State gives $1bn over longer investment horizon. CHEManager reports $983m through 2020. Keep horizons distinct."
+        }
       }
     },
     {
@@ -3827,7 +4313,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.sccommerce.com/news/south-carolina-business-recruitment-tops-42-billion-2015",
@@ -3860,8 +4349,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Same sponsor at announcement and opening confirms $100m. Trade article follows announcement. State year-end release did not clearly confirm dollar figure."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "sc-teijin-greenwood-2016",
@@ -3955,7 +4450,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State recruiting announcement gives long-horizon budget. Trade link blocked."
+        }
       }
     },
     {
@@ -4008,19 +4508,6 @@
           "archived_url": null
         },
         {
-          "url": "https://www.sccommerce.com/de/node/7926",
-          "title": "Nissin Foods establishing operations in Greenville County",
-          "publisher": "South Carolina Department of Commerce",
-          "date": "2023-11-09",
-          "type": "primary",
-          "supports": [
-            "value",
-            "date",
-            "location"
-          ],
-          "archived_url": "http://web.archive.org/web/20260618074530/https://www.sccommerce.com/de/node/7926"
-        },
-        {
           "url": "https://www.nissin.com/en_jp/news/12026",
           "title": "Construction of a new plant in the U.S.",
           "publisher": "Nissin Foods Holdings",
@@ -4028,9 +4515,17 @@
           "type": "primary",
           "supports": [
             "parent",
-            "location"
+            "location",
+            "value",
+            "date"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.nissin.com/jp/company/news/12025/",
@@ -4071,6 +4566,25 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://governor.sc.gov/news/2023-11/nissin-foods-expands-us-footprint-establishing-operations-greenville-county",
+          "title": "South Carolina Governor disclosure on Greenville County instant noodle plant",
+          "publisher": "South Carolina Governor",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -4080,7 +4594,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated value_qualifier, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated value_qualifier, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Nissin parent and South Carolina independently establish $228m and 1170 Bracken Road. Replace source carrying 170 with corrected release."
+        }
       }
     },
     {
@@ -4130,7 +4649,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://fleetowner.com/equipment/article/55320900/isuzu-breaks-ground-on-280-million-south-carolina-manufacturing-facility",
@@ -4168,6 +4693,25 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.isuzu-global.com/en/newsroom/20250212_1.html",
+          "title": "Isuzu Motors disclosure on Greenville County truck assembly plant",
+          "publisher": "Isuzu Motors",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -4177,7 +4721,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Isuzu parent and South Carolina recruitment announcement independently confirm $280m and Greenville County."
+        }
       }
     },
     {
@@ -4227,7 +4776,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.moderntiredealer.com/articles/19643-bridgestone-invests-72-million-in-plant-warehouses",
@@ -4260,8 +4812,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Trade publication reports same corporate release. $72m covers facilities in SC and NC, with state allocation unresolved."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "nc-toyota-liberty-2021",
@@ -4539,13 +5097,15 @@
           "supports": [
             "value",
             "status",
-            "location"
+            "location",
+            "parent"
           ],
           "archived_url": null,
           "independent_supports": [
             "value",
             "location",
-            "status"
+            "status",
+            "parent"
           ]
         },
         {
@@ -4587,7 +5147,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated jp_share_pct, jp_value_usd_m, sources."
+        "changes": "Updated jp_share_pct, jp_value_usd_m, sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Toyota 2023 cumulative budget and state opening release independently establish $13.9bn program for Liberty. Keep cumulative project distinct from expansions already rolled into it."
+        }
       }
     },
     {
@@ -4774,9 +5339,17 @@
           "type": "primary",
           "supports": [
             "value",
-            "status"
+            "status",
+            "location",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
@@ -4835,7 +5408,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_date. Follow-up evidence updated sources."
+        "changes": "Updated status_date. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Company commissioning disclosure and state economic-development reporting establish campus investment plan, which includes two phases. Amount refers to budget, not all costs realized."
+        }
       }
     },
     {
@@ -4885,7 +5463,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.manufacturingdive.com/news/kyowa-kirin-build-530-million-research-triangle-park-biologics-drug-facilty/718877/",
@@ -4944,8 +5525,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The sources on this record describe a ceiling. Excluded the ceiling from totals pending verification of a countable amount. The securities report states a $530 million budget. The June 2026 release confirms construction."
-      }
+        "changes": "The sources on this record describe a ceiling. Excluded the ceiling from totals pending verification of a countable amount. The securities report states a $530 million budget. The June 2026 release confirms construction.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Issuer approved up to $530m and later accounted for capital plan. Trade coverage quotes announced amount. Seek Sanford incentive or building investment filings."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "nc-nipro-greenville-2024",
@@ -5063,7 +5650,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "State exact lower bound is $397.8m. Pitt County progress report independently references roughly $397m. Preserve precision distinction pending a county contract figure."
+        }
       }
     },
     {
@@ -5113,7 +5705,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.manufacturingdive.com/news/hi-chew-japan-morinaga-to-build-second-mebane-north-carolina-plant/721756/",
@@ -5149,6 +5747,23 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.morinaga.co.jp/company/english/sustainability/reports/pdf/integrated_report2024/MORINAGA_Integrated_Report_2024_EN_strategy.pdf#page=14",
+          "title": "Morinaga disclosure on Mebane second HI-CHEW candy plant",
+          "publisher": "Morinaga",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -5158,7 +5773,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Morinaga integrated report explicitly gives approximately $136m for plant and equipment at Mebane, matching state development commitment."
+        }
       }
     },
     {
@@ -5208,7 +5828,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.manufacturingdive.com/news/honda-aircraft-co-add-prod-lines-hondajet-2600-greensboro-north-carolina-plant/686885",
@@ -5241,8 +5864,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State grant announcement supports $55.7m. Manufacturing Dive attributes figure to the state."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "nc-smbc-charlotte-2026",
@@ -5339,7 +5968,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+        "changes": "Updated confidence. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State confirms $50.5m. Axios inaccessible in this check."
+        }
       }
     },
     {
@@ -5446,7 +6080,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, confidence, notes, notes_ja. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Property trade account attributes investment to public announcement. Sponsor budget covers an earlier, differently scoped step."
+        }
       }
     },
     {
@@ -5543,7 +6182,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated status_source, sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated status_source, sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "WRAL explicitly attributes $164m to Bridgestone. Groundbreaking release is issuer repeat."
+        }
       }
     },
     {
@@ -5638,7 +6282,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "$180m increment separate from previous $164m. Trade and alliance coverage match, company link inaccessible, independent budget provenance unresolved."
+        }
       }
     }
   ],

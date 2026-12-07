@@ -98,8 +98,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 75m. Reviewed USD 75m (announced_total). KAIT attributes $75m to Nucor. Nucor's annual report is the same origin. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ar-nichirei-jonesboro-2026",
@@ -196,8 +203,21 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Cited the state’s contemporaneous groundbreaking release dated August 11."
-      }
+        "changes": "Cited the state’s contemporaneous groundbreaking release dated August 11.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 150m. Reviewed USD 150m (announced_total). Local groundbreaking piece documents event attendance but its amount is unattributed and repeats the state release's figure. Origins of the figure remain unresolved. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://jonesbororightnow.com/news/268862-officials-break-ground-on-innovasians-frozen-food-manufacturing-facility-in-jonesboro/",
+              "finding": "Independent local reporting from the Jonesboro groundbreaking confirming ~$150M development cost."
+            }
+          ]
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ky-uacj-bowling-green-2014",
@@ -243,9 +263,16 @@
           "supports": [
             "value",
             "date",
-            "parent"
+            "parent",
+            "jp_share"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "parent",
+            "jp_share"
+          ]
         },
         {
           "url": "https://www.uacj.co.jp/release/20140509.html",
@@ -285,6 +312,27 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/09142016_Constellium-UACJ_Aluminum",
+          "title": "Bowling Green aluminum facility opening",
+          "publisher": "Kentucky Cabinet for Economic Development",
+          "date": "2016-09-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -294,7 +342,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 150m. Reviewed USD 150m (announced_total). Sponsor, state opening report and site selection adviser confirm $150m joint facility budget. Prior pass: added_source.",
+          "prior_verdict": "added_source"
+        }
       }
     },
     {
@@ -413,8 +467,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated status. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 56.6m. Reviewed USD 56.6m (announced_total). Kobe Steel gives approximately $56.6m for the Kentucky capital program. No confirmed second same-scope source in accessible texts. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ky-toyota-reborn-2017",
@@ -463,7 +524,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.aristeo.com/project/toyota-motor-manufacturing-kentucky-reborn/",
@@ -490,7 +557,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=16781",
@@ -513,7 +586,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Verified launch of production under the retooling and replaced the generic Toyota citation with the project release."
+        "changes": "Verified launch of production under the retooling and replaced the generic Toyota citation with the project release.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 1330m. Reviewed USD 1330m (announced_total). Kentucky and Toyota list $1.33bn Georgetown project. Contractor separately identifies its scope as part of this amount. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -620,7 +699,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 53m. Reviewed USD 53m (announced_total). Company gives approximately $53m and state independently establishes a more-than-$51.3m floor for Bowling Green. The floor does not independently establish the precise figure. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -719,6 +804,48 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-solidifies-its-substantial-and-growing-investment-in-us/",
+          "title": "Toyota nationwide investment allocation",
+          "publisher": "Toyota Motor North America",
+          "date": "2019-03-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://newkentuckyhome.ky.gov/Newsroom/NewsPage/03142019_Toyota",
+          "title": "Georgetown hybrid production investment",
+          "publisher": "Kentucky Cabinet for Economic Development",
+          "date": "2019-03-14",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -728,7 +855,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 238m. Reviewed USD 238m (announced_total). State and Toyota nationwide allocation table each give $238m for Georgetown hybrids. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -778,7 +911,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://spectrumnews1.com/ky/louisville/in-focus-shows/2021/11/10/georgetown-business-owners-look-forward-to-toyota-expansion",
@@ -826,6 +965,27 @@
           ],
           "archived_url": null,
           "language": "en"
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyotas-first-u-s-vehicle-plant-shifts-transformation-into-high-gear/",
+          "title": "Toyota Kentucky modernization release",
+          "publisher": "Toyota Motor North America",
+          "date": "2021-10-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -835,7 +995,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 461m. Reviewed USD 461m (announced_total). Kentucky and Toyota each specify $461m modernization package. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -885,7 +1051,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.wnky.com/toyota-boshoku-america-hosts-grand-opening-in-christian-county/",
@@ -911,6 +1083,25 @@
             "location"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.toyota-boshoku.com/global/news/_assets/upload/230831-1_e.pdf#page=1",
+          "title": "New Hopkinsville company and plant release",
+          "publisher": "Toyota Boshoku",
+          "date": "2023-08-31",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -920,7 +1111,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 225m. Reviewed USD 225m (announced_total). State development record and Toyota Boshoku's board announcement each give approximately $225m. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1017,7 +1214,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status_date, status_source, sources, notes, notes_ja.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 153m. Reviewed USD 153m (announced_total). State and two original local stories give $153m. Verify whether original interviews establish price or repeat same announcement. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1142,7 +1345,19 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Dated the first public project announcement and updated the product schedule."
+        "changes": "Dated the first public project announcement and updated the product schedule.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 1300m. Reviewed USD 1300m (announced_total). Toyota confirms $1.3bn in February 2024, consistent with project's stored announcement date despite ID suffix. AP blocked direct. Verify state incentive and whether all amount is incremental. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://www.manufacturingdive.com/news/toyota-investing-kentucky-plant-billion-produce-evs/707059/",
+              "finding": "Accessible independent secondary source (AP returned HTTP 403) corroborating $1.3B Georgetown EV investment."
+            }
+          ]
+        }
       }
     },
     {
@@ -1227,7 +1442,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 143.5m. Reviewed USD 143.5m (announced_total). Mitsubishi gives $143.5m; Lane Report connects budget to Kentucky announcement. Recover the state's incentive or release as distinct original source. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1277,7 +1498,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://global.toyota/jp/newsroom/corporate/42681280.html",
@@ -1326,6 +1553,27 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/a-fresh-coat-toyota-kentucky-invests-922-million-to-build-advanced-paint-facility/",
+          "title": "Toyota Kentucky advanced paint facility",
+          "publisher": "Toyota Motor North America",
+          "date": "2024-12-12",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1335,7 +1583,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated sources, confidence. Follow-up evidence updated status_source, sources. Follow-up evidence updated sources."
+        "changes": "Updated sources, confidence. Follow-up evidence updated status_source, sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 922m. Reviewed USD 922m (announced_total). State governor and Toyota contemporaneously give $922m advanced paint facility investment. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Kentucky Governor (2024-12-12) is the only accessible independent source for $922M; AP and Toyota Pressroom returned HTTP 403."
+        }
       }
     },
     {
@@ -1431,8 +1686,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 204.4m. Reviewed USD 204.4m (announced_total). WKYT attributes $204.4m to Toyota announcement. Verify project-level amount from original local incentives. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ky-toyota-second-bev-2026",
@@ -1540,8 +1802,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 800m. Reviewed USD 800m (announced_total). WKYT explicitly attributes $800m to Toyota. Separate sponsor budget from $1bn two-state total. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "la-shinetsu-ethylene-2015",
@@ -1568,7 +1837,7 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2015-04-23",
+      "announce_date": "2015-04-22",
       "date_precision": "day",
       "status": "operating",
       "status_date": "2020-02-14",
@@ -1590,13 +1859,18 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.opportunitylouisiana.gov/news/shintech-announces-1-4-billion-ethylene-expansion-in-louisiana",
           "title": "Shintech Announces $1.4 Billion Ethylene Expansion In Louisiana",
           "publisher": "Louisiana Economic Development",
-          "date": null,
+          "date": "2015-04-22",
           "type": "primary",
           "supports": [
             "value",
@@ -1604,7 +1878,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.ogj.com/refining-processing/petrochemicals/article/14167793/shintech-commissions-louisiana-ethylene-plant",
@@ -1649,7 +1929,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 1400m. Reviewed USD 1400m (announced_total). Shin-Etsu and Louisiana Economic Development both establish $1.4bn ethylene expansion budget. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Louisiana publicly announced the project on April 22, before the April 23 Japanese parent release."
+        }
       }
     },
     {
@@ -1699,7 +1986,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.ogj.com/refining-processing/petrochemicals/article/14167793/shintech-commissions-louisiana-ethylene-plant",
@@ -1725,7 +2018,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.shinetsu.co.jp/jp/company/profile/",
@@ -1758,7 +2057,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added dated evidence of production. Corrected the Argus publication date to August 8."
+        "changes": "Added dated evidence of production. Corrected the Argus publication date to August 8.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 1490m. Reviewed USD 1490m (announced_total). Shin-Etsu and Louisiana separately give $1.49bn and same integrated expansion. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1808,7 +2113,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.shinetsu.co.jp/en/news/news-release/shintech-announces-capital-investment-of-1-25-billion-to-further-bolster-integrated-pvc-business/",
@@ -1822,7 +2133,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.shinetsu.co.jp/jp/company/profile/",
@@ -1867,7 +2183,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added dated evidence of production. Added official Japanese reporting of late-2024 startup."
+        "changes": "Added dated evidence of production. Added official Japanese reporting of late-2024 startup.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 1250m. Reviewed USD 1250m (announced_total). Louisiana and Shin-Etsu specify $1.25bn for PVC chain capacity. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1917,7 +2239,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.fox8live.com/2025/02/13/company-invests-half-a-billion-dollars-jefferson-parish/",
@@ -1945,6 +2273,54 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://ube.com/ube/en/assets/pdf/news/2024/20240229_01%20%282%29.pdf#page=1",
+          "title": "UBE Louisiana plant investment decision",
+          "publisher": "UBE Corporation",
+          "date": "2024-02-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.ube.com/c1chemicals/",
+          "title": "UBE DMC/EMC Project in Louisiana",
+          "publisher": "UBE Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://capexwire.com/2026/11/ube-c1-chemicals-waggaman-louisiana-battery-materials-plant/",
+          "title": "UBE Louisiana Battery Plant: Cost Jumps to $700M",
+          "publisher": "Capex Wire",
+          "date": "2026-11-30",
+          "type": "secondary",
+          "supports": [
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
@@ -1954,7 +2330,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 500m. Reviewed USD 500m (announced_total). Louisiana and UBE independently establish $500m original budget. Undated UBE project site has a $700m candidate revision. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "The sponsor project site gives $700m. Capex Wire traces the restatement to a March 4, 2026 sponsor filing. These leads share the sponsor’s amount; no $700m revision is counted."
+        }
       }
     },
     {
@@ -2227,7 +2610,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Removed support attributed to the April Mitsui release for the August revision. Added the later quarterly filing."
+        "changes": "Removed support attributed to the April Mitsui release for the August revision. Added the later quarterly filing.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 3700m. Reviewed USD 3700m (announced_total). CF Industries confirms $3.7bn full JV build. Mitsui’s primary release gives ~$1bn Mitsui-specific investment, not full cost. JERA’s own project announcement also documents the project. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2281,7 +2670,8 @@
           "independent_supports": [
             "date",
             "location",
-            "parent"
+            "parent",
+            "value"
           ]
         },
         {
@@ -2350,7 +2740,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reopened the cited evidence and screened the existing record."
+        "changes": "Reopened the cited evidence and screened the existing record.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 3400m. Reviewed USD 3400m (announced_total). Company and Louisiana each announce $3.4bn PVC/caustic expansion. Review overlap with prior phases separately. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2400,7 +2796,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.wcbi.com/twelfth-generation-corolla-rolls-off-line-at-toyotas-blue-springs-plant/",
@@ -2445,8 +2844,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota announced investment and WCBI reports opening. Opening coverage supports status, with no separately established value identified."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ms-toyota-apmm-guntown-2018",
@@ -2564,7 +2969,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State announcement and local story carry same expansion and job commitment. Local amount provenance remains unclear."
+        }
       }
     },
     {
@@ -2698,7 +3108,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.wcbi.com/toyota-invests-125-million-in-blue-springs-plant-for-hybrid-corolla-production/",
@@ -2744,8 +3157,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota five-state allocation and WCBI report match. Local story follows Toyota's announcement."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ms-toyota-apmm-guntown-2026",
@@ -2794,7 +3213,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.wtva.com/2026/07/01/auto-parts-manufacturer-expands-lee-county-creating-28-jobs/",
@@ -2863,8 +3285,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State announcement provides $53m. WTVA reports the state-supplied figures."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ms-hitachi-gallman-2026",
@@ -2939,7 +3367,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.hitachi.com/ja-jp/about/hitachi/?columnid=1794&media=24598",
@@ -2960,8 +3391,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources. Follow-up evidence updated lat, lon. Follow-up evidence updated sources."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources. Follow-up evidence updated lat, lon. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Hitachi Energy and Hitachi belong to same group. JETRO coverage does not demonstrate independent sourcing of $528m."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tn-denso-athens-injection-2015",
@@ -3056,7 +3493,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "DENSO gives $85m separate from earlier cumulative $190m. Local article yielded only a short response."
+        }
       }
     },
     {
@@ -3165,7 +3607,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Rutherford County planning report and trade account corroborate $160m with different descriptions. Confirm whether county is repeating announcement and whether integrated logistics is inside supplier park."
+        }
       }
     },
     {
@@ -3215,7 +3662,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://careers.denso.com/about/data/",
@@ -3264,6 +3717,23 @@
             "parent"
           ],
           "archived_url": "https://web.archive.org/web/20240711215921/https://www.densomedia-na.com/wp-content/uploads/DENSO-in-Maryville.pdf"
+        },
+        {
+          "url": "https://www.maryvillegov.com/uploads/8/2/6/7/8267180/june_2019_audit_report.pdf#page=7",
+          "title": "City of Maryville disclosure on Electronics production and warehouse expansion",
+          "publisher": "City of Maryville",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "medium",
@@ -3273,7 +3743,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "DENSO announcement and City of Maryville audited financial report independently give $400m for the 2015 expansion and distinguish the later $1bn project."
+        }
       }
     },
     {
@@ -3375,6 +3850,42 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.denso.com/global/en/newsroom/news/2017/20171006-g01/",
+          "title": "DENSO disclosure on Electrification and safety systems expansion",
+          "publisher": "DENSO",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.maryvillegov.com/uploads/8/2/6/7/8267180/june_2019_audit_report.pdf#page=7",
+          "title": "City of Maryville disclosure on Electrification and safety systems expansion",
+          "publisher": "City of Maryville",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -3384,7 +3895,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated the corporate announcement path and added the official Japanese announcement."
+        "changes": "Updated the corporate announcement path and added the official Japanese announcement.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Recovered DENSO newsroom release and City of Maryville audited financial report independently identify the $1bn 2017 expansion."
+        }
       }
     },
     {
@@ -3485,6 +4001,42 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2018-0283-5052/attachment_1.pdf#page=4",
+          "title": "DENSO filing to EPA disclosure on Fuel delivery, ignition and exhaust component expansion",
+          "publisher": "DENSO filing to EPA",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.tn.gov/ecd/news/2018/2/28/governor-haslam--commissioner-rolfe-and-denso-announce--190-million-expansion-in-athens.html",
+          "title": "Tennessee ECD disclosure on Fuel delivery, ignition and exhaust component expansion",
+          "publisher": "Tennessee ECD",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "medium",
@@ -3494,7 +4046,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "DENSO regulatory submission and Tennessee state development announcement independently establish the 2018 $190m expansion."
+        }
       }
     },
     {
@@ -3590,7 +4147,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota and AP cover five-state announcement. AP has no separately established basis for this $50m element."
+        }
       }
     },
     {
@@ -3700,7 +4262,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated parent_ja. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated parent_ja. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "below_threshold",
+          "evidence_note": "TVA and Everest describe $9.9m. Legacy record lies below project's $50m threshold, independent of source count. Retained as a legacy ledger record under the documented coverage exception."
+        }
       }
     },
     {
@@ -3763,7 +4330,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://tvasites.com/media-center/bridgestone-americas-announced-plans-to-expand-operations-in-warren-county-tennessee/",
@@ -3810,8 +4380,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_date, status_source, sources."
-      }
+        "changes": "Updated status_date, status_source, sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Bridgestone release and TVA regional development report corroborate Morrison expansion. TVA amount may trace to the shared announcement; check TVA project records before attesting independence."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tn-kewpie-clarksville-2022",
@@ -3921,7 +4497,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corroborated opening and the original amount. Explained the different amount in the exclusion for the same project."
+        "changes": "Corroborated opening and the original amount. Explained the different amount in the exclusion for the same project.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Clarksville Now reports $65.2m at opening. State link blocked. Initial sponsor figure $62m differs. Later chamber figure $85m needs scope reconciliation."
+        }
       }
     },
     {
@@ -3971,7 +4552,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://careers.denso.com/about/data/",
@@ -4016,8 +4600,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "County economic agency publishes the $100m project. WDEF covers the announcement, with no clear second amount provenance."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tn-toyota-jackson-castings-2025",
@@ -4066,7 +4656,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://delta.creativecirclecdn.com/richardson/files/20251120-124826-063-JP%2011.20.25_E-edition.pdf",
@@ -4110,8 +4703,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota gives Jackson $71.4m allocation. Jackson Post expressly attributes amount to Toyota."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "va-canon-newport-news-2015",
@@ -4219,7 +4818,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated sources, confidence. Follow-up evidence updated sources. Follow-up evidence updated sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources, confidence. Follow-up evidence updated sources. Follow-up evidence updated sources, notes, notes_ja. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Newport News city report repeats $100m plan and state incentive links returned 403 or empty. Later $108.991m qualifying amount is a different basis."
+        }
       }
     },
     {
@@ -4316,7 +4920,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated parent_ja."
+        "changes": "Updated parent_ja.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "NTT $160m initial building budget. Data Center Frontier reports company announcement. Campus-wide figures have other scope."
+        }
       }
     },
     {
@@ -4416,7 +5025,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added Washington Business Journal’s corroboration of both buildings and the $142 million sale."
+        "changes": "Added Washington Business Journal’s corroboration of both buildings and the $142 million sale.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Broker market report and CoStar Research give $142m. Mori confirms both parcels without a price. Verify deed for primary amount provenance."
+        }
       }
     },
     {
@@ -4513,7 +5127,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added second publisher’s report of the land price. It is a reported amount and its underlying sourcing may overlap."
+        "changes": "Added second publisher’s report of the land price. It is a reported amount and its underlying sourcing may overlap.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Commercial Observer cites county records for exact land-only consideration. Obtain county transfer record before treating separate stories as second provenance."
+        }
       }
     },
     {
@@ -4563,7 +5182,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://wvmetronews.com/2017/09/26/toyota-makes-115-3-million-announcement/",
@@ -4613,8 +5235,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added dated evidence of production."
-      }
+        "changes": "Added dated evidence of production.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Sponsor presentation identifies 2017 program and regional reporting gives $115.3m. Later $226m combines 2017 and 2019."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wv-toyota-hino-mineral-wells-2017",
@@ -4733,7 +5361,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated lat, lon, sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated lat, lon, sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Sponsor and state announced $100m. Opening disclosure's $60m site move suggests scope change and should not be substituted for initial commitment without basis resolution."
+        }
       }
     },
     {
@@ -4833,7 +5466,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added dated evidence of production."
+        "changes": "Added dated evidence of production.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota multi-state release and AP report $111m increment. AP describes same announcement. Keep separate from earlier $115.3m."
+        }
       }
     },
     {
@@ -4942,7 +5580,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Sponsor amount accessible. Senator explicitly credits Toyota and repeats production scope, without separate capex source."
+        }
       }
     },
     {
@@ -5004,7 +5647,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://wvmetronews.com/2024/07/24/toyota-west-virginia-starts-making-5th-generation-hybrid-transaxles-at-its-putnam-county-plant/",
@@ -5062,8 +5708,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota later release confirms November $240m. Senator's announcement explicitly relays Toyota. $73m is additional."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wv-toyota-transaxle-stator-2022",
@@ -5112,7 +5764,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.capito.senate.gov/news/press-releases/capito-applauds-toyotas-multimillion-dollar-investment-to-further-expand-production-of-electrified-vehicles",
@@ -5170,8 +5825,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota separately confirms $73m. Senator explicitly relays same company announcement. Seek grant commitment for independent price."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wv-toyota-hybrid-2025",
@@ -5268,7 +5929,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Local sources cover $88m and eventual production. Toyota page yielded no usable content in direct access. Verify primary release."
+        }
       }
     },
     {
@@ -5377,7 +6043,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota gives $453m. Governor explicitly celebrates Toyota's published announcement. WV News also identifies distinct April and November commitments."
+        }
       }
     }
   ],

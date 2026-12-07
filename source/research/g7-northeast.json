@@ -108,7 +108,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Recruit documented acquisition of 100% ownership of Indeed."
+        "changes": "Updated source support, dates, or available archive links. Recruit documented acquisition of 100% ownership of Indeed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 26.5m. Reviewed USD 26.5m (announced_total). State incentive announcement and local article give $26.5m. Need independent source of figure beyond state's incentive package. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -230,7 +236,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with TAI evidence. Added or replaced a citation with Ink World Magazine evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
+        "changes": "Added or replaced a citation with TAI evidence. Added or replaced a citation with Ink World Magazine evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 28m. Reviewed USD 28m (announced_total). Company discloses $28m plant. Contractor portfolio's value class (if stated) describes the construction contract, and cannot establish $28m full project independently. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -367,7 +379,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corroborated the $20 million research investment with the independent company journal and used the latest corporate retrospective for operating evidence."
+        "changes": "Corroborated the $20 million research investment with the independent company journal and used the latest corporate retrospective for operating evidence.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Shimadzu technical journal confirms five-year R&D budget. Maryland archive documents state investment announcement for the headquarters expansion and center. Confirm scope of each before combining."
+        }
       }
     },
     {
@@ -534,7 +551,7 @@
       "fx_date": null,
       "jp_share_pct": null,
       "jp_value_usd_m": null,
-      "announce_date": "2022-09-06",
+      "announce_date": "2022-09-01",
       "date_precision": "day",
       "status": "closed_deal",
       "status_date": "2022-08-30",
@@ -556,7 +573,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642322000043/bxp-20220930.htm",
@@ -569,13 +591,18 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://commercialobserver.com/2022/09/japanese-firm-buys-dc-office-building-for-531-million-a-2022-record/",
           "title": "Japanese Firm Buys DC Office Building for $531 Million, a 2022 Record",
           "publisher": "Commercial Observer",
-          "date": "2022-09-06",
+          "date": "2022-09-01",
           "type": "secondary",
           "supports": [
             "value",
@@ -583,7 +610,27 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "date",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.bizjournals.com/washington/news/2022/09/01/boston-properties-dc-sale.html",
+          "title": "D.C. office tower sells to Japanese investor for eye-popping $531M",
+          "publisher": "Washington Business Journal",
+          "date": "2022-09-01",
+          "type": "secondary",
+          "supports": [
+            "date"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "date"
+          ]
         }
       ],
       "confidence": "high",
@@ -593,7 +640,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The disclosed price was consideration for the physical property. Recovered the cited document through the web reader."
+        "changes": "The disclosed price was consideration for the physical property. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "closing_amount_corroborated",
+          "evidence_note": "Baseline USD 531m. Reviewed USD 531m (reported_cost). Mori Trust reports $531m. Commercial Observer cites public records independently for $531m price. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Boston Properties and Mori Trust independently report $531m. Washington Business Journal broke the news September 1, before the September 6 seller release. Seller filing dates the closing August 30."
+        }
       }
     },
     {
@@ -841,7 +895,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Buyer board approval says nearly $3bn for mill. Allegheny Front describes $3bn across Pittsburgh-area plants. Scope differs."
+        }
       }
     },
     {
@@ -939,7 +998,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Erie County Executive evidence. The $87 million plan was announced, but later incentive and closure documents do not verify realization of the full plan. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. The state authority’s minutes describe at least $87 million."
+        "changes": "Added or replaced a citation with Erie County Executive evidence. The $87 million plan was announced, but later incentive and closure documents do not verify realization of the full plan. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. The state authority’s minutes describe at least $87 million.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Sumitomo plan establishes $87m capital upgrades. NYPA access failed. Verify the power award's capital-commitment basis."
+        }
       }
     },
     {
@@ -987,7 +1051,10 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://www.medical.olympusamerica.com/articles/olympus-westborough-celebrates-virtual-grand-opening",
@@ -1001,7 +1068,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status",
+            "value"
+          ]
         },
         {
           "url": "https://www.olympus.co.jp/",
@@ -1022,9 +1095,21 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "The company’s opening release provides the nearly $45 million figure; the incentive proceedings establish project timing. Updated source support, dates, or available archive links."
-      },
-      "single_source_searched": 1
+        "changes": "The company’s opening release provides the nearly $45 million figure; the incentive proceedings establish project timing. Updated source support, dates, or available archive links.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 45m. Reviewed USD 45m (reported_cost). Town and Olympus describe nearly $45m Westborough facility separately. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "reconciliation": "The town annual report describes a planned cost. Olympus later describes a completed facility cost. Independent support for the selected reported cost remains unresolved.",
+          "unverified_prior_leads": [
+            {
+              "url": "https://wbjournal.com/article/olympus-completes-45m-westborough-rd-site/",
+              "finding": "Independent local business reporting corroborating Olympus $45M Westborough R&D facility."
+            }
+          ]
+        }
+      }
     },
     {
       "id": "md-hitachi-rail-factory-2022",
@@ -1161,7 +1246,10 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://governor.maryland.gov/news/press-releases/hitachi-rail-digital-rail-factory-grand-opening-create-more-500-direct-advanced-manufacturing-jobs",
@@ -1174,7 +1262,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -1184,8 +1276,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
-      }
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Governor independently speaks to the opening and site. Both releases reproduce Hitachi executive quote with the amount. Treat dollar provenance conservatively."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "pa-mitsubishi-electric-switchgear-2024",
@@ -1234,7 +1332,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://us.mitsubishielectric.com/en/pr/local/2026/pdf/261117-local-en-us.pdf",
@@ -1247,7 +1351,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.bizjournals.com/pittsburgh/news/2026/10/23/meppi-new-plant-beaver-county-opens.html",
@@ -1270,7 +1379,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Issuer strategic update and Pennsylvania incentive announcement support $86m for switchgear and power electronics scope."
+        }
       }
     },
     {
@@ -1320,7 +1434,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.nyc.gov/assets/hyic/downloads/bond-statements/2022/hyic-2022a.pdf",
@@ -1356,8 +1473,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Recorded the evidence qualification in both languages. The company disclosed a higher total at completion; the ledger entry retains its original capital basis. Updated source support, dates, or available archive links."
-      }
+        "changes": "Recorded the evidence qualification in both languages. The company disclosed a higher total at completion; the ledger entry retains its original capital basis. Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Partner release describes full construction budget including land. Public authority link did not yield document text."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ma-mori-back-bay-2016",
@@ -1457,7 +1580,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added independent support for the price and a direct corporate confirmation of transaction timing."
+        "changes": "Added independent support for the price and a direct corporate confirmation of transaction timing.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 673m. Reviewed USD 673m (transaction_equity). Mori confirms acquisition. $673m in REBusiness/Bisnow and Boston Globe, latter attributes to Liberty Mutual. Recover seller release or deed as primary value source. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1555,7 +1684,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Vornado Realty Trust evidence. Condominium acquisition is priced as real property. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Vornado Realty Trust evidence. Condominium acquisition is priced as real property. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Trade press price accessible. Seller links returned 403. Seek deed or seller statement with actual scope and price."
+        }
       }
     },
     {
@@ -1692,7 +1826,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-investment-hitachi-energy-create-jobs-econ-growth-we",
@@ -1706,7 +1846,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.westmorelandcountypa.gov/3550/Economic-Development-Updates",
@@ -1730,7 +1876,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Westmoreland County evidence. Updated the dated status evidence. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Hitachi reports more than $70m and Pennsylvania confirms $70m aggregate for three facilities in context of its site incentive. Preserve lower-bound scope."
+        }
       }
     },
     {
@@ -1868,7 +2019,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The first dated public evidence of the Japanese commitment is the December deed record reported in trade press. January was construction start."
+        "changes": "The first dated public evidence of the Japanese commitment is the December deed record reported in trade press. January was construction start.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Company page accessible with no clear same-basis match. Media link blocked. Separate $259m stake transaction from development budget."
+        }
       }
     },
     {
@@ -1980,7 +2136,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Distinguished the documented purchase price of Alexandria’s portion from the full project budget. The project budget has only one independently verified publisher."
+        "changes": "Distinguished the documented purchase price of Alexandria’s portion from the full project budget. The project budget has only one independently verified publisher.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 567m. Reviewed USD 567m (announced_total). Alexandria $567m entire project budget, $66.1m cash for 18% and Mori's planned 20%-37% staged participation describe different measures. No independent project-budget source from Mori. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       },
       "single_source_searched": 1
     },
@@ -2213,7 +2375,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Dated the development to its 2017 public hearing and distinguished announced investment from cost at opening."
+        "changes": "Dated the development to its 2017 public hearing and distinguished announced investment from cost at opening.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 80m. Reviewed USD 80m (announced_total). Massachusetts incentive annual report documents $80m. Astellas confirms site while available text lacks the budget. Town decision is independent for permit and site, value unconfirmed. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       },
       "single_source_searched": 1
     },
@@ -2318,7 +2486,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with SL Green Realty evidence. Added or replaced a citation with Mori Trust evidence. Updated the dated status evidence. The seller’s filing confirms acquisition of a 49.9% property venture interest. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with SL Green Realty evidence. Added or replaced a citation with Mori Trust evidence. Updated the dated status evidence. The seller’s filing confirms acquisition of a 49.9% property venture interest. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Both links are the same corporate origin. Whole-property SL Green figure is a different scope from Mori's investment and renovations."
+        }
       }
     },
     {
@@ -2368,7 +2541,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.post-gazette.com/business/powersource/2025/09/24/us-steel-nippon-edgar-thomson-mon-valley/stories/202509240091/",
@@ -2405,8 +2581,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
-      }
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Buyer states $100m plan. Local reports follow the company announcement and permit progress, with no verified independent cost in permit."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ny-sumitomo-tonawanda-building-2021",
@@ -2518,7 +2700,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Erie County Industrial Development Agency evidence. Corrected first public disclosure. The public hearing preceded the board vote; the 2021 agency report identifies a $126 million initial investment. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Erie County Industrial Development Agency evidence. Corrected first public disclosure. The public hearing preceded the board vote; the 2021 agency report identifies a $126 million initial investment. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "County development agency verifies $126m incentive project. County executive reports $129m and cites participation in same incentive approval. Treat as scope or timing difference until reconciled."
+        }
       }
     },
     {
@@ -2606,7 +2793,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The buyer documents an 11% interest. Recorded the evidence qualification in both languages. Recovered the cited document through the web reader."
+        "changes": "The buyer documents an 11% interest. Recorded the evidence qualification in both languages. Recovered the cited document through the web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Seller annual filing verifies $189.5m net proceeds for the 11% interest. $4.7bn refers to the whole building. Second same-basis source unresolved."
+        }
       },
       "single_source_searched": 1
     }

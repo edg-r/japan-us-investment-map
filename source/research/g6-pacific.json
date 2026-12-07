@@ -210,7 +210,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Classified the conditional July contract as the original planned price and the October transaction as the realized property purchase. Added or replaced a citation with HAWAIʻI Magazine evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 290m. Reviewed USD 290m (reported_cost). Resorttrust confirms $290m. Trade links inaccessible in direct fetch; independent records unresolved. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Resorttrust ($290M) is the only accessible source for the dollar value; Travel Weekly and IREI return HTTP 403."
+        }
       }
     },
     {
@@ -329,7 +336,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 20m. Reviewed USD 20m (reported_cost). Company history reports over $20m spent on the dock area. KUCB independently interviewed the president about a planned $20m replacement. Match is approximate and crosses planned versus spent basis. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -428,7 +441,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The cited city docket link redirects and the Los Angeles Times reports a different, up-to-$350 million amount. The $438 million figure needs a recoverable primary document. Added or replaced a citation with Los Angeles City Clerk project docket evidence. Recovered the economic impact analysis specifying the $438 million budget; the Los Angeles Times gives a different spending estimate. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+        "changes": "The cited city docket link redirects and the Los Angeles Times reports a different, up-to-$350 million amount. The $438 million figure needs a recoverable primary document. Added or replaced a citation with Los Angeles City Clerk project docket evidence. Recovered the economic impact analysis specifying the $438 million budget; the Los Angeles Times gives a different spending estimate. Updated source support, dates, or available archive links. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 438m. Reviewed USD 438m (announced_total). Use ledger's $438m estimated development budget as the claim under review. City docket did not expose the figure in retrievable text. LA Times $350m and investor site description do not establish the same budget. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: LA City Clerk docket PDF is no longer available at the URL, Connect CRE is 403, Mitsui Fudosan 2020-02-27 omits value, leaving only LA Times ($350M)."
+        }
       },
       "single_source_searched": 1
     },
@@ -529,8 +549,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "1 citation(s) still need a publicly accessible copy: https://www.takenaka.co.jp/news/2016/12/03/index.html. Recovered the cited document through the web reader."
-      }
+        "changes": "1 citation(s) still need a publicly accessible copy: https://www.takenaka.co.jp/news/2016/12/03/index.html. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 135m. Reviewed USD 135m (reported_cost). Kennedy Wilson gives total $135m and its separate $13.5m investment. Takenaka confirms title and site without value. Trade story's amount provenance remains unclear. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wa-takenaka-tilt49-2017",
@@ -629,7 +656,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "2 citation(s) still need a publicly accessible copy: https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower, https://www.takenaka.co.jp/news/2017/12/09/index.html. Recovered the cited document through the web reader."
+        "changes": "2 citation(s) still need a publicly accessible copy: https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower, https://www.takenaka.co.jp/news/2017/12/09/index.html. Recovered the cited document through the web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Trade price $268.5m accessible, CoStar blocked. Seek local transfer record."
+        }
       }
     },
     {
@@ -739,7 +771,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "2 citation(s) still need a publicly accessible copy: https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening, https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens. Recovered the cited document through the web reader."
+        "changes": "2 citation(s) still need a publicly accessible copy: https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening, https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 60m. Reviewed USD 60m (reported_cost). Hotel Online gives $60m refurbishment. Mitsui releases omit amount. Northstar inaccessible. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Hotel Online ($60M) is the only accessible source for the dollar value; Mitsui Fudosan releases omit value and Northstar/Travel Weekly return HTTP 403."
+        }
       }
     },
     {
@@ -854,7 +893,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Kyo-ya Hotels & Resorts evidence. The date is the documented start year; the first public project announcement could not be established. Added or replaced a citation with Meetings & Conventions evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Kyo-ya Hotels & Resorts evidence. The date is the documented start year; the first public project announcement could not be established. Added or replaced a citation with Meetings & Conventions evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 200m. Reviewed USD 200m (reported_cost). Kyo-ya history confirms $200m. Permit materials and trade articles need accessible original price evidence. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -965,7 +1010,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "SunPower confirmed a September closing and a $63.5 million purchase price. The status evidentiary date remains October 31 for the earlier filing."
+        "changes": "SunPower confirmed a September closing and a $63.5 million purchase price. The status evidentiary date remains October 31 for the earlier filing.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "County assessment page is reachable but no clear price confirmation extracted. SunPower filing links blocked."
+        }
       }
     },
     {
@@ -1203,9 +1253,17 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The term sheet explicitly states purchase price. The registry identifies the Japanese sponsor’s vehicle as general partner. No voting percentage was invented. The Japanese securities filing confirms 100% indirect ownership of the Hawaii partnership at the initial capitalization, before investor syndication."
+        "changes": "The term sheet explicitly states purchase price. The registry identifies the Japanese sponsor’s vehicle as general partner. No voting percentage was invented. The Japanese securities filing confirms 100% indirect ownership of the Hawaii partnership at the initial capitalization, before investor syndication.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 134m. Reviewed USD 134m (reported_cost). Lender SEC material gives $134m all-cash leasehold acquisition. Colliers case study uses same CMBS data. FPG different figure needs currency, date and scope reconciliation. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Qualifying target voting power remains unverified or below 10%. Qualifying Japanese fund ownership remains unverified."
+        }
       },
-      "fund_investment": 1
+      "fund_investment": 1,
+      "single_source_searched": 1
     },
     {
       "id": "ca-astellas-innovation-center-2024",
@@ -1255,7 +1313,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.commercialsearch.com/news/astellas-pharma-opens-bay-area-innovation-center/",
@@ -1297,7 +1362,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1307,7 +1378,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 90m. Reviewed USD 90m (reported_cost). MedCity is accessible now and describes the gleaming $90m center in original coverage with its own interview onsite. Astellas supplies the official cost. Prior pass: uncount.",
+          "prior_verdict": "uncount",
+          "prior_uncount_reason": "single independent source: Astellas PRNewswire (2024-05-08) is the only accessible source for $90M; Commercial Property Executive omits value and MedCity News / Drug Discovery Trends return HTTP 403."
+        }
       }
     },
     {
@@ -1521,7 +1599,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links."
+        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "CoStar reports rounded price. Broker's coverage should be checked for precise amount and independent property record provenance."
+        }
       }
     },
     {
@@ -1774,7 +1857,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added the signed equity transaction confirmation and a filing copy of the construction-cost estimate. These belong to the same corporate publisher."
+        "changes": "Added the signed equity transaction confirmation and a filing copy of the construction-cost estimate. These belong to the same corporate publisher.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 120m. Reviewed USD 120m (announced_total). Par Pacific materials separately report $120m estimated build cost and $120m expected proceeds. Keep them distinct. No original second construction budget established. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1901,7 +1990,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Hawai‘i Public Radio evidence. Added or replaced a citation with Hawai‘i Department of Business, Economic Development and Tourism evidence. Updated the dated status evidence. The official Japanese profile identifies the buyer as Daisho. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Hawai‘i Public Radio evidence. Added or replaced a citation with Hawai‘i Department of Business, Economic Development and Tourism evidence. Updated the dated status evidence. The official Japanese profile identifies the buyer as Daisho. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 510m. Reviewed USD 510m (reported_cost). Seller establishes $510m land only. HPR and state market summary give same figure. Trace price to independent public record before counting. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1975,8 +2070,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
-      }
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 113.2717m. Reviewed USD 113.2717m (announced_total). JPY 18bn origin is Nihon Shokken. Hoodline converts the same disclosure and mentions a different local figure. No independent same-budget value established. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-takeda-la-plasma-2026",
@@ -2075,7 +2177,19 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
+        "changes": "Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 243.2031m. Reviewed USD 243.2031m (announced_total). The $230m original announcement is not the revised ¥38.966bn 2026 budget. Buyer 20-F is the revised-value lead. Prior trade article covers initial scope. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://www.bioprocessintl.com/facilities-capacity/takeda-bolsters-plasma-biz-with-230m-la-plant",
+              "finding": "Accessible independent trade reporting (CA State Treasurer URL returned 404) corroborating Takeda LA plasma expansion ($230M initial; 2026 20-F revised to JPY 38.966B)."
+            }
+          ]
+        }
       },
       "single_source_searched": 1
     }

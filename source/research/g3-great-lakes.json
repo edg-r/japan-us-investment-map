@@ -160,7 +160,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "JV company and JobsOhio independently establish $3.5bn initial battery project. Exclude Honda's $700m retooling and distinguish possible broader JV spending."
+        }
       }
     },
     {
@@ -295,7 +300,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://global.honda/en/newsroom/news/2026/c260312eng.html",
@@ -331,6 +342,21 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.jobsohio.com/newsroom/ohio-success/honda-elevating-ohios-ev-presence",
+          "title": "Honda: Elevating Ohio’s EV Presence",
+          "publisher": "JobsOhio",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -340,8 +366,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Honda’s February release establishes the revised lower bound across three facilities. NBC follows Honda’s announcement, and JobsOhio’s program report identifies the original $700 million commitment. The later cancellation decision concerns named vehicles."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "oh-honda-hybrid-auto-plant-2026",
@@ -468,7 +500,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Isolated the plant as the unit of observation. The Ohio package also covers two different sites and does not break out their budgets."
+        "changes": "Isolated the plant as the unit of observation. The Ohio package also covers two different sites and does not break out their budgets.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Honda and Ohio government own releases confirm $3bn new plant. Ohio release adds central Ohio location and separate development commitment."
+        }
       }
     },
     {
@@ -564,7 +601,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Honda plant budget matched by contractor project case study order value. Confirm contractor scope equals entire paint project before attesting second amount."
+        }
       }
     },
     {
@@ -627,7 +669,10 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://global.honda/jp/guide/corporate-profile/",
@@ -648,8 +693,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated announce_date, date_precision, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
-      }
+        "changes": "Updated announce_date, date_precision, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Honda start-of-production release reports $85m spent. Gardner reported plan in 2015; provenance remains issuer unless independently sourced."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "oh-honda-accord-2017",
@@ -711,7 +762,10 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://global.honda/jp/guide/corporate-profile/",
@@ -732,8 +786,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated announce_date, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources."
-      }
+        "changes": "Updated announce_date, status_date, status_source, sources, confidence, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Honda release supports split $267m Ohio investment. Bloomberg syndication reports announced terms with no second cost origin."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-toyota-princeton-highlander-2017",
@@ -830,7 +890,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 600m. Reviewed USD 600m (announced_total). WFYI original report quotes Toyota directly and Indiana refers to earlier Toyota announcement. Verify state or local underwriting as independent amount source. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -880,7 +946,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.wishtv.com/news/toyota-brings-more-investment-jobs-to-princeton/",
@@ -904,6 +976,27 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-indiana-completes-1-3-billion-modernization-project-includes-550-new-jobs/",
+          "title": "Toyota Indiana modernization completion",
+          "publisher": "Toyota Motor North America",
+          "date": "2020-01-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -913,7 +1006,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_date, status_source, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated status_date, status_source, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 700m. Reviewed USD 700m (announced_total). Indiana and Toyota independently state $700m additional modernization investment. Distinguish prior $600m and combined $1.3bn. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -960,9 +1059,16 @@
           "supports": [
             "value",
             "date",
-            "location"
+            "location",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://wfyi.org/news/articles/toyota-invest-803-million-to-expand-facility-in-southwest-indiana",
@@ -1014,6 +1120,27 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-indiana-welcomes-two-all-new-vehicles-to-line-up/",
+          "title": "Toyota Indiana three-row SUV expansion",
+          "publisher": "Toyota Motor North America",
+          "date": "2021-04-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1023,7 +1150,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 803m. Reviewed USD 803m (announced_total). Indiana and Toyota give $803m for three-row SUV production and associated work. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1215,7 +1348,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated status_source, sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 200m. Reviewed USD 200m (announced_total). Toyota and Free Press give $200m for Grand Highlander work. Inspect local amount origin beyond announced four-plant program. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1312,7 +1451,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 140.2m. Reviewed USD 140.2m (announced_total). IBJ reports $140.2m; state release blocked. Recover IEDC release and check local amount provenance. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1396,8 +1541,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 140m. Reviewed USD 140m (announced_total). Subaru gives $140m. Local business article explicitly attributes it to automaker announcement. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-subaru-lafayette-diversification-2020",
@@ -1480,7 +1632,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 158m. Reviewed USD 158m (announced_total). IEDC says $158m. IBJ reports project proceeding; check independent source for amount such as executed local incentive terms. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1529,7 +1687,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2024/2024-1008-sustainea-primient-pick-lafayette-for-400m-plant",
@@ -1577,7 +1740,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.lafayette.in.gov/AgendaCenter/ViewFile/Item/24937?fileID=88811",
@@ -1610,7 +1779,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated value_qualifier, jp_share_pct, jp_value_usd_m, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated value_qualifier, jp_share_pct, jp_value_usd_m, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 400m. Reviewed USD 400m (announced_total). IEDC and industrial partner Primient confirm ~$400m facility. Purdue describes partner collaboration. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1706,7 +1881,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 87m. Reviewed USD 87m (announced_total). Indy Chamber reposts IEDC. IBJ's reporting gives $87m and $5m in incentives, with separate amount origin unclear. Parent profile blocked. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1789,8 +1970,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 90m. Reviewed USD 90m (announced_total). AP article covers the announced $90m amount. Obtain incentive agreement or original company capex source. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-fukai-toyotetsu-jamestown-plant-2014",
@@ -1888,7 +2076,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Confirmed September 12 and corroborated the investment with state records and local business coverage."
+        "changes": "Confirmed September 12 and corroborated the investment with state records and local business coverage.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 73.5m. Reviewed USD 73.5m (announced_total). Both report $73.5m. Neither independently originated amount is established. Recover county incentive record or sponsor budget. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1983,8 +2177,21 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 56.9m. Reviewed USD 56.9m (announced_total). Both amount stories use identical original state language. Company profile source is inaccessible and is not tagged for price. Prior pass: added_source.",
+          "prior_verdict": "added_source",
+          "unverified_prior_leads": [
+            {
+              "url": "https://www.insideindianabusiness.com/articles/sia-supplier-expanding-in-boone-county",
+              "finding": "Independent Indiana business press corroborating $56.9M Jamestown expansion."
+            }
+          ]
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-aisin-crothersville-electrification-2021",
@@ -2067,7 +2274,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 55m. Reviewed USD 55m (announced_total). IEDC and local outlet give over $55m. Amount's independence from state announcement remains unclear. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -2117,7 +2330,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/jan/0125-hydrogen.html",
@@ -2128,9 +2347,16 @@
           "supports": [
             "value",
             "location",
-            "status"
+            "status",
+            "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://global.honda/jp/news/2026/c260120b.html",
@@ -2164,7 +2390,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Updated status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Honda joint-venture announcement and GM's later production release separately state equal venture funding totaling $85m."
+        }
       }
     },
     {
@@ -2214,7 +2445,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://gandernewsroom.com/2023/09/12/whitmer-locks-down-63m-for-battle-creek-during-investment-mission-to-japan/",
@@ -2247,8 +2481,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources. Outstanding: cutoff milestone remains unconfirmed.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Gander coverage tracks the governor's investment mission announcement. Seek sponsor capital plan or incentive filing."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mi-astemo-wixom-hq-2025",
@@ -2297,7 +2537,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.astemo.com/en/news/20250904-01/",
@@ -2310,7 +2556,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.astemo.com/jp/corporate/outline/",
@@ -2331,7 +2582,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources."
+        "changes": "Updated confidence. Follow-up evidence updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Sponsor release and recruiting state's own published commitment for the Wixom headquarters agree."
+        }
       }
     },
     {
@@ -2441,7 +2697,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated status, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State gives $72.8m. WGVU covers groundbreaking and quotes CEO, but does not identify separate origin for amount. City packet landing page did not yield readable body."
+        }
       }
     },
     {
@@ -2490,7 +2751,12 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.fanucamerica.com/press-releases/fanuc-america-to-expand-headquarters-with-new-facility-in-auburn-hills",
@@ -2503,7 +2769,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://fanucamerica.com/news-resources/fanuc-america-press-releases/2024/07/10/fanuc-america-unveils-new-robotics-and-automation-campus",
@@ -2536,7 +2807,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Company states $51m. State performance-grant announcement identifies capital investment over $51m for same campus."
+        }
       }
     },
     {
@@ -2598,7 +2874,10 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://assemblymag.com/articles/98644-fanuc-unveils-new-110-million-robotics-and-automation-campus",
@@ -2632,8 +2911,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "FANUC discloses project cost at opening. Trade report covers same event and supplies no separate accounting."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mi-fanuc-robot-manufacturing-site-2026",
@@ -2681,7 +2966,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "parent"
+          ]
         },
         {
           "url": "https://www.robotics247.com/article/fanuc-america-invests-90m-to-create-robot-manufacturing-site-in-michigan",
@@ -2693,7 +2982,10 @@
             "value",
             "date"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date"
+          ]
         },
         {
           "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/07/28/whitmer-announces-over-550-jobs-coming-to-oakland-and-macomb-counties-small-business-support-hubs",
@@ -2707,7 +2999,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs25/tigerweb_acs25_incplace_2025_bas25_mi.html",
@@ -2753,7 +3051,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated city, lat, lon, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated city, lat, lon, announce_date, status_date, status_source, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "FANUC acquisition and construction budget and later state capital commitment agree. Use state announcement for Pontiac location."
+        }
       }
     },
     {
@@ -2849,7 +3152,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources."
+        "changes": "Updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 276m. Reviewed USD 276m (announced_total). State incentive evidence is source for $276m. SignalData attributes to state certification. Village records document project site and phase but do not independently establish cost. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       },
       "single_source_searched": 1
     },
@@ -2900,7 +3209,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.prnewswire.com/news-releases/toyota-battery-center-of-north-america-unveiled-at-michigan-rd-campus-302895261.html",
@@ -2937,6 +3252,38 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://pressroom.toyota.com/toyota-to-build-new-automotive-battery-lab-at-michigan-rd-headquarters-expanding-electrified-vehicle-development-capability-in-the-u-s/",
+          "title": "Toyota to build new automotive battery lab at Michigan research headquarters",
+          "publisher": "Toyota Motor North America",
+          "date": "2023-06-08",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://cms2.revize.com/revize/yorktownshipmi/Toyota%202023-16%20Tax%20Exemption%20Resolution.pdf#page=1",
+          "title": "Resolution 2023-16, Toyota battery lab exemption",
+          "publisher": "Charter Township of York",
+          "date": "2023",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -2946,8 +3293,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
-      }
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "legacy_below_threshold_unresolved_independence",
+          "evidence_note": "Michigan reports $47.7 million and Toyota gives nearly $50 million. York’s exemption resolution confirms the site and project. Exact $47.7 million provenance remains with the state announcement."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-nipponsteel-gary-bf14-reline-2024",
@@ -3137,7 +3490,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 350m. Reviewed USD 350m (announced_total). Parent approved $350m. Steel Market Update reports completed reline with same figure, attributed to company. Need independently sourced cost evidence. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -3234,8 +3593,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated sources. Follow-up evidence updated sources."
-      }
+        "changes": "Updated sources. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 200m. Reviewed USD 200m (announced_total). Reporting repeats board-approved $200m improvement. Confirm scope versus trade article that mentions both the hot strip mill and steel shop. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "oh-softbank-lordstown-plant-purchase-2025",
@@ -3415,7 +3781,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Confirmed the $105 million figure in the state incentive register."
+        "changes": "Confirmed the $105 million figure in the state incentive register.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State tax credit report confirms $105m capital commitment. Trade coverage references tax credit approval, with no independently derived amount identified."
+        }
       }
     },
     {
@@ -3512,7 +3883,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, notes, notes_ja. Follow-up evidence updated sources."
+        "changes": "Reopened the cited evidence and screened the existing record. Follow-up evidence updated sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Honda initial $124m budget and Spectrum on-location tour confirming constructed facility cost. Establishes consistent amount across reported budget and cost, but separate source for Spectrum's cost unclear."
+        }
       }
     },
     {
@@ -3609,8 +3985,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources."
-      }
+        "changes": "Updated announce_date, sources, notes, notes_ja. Follow-up evidence updated sources.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 50.2m. Reviewed USD 50.2m (reported_cost). Honda confirms $50.2m for hatchback. AP article describes project but a matching precise amount was not found. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mi-hemlock-semiconductor-thomas-twp-2022",

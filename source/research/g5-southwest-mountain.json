@@ -122,7 +122,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with 85209.com evidence. Updated source support, dates, or available archive links."
+        "changes": "Added or replaced a citation with 85209.com evidence. Updated source support, dates, or available archive links.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 88m. Reviewed USD 88m (reported_cost). Fujifilm release and Arizona Republic report $88m. Direct release link access is intermittent. Independent provenance of local press amount remains unresolved. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -220,8 +226,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "3 citation(s) still need a publicly accessible copy: https://www.terumo.co.jp/about/who-we-are, https://www.terumo.com/newsrelease/detail/20220525/5271, https://www.terumo.com/newsrelease/detail/20240710/6226. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
-      }
+        "changes": "3 citation(s) still need a publicly accessible copy: https://www.terumo.co.jp/about/who-we-are, https://www.terumo.com/newsrelease/detail/20220525/5271, https://www.terumo.com/newsrelease/detail/20240710/6226. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 250m. Reviewed USD 250m (reported_cost). Direct Terumo mirror is readable and confirms $250m. Trade and industry profiles use language from company release. Independent price origin unresolved. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tx-daikin-waller",
@@ -329,7 +342,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Daikin gives $417m original commitment. Chronicle at groundbreaking reports projected cost; construction completion stories may use different scope."
+        }
       }
     },
     {
@@ -380,7 +398,14 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://theelectricgf.com/2017/08/23/pasta-montana-opens-6-5-million-processing-line-in-great-falls/",
@@ -407,6 +432,23 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://beta.eda.gov/archives/2022/success-stories/manufacturing/stories/north-central-mt.htm",
+          "title": "Manufacturing Partnership in North-Central Montana Attracts Jobs and Investment to Region",
+          "publisher": "U.S. Economic Development Administration",
+          "date": "2017-11",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -416,7 +458,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_legacy_below_threshold",
+          "evidence_note": "Pasta Montana and the federal agency funding the regional manufacturing partnership both report the commissioned $6.5 million expansion. Legacy coverage exception applies."
+        }
       }
     },
     {
@@ -540,7 +587,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Recovered the county’s public hearing one month before Toyota’s release."
+        "changes": "Updated source support, dates, or available archive links. Recovered the county’s public hearing one month before Toyota’s release.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota $531m and Express-News construction coverage match. Recover county board packet supporting original $531.7m proposal and date."
+        }
       }
     },
     {
@@ -590,7 +642,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://gov.texas.gov/news/post/governor-abbott-welcomes-major-toyota-investment-in-san-antonio",
@@ -604,7 +661,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.experienceguadalupevalley.com/news/p/item/40630/aw-texas-begins-manufacturing-transmissions-in-cibolo-texas-an-uncommon-story-of-success",
@@ -650,7 +713,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corroborated the rounded $400 million budget with opening-period sources."
+        "changes": "Corroborated the rounded $400 million budget with opening-period sources.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Aisin capex plan and Texas Governor recruiting announcement agree at up to $400m. State release specifies Cibolo."
+        }
       }
     },
     {
@@ -700,7 +768,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://gov.texas.gov/news/post/governor-abbott-welcomes-major-toyota-investment-in-san-antonio",
@@ -714,7 +787,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=70831",
@@ -747,7 +826,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Toyota issuer release and Texas economic-development announcement independently identify $391m project."
+        }
       }
     },
     {
@@ -873,7 +957,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links. Added Toyota’s U.S.-dated announcement."
+        "changes": "Updated source support, dates, or available archive links. Added Toyota’s U.S.-dated announcement.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Toyota corporate announcement and Texas Governor office report same $3.6bn scope for second assembly line."
+        }
       }
     },
     {
@@ -935,7 +1024,10 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.cbsnews.com/texas/news/grand-opening-toyota-headquarters-plano/",
@@ -969,8 +1061,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links."
-      }
+        "changes": "Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State opening release and CBS reporting of state figure give $350m facility cost. Do not substitute Toyota's broader relocation commitment."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "UT-nippn-utahflour-2023",
@@ -1017,7 +1115,11 @@
             "date",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "parent"
+          ]
         },
         {
           "url": "https://www.feedandgrain.com/grain-handling-processing/grain-facility-renovations-builds/news/15543064/utah-flour-milling-to-build-100m-facility-in-richmond",
@@ -1104,6 +1206,36 @@
             "parent"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://panhandlemilling.com/wp-content/uploads/2023/07/PHM-Campbells-Release.pdf#page=1",
+          "title": "Panhandle Milling announces flour mill at Campbell’s Richmond plant",
+          "publisher": "Panhandle Milling and NIPPN",
+          "date": "2023-07-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://daqpermitting.utah.gov/DocViewer?IntDocID=151359&contentType=application%2Fpdf#page=2",
+          "title": "Richmond Flour Mill approval order",
+          "publisher": "Utah Division of Air Quality",
+          "date": "2024",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "independent_supports": [
+            "location"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1113,8 +1245,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Retained canonical physical investment with its stable identifier. The acquisitions shard repeats the identifier for the overlapping equity contribution. Added a public commission source for the full project value."
-      }
+        "changes": "Retained canonical physical investment with its stable identifier. The acquisitions shard repeats the identifier for the overlapping equity contribution. Added a public commission source for the full project value.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "The project partners disclose the $100 million July mill budget after NIPPN’s May equity commitment. Idaho Wheat links a trade report for its amount. Utah’s $57 million incentive projection has a separate basis. The air permit confirms the mill location."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "nm-kuraray-calgon-bloomfield-2024",
@@ -1224,7 +1362,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Occupational Safety and Health Administration evidence. Updated the dated status evidence. Added or replaced a citation with New Mexico Economic Development Department evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Occupational Safety and Health Administration evidence. Updated the dated status evidence. Added or replaced a citation with New Mexico Economic Development Department evidence. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "New Mexico's signed incentive announcement gives the ten-year investment plan. Albuquerque Journal explicitly credits the state."
+        }
       }
     },
     {
@@ -1347,7 +1490,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Komatsu evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+        "changes": "Added or replaced a citation with Komatsu evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 80m. Reviewed USD 80m (announced_total). Both Komatsu and Arizona Commerce Authority report $80m but the authority text follows company release language. KTAR likewise draws on company materials. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1457,7 +1606,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "downgraded",
-        "changes": "Added or replaced a citation with Davis Valuation Group evidence. Corrected first public disclosure. Appraisal records a $296.3788 million sale and March 25 escrow closing. Press rounded the amount to $300 million. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Davis Valuation Group evidence. Corrected first public disclosure. Appraisal records a $296.3788 million sale and March 25 escrow closing. Press rounded the amount to $300 million. Recorded the evidence qualification in both languages. Updated source support, dates, or available archive links. Additional source content was retrieved through the secondary web reader.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "scope_conflict",
+          "evidence_note": "Baseline USD 296.3788m. Reviewed USD 296.3788m (reported_cost). Appraisal verifies $296,378,800 and March 25 closing. Trade coverage reports approximately $300m. Need traceable same-precision sale record. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -1575,7 +1730,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Used the buyer-side disclosed cumulative equipment cost in place of the earlier ceiling. Matched value support to the revised equipment-cost measure. The earlier press coverage corroborates the original ceiling only."
+        "changes": "Used the buyer-side disclosed cumulative equipment cost in place of the earlier ceiling. Matched value support to the revised equipment-cost measure. The earlier press coverage corroborates the original ceiling only.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Tesla's filing reports equipment costs under supply arrangement. Do not substitute Panasonic's lower commitment for costs capitalized by Tesla."
+        }
       }
     },
     {
@@ -1807,7 +1967,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://japanir.jp/en/company/company-5440/ir/5440-20260116-01_wp_business_update/",
@@ -1853,7 +2020,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "superseded",
+          "evidence_note": "January $327m was superseded by July $437m, documented in a separate board disclosure and already represented by tx-kyoei-vinton-july-2026. Neither Japan IR nor July filing provides independent corroboration of either budget. The July record already links back to this revision through supersedes."
+        }
       }
     },
     {
@@ -1903,7 +2075,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.kubota.com/news/2017/20170410.html",
@@ -1950,8 +2125,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
-      }
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State gives $51m investment. Tribune cites Abbott's office, so dependency remains."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tx-kyoei-vinton-july-2026",

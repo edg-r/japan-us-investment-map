@@ -94,9 +94,15 @@
      "supports": [
       "status",
       "value",
-      "date"
+      "date",
+      "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.ftc.gov/news-events/news/press-releases/2021/11/ftc-approves-final-order-requiring-divestitures-hundreds-retail-gas-diesel-fuel-stations-owned-7",
@@ -156,7 +162,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, date, parent. Added source evidence for status, value, date. Seller filing describes a transfer of business assets and liabilities. The final regulator order confirms 292 divestiture outlets, compared with the initial order covering 293 local markets."
+    "changes": "Added source evidence for value, date, parent. Added source evidence for status, value, date. Seller filing describes a transfer of business assets and liabilities. The final regulator order confirms 292 divestiture outlets, compared with the initial order covering 293 local markets.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer closing disclosure and seller's closing filing both confirm $21bn. Seller describes customary adjustments."
+    }
    }
   },
   {
@@ -252,7 +263,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Aligned announcement and closing with the dates at the California target and confirmed equity value."
+    "changes": "Aligned announcement and closing with the dates at the California target and confirmed equity value.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 6700m. Reviewed USD 6700m (transaction_equity). Renesas gives $6.7bn equity. Reuters and closing filing available as leads, but separately established same-basis amount remains unclear. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -336,7 +353,19 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 8500m. Reviewed USD 8500m (transaction_equity). Hitachi confirms $8.5bn equity. Accessible seller-issued copy on CNW gives $9.5bn enterprise value. Earlier added-source verdict confuses value bases. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.cppinvestments.com/newsroom/cpp-investments-to-sell-stake-in-globallogic/",
+       "finding": "Seller primary release corroborating Hitachi acquisition of GlobalLogic."
+      }
+     ]
+    }
    }
   },
   {
@@ -465,7 +494,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 800m. Reviewed USD 800m (transaction_equity). Buyer Japanese disclosures give JPY 87.3bn. Law360 reports approximate $800m. Deal headline enterprise value is a separate basis. Reconcile rate and precision before promotion. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    },
    "target_voting_pct": 20
   },
@@ -550,8 +585,21 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
-   }
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 5600m. Reviewed USD 5600m (transaction_equity). Equity for remaining 80%, debt-inclusive transaction outlay and full enterprise valuation are different amounts. Trade reports need original provenance beyond Panasonic. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.privateequityinternational.com/panasonic-agrees-to-buy-blue-yonder-from-new-mountain-blackstone/",
+       "finding": "Independent private equity reporting on New Mountain Capital and Blackstone exit at $8.5B EV."
+      }
+     ]
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-recruit-glassdoor-2018",
@@ -648,7 +696,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Replaced month-only secondary closing evidence with the buyer’s dated financial statement."
+    "changes": "Replaced month-only secondary closing evidence with the buyer’s dated financial statement.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 1200m. Reviewed USD 1200m (transaction_equity). Recruit reports $1.2bn cash. Reuters states same amount but describes company's announcement. Target release direct access blocked. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -747,7 +801,10 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     },
     {
      "url": "https://www.tokiomarinehd.com/en/newsroom/release/k82ffv0000001e57-att/20200210_e.pdf",
@@ -769,8 +826,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added primary evidence of headquarters, full equity purchase and announced completion. February 10 is the confirmation date. The original buyer release specifies $3.1 billion, confirming the trade-press figure."
-   }
+    "changes": "Added primary evidence of headquarters, full equity purchase and announced completion. February 10 is the confirmation date. The original buyer release specifies $3.1 billion, confirming the trade-press figure.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Tokio Marine disclosure establishes $3.1bn. Trade coverage follows buyer announcement. Seek seller disclosure."
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "co-dai-ichi-protective-great-west-2019",
@@ -886,7 +949,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added a seller filing locating the U.S. business in Greenwood Village. The filing identifies June 1 as the effective date, while the buyer reports the June 3 legal closing. Cited the buyer filing for the legal close and separately disclosed ceding commission. Kept the original announced investment basis."
+    "changes": "Added a seller filing locating the U.S. business in Greenwood Village. The filing identifies June 1 as the effective date, while the buyer reports the June 3 legal closing. Cited the buyer filing for the legal close and separately disclosed ceding commission. Kept the original announced investment basis.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 1200m. Reviewed USD 1200m (announced_total). Protective reports estimated $1.2bn capital investment subject to adjustment. Bloomberg headline combines capital release and commission as transaction value. Tie out actual closing amount and basis. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -985,7 +1054,10 @@
       "status",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     }
    ],
    "confidence": "medium",
@@ -995,8 +1067,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Confirmed cash equity value but found a conflict between the holding company’s stated Delaware head office and Houston operating headquarters."
-   }
+    "changes": "Confirmed cash equity value but found a conflict between the holding company’s stated Delaware head office and Houston operating headquarters.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Buyer purchase accounting confirms $845m cash. Press repeats transaction headline. Clarify where operational headquarters and legal entities were based."
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-astellas-audentes-2019",
@@ -1079,7 +1157,19 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened the joint announcement, buyer closing announcement and trade reporting. Confirmed December 2, $60 per share, about $3 billion equity, San Francisco, and January 15 completion."
+    "changes": "Reopened the joint announcement, buyer closing announcement and trade reporting. Confirmed December 2, $60 per share, about $3 billion equity, San Francisco, and January 15 completion.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 3000m. Reviewed USD 3000m (transaction_equity). Check target standalone tender response against joint release. Their announcement amount and separate disclosure evidencing the closing cash amount are distinct. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/1628738/000119312519314312/d837991dsc14d9.htm",
+       "finding": "Target company SEC Schedule 14D-9 independently corroborating the $60/share (~$3B) cash tender offer."
+      }
+     ]
+    }
    }
   },
   {
@@ -1129,7 +1219,13 @@
       "location",
       "parent"
      ],
-     "archived_url": "http://web.archive.org/web/20240620193316/https://www.hitachi.com/New/cnews/month/2019/04/190424.pdf"
+     "archived_url": "http://web.archive.org/web/20240620193316/https://www.hitachi.com/New/cnews/month/2019/04/190424.pdf",
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://prnewswire.com/news-releases/crestview-partners-completes-sale-of-jr-automation-to-hitachi-for-1-425-billion-300979680.html",
@@ -1139,9 +1235,15 @@
      "type": "primary",
      "supports": [
       "value",
-      "status"
+      "status",
+      "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.robotics247.com/article/hitachi_acquires_jr_automation_a_robotic_system_integrator_in_the_u.s",
@@ -1176,7 +1278,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened buyer and seller releases. Confirmed $1.425 billion cash-free, debt-free price, April 23 agreement, Holland assignment and December 27 closing."
+    "changes": "Reopened buyer and seller releases. Confirmed $1.425 billion cash-free, debt-free price, April 23 agreement, Holland assignment and December 27 closing.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer agreed cash-free, debt-free price. Seller independently discloses same amount at closing."
+    }
    }
   },
   {
@@ -1298,7 +1405,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Replaced inferred share count with the tender filing’s reported count and distinguished definitive terms from the nonbinding proposal."
+    "changes": "Replaced inferred share count with the tender filing’s reported count and distinguished definitive terms from the nonbinding proposal.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Read documents round to $1.030bn/$1.032bn. $1.031bn is derived from eligible shares and tender price. Exact filer inaccessible; verify denominator and awards."
+    }
    }
   },
   {
@@ -1406,7 +1518,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Added source evidence for status, parent. Added source evidence for location. Resolved source conflict in favor of the announcement address and target’s own headquarters description. The announced value remains on the enterprise basis because an announcement-date equity price was unavailable."
+    "changes": "Added source evidence for status, parent. Added source evidence for location. Resolved source conflict in favor of the announcement address and target’s own headquarters description. The announced value remains on the enterprise basis because an announcement-date equity price was unavailable.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 750m. Reviewed USD 750m (transaction_enterprise). Buyer gives $750m enterprise value. The Real Deal gives same headline; original price evidence beyond disclosure needs confirmation. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -1455,7 +1573,10 @@
       "date",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     },
     {
      "url": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2018/07/asahi-kasei-to-acquire-sage-automotive-interiors",
@@ -1490,8 +1611,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, parent."
-   }
+    "changes": "Added source evidence for status, parent.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Trade account uses same disclosure wording as buyer. Seek seller consideration independent of issuer."
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ct-fujifilm-xerox-2018",
@@ -1671,7 +1798,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, value, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Added source evidence for status, value, parent. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "access_limited",
+     "evidence_note": "Baseline USD 1175m. Reviewed USD 1175m (transaction_equity). Variety gives $1.175bn and terms. Sony filings blocked on direct retrieval. Original reporting basis of same amount needs confirmation. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -1777,7 +1910,19 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for date, location, parent. Added source evidence for value, status, parent. Added source evidence for . Used verified August 19 exchange rate and exact November 15 closing date. Used the parent name at announcement. The Federal Reserve source supports only the exchange-rate input to the recorded value."
+    "changes": "Added source evidence for date, location, parent. Added source evidence for value, status, parent. Added source evidence for . Used verified August 19 exchange rate and exact November 15 closing date. Used the parent name at announcement. The Federal Reserve source supports only the exchange-rate input to the recorded value.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 233.8m. Reviewed USD 233.8m (transaction_equity). Sony's JPY 24.895bn is the original figure. Trade stories repeat that filing using $229m conversions. Compare date-rate basis for ledger $233.8m. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.gamesindustry.biz/sony-paid-usd229-million-for-insomniac",
+       "finding": "Independent trade reporting on Sony SEC filing disclosing JPY 24,895M (~$229M) purchase price."
+      }
+     ]
+    }
    }
   },
   {
@@ -1872,8 +2017,21 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added a contemporaneous trademark filing with the Santa Monica address. Corrected the later sale to cover only GSN Games and name Scopely."
-   }
+    "changes": "Added a contemporaneous trademark filing with the Santa Monica address. Corrected the later sale to cover only GSN Games and name Scopely.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 380m. Reviewed USD 380m (transaction_equity). Sony filing independently confirms 42% transaction scope. Next TV and TheWrap both source $380m to AT&T. Separate the ~$130m dividend. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.thewrap.com/sony-pictures-entertainment-buys-out-atts-stake-in-gsn/",
+       "finding": "Accessible independent secondary source (Next TV and MediaPost returned HTTP 403) corroborating $380M equity / $500M total."
+      }
+     ]
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ma-otsuka-visterra-2018",
@@ -1980,7 +2138,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Used the disclosed cash equity amount in place of the announced enterprise value. Only the financial statement gives the equity amount."
+    "changes": "Used the disclosed cash equity amount in place of the announced enterprise value. Only the financial statement gives the equity amount.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Otsuka purchase accounting is source for precise closing yen amount. Joint $430m announcement is a distinct estimate."
+    }
    },
    "single_source_searched": 1
   },
@@ -2077,7 +2240,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 900m. Reviewed USD 900m (transaction_equity). GM filing and executed agreement establish $900m contributed at close. GM discloses 10.9% equity. Qualifying voting power remains unresolved. Fortune reports same tranche from original announcement. Prior pass: ok.",
+     "prior_verdict": "ok",
+     "reconciliation": "Qualifying target voting power remains unverified or below 10%. Qualifying Japanese fund ownership remains unverified."
+    }
    },
    "fund_investment": 1
   },
@@ -2411,7 +2581,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, parent. Added source evidence for parent, status. Could not independently reopen two sources tagged for the recorded value. 3 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Added source evidence for status, parent. Added source evidence for parent, status. Could not independently reopen two sources tagged for the recorded value. 3 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 1707.2m. Reviewed USD 1707.2m (transaction_equity). Merger price $32 per share is accessible from investor materials. $7.4bn includes debt. Reconcile equity purchase amount against closing shares and acquired ownership. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -2509,8 +2685,15 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, parent. Added source evidence for date, value, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
-   }
+    "changes": "Added source evidence for status, parent. Added source evidence for date, value, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 1100m. Reviewed USD 1100m (transaction_equity). gCaptain repeats target release's common/preferred breakdown, including identical $104m preferred par. Buyer closing links were blocked. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-toyota-woven-lyft-level5-2021",
@@ -2595,8 +2778,15 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for date, value, parent. Added source evidence for date, value, parent, location. Identified the target business headquarters city. Used the California operating base of the sold division for allocation."
-   }
+    "changes": "Added source evidence for date, value, parent. Added source evidence for date, value, parent, location. Identified the target business headquarters city. Used the California operating base of the sold division for allocation.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 550m. Reviewed USD 550m (transaction_equity). Issuer release reports $550m total cash with $200m upfront. Toyota closing announcement omits amount. TechCrunch repeats issuer economics. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "mo-olympus-veran-2020",
@@ -2717,7 +2907,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Retained the record’s existing evidence caveat."
+    "changes": "Retained the record’s existing evidence caveat.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Olympus release caps total consideration at $340m. MedTech Dive reports $300m upfront. Confirm component in primary disclosure, and whether Dive had separate sourcing."
+    }
    }
   },
   {
@@ -2767,7 +2962,12 @@
       "location"
      ],
      "archived_url": null,
-     "language": "ja"
+     "language": "ja",
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.indianchemicalnews.com/general/jsr-acquires-inpria-corporation-for-514-million-10592",
@@ -2804,7 +3004,13 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "medium",
@@ -2814,7 +3020,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, value, location, parent. Clarified the exact voting stake acquired and the single-source price. Could not independently reopen two sources tagged for the recorded value."
+    "changes": "Added source evidence for status, value, location, parent. Clarified the exact voting stake acquired and the single-source price. Could not independently reopen two sources tagged for the recorded value.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "JSR's closing release reports about $421m. Higher announced headline includes broader value or a different stage. Seek seller-side closing price. Seller counsel confirms the $514 million announced transaction figure. Its disclosure does not confirm the $421 million closing payment for the remaining stake."
+    }
    },
    "single_source_searched": 1
   },
@@ -2866,7 +3077,10 @@
       "parent",
       "status"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     },
     {
      "url": "https://dallasinnovates.com/fort-worth-ophthalmic-biotech-eyevance-exits-to-japanese-firm-for-225m/",
@@ -2899,8 +3113,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
-   }
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Santen confirms $225m closing cash. Trade reports match issuer announcement. Separate seller-side price source unresolved."
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-bridgestone-azuga-2021",
@@ -2919,7 +3139,7 @@
    "sector_naics2": "51",
    "record_kind": "acquisition",
    "value_usd_m": 391,
-   "value_basis": "transaction_equity",
+   "value_basis": "transaction_enterprise",
    "value_qualifier": "about",
    "orig_currency": null,
    "orig_value_m": null,
@@ -2974,16 +3194,60 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.bridgestone.co.jp/corporate/news/2021090801.html",
+     "title": "Azuga acquisition completion release",
+     "publisher": "Bridgestone Corporation",
+     "date": "2021-09-08",
+     "type": "primary",
+     "supports": [
+      "parent",
+      "status",
+      "value",
+      "location"
+     ],
+     "archived_url": null,
+     "language": "en",
+     "independent_supports": [
+      "parent",
+      "status",
+      "value",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.bridgestoneamericas.com/content/bscorpcomm-sites/americas/en/newsroom/press-releases/2021/bridgestone-acquires-azuga.html",
+     "title": "Bridgestone Americas to Acquire Fleet Management Software Provider Azuga",
+     "publisher": "Bridgestone Americas",
+     "date": "2021-08-02",
+     "type": "primary",
+     "supports": [
+      "date",
+      "parent"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "parent"
+     ]
     }
    ],
    "confidence": "medium",
-   "notes": "Purchase of Azuga Holdings from Sumeru Equity Partners, Danlaw and other shareholders for $391 million (reported by trade press). Azuga is headquartered in Fremont, California. Completed September 7, 2021.",
-   "notes_ja": "スメル・エクイティ・パートナーズ、ダンロー等の株主からアズーガ・ホールディングスを3億9,100万ドル（業界紙報道）で取得。本社はカリフォルニア州フリーモント。2021年9月7日に完了。",
+   "notes": "Purchase of Azuga Holdings from Sumeru Equity Partners, Danlaw and other shareholders for $391 million (reported by trade press). Azuga is headquartered in Fremont, California. Completed September 7, 2021. The $391 million was announced on an enterprise value basis. Bridgestone reported closing adjustments without a final price.",
+   "notes_ja": "スメル・エクイティ・パートナーズ、ダンロー等の株主からアズーガ・ホールディングスを3億9,100万ドル（業界紙報道）で取得。本社はカリフォルニア州フリーモント。2021年9月7日に完了。発表時の3億9,100万米ドルは企業価値ベース。ブリヂストンは取引完了時の調整に言及したが、最終取得額は示していない。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 391m. Reviewed USD 391m (transaction_equity). Bridgestone’s Japanese disclosure identifies $391m as headline enterprise value and says closing price includes working-capital and other adjustments. The exact adjusted equity price remains unverified. Prior pass: ok.",
+     "prior_verdict": "ok",
+     "reconciliation": "Retained the announced $391m on enterprise basis. Final adjusted closing consideration and independent amount provenance remain unresolved."
+    }
    }
   },
   {
@@ -3077,7 +3341,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Verified South San Francisco in the acquirer announcement and removed the unresolved location caveat."
+    "changes": "Verified South San Francisco in the acquirer announcement and removed the unresolved location caveat.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 120m. Reviewed USD 120m (transaction_equity). European Pharmaceutical Review explicitly states $120m paid on closing, correcting prior claim that it only gives contingent-inclusive value. Its sourcing traces to the Astellas announcement. Prior pass: uncount.",
+     "prior_verdict": "uncount",
+     "prior_uncount_reason": "single independent source: Astellas (2019-12-26) is the only accessible source for $120M upfront; European Pharmaceutical Review cites $665M total and MedCity News / Fierce Biotech return HTTP 403."
+    }
    }
   },
   {
@@ -3173,7 +3444,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, parent. Added source evidence for value, date, location, status, parent. 1 listed source link(s) remained inaccessible or did not return substantive content. Retained the December 14 first public dateline and the December 13 legal acquisition date."
+    "changes": "Added source evidence for status, parent. Added source evidence for value, date, location, status, parent. 1 listed source link(s) remained inaccessible or did not return substantive content. Retained the December 14 first public dateline and the December 13 legal acquisition date.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 164.6m. Reviewed USD 164.6m (transaction_equity). Buyer reports $164.6m upfront. Delaware opinion cites warrant agreement’s $164.4m option price. Earlier access blocker resolved. Tie out closing adjustments before treating those as equal. Prior pass: uncount.",
+     "prior_verdict": "uncount",
+     "prior_uncount_reason": "single independent source: Astellas 2018-12-14 PDF is 404 and BioWorld is 403, leaving only Scrip ($405M total) accessible."
+    }
    }
   },
   {
@@ -3258,7 +3536,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, status, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Added source evidence for value, status, location, parent. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "access_limited",
+     "evidence_note": "Baseline USD 127.5m. Reviewed USD 127.5m (transaction_equity). BioWorld reports initial ~$127.5m. Direct buyer release blocked in this pass. Confirm separate access to agreement or other records for the figure. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -3391,7 +3675,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added working buyer and seller documents for announced cash value, headquarters and completion."
+    "changes": "Added working buyer and seller documents for announced cash value, headquarters and completion.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Seller establishes $510m cash. Buyer statements use different currency basis. Trade figure mirrors announcement; seek exact buyer disclosure in USD."
+    }
    }
   },
   {
@@ -3477,7 +3766,12 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/66756/000006675619000094/R9.htm",
@@ -3491,6 +3785,38 @@
       "status"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.kurita-water.com/content/uploads/en/ir/docs/KWI20190215_USWaterPresentation_en.pdf#page=3",
+     "title": "Kurita Water Industries disclosure on Acquisition of U.S. Water Services from ALLETE",
+     "publisher": "Kurita Water Industries",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/66756/000006675619000041/exhibit993-27x2019.htm",
+     "title": "ALLETE disclosure on Acquisition of U.S. Water Services from ALLETE",
+     "publisher": "ALLETE",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "medium",
@@ -3501,7 +3827,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Used the seller release for the target’s city and its regulatory filing for the exact closing date."
+    "changes": "Used the seller release for the target’s city and its regulatory filing for the exact closing date.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer presentation and seller closing release establish $270m gross cash price. Seller's operating cash proceeds are lower after costs."
+    }
    }
   },
   {
@@ -3575,7 +3906,12 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.yanmar.com/eu/news/2019/06/27/56700.html",
@@ -3589,7 +3925,29 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1690881/000156459019034507/asv-8k_20190911.htm",
+     "title": "ASV Holdings closing Form 8-K",
+     "publisher": "ASV Holdings",
+     "date": "2019-09-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
@@ -3599,7 +3957,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, value, parent. Added source evidence for date, value, parent, location. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Added source evidence for status, value, parent. Added source evidence for date, value, parent, location. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "The reopened Yanmar Japanese release and ASV closing Form 8-K match at $70.7 million excluding transaction expenses. The announcement establishes Grand Rapids and the June 27 announcement date."
+    }
    }
   },
   {
@@ -3731,7 +4094,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Corrected the municipality from Las Vegas to North Las Vegas and verified the Japanese parent name on its own website."
+    "changes": "Corrected the municipality from Las Vegas to North Las Vegas and verified the Japanese parent name on its own website.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Buyer ownership filing and target closing filing independently identify $13.75 per share. Neither checked filing independently establishes the $110m aggregate."
+    }
    }
   },
   {
@@ -3826,7 +4194,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Cited primary confirmation that the purchase closed in July 2018. Reporting differs on the exact day, so the month is retained."
+    "changes": "Cited primary confirmation that the purchase closed in July 2018. Reporting differs on the exact day, so the month is retained.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Company disclosed $75m to $110m contingent range. $75m is floor, with final paid amount unresolved. Other links blocked."
+    }
    }
   },
   {
@@ -3923,7 +4296,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Replaced the press estimate with the disclosed equity consideration, excluded advisory costs, and used the local closing date."
+    "changes": "Replaced the press estimate with the disclosed equity consideration, excluded advisory costs, and used the local closing date.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Daiwa discloses $402m for 80% before fees. Trade coverage rounds to about $400m."
+    }
    }
   },
   {
@@ -4058,7 +4436,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for location, status. Identified the target business headquarters city. Replaced the missing-city caveat with the target’s history and distinguished disclosure from closing. 1 listed source link(s) remained inaccessible or did not return substantive content. Zensho confirms $257.1 million announced consideration and November 16 closing for all voting rights."
+    "changes": "Added source evidence for location, status. Identified the target business headquarters city. Replaced the missing-city caveat with the target’s history and distinguished disclosure from closing. 1 listed source link(s) remained inaccessible or did not return substantive content. Zensho confirms $257.1 million announced consideration and November 16 closing for all voting rights.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 257.1m. Reviewed USD 257.1m (transaction_equity). Buyer gives expected $257.1m. Seller counsel matter description is independent for transaction facts; verify cited rounded $257m against a complete accessible version and verify closing amount. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -4144,7 +4528,10 @@
       "status",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     },
     {
      "url": "https://www.federalreserve.gov/releases/h10/20200601/",
@@ -4165,8 +4552,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, status, parent. Added source evidence for . Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. The exact cash amount is supported by the buyer’s securities report. The Federal Reserve source supports only the exchange-rate input to the recorded value."
-   }
+    "changes": "Added source evidence for value, status, parent. Added source evidence for . Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. The exact cash amount is supported by the buyer’s securities report. The Federal Reserve source supports only the exchange-rate input to the recorded value.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Buyer accounting independently establishes yen amount. Federal Reserve establishes conversion only."
+    }
+   },
+   "single_source_searched": 1
   }
  ],
  "exclusions": [

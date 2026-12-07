@@ -10,15 +10,15 @@ Version 3 research ledger. Counted values require two independent sources, inclu
 
 ## Coverage
 
-405 records, 16 counted in totals, 9 states with a total. Cutoff 2026-11-27.
+409 records, 79 counted in totals, 23 states with a total. Cutoff 2026-11-27.
 
 ## Documented subtotal
 
-82,780.012 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
+133,111.002 USD millions, nominal: the sum of value_usd_m where counted_in_total = 1. Not FDI stock or flows.
 
 ## Value classes
 
-Paid or reported spent: 51,638.012 USD millions. Announced budgets: 31,142.000 USD millions.
+Paid or reported spent: 79,130.212 USD millions. Announced budgets: 53,980.790 USD millions.
 
 ## Year allocation
 
@@ -118,7 +118,7 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 | origin_lon | numeric | degrees (EPSG:4326) | number or blank | Longitude of the Japanese head office used for map arcs (not a financing source). |
 | origin_lat | numeric | degrees (EPSG:4326) | number or blank | Latitude of the Japanese head office used for map arcs. |
 | origin_label | string | none | text; blank = missing | Name of the Japanese head-office location used for map arcs. |
-| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026 | Research shard the record came from (v1 for converted version 1 records). |
+| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026; z3-completeness | Research shard the record came from (v1 for converted version 1 records). |
 | as_of | string | none | 2026-11-27 | Research cutoff of this release. |
 
 ### States
@@ -167,7 +167,7 @@ Blank fields are missing, not zero. Allowed values list the categories present i
 
 | Variable | Type | Units | Allowed values | Definition |
 |---|---|---|---|---|
-| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026 | Research shard the record came from (v1 for converted version 1 records). |
+| shard | string | none | c1-coverage-gaps; c2-coverage-gaps; g1-southeast-a; g2-southeast-b; g3-great-lakes; g4-plains; g5-southwest-mountain; g6-pacific; g7-northeast; h1-handoffs; m1-acquisitions-2014-2017; m2-acquisitions-2018-2021; m3-acquisitions-2022-2026; z3-completeness | Research shard the record came from (v1 for converted version 1 records). |
 | audit | string | none | text; blank = missing | Exclusion field written by the research shard. |
 | candidate | string | none | text; blank = missing | Exclusion field written by the research shard. |
 | id | string | none | text; blank = missing | Stable record identifier; join key between Records and Sources. |

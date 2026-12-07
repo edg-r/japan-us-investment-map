@@ -220,8 +220,15 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
-      }
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 53m. Reviewed USD 53m (announced_total). Two Kubota releases repeat $53m from same company origin, no independent primary record identified here. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ks-panasonic-desoto",
@@ -284,7 +291,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://holdings.panasonic/jp/corporate/phd/profile.html",
@@ -309,7 +322,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://content.govdelivery.com/attachments/KSOG/2025/07/14/file_attachments/3322939/Panasonic%20Day.pdf",
@@ -323,6 +341,23 @@
             "status"
           ],
           "archived_url": null
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1711269/000114036126011360/ny20059674x3_ars.pdf#page=8",
+          "title": "Evergy 2025 annual report",
+          "publisher": "Evergy",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null,
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -332,7 +367,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The opening proclamation states $4 billion. Kept the amount as an approximate project budget."
+        "changes": "The opening proclamation states $4 billion. Kept the amount as an approximate project budget.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 4000m. Reviewed USD 4000m (announced_total). Independent state, city budget, and utility financial reporting corroborate the rounded $4bn De Soto project. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -431,7 +472,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader."
+        "changes": "Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Commercial Property Executive reports price. Star Tribune restricted. Confirm county transfer record and co-ownership."
+        }
       }
     },
     {
@@ -578,7 +624,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/866291/000095017024089610/R23.htm",
@@ -648,8 +697,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Allegro MicroSystems evidence. The filing documents a change in control after the initial Japanese-led announcement. The funding package does not disclose Sanken’s pro rata spending. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
-      }
+        "changes": "Added or replaced a citation with Allegro MicroSystems evidence. The filing documents a change in control after the initial Japanese-led announcement. The funding package does not disclose Sanken’s pro rata spending. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Federal award covers over $525m across private, state and federal sources. Polar announcement repeats federal catalyst statement. Contractor page points to an external article and does not separately itemize project costs."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "MN-daikin-plymouth-rd-2025",
@@ -699,7 +754,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://content.govdelivery.com/accounts/MNDEED/bulletins/40682e0",
@@ -775,8 +837,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added independent value and construction reporting and later corporate confirmation of the project budget."
-      }
+        "changes": "Added independent value and construction reporting and later corporate confirmation of the project budget.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "The March 2026 Minnesota newsletter links to Daikin’s December announcement. Daikin’s U.S. investment report is from the same group. The Center for Energy and Environment’s account follows an interview with Daikin. No independent capital commitment was located."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "MN-daikin-technical-institute-2026",
@@ -826,7 +894,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.mncee.org/cee-and-daikin-applied-tour-showcases-market-moving-power-strategic-relationships",
@@ -859,8 +934,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corrected first public disclosure. Updated the dated status evidence."
-      }
+        "changes": "Corrected first public disclosure. Updated the dated status evidence.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "legacy_below_threshold_unresolved_independence",
+          "evidence_note": "Daikin confirms the separate $30 million institute and June 18 groundbreaking. The Center for Energy and Environment identifies the same budget during its account of a Daikin-hosted visit. Independent value provenance is unverified."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "MO-ajinomoto-joplin-2017",
@@ -908,7 +989,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.joplinmo.org/AgendaCenter/ViewFile/Item/3184?fileID=12211",
@@ -933,7 +1019,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.ajinomoto.co.jp/company/jp/presscenter/press/detail/2017_04_27.html",
@@ -955,7 +1047,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Ajinomoto’s retrospective reports about $50.1 million spent. The company first announced $39 million and the council packet describes authorized bond financing, which does not independently establish realized expenditure."
+        }
       },
       "single_source_searched": 1
     },
@@ -1056,7 +1153,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader."
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Additional source content was retrieved through the secondary web reader.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Toyota multi-state announcement supplies state allocation. Local link inaccessible. Check Missouri award packet or project agreement."
+        }
       }
     },
     {
@@ -1157,7 +1259,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Local development organization and Spectrum report Toyota's announced allocation. Toyota link inaccessible. Search state or municipal incentive binding commitment."
+        }
       }
     },
     {
@@ -1241,7 +1348,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "State estimate $97m differs in basis from $110m local bond authority. Check agreement schedule and overlap with January project."
+        }
       },
       "single_source_searched": 1
     },
@@ -1343,7 +1455,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links."
+        "changes": "Added or replaced a citation with Toyota evidence. Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "Spectrum gives exact amount. KCUR rounds to $57m. Toyota link inaccessible in direct retrieval."
+        }
       }
     },
     {
@@ -1429,7 +1546,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The original release described upward of $200 million. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable."
+        "changes": "The original release described upward of $200 million. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Kawasaki plant president reports $200m in testimony. KOLN directly credits Kawasaki as its source for same scope."
+        }
       }
     },
     {
@@ -1503,7 +1625,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "confirmed",
-        "changes": "Reviewed the linked source evidence and retained the existing fields."
+        "changes": "Reviewed the linked source evidence and retained the existing fields.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_basis",
+          "evidence_note": "State confirms $200m across Madison and Thousand Oaks. Company link blocked. No standalone Wisconsin allocation confirmed."
+        }
       }
     },
     {
@@ -1729,7 +1856,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated the dated status evidence. Added or replaced a citation with Kikkoman evidence. Updated source support, dates, or available archive links."
+        "changes": "Updated the dated status evidence. Added or replaced a citation with Kikkoman evidence. Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Wisconsin grants coverage gives $800m statewide. Trade and JETRO rely on Wisconsin announcement. Sponsor's standalone factory budget has narrower scope."
+        }
       }
     },
     {
@@ -1780,7 +1912,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.yaskawa.co.jp/newsrelease/news/1422177",
@@ -1807,7 +1946,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1817,7 +1962,12 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "corroborated_amount",
+          "evidence_note": "Yaskawa and Wisconsin economic-development release corroborate at least $180m Franklin consolidation."
+        }
       }
     }
   ],

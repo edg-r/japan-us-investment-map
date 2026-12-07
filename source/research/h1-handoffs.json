@@ -51,7 +51,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.utilitydive.com/news/hitachi-unveils-1b-grid-manufacturing-investment-including-virginia-trans/759219/",
@@ -98,8 +101,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Company release discloses a stated $457 million budget."
-      }
+        "changes": "Company release discloses a stated $457 million budget.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Hitachi issuer reports $457m. Local report covers project, but separate cost source is not explicit. Same-group Hitachi Energy release is repeat publisher provenance."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "target": "South Mansfield upstream asset (South Mansfield E&P, LLC and GEP Haynesville II interest)",
@@ -236,7 +245,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Used the seller’s October 22 U.S. release as the first date and distinguished its partial consideration from the full upfront price. Recorded the Business Wire capture and the accessible publisher copy. Cited the buyer’s own confirmation that the full asset acquisition closed and that the upfront amount was $1.5 billion."
+        "changes": "Used the seller’s October 22 U.S. release as the first date and distinguished its partial consideration from the full upfront price. Recorded the Business Wire capture and the accessible publisher copy. Cited the buyer’s own confirmation that the full asset acquisition closed and that the upfront amount was $1.5 billion.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "access_limited",
+          "evidence_note": "Baseline USD 1500m. Reviewed USD 1500m (transaction_enterprise). JERA confirms $1.5bn upfront. Trade articles track JERA and Williams filing blocked. Seller share proceeds and total multi-seller asset price can have different scopes. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -460,7 +475,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Corroborated the deed-based $77 million price in an independent market report. Marked the existing Mitsui page as price evidence from the syndicated article it displays."
+        "changes": "Corroborated the deed-based $77 million price in an independent market report. Marked the existing Mitsui page as price evidence from the syndicated article it displays.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 77m. Reviewed USD 77m (reported_cost). Multiple trade reports specify $77m and buyer confirms asset. Buyer-hosted third-party reprint does not independently establish the price. Recover deed for primary amount evidence. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -511,7 +532,10 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value"
+          ]
         },
         {
           "url": "https://www.princehotels.co.jp/press/250916_01/",
@@ -569,8 +593,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Updated source support, dates, or available archive links."
-      }
+        "changes": "Updated source support, dates, or available archive links.",
+        "codex_b": {
+          "date": "2026-12-07",
+          "result": "unresolved_independence",
+          "evidence_note": "Buyer release and Hotel Dive match $90m. Trade report follows acquisition disclosure. Review earnout wording in Japanese release."
+        }
+      },
+      "single_source_searched": 1
     },
     {
       "target": "Atara Biotherapeutics T-Cell Operations and Manufacturing (ATOM) facility business",
@@ -650,7 +680,13 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://fujifilmbiotechnologies.fujifilm.com/about/news/fujifilm-expands-its-advanced-therapies-cdmo-business-with-the-acquisition-of-a-dedicated-cell-therapy-manufacturing-facility-from-atara-biotherapeutics-inc/",
@@ -665,7 +701,13 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "notes": "Asset purchase of Atara's ATOM facility at 2430 Conejo Spectrum Street, Thousand Oaks: the business, equipment, assumed site lease and staff (134 employees retained at closing), for USD 100 million in cash, subject to inventory and timing adjustments. The business unit sits in Thousand Oaks, so headquarters and site allocation coincide in California. Closed 4 April 2022. A long-term supply agreement with Atara accompanied the deal.",
@@ -674,7 +716,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "The deal bought operating assets and liabilities rather than corporate shares. Added or replaced a citation with Atara Biotherapeutics evidence. Added or replaced a citation with FUJIFILM Corporation evidence. Seller’s closing filing discloses approximately $100 million subject to post-closing adjustments. Updated the dated status evidence. Updated source support, dates, or available archive links."
+        "changes": "The deal bought operating assets and liabilities rather than corporate shares. Added or replaced a citation with Atara Biotherapeutics evidence. Added or replaced a citation with FUJIFILM Corporation evidence. Seller’s closing filing discloses approximately $100 million subject to post-closing adjustments. Updated the dated status evidence. Updated source support, dates, or available archive links.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "ok",
+          "evidence_note": "Baseline USD 100m. Reviewed USD 100m (reported_cost). Seller closing filing and buyer's own facility acquisition release each specify ~$100m upfront. Prior pass: ok.",
+          "prior_verdict": "ok"
+        }
       }
     },
     {
@@ -686,7 +734,7 @@
       "fx_date": null,
       "jp_share_pct": 100,
       "jp_value_usd_m": 78.5,
-      "status_date": "2018-08-17",
+      "status_date": "2018-08-13",
       "status_source": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
       "jobs_announced": null,
       "supersedes": null,
@@ -756,7 +804,7 @@
           "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
           "title": "Pacific Office Properties Form 8-K confirming Pan Am Building sale",
           "publisher": "Pacific Office Properties Trust",
-          "date": "2018-08-17",
+          "date": "2018-08-13",
           "type": "primary",
           "supports": [
             "value",
@@ -766,7 +814,13 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000029/pcfo-2016630x10q.htm",
@@ -780,7 +834,11 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         }
       ],
       "notes": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article. The seller first disclosed the $78.5 million agreement in its August 12, 2016 filing. The agreement named Don Quijote when filed on November 9.",
@@ -789,7 +847,14 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added or replaced a citation with Pacific Office Properties Trust evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader. Distinguished signing from the first public filing."
+        "changes": "Added or replaced a citation with Pacific Office Properties Trust evidence. Updated the dated status evidence. Updated source support, dates, or available archive links. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader. Distinguished signing from the first public filing.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "provenance_unresolved",
+          "evidence_note": "Baseline USD 78.5m. Reviewed USD 78.5m (reported_cost). Seller 8-K establishes $78.5m and August 13, 2018 closing. Newspaper gives same amount. Check whether attributed to same seller disclosure. Prior pass: ok.",
+          "prior_verdict": "ok",
+          "reconciliation": "Seller filing documents the August 13 closing. The Star-Advertiser price remains a secondary lead with unverified source origin."
+        }
       }
     },
     {
@@ -875,7 +940,13 @@
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
         "result": "corrected",
-        "changes": "Added the June 2026 budget restatement and linked it to the superseded 2024 record. One publisher substantiates the revised amount."
+        "changes": "Added the June 2026 budget restatement and linked it to the superseded 2024 record. One publisher substantiates the revised amount.",
+        "codex_a": {
+          "date": "2026-12-07",
+          "result": "single_source",
+          "evidence_note": "Baseline USD 451m. Reviewed USD 451m (announced_total). Yakult filing explicitly reports $451m total and $326m paid. Contractor site does not verify the revised total. Prior pass: uncount.",
+          "prior_verdict": "uncount"
+        }
       },
       "single_source_searched": 1
     }

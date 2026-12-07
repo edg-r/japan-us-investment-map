@@ -1,0 +1,524 @@
+{
+  "shard": "z3-completeness",
+  "completed": true,
+  "records": [
+    {
+      "parent_en": "Kobe Steel, Ltd.",
+      "parent_ja": "株式会社神戸製鋼所",
+      "investing_entity": "PRO-TEC Coating Company",
+      "target": null,
+      "partners": "United States Steel Corporation",
+      "state_code": "OH",
+      "city": "Leipsic",
+      "project_en": "PRO-TEC third continuous galvanizing line",
+      "record_kind": "joint_venture",
+      "value_basis": "announced_total",
+      "value_qualifier": "about",
+      "announce_date": "2017-09-25",
+      "status": "operating",
+      "status_date": "2020",
+      "id": "oh-kobesteel-protec-cgl3-2017",
+      "project_ja": "プロテックの第3連続溶融亜鉛めっきライン新設",
+      "notes": "Approximately USD 400 million was budgeted for the third continuous galvanizing line. PRO-TEC arranged third-party financing for the project. Kobe Steel and U.S. Steel each held 50% of PRO-TEC. U.S. Steel reported that the line was commissioned in 2020.",
+      "notes_ja": "第3連続溶融亜鉛めっきラインの計画投資額は約4億米ドル。資金はプロテックが外部から調達した。神戸製鋼所とUSスチールの出資比率は各50％。USスチールによると、同ラインは2020年に稼働した。",
+      "sector_naics2": "31-33",
+      "value_usd_m": 400.0,
+      "lat": 41.0984,
+      "lon": -83.9847,
+      "geo_precision": "city",
+      "allocation_rule": "site",
+      "confidence": "medium",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163302/000116330217000058/exhibit991pro-teccglline.htm",
+          "title": "U.S. Steel Form 8-K exhibit announcing the PRO-TEC line",
+          "publisher": "U.S. Steel",
+          "date": "2017-09-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "jp_share"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "jp_share"
+          ]
+        },
+        {
+          "url": "https://www.kobelco.co.jp/english/ir/integrated-reports/2018/pdf/integrated-reports2018-en.pdf#page=34",
+          "title": "Kobe Steel Integrated Report 2018, PRO-TEC capital budget",
+          "publisher": "Kobe Steel",
+          "date": "2018",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://annual-statements.com/company/united-states-steel-corp/annual-report-2020-form-10k-33983",
+          "title": "U.S. Steel 2020 Form 10-K, PRO-TEC commissioning",
+          "publisher": "U.S. Steel",
+          "date": "2021",
+          "type": "primary",
+          "supports": [
+            "status"
+          ],
+          "independent_supports": [
+            "status"
+          ]
+        }
+      ],
+      "status_source": "https://annual-statements.com/company/united-states-steel-corp/annual-report-2020-form-10k-33983",
+      "jp_share_pct": 50,
+      "jp_value_usd_m": 200,
+      "date_precision": "day"
+    },
+    {
+      "parent_en": "Meiji Yasuda Life Insurance Company",
+      "parent_ja": "明治安田生命保険相互会社",
+      "investing_entity": "Meiji Yasuda Life Insurance Company",
+      "target": "Legal & General America (Banner Life and William Penn)",
+      "partners": null,
+      "state_code": "MD",
+      "city": "Frederick",
+      "project_en": "Acquisition of Legal & General's U.S. protection business",
+      "record_kind": "acquisition",
+      "value_basis": "transaction_equity",
+      "value_qualifier": "about",
+      "announce_date": "2025-02-07",
+      "status": "closed_deal",
+      "status_date": "2026-02-02",
+      "id": "md-meijiyasuda-lgamerica-2025",
+      "project_ja": "リーガル・アンド・ジェネラルの米国保障事業の買収（当初発表）",
+      "notes": "Legal & General announced USD 2.3 billion of equity consideration. The completion disclosure updates the amount.",
+      "notes_ja": "リーガル・アンド・ジェネラルが発表した当初の株式取得対価は23億米ドル。取引完了時の開示で対価が更新された。",
+      "sector_naics2": "52",
+      "value_usd_m": 2300,
+      "lat": 39.4143,
+      "lon": -77.4105,
+      "geo_precision": "city",
+      "allocation_rule": "target_hq",
+      "confidence": "medium",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://group.legalandgeneral.com/en/newsroom/press-releases/l-g-announces-the-sale-of-its-us-protection-business-to-meiji-yasuda-and-the-creation-of-a-long-term-strategic-partnership-for-a-valuation-of-2-3bn",
+          "title": "Legal & General announces sale of U.S. protection business",
+          "publisher": "Legal & General",
+          "date": "2025-02-07",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.bannerlife.com/about-us/news/detail/2026/02/02/banner-life-joins-meiji-yasuda-group",
+          "title": "Banner Life joins Meiji Yasuda",
+          "publisher": "Banner Life",
+          "date": "2026-02-02",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "status"
+          ]
+        },
+        {
+          "url": "https://www.meijiyasuda.co.jp/profile/corporate_info/disclosure/data/status-2025/pdf/status_2025_01.pdf#page=15",
+          "title": "Meiji Yasuda 2025 financial statements, subsequent events",
+          "publisher": "Meiji Yasuda",
+          "date": "2025",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "parent"
+          ]
+        }
+      ],
+      "status_source": "https://group.legalandgeneral.com/newsroom/press-releases/2026/2/l-g-completes-transaction-with-meiji-yasuda/",
+      "target_voting_pct": 100,
+      "date_precision": "day"
+    },
+    {
+      "parent_en": "Meiji Yasuda Life Insurance Company",
+      "parent_ja": "明治安田生命保険相互会社",
+      "investing_entity": "Meiji Yasuda Life Insurance Company",
+      "target": "Legal & General America (Banner Life and William Penn)",
+      "partners": null,
+      "state_code": "MD",
+      "city": "Frederick",
+      "project_en": "Acquisition of Legal & General's U.S. protection business",
+      "record_kind": "acquisition",
+      "value_basis": "transaction_equity",
+      "value_qualifier": "about",
+      "announce_date": "2026-02-02",
+      "status": "closed_deal",
+      "status_date": "2026-02-02",
+      "id": "md-meijiyasuda-lgamerica-closing-2026",
+      "project_ja": "リーガル・アンド・ジェネラルの米国保障事業の買収（完了時）",
+      "notes": "The seller reported an adjusted USD 2.6 billion payment at closing, subject to final true-up. The buyer’s accounts give provisional consideration of USD 2.586 billion, which rounds to the same amount. The USD 300 million increase over the original announcement is attributed to 2026.",
+      "notes_ja": "売り手によると、完了時の調整後支払額は約26億米ドルで、最終精算の対象となる。買い手の決算資料に記載された暫定取得対価25億8,600万米ドルも、丸めると同額となる。当初発表額からの増加分3億米ドルは2026年に計上した。",
+      "sector_naics2": "52",
+      "value_usd_m": 2600.0,
+      "lat": 39.4143,
+      "lon": -77.4105,
+      "geo_precision": "city",
+      "allocation_rule": "target_hq",
+      "confidence": "medium",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://group.legalandgeneral.com/newsroom/press-releases/2026/2/l-g-completes-transaction-with-meiji-yasuda/",
+          "title": "Legal & General completion release, note 2",
+          "publisher": "Legal & General",
+          "date": "2026-02-02",
+          "type": "primary",
+          "supports": [
+            "value",
+            "status",
+            "parent",
+            "date"
+          ],
+          "independent_supports": [
+            "value",
+            "status",
+            "parent",
+            "date"
+          ]
+        },
+        {
+          "url": "https://www.meijiyasuda.co.jp/profile/corporate_info/disclosure/account/2025/pdf/quarter_202503_all.pdf#page=27",
+          "title": "Meiji Yasuda quarterly accounts, subsequent business combination note",
+          "publisher": "Meiji Yasuda",
+          "date": "2026-02-13",
+          "type": "primary",
+          "supports": [
+            "value",
+            "status",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "status",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.bannerlife.com/about-us/news/detail/2026/02/02/banner-life-joins-meiji-yasuda-group",
+          "title": "Banner Life joins Meiji Yasuda",
+          "publisher": "Banner Life",
+          "date": "2026-02-02",
+          "type": "primary",
+          "supports": [
+            "location",
+            "status",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "status"
+          ]
+        }
+      ],
+      "status_source": "https://group.legalandgeneral.com/newsroom/press-releases/2026/2/l-g-completes-transaction-with-meiji-yasuda/",
+      "supersedes": "md-meijiyasuda-lgamerica-2025",
+      "target_voting_pct": 100,
+      "date_precision": "day"
+    },
+    {
+      "id": "nh-phc-anatomicalpathology-2019",
+      "parent_en": "PHC Holdings Corporation",
+      "parent_ja": "PHCホールディングス株式会社",
+      "investing_entity": "PHC Holdings Corporation",
+      "target": "Thermo Fisher Scientific Anatomical Pathology business (Epredia)",
+      "state_code": "NH",
+      "city": null,
+      "lat": null,
+      "lon": null,
+      "geo_precision": "state",
+      "project_en": "Acquisition of Thermo Fisher’s Anatomical Pathology business",
+      "project_ja": "サーモフィッシャーの病理診断事業の取得",
+      "sector_naics2": "31-33",
+      "record_kind": "acquisition",
+      "value_usd_m": 1140,
+      "value_basis": "reported_cost",
+      "value_qualifier": "about",
+      "announce_date": "2019-01-28",
+      "date_precision": "day",
+      "status": "closed_deal",
+      "status_date": "2019-06-28",
+      "status_source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2019/Thermo-Fisher-Scientific-Completes-Sale-of-Anatomical-Pathology-Business-to-PHC-Holdings-Corporation-2019-6-28/default.aspx",
+      "allocation_rule": "target_hq",
+      "below_threshold": 0,
+      "sources": [
+        {
+          "url": "https://www.phchd.com/global/news/2019/0629",
+          "title": "PHC completes purchase of Anatomical Pathology",
+          "publisher": "PHC Holdings",
+          "date": "2019-06-29",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent",
+            "status"
+          ],
+          "independent_supports": [
+            "value",
+            "parent",
+            "status"
+          ]
+        },
+        {
+          "url": "https://ir.thermofisher.com/investors/news-events/news/news-details/2019/Thermo-Fisher-Scientific-Completes-Sale-of-Anatomical-Pathology-Business-to-PHC-Holdings-Corporation-2019-6-28/default.aspx",
+          "title": "Thermo Fisher completes sale of Anatomical Pathology",
+          "publisher": "Thermo Fisher Scientific",
+          "date": "2019-06-28",
+          "type": "primary",
+          "supports": [
+            "value",
+            "parent",
+            "status"
+          ],
+          "independent_supports": [
+            "value",
+            "parent",
+            "status"
+          ]
+        },
+        {
+          "url": "https://ir.thermofisher.com/investors/news-events/news/news-details/2019/Thermo-Fisher-Scientific-Signs-Agreement-to-Sell-its-Anatomical-Pathology-Business-2019-1-28/default.aspx",
+          "title": "Thermo Fisher announces sale of Anatomical Pathology",
+          "publisher": "Thermo Fisher Scientific",
+          "date": "2019-01-28",
+          "type": "primary",
+          "supports": [
+            "date",
+            "parent",
+            "value"
+          ],
+          "independent_supports": [
+            "date",
+            "parent",
+            "value"
+          ]
+        },
+        {
+          "url": "https://www.phchd.com/global/news/2020/0618",
+          "title": "PHC identifies Epredia’s Portsmouth headquarters",
+          "publisher": "PHC Holdings",
+          "date": "2020-06-18",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://onlineservices.ipophil.gov.ph/tmgazette/Unlimited/Attachment/JO_20200302_National.PDF#page=28",
+          "title": "EPREDIA July 2019 trademark filing address",
+          "publisher": "Intellectual Property Office of the Philippines",
+          "date": "2020-03-02",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "independent_supports": [
+            "location"
+          ]
+        },
+        {
+          "url": "https://storage.mtender.gov.md/get/b7383abf-65c7-4fd1-93fb-a4f34ef8b677-1741820178188#page=1",
+          "title": "Epredia letter identifying New Erie Scientific headquarters",
+          "publisher": "Epredia",
+          "date": "2024",
+          "type": "primary",
+          "supports": [
+            "location"
+          ],
+          "independent_supports": [
+            "location"
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Buyer and seller report approximately USD 1.14 billion in cash at completion. This is the gross purchase price. The carve-out spans U.S. and foreign sites. New Hampshire is a state-level proxy based on the Portsmouth headquarters of Epredia and acquired Erie operations. Epredia’s July 2019 trademark filing also lists Portsmouth.",
+      "notes_ja": "買い手と売り手が公表した完了時の現金取得対価は約11億4,000万米ドル。取得事業は米国内外の複数の拠点にまたがる。エプレディアと取得対象のエリー事業の本社がポーツマスにあるため、ニューハンプシャー州に配分した。エプレディアの2019年7月の商標出願にもポーツマスの住所が記載されている。"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "tn-nipponpaint-aoc-2024",
+      "candidate": "Acquisition of specialty formulator AOC",
+      "parent_en": "Nippon Paint Holdings Co., Ltd.",
+      "state_code": "TN",
+      "reason": "Foreign ultimate parent at announcement. Nippon Paint’s parent-company notice confirms the Wuthelam ownership chain. The acquisition release identifies Nippon Paint itself as buyer. No qualifying Japan-headquartered parent or separate Japanese voting stake in the buyer was established.",
+      "urls": [
+        "https://www.nipponpaint-holdings.com/en/ir/news_release/20250109ir01/",
+        "https://www.nipponpaint-holdings.com/en/ir/news_release/20241028ir01/"
+      ],
+      "value_usd_m": 2194
+    },
+    {
+      "id": "nc-toppan-sonocotfp-2024",
+      "candidate": "Purchase of Sonoco's thermoformed and flexible packaging business",
+      "parent_en": "TOPPAN Holdings Inc.",
+      "state_code": "NC",
+      "reason": "Carve-out spans North and South America. The Charlotte dateline identifies the combined buyer’s packaging operation after closing. Headquarters of an acquired operating unit at announcement remains unverified.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/91767/000110465925030277/tm2510853d1_ex99-1.htm",
+        "https://www.prnewswire.com/news-releases/toppan-packaging-marks-one-year-expands-integrated-packaging-platform-with-global-scale-and-flexible-packaging-expertise-302731659.html"
+      ],
+      "value_usd_m": 1800
+    },
+    {
+      "id": "fl-meijiyasuda-allstateevb-2024",
+      "candidate": "StanCorp purchase of Allstate's employer voluntary benefits business",
+      "parent_en": "Meiji Yasuda Life Insurance Company",
+      "state_code": "FL",
+      "reason": "Allstate’s annual filing records approximately USD 1.9 billion in cash net of purchase price adjustments. The USD 2.0 billion in the deal release is the base amount. A separate source confirming the adjusted closing amount has not been found.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/all-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905124000058/ahlsale08132024exhibit99.htm"
+      ],
+      "value_usd_m": 1900
+    },
+    {
+      "id": "pa-nomura-macquarieam-2025",
+      "candidate": "Acquisition of Macquarie's U.S. and European public asset management business",
+      "parent_en": "Nomura Holdings, Inc.",
+      "state_code": "PA",
+      "reason": "Nomura’s annual filing reports JPY 288.8 billion closing consideration across the U.S., Luxembourg and Austria entities. The earlier USD 1.8 billion was subject to closing adjustments. A separately priced U.S. entity and independent match to the adjusted consideration have not been established.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1163653/000119312526277134/R21.htm",
+        "https://www.sec.gov/Archives/edgar/data/1163653/000119312525303008/d71293d6k.htm"
+      ],
+      "value_usd_m": null
+    },
+    {
+      "id": "mo-smfg-arl-2016",
+      "candidate": "SMBC Rail purchase of American Railcar Leasing",
+      "parent_en": "Sumitomo Mitsui Financial Group, Inc.",
+      "state_code": "MO",
+      "reason": "The USD 2.778 billion proposal is enterprise value. SMFG reports JPY 170.506 billion of closing cash consideration. Icahn reports approximately USD 1.3 billion after debt repayment or assignment. These amounts do not establish the same closing basis. Contemporaneous target headquarters verification is also open.",
+      "urls": [
+        "https://www.smfg.co.jp/english/investor/library/annual/h3103/h3103form20f_e_00.pdf#page=335",
+        "https://www.sec.gov/Archives/edgar/data/0000813762/000114420416140174/v449727_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1034563/000081376217000026/R9.htm"
+      ],
+      "value_usd_m": null
+    },
+    {
+      "id": "ca-tokyocentury-acg-2019",
+      "candidate": "Buyout of aircraft lessor Aviation Capital Group",
+      "parent_en": "Tokyo Century Corporation",
+      "state_code": "CA",
+      "reason": "Buyer cites JPY 323.341 billion for the remaining 75.5% and presents it as USD 2.971 billion at its reporting rate. Seller cites USD 2.9 billion of proceeds. The adjusted purchase consideration has no matching independent value on the same basis at the stated precision.",
+      "urls": [
+        "https://www.tokyocentury.co.jp/en/ir/library/pdf/2020_en_financial-statements.pdf#page=36",
+        "https://www.pacificlife.com/content/dam/paclife/crp/public/financials/statutory-statements/PLIC_2019_Annual_Statement.pdf#page=33"
+      ],
+      "value_usd_m": null
+    },
+    {
+      "id": "az-smm-morenci13-2016",
+      "candidate": "Purchase of an additional 13% of the Morenci copper mine",
+      "parent_en": "Sumitomo Metal Mining Co., Ltd.",
+      "state_code": "AZ",
+      "reason": "Voting power under 10% or unverified. Freeport confirms the USD 1 billion price and a 13% undivided interest in the unincorporated joint venture. The interest does not itself establish voting power.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/831259/000083125916000059/fcxform8-k02152016.htm",
+        "https://www.sec.gov/Archives/edgar/data/831259/000083125918000008/a2017form10-k.htm"
+      ],
+      "value_usd_m": 1000
+    },
+    {
+      "id": "ct-msad-wrberkley-2025",
+      "candidate": "15% stake in W. R. Berkley",
+      "parent_en": "MS&AD Insurance Group Holdings",
+      "state_code": "CT",
+      "reason": "The proposed USD 3.8 billion is a market estimate. The buyer’s ownership filings confirm 15% under the agreement denominator and 15.7% of common stock outstanding, and give cash prices for purchase tranches. The whole-program acquisition cost lacks independent corroboration.",
+      "urls": [
+        "https://jcr.co.jp/download/c771cc3d23f5c28bf2782b1de93f1a13c2c37a2d124c9734d5/24d1996.pdf",
+        "https://www.sec.gov/Archives/edgar/data/11544/000119312526092498/xslSCHEDULE_13D_X01/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/11544/000119312526041637/xslSCHEDULE_13D_X01/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/11544/000119312526013383/primary_doc.xml"
+      ],
+      "value_usd_m": null
+    },
+    {
+      "id": "tx-jera-freeportlng-2021",
+      "candidate": "25.7% stake in Freeport LNG",
+      "parent_en": "JERA Co., Inc.",
+      "state_code": "TX",
+      "reason": "Voting power under 10% or unverified. JERA’s offering circular confirms the completed USD 2.5 billion purchase of an approximately 25.7% interest in Freeport LNG Development. It does not establish the voting rights attached to the limited-partnership interest.",
+      "urls": [
+        "https://links.sgx.com/FileOpen/JERA-Offering%20Circular%20-%207%20April%202022.ashx?App=Prospectus&FileID=55252#page=52"
+      ],
+      "value_usd_m": 2500
+    },
+    {
+      "id": "nc-nipponelectricglass-ppgfiberglass-2017",
+      "candidate": "Purchase of PPG's U.S. fiber glass operations",
+      "parent_en": "Nippon Electric Glass Co., Ltd.",
+      "state_code": "NC",
+      "reason": "PPG reports USD 541 million closing cash proceeds. Nippon Electric Glass announces USD 545 million and its completion notice locates the acquired unit in Shelby. The same-basis closing amount needs independent corroboration.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/79879/000007987918000010/ppg201710k.htm",
+        "https://www.neg.co.jp/uploads/news_20170526_jp.pdf#page=1",
+        "https://www.neg.co.jp/uploads/sites/2/news_20170904_en.pdf#page=2"
+      ],
+      "value_usd_m": 541
+    },
+    {
+      "id": "wa-nipponpaper-weyerhaeuserlpb-2016",
+      "candidate": "Purchase of Weyerhaeuser's Longview liquid packaging board mill",
+      "parent_en": "Nippon Paper Industries Co., Ltd.",
+      "state_code": "WA",
+      "reason": "Both parties announced USD 285 million, subject to adjustments. Nippon Paper’s annual report records USD 290.419 million of closing cash consideration. The seller’s annual report repeats the USD 285 million agreement amount and does not give the adjusted cash consideration for this mill separately.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/106535/000010653517000007/wy-123116x10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/106535/000010653516000080/wy063016-ex21.htm",
+        "https://www.nipponpapergroup.com/english/ir/syosyututi20170530eng.pdf#page=31",
+        "https://www.nipponpapergroup.com/news/mt_pdf/20160616mmn616.pdf#page=2",
+        "https://www.nipponpapergroup.com/english/ir/AR2017_E-2.pdf#page=28"
+      ],
+      "value_usd_m": 290.419
+    }
+  ],
+  "handoffs": [],
+  "search_log": [
+    "Reviewed all 17 proposals in v3/completeness.csv. See source/search-log/2026-12-07-completeness-review.md for crosswalk and adjudication."
+  ],
+  "open_questions": []
+}

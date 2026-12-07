@@ -96,7 +96,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Added source evidence for value, status, parent. Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. 2 listed source link(s) remained inaccessible or did not return substantive content. Only Sony’s final filing provides the consideration breakdown."
+    "changes": "Added source evidence for value, status, parent. Corrected the consideration on the methodology basis. Could not independently reopen two sources tagged for the recorded value. 2 listed source link(s) remained inaccessible or did not return substantive content. Only Sony’s final filing provides the consideration breakdown.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Sony annual filing itemizes $1.505bn upfront and $612m deferred. Press release's $3.6bn includes employee incentives and cannot corroborate $2.117bn."
+    }
    },
    "single_source_searched": 1
   },
@@ -223,7 +228,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added contemporaneous principal-executive-office evidence and a separate exchange confirmation of merger completion. The issuer’s merger filings support Austin and March 28, despite a differing description in a later enforcement complaint."
+    "changes": "Added contemporaneous principal-executive-office evidence and a separate exchange confirmation of merger completion. The issuer’s merger filings support Austin and March 28, despite a differing description in a later enforcement complaint.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Buyer tender and target filing URLs blocked. Calculator route needs verified acquired share count and $4.50 price. Nasdaq page did not establish aggregate."
+    }
    }
   },
   {
@@ -272,7 +282,11 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     },
     {
      "url": "https://www.bostonglobe.com/2022/12/13/business/takeda-acquires-boston-biotechs-experimental-autoimmune-disease-pill-4-billion/",
@@ -336,7 +350,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Reopened listed transaction evidence and found no change to the recorded fields. Replaced the headquarters proxy with the named target’s own address in Takeda’s disclosure."
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields. Replaced the headquarters proxy with the named target’s own address in Takeda’s disclosure.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Takeda financial filing and Nimbus seller closing release establish the same upfront cash amount. Exclude sales milestones."
+    }
    }
   },
   {
@@ -385,7 +404,11 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1410939/000110465923067886/tm2316342-3_defm14a.htm",
@@ -398,7 +421,12 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1410939/000110465923079843/tm2320976d1_8k.htm",
@@ -413,6 +441,25 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://investors.ivericbio.com/static-files/1f5c7a6d-a1dd-4dc6-8bdf-da4a255afb0f#page=3",
+     "title": "IVERIC bio closing Form 8-K",
+     "publisher": "IVERIC bio",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ],
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
@@ -422,7 +469,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened deal announcement and target closing filing. Confirmed Parsippany, entire-equity $5.9 billion, April 30 announcement and July 11 close."
+    "changes": "Reopened deal announcement and target closing filing. Confirmed Parsippany, entire-equity $5.9 billion, April 30 announcement and July 11 close.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Astellas transaction disclosure and IVERIC closing Form 8-K independently establish about $5.9bn aggregate equity."
+    }
    }
   },
   {
@@ -550,7 +602,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, value, parent. Added source evidence for status, date, value, parent. Translated the business unit name. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Added source evidence for status, value, parent. Added source evidence for status, date, value, parent. Translated the business unit name. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Entegris later annual report confirms $675.3m net of final adjustments, while seller originally reported $700m subject to adjustments. No independent final-basis figure recovered."
+    }
    },
    "single_source_searched": 1
   },
@@ -658,8 +715,16 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Assigned a Colorado stake-specific ID. Confirmed the below-threshold event is in version 1 and distinguished it from the Utah mill project. Updated the status citation to the working financial statements address."
-   }
+    "changes": "Assigned a Colorado stake-specific ID. Confirmed the below-threshold event is in version 1 and distinguished it from the Utah mill project. Updated the status citation to the working financial statements address.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 25m. Reviewed USD 25m (transaction_equity). NIPPN alone establishes $25m. World Grain is inaccessible, so independent amount evidence remains open. Verify 25% voting rights separately. Prior pass: uncount.",
+     "prior_verdict": "uncount",
+     "reconciliation": "Qualifying target voting power remains unverified or below 10%."
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ny-mizuho-greenhill-2023",
@@ -742,7 +807,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value."
+    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. JETRO supplies the aggregate equity figure. The merger release corroborates the per-share price and reports enterprise value.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "JETRO deal table gives equity estimate. Joint announcement gives $15/share and $550m enterprise value including debt. Obtain closing paid share and award counts."
+    }
    },
    "single_source_searched": 1
   },
@@ -841,7 +911,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Mitsubishi confirms its $500m contribution. Combined $1bn requires independently accessible DENSO and Coherent records, blocked in direct retrieval."
+    }
    }
   },
   {
@@ -890,7 +965,10 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value"
+     ]
     },
     {
      "url": "https://forgebiologics.com/ajinomoto-co-inc-to-acquire-forge-biologics-for-620-million1/",
@@ -925,7 +1003,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Added source evidence for status, location, parent. Could not independently reopen two sources tagged for the recorded value. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders."
+    "changes": "Added source evidence for status, location, parent. Could not independently reopen two sources tagged for the recorded value. Only Ajinomoto’s announcement briefing gives the amount attributable to equity holders.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Ajinomoto states ¥82.8bn equivalent of roughly $554m agreed equity. Seek target parent or seller allocation."
+    }
    },
    "single_source_searched": 1
   },
@@ -976,7 +1059,12 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.cooley.com/news/coverage/2023/2023-11-16-propella-therapeutics-enters-merger-agreement-with-astellas-pharma",
@@ -989,7 +1077,11 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     },
     {
      "url": "https://newsroom.astellas.com/2023-12-22-Astellas-Completes-Acquisition-of-Propella-Therapeutics",
@@ -1003,7 +1095,12 @@
       "parent",
       "status"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
@@ -1013,7 +1110,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened listed transaction evidence and found no change to the recorded fields."
+    "changes": "Reopened listed transaction evidence and found no change to the recorded fields.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer closing release and seller's own transaction counsel identify $175m equity price."
+    }
    }
   },
   {
@@ -1125,7 +1227,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "An independent transaction report and the buyer’s location directory confirm Harrison."
+    "changes": "An independent transaction report and the buyer’s location directory confirm Harrison.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Advisory industry roundup and JETRO match $425m but separate price sourcing is unclear. Pharmavite link blocked."
+    }
    }
   },
   {
@@ -1175,7 +1282,12 @@
       "parent",
       "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.tokyo-gas.co.jp/en/IR/support/pdf/20231216-01e.pdf",
@@ -1189,7 +1301,12 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.globenewswire.com/news-release/2023/12/29/2802113/0/en/Quantum-Energy-Partners-Completes-2-7-Billion-Sale-of-Rockcliff-Energy-to-TG-Natural-Resources.html",
@@ -1199,9 +1316,15 @@
      "type": "primary",
      "supports": [
       "status",
-      "value"
+      "value",
+      "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://rockcliffenergy.s3.amazonaws.com/media/Pages/Rockcliff-Energy-Report-VF.pdf?focal=none&mtime=20220620131154",
@@ -1222,7 +1345,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added the contemporaneous target report that places corporate headquarters in Houston and the regional office in Longview."
+    "changes": "Added the contemporaneous target report that places corporate headquarters in Houston and the regional office in Longview.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer filing and target's own release independently establish ~$2.7bn for all membership interests before adjustments. The joint December 15 release verifies first announcement date. Quantum’s closing announcement supplies the independent amount."
+    }
    }
   },
   {
@@ -1341,7 +1469,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened original announcement and target closing filing. Confirmed Pittsburgh, December 18 announcement, $14.1 billion equity versus $14.9 billion enterprise value and June 18 close."
+    "changes": "Reopened original announcement and target closing filing. Confirmed Pittsburgh, December 18 announcement, $14.1 billion equity versus $14.9 billion enterprise value and June 18 close.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Target SEC filing establishes $12.462bn transaction consideration with separate $1.728bn capital contribution. Buyer aggregate includes broader funding and does not corroborate equity amount."
+    }
    },
    "single_source_searched": 1
   },
@@ -1428,7 +1561,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added archived source links."
+    "changes": "Added archived source links.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 339m. Reviewed USD 339m (transaction_equity). Buyer reports $339m. Target proxy independently discloses per-share terms; document a closing fully diluted share reconciliation before treating it as an independently verified aggregate. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -1478,7 +1617,12 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://apnews.com/article/c0a210cb3327b963eb2350ca92f602a3",
@@ -1518,16 +1662,59 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/773141/000077314124000039/mdc-20240630.htm",
+     "title": "M.D.C. Holdings 2024 second-quarter Form 10-Q, merger note",
+     "publisher": "M.D.C. Holdings, Inc.",
+     "date": "2024-08-08",
+     "type": "primary",
+     "supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ]
+    },
+    {
+     "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/2024/2024_kaiji/20240422e.pdf#page=1",
+     "title": "Notice Regarding the Completion of the Acquisition of M.D.C. Holdings",
+     "publisher": "Sekisui House",
+     "date": "2024-04-22",
+     "type": "primary",
+     "supports": [
+      "parent",
+      "status"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
-   "notes": "Reported whole-company equity value, allocated to Denver as the target headquarters.",
-   "notes_ja": "公表された対象会社全体の株式価値を、本社所在地のデンバーに計上。",
+   "notes": "Reported whole-company equity value, allocated to Denver as the target headquarters. The target reported about $4.9 billion in closing consideration, including $664.6 million funded by the target. The buyer’s $4.992 billion closing estimate included advisory fees and other expenses.",
+   "notes_ja": "公表された対象会社全体の株式価値を、本社所在地のデンバーに計上。買収先が公表した完了時の対価は約49億米ドルで、このうち6億6,460万米ドルは買収先が負担した。買い手が示した49億9,200万米ドルの見積額には助言手数料などの費用が含まれる。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, date, location, parent. Added source evidence for status, location, parent."
+    "changes": "Added source evidence for value, date, location, parent. Added source evidence for status, location, parent.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 4900m. Reviewed USD 4900m (transaction_equity). Joint $4.9bn announcement and $4.992bn buyer closing estimate have different bases. The latter includes advisory and other costs. Obtain fee-exclusive closing equity consideration. Prior pass: fix_field.",
+     "prior_verdict": "fix_field",
+     "reconciliation": "Retained $4.9bn based on target post-close reporting. Buyer closing estimate has a different scope. Additional same-basis price evidence is pending."
+    }
    }
   },
   {
@@ -1651,7 +1838,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Distinguished announced enterprise value from subsequently disclosed equity consideration. Recorded equity using the announcement-date H.10 rate. Baird describes the enterprise figure as cash and does not independently corroborate the reported equity consideration. Only the buyer financial statement supports the recorded equity amount. Enterprise-value and exchange-rate references are cited without a value support tag."
+    "changes": "Distinguished announced enterprise value from subsequently disclosed equity consideration. Recorded equity using the announcement-date H.10 rate. Baird describes the enterprise figure as cash and does not independently corroborate the reported equity consideration. Only the buyer financial statement supports the recorded equity amount. Enterprise-value and exchange-rate references are cited without a value support tag.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "scope_conflict",
+     "evidence_note": "Baseline USD 836.271657m. Reviewed USD 836.271657m (transaction_equity). Buyer cash consideration ¥126.461bn differs from $774m announced enterprise value corroborated by adviser. Revised equity amount requires matching independent evidence. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    },
    "single_source_searched": 1
   },
@@ -1716,7 +1909,12 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.yahoo.com/news/japans-ono-pharmaceutical-buy-deciphera-110807321.html",
@@ -1743,7 +1941,30 @@
       "parent",
       "location"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1654151/000119312524158772/d824393d8k.htm",
+     "title": "Deciphera Form 8-K reporting merger completion",
+     "publisher": "Deciphera Pharmaceuticals",
+     "date": "2024-06-11",
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent",
+      "status"
+     ],
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
@@ -1753,7 +1974,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for status, value, parent, location. The independently published target release and Reuters confirm the equity price, Waltham and the April 29 announcement."
+    "changes": "Added source evidence for status, value, parent, location. The independently published target release and Reuters confirm the equity price, Waltham and the April 29 announcement.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 2400m. Reviewed USD 2400m (transaction_equity). Target and buyer's later tender-result release each give approximately $2.4bn cash equity at $25.60/share. Prior pass: ok.",
+     "prior_verdict": "ok",
+     "reconciliation": "The target’s own closing filing corroborates $2.4bn in common-stock consideration."
+    }
    }
   },
   {
@@ -1938,13 +2166,18 @@
     }
    ],
    "confidence": "high",
-   "notes": "Announced amount for approximately 20% of common shares outstanding at signing. The parties reported a 21.6% ownership stake at closing and rounded the price to $3.8 billion. The Japanese investor paid the full recorded amount, so the Japanese share of the event is 100%. Nippon Life’s Schedule 13D identifies sole voting power over the shares. The seller’s report confirms the per-share price, and the target confirms the exact number of shares transferred.",
-   "notes_ja": "契約締結時の発行済普通株式の約20％に対する公表額。完了時の取得比率は21.6％、両社が公表した概算額は38億ドル。計上額は全額日本側の投資家が負担したため、本件の日本側比率は100％とする。日本生命の大量保有報告書は対象株式の議決権を単独で保有していることを示す。売り手の報告書で1株当たり価格、対象会社の開示で取得株式数を確認した。",
+   "notes": "Nippon Life’s Schedule 13D reports $3,838,012,158.82 paid at closing for 121,956,256 shares and 21.6% sole voting power after closing. Corebridge independently confirms the shares transferred and reports about $3.8 billion, matching the seller’s rounded closing disclosure. The Japanese investor paid the full recorded amount.",
+   "notes_ja": "日本生命の大量保有報告書によると、取得完了時の対価は38億3,801万2,158.82米ドル、取得株式数は1億2,195万6,256株、取得後の単独議決権比率は21.6%だった。コアブリッジの開示は移転株式数を確認し、売り手の開示と同じく取得額を約38億米ドルとしている。記録した対価は全額を日本の投資家が支払った。",
    "audit": {
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer Schedule 13D states exact December cash consideration. Target and seller closing disclosures match to their published precision. Target confirms the same closing share count."
+    }
    },
    "target_voting_pct": 21.6
   },
@@ -1977,7 +2210,7 @@
    "date_precision": "day",
    "status": "closed_deal",
    "status_date": "2024-09-19",
-   "status_source": "https://www.otsuka.com/en/ir/stock/pdf/meeting/202412_01.pdf",
+   "status_source": "https://www.otsuka.com/en/ir/stock/pdf/meeting/202412_01.pdf#page=81",
    "jobs_announced": null,
    "supersedes": null,
    "allocation_rule": "target_hq",
@@ -2019,9 +2252,15 @@
      "supports": [
       "value",
       "location",
-      "status"
+      "status",
+      "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.otsuka.com/en/ir/stock/pdf/meeting/202412_01.pdf",
@@ -2032,9 +2271,53 @@
      "supports": [
       "date",
       "parent",
-      "status"
+      "status",
+      "voting_power"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "status",
+      "parent",
+      "voting_power"
+     ]
+    },
+    {
+     "url": "https://www.lw.com/en/news/2024/08/latham-watkins-advises-jnana-therapeutics-in-acquisition-by-otsuka-pharmaceutical",
+     "title": "Jnana counsel deal announcement",
+     "publisher": "Latham & Watkins",
+     "date": "2024-08-01",
+     "type": "primary",
+     "supports": [
+      "value",
+      "date",
+      "parent"
+     ],
+     "archived_url": null,
+     "language": "en",
+     "independent_supports": [
+      "value",
+      "date",
+      "parent"
+     ]
+    },
+    {
+     "url": "https://www.otsuka.co.jp/company/newsreleases/assets/pdf/20240801_1_01.pdf#page=3",
+     "title": "Otsuka acquisition announcement and Jnana headquarters",
+     "publisher": "Otsuka Pharmaceutical",
+     "date": "2024-08-01",
+     "type": "primary",
+     "supports": [
+      "date",
+      "location",
+      "parent"
+     ],
+     "archived_url": null,
+     "language": "ja",
+     "independent_supports": [
+      "date",
+      "location",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
@@ -2044,8 +2327,16 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Independent contemporaneous coverage confirms $800 million cash plus up to $325 million in milestones."
-   }
+    "changes": "Independent contemporaneous coverage confirms $800 million cash plus up to $325 million in milestones.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 800m. Reviewed USD 800m (transaction_equity). Otsuka closing release records $800m cash paid. Target’s own legal adviser independently states $800m upfront under agreement, with contingent $325m separately identified. Prior pass: ok.",
+     "prior_verdict": "ok",
+     "reconciliation": "The buyer announcement locates the target’s headquarters in Boston. The consolidation note confirms closing on September 19 and acquisition of 100% of voting shares. Target counsel separately gives the $800m upfront amount."
+    }
+   },
+   "target_voting_pct": 100
   },
   {
    "id": "fl-jt-vector-2024",
@@ -2130,8 +2421,21 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, date, parent, location. Added source evidence for status, parent. Vector Group’s separately filed release corroborates $2.4 billion of equity, separate from debt repayment, and Miami."
-   }
+    "changes": "Added source evidence for value, date, parent, location. Added source evidence for status, parent. Vector Group’s separately filed release corroborates $2.4 billion of equity, separate from debt repayment, and Miami.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 2400m. Reviewed USD 2400m (transaction_equity). Vector SEC filing hosts the companies' joint announcement for $2.4bn. Multiple copies of joint disclosure establish a single origin. Prior pass: added_source, uncount.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.sec.gov/Archives/edgar/data/59440/000110465924106503/tm2425692d1_ex99-a5f.htm",
+       "finding": "Accessible SEC Exhibit 99.(a)(5)(F) replacing 403 JT PDF."
+      }
+     ]
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "il-tadano-manitex-2024",
@@ -2218,7 +2522,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "access_limited",
+     "evidence_note": "Baseline USD 101.135832m. Reviewed USD 101.135832m (transaction_equity). Merger filings blocked direct. Need closing equity reconciliation from $5.80/share and closing share count, with distinct counterpart evidence. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -2306,7 +2616,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content."
+    "changes": "Could not independently reopen two sources tagged for the recorded value. 1 listed source link(s) remained inaccessible or did not return substantive content.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "EUWID cites announced $907m equity versus higher enterprise value; buyer and target primary text not both reviewed."
+    }
    }
   },
   {
@@ -2422,8 +2737,21 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for value, date, location, parent. Disclosed preexisting stake and distinguished cash from accounting remeasurement."
-   }
+    "changes": "Added source evidence for value, date, location, parent. Disclosed preexisting stake and distinguished cash from accounting remeasurement.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 6500m. Reviewed USD 6500m (transaction_equity). Manufacturing Dive expressly attributes $6.5bn to the companies' joint announcement. SoftBank financial disclosure is same buyer origin. An additional loan line with same amount is a financing item. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.manufacturingdive.com/news/softbank-ampere-acquisition-openai-chatgpt-ai/743115/",
+       "finding": "Accessible independent secondary source (TechRadar returned HTTP 403) corroborating $6.5B acquisition."
+      }
+     ]
+    }
+   },
+   "single_source_searched": 1
   },
   {
    "id": "ca-sumitomo-air-lease-2025",
@@ -2508,7 +2836,12 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://www.sumitomocorp.com/ja/jp/news/release/2026/group/20970",
@@ -2611,7 +2944,14 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Documented voting/economic distinction, Japanese control of the Irish co-investor and its separately reported payment without inferring combined Japanese consideration."
+    "changes": "Documented voting/economic distinction, Japanese control of the Irish co-investor and its separately reported payment without inferring combined Japanese consideration.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 7400m. Reviewed USD 7400m (transaction_equity). Sponsor terms and successor 10-Q agree at rounded $7.4bn for Class A stock, with distinct debt and preferred items. Filing separately reports $7.367bn shareholder cash before award treatment. Prior pass: ok.",
+     "prior_verdict": "ok",
+     "reconciliation": "Successor filing confirms the common-equity price at the recorded precision. Existing closing ownership disclosures distinguish economic interest from voting power."
+    }
    },
    "target_voting_pct": 52.495
   },
@@ -2700,7 +3040,19 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage."
+    "changes": "Explained why the consideration for the Japanese purchase is not multiplied again by the target stake percentage.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 883m. Reviewed USD 883m (transaction_equity). Both give $883m cash for remaining 93%. CyberScoop article needs original price provenance. Rounded $1bn headline describes different precision and scope. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://cyberscoop.com/nozomi-networks-mitsubishi-electric-acquisition-ot-ics-cybersecurity/",
+       "finding": "Accessible independent secondary source (MarketScreener returned HTTP 403) corroborating Mitsubishi Electric 2025-09-09 release."
+      }
+     ]
+    }
    }
   },
   {
@@ -2800,7 +3152,13 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened company and target filings. Confirmed Boca Raton, the $16 per share agreement on December 29, 2025, and September 30, 2026 close at approximately $3.1 billion for common equity."
+    "changes": "Reopened company and target filings. Confirmed Boca Raton, the $16 per share agreement on December 29, 2025, and September 30, 2026 close at approximately $3.1 billion for common equity.",
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "access_limited",
+     "evidence_note": "Baseline USD 3100m. Reviewed USD 3100m (transaction_equity). SoftBank confirms $3.1bn stock price versus $4bn enterprise. Independently confirm price in full target financial records. Direct SEC fetch blocked. Prior pass: ok.",
+     "prior_verdict": "ok"
+    }
    }
   },
   {
@@ -2917,6 +3275,21 @@
       "parent"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://links.sgx.com/FileOpen/Mitsubishi%20Corporation_Offering%20Memorandum%20dd%2015%20June%202026.ashx?App=Prospectus&FileID=70306#page=56",
+     "title": "Mitsubishi Corporation disclosure on Acquisition of Aethon III LLC, Aethon United LP and related Haynesville entities",
+     "publisher": "Mitsubishi Corporation",
+     "date": null,
+     "type": "primary",
+     "supports": [
+      "value",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "parent"
+     ]
     }
    ],
    "confidence": "high",
@@ -2926,7 +3299,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added the issuer’s Dallas and July 14 closing disclosure. Checked that Aethon and JERA’s South Mansfield acquisition involve different selling parties and acquired interests."
+    "changes": "Added the issuer’s Dallas and July 14 closing disclosure. Checked that Aethon and JERA’s South Mansfield acquisition involve different selling parties and acquired interests.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer offering memorandum and seller counsel independently confirm $5.2bn across the acquisition package. Seller counsel also identifies associated management business."
+    }
    }
   },
   {
@@ -3047,7 +3425,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Corrected enterprise value recorded as equity and distinguished the closing price."
+    "changes": "Corrected enterprise value recorded as equity and distinguished the closing price.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Buyer estimated $4.003bn consideration at closing, versus $4.1bn announced equity value. Target per-share terms do not establish matching adjusted aggregate."
+    }
    },
    "single_source_searched": 1
   },
@@ -3165,7 +3548,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened the public disclosure and June closing release. Confirmed 100% of the New York target for $700 million upfront and up to $525 million contingent."
+    "changes": "Reopened the public disclosure and June closing release. Confirmed 100% of the New York target for $700 million upfront and up to $525 million contingent.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Otsuka closing release confirms $700m paid. Seller counsel independently confirms $700m payable at closing with up to $525m contingent consideration separate."
+    }
    }
   },
   {
@@ -3251,7 +3639,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "confirmed",
-    "changes": "Reopened target, buyer and independent reporting. Confirmed Norman, August 20 announcement, $1.4 billion base price for all shares and November 2 completion notice."
+    "changes": "Reopened target, buyer and independent reporting. Confirmed Norman, August 20 announcement, $1.4 billion base price for all shares and November 2 completion notice.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Buyer reports $1.4bn for all equity. Axios blocked. Seek seller disclosure or consent filings."
+    }
    }
   },
   {
@@ -3365,7 +3758,12 @@
       "value",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "parent",
+      "status"
+     ]
     }
    ],
    "confidence": "high",
@@ -3375,7 +3773,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added primary copies confirming Austin address, acquisition of all voting equity, $2 billion lump-sum equity payment and November 18 closing."
+    "changes": "Added primary copies confirming Austin address, acquisition of all voting equity, $2 billion lump-sum equity payment and November 18 closing.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "corroborated_amount",
+     "evidence_note": "Buyer closing disclosure and seller counsel independently report $2bn for the IntraBio acquisition. Buyer specifies closing cash and excludes contingent milestones."
+    }
    }
   },
   {
@@ -3464,7 +3867,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "corrected",
-    "changes": "Added source evidence for date, value, location, parent. Corrected the first announcement date to the U.S. dateline and translated the project name. 1 listed source link(s) remained inaccessible or did not return substantive content. Still pending at the November 27 cutoff. The methodology includes announced events."
+    "changes": "Added source evidence for date, value, location, parent. Corrected the first announcement date to the U.S. dateline and translated the project name. 1 listed source link(s) remained inaccessible or did not return substantive content. Still pending at the November 27 cutoff. The methodology includes announced events.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Vermont Public gives $675m. Buyer blocked and adviser yields no usable body. Confirm debt-free/cash-free enterprise basis in filings."
+    }
    }
   },
   {
@@ -3572,7 +3980,12 @@
     "audited_by": "gpt-6.2-sol",
     "date": "2026-11-28",
     "result": "downgraded",
-    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts."
+    "changes": "Added source evidence for date, location, parent. Added source evidence for status, parent. Could not independently reopen two sources tagged for the recorded value. The recorded common-share cash value is a calculation from the proxy, which is the only source with the necessary share counts.",
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Target merger proxy is the evidence route for cash paid for remaining shares. Headline whole-deal value and price per share do not independently establish the aggregate recorded value."
+    }
    },
    "single_source_searched": 1
   },
@@ -3591,11 +4004,11 @@
    "project_ja": "ストライプスのコンビニエンスストア・燃料小売店204店舗の取得",
    "sector_naics2": "44-45",
    "record_kind": "acquisition",
-   "value_usd_m": 950,
+   "value_usd_m": 1000,
    "value_basis": "reported_cost",
-   "value_qualifier": "exact",
+   "value_qualifier": "about",
    "jp_share_pct": 100,
-   "jp_value_usd_m": 950,
+   "jp_value_usd_m": 1000,
    "announce_date": "2024-01-11",
    "date_precision": "day",
    "status": "closed_deal",
@@ -3611,13 +4024,11 @@
      "date": "2024-04-17",
      "type": "primary",
      "supports": [
-      "value",
       "location",
       "status",
       "parent"
      ],
      "independent_supports": [
-      "value",
       "location",
       "status",
       "parent"
@@ -3632,13 +4043,11 @@
      "type": "primary",
      "supports": [
       "date",
-      "value",
       "location",
       "parent"
      ],
      "independent_supports": [
       "date",
-      "value",
       "location",
       "parent"
      ],
@@ -3693,12 +4102,29 @@
       "jp_share"
      ],
      "archived_url": null
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1552275/000155227525000019/sun-20241231.htm",
+     "title": "2024 Form 10-K, West Texas Sale",
+     "publisher": "Sunoco LP",
+     "date": "2025-02-14",
+     "type": "primary",
+     "supports": [
+      "value",
+      "status",
+      "parent"
+     ],
+     "independent_supports": [
+      "value",
+      "status",
+      "parent"
+     ]
     }
    ],
    "single_source_searched": 1,
    "confidence": "medium",
-   "notes": "Seven & i reported a USD 950 million closing price. Sunoco reported about USD 1 billion including inventory adjustments. The outlets span Texas, New Mexico and Oklahoma. The carved-out portfolio had no independently verified headquarters. Texas is the state-level proxy based on the Dallas headquarters of the Stripes operating entity identified by the FTC in 2018.",
-   "notes_ja": "セブン＆アイが公表した取得完了時の価格は9億5,000万米ドル。スノコは在庫調整を含め約10億米ドルとしている。取得店舗はテキサス州、ニューメキシコ州、オクラホマ州にまたがる。取得対象の店舗群として独立した本社は確認できなかったため、米連邦取引委員会が2018年にダラスを本社としたストライプスの運営会社を根拠に、州単位でテキサス州に配分した。"
+   "notes": "Seven & i announced a USD 950 million purchase price in January. Its April notice confirms closing without a price. Sunoco reports approximately USD 1 billion at closing, including fuel and merchandise inventory adjustments. No independent source matched that closing basis. The outlets span Texas, New Mexico and Oklahoma. Texas is a state-level proxy based on the Dallas headquarters of the Stripes operating entity identified by the Federal Trade Commission in 2018.",
+   "notes_ja": "セブン＆アイは1月に取得価格を9億5,000万米ドルと発表した。4月の完了通知には価格の記載がない。スノコによると、完了時の価格は燃料・商品在庫の調整を含め約10億米ドル。これと同じ算定基準による金額を裏付ける独立資料は確認できなかった。店舗はテキサス州、ニューメキシコ州、オクラホマ州にまたがる。米連邦取引委員会の2018年資料がストライプスの事業会社の本社をダラスと特定しているため、州単位の配分先をテキサス州とした。"
   },
   {
    "id": "ca-morinaga-mymochi-2026",
@@ -4145,17 +4571,6 @@
    "urls": [
     "https://www.sec.gov/Archives/edgar/data/1019849/000114036126039665/ef20083688_ex99-1.htm",
     "https://www.mitsui.com/jp/ja/release/2026/1254333_15330.html"
-   ]
-  },
-  {
-   "candidate": "7-Eleven acquisition of 204 Sunoco stores",
-   "state_code": null,
-   "parent_en": "Seven & i Holdings Co., Ltd.",
-   "value_usd_m": 1000,
-   "reason": "Acquired operating network spans three states. Headquarters of the acquired business unit remains unverified.",
-   "urls": [
-    "https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/2024_0111_ir01en.pdf",
-    "https://www.sec.gov/Archives/edgar/data/1552275/000155227524000029/sun-20240331.htm"
    ]
   },
   {

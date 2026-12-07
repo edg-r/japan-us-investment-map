@@ -68,7 +68,17 @@
     }
    ],
    "notes": "OTICS USA, a subsidiary of Japan-based OTICS Corporation, announced a USD 69.5 million second Tennessee plant in Sevier County with 117 jobs. The 2023 state release refers to the company's Kodak location, which is taken to be this plant. No dated opening source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "日本のオティックスの子会社OTICS USAが、セビア郡に6,950万ドルを投じる州内第2工場（117人雇用）を発表。2023年の州発表にあるコダック拠点が本工場と考えられる。稼働時期を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "日本のオティックスの子会社OTICS USAが、セビア郡に6,950万ドルを投じる州内第2工場（117人雇用）を発表。2023年の州発表にあるコダック拠点が本工場と考えられる。稼働時期を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "State release in local development packet and trade construction update both give $69.5m. Second origin for trade amount unresolved."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -157,7 +167,17 @@
    ],
    "notes": "Fourth expansion of the Morristown plant, adding about 55,000 square feet to raise fuel pipe output. Listed by JETRO among 2023 Japanese parts-maker investments. A Citizen Tribune item reports completion, but it could not be dated, so status is left unconfirmed. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement. Manufacturing Dive attributes the $147 million to the state announcement. The municipal bond statement repeats the state account in near-identical language. The state’s incentive database is maintained by the same agency.",
    "notes_ja": "モリスタウン工場の4回目の拡張で、約5万5,000平方フィートを増設し燃料配管の生産を拡大。JETROの2023年日系部品メーカー投資一覧にも記載。完成を伝える地元紙記事は日付を確認できず、状況は未確認とした。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。マニュファクチャリング・ダイブは1億4,700万米ドルの根拠として州の発表を挙げている。市の起債資料にも州とほぼ同じ記述があり、州の優遇措置データベースは同じ機関が管理している。",
-   "single_source_searched": 1
+   "single_source_searched": 1,
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "City bond document accessible and identifies amount but description tracks state account. State link blocked in direct fetch and existing baseline attestation only credits state for amount."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -236,7 +256,17 @@
     }
    ],
    "notes": "A separate USD 38.2 million Smyrna expansion announced in April 2017 is below threshold and is logged as an exclusion. The 2017 state release describes the 2015 facility as built. The value is the announced budget for this project.",
-   "notes_ja": "2017年4月に発表された別件のスマーナ拡張（3,820万ドル）は基準額未満のため除外。2017年の州発表は2015年計画の工場を建設済みとしている。記載額は当該事業の公表予算である。"
+   "notes_ja": "2017年4月に発表された別件のスマーナ拡張（3,820万ドル）は基準額未満のため除外。2017年の州発表は2015年計画の工場を建設済みとしている。記載額は当該事業の公表予算である。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Chamber expansion report attributes $53.3m to Topre announcement. Primary direct link remained blocked. 2017 $38.2m relates to another expansion."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -303,7 +333,17 @@
     }
    ],
    "notes": "The state calls FTS a Japanese-based company; it supplies fuel tanks to Toyota and the plant was to serve Mazda Toyota Manufacturing in Huntsville. A May 2019 local report described construction, but it no longer loads, so status is unconfirmed. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "州発表はFTSを日本企業と記載。トヨタ向け燃料タンクを供給し、本工場はハンツビルのマツダ・トヨタ工場向け。2019年5月の建設中との地元報道は現在閲覧できず、状況は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "州発表はFTSを日本企業と記載。トヨタ向け燃料タンクを供給し、本工場はハンツビルのマツダ・トヨタ工場向け。2019年5月の建設中との地元報道は現在閲覧できず、状況は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Recovered state announcement verifies approximately $60.9m. Secondary amount provenance unresolved."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -382,7 +422,17 @@
     }
    ],
    "notes": "About USD 60 million per the state; the Times Free Press reported USD 61 million. Site is the former Harriet Tubman housing site; production was expected by 2021, but no dated opening source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "州発表では約6,000万ドル、地元紙は6,100万ドルと報道。旧ハリエット・タブマン住宅跡地。2021年の生産開始予定とされたが、稼働を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "州発表では約6,000万ドル、地元紙は6,100万ドルと報道。旧ハリエット・タブマン住宅跡地。2021年の生産開始予定とされたが、稼働を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Local accessible article repeats state amount. $61m in other reporting may reflect precision or broader scope. Check grant agreement before changing."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -448,7 +498,17 @@
     }
    ],
    "notes": "Consolidates stamping to make Toyota Boshoku Tennessee a lower-arm seat supplier. A 2017 Jackson expansion (USD 31 million) is below threshold. No dated completion source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "プレス工程を集約し、シート下部アーム部品の供給拠点とする計画。2017年のジャクソン拡張（3,100万ドル）は基準額未満。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "プレス工程を集約し、シート下部アーム部品の供給拠点とする計画。2017年のジャクソン拡張（3,100万ドル）は基準額未満。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Recovered state announcement gives $54.4m for Jackson expansion. Separate evidence for the same capital commitment remains unresolved."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -527,7 +587,17 @@
     }
    ],
    "notes": "Hitachi Energy states USD 106 million; the Tennessee release states an initial USD 97 million. The company figure is used. Hitachi Energy is wholly owned by Hitachi, Ltd.",
-   "notes_ja": "日立エナジーは1億600万ドル、テネシー州は初期投資9,700万ドルと発表。本レコードは会社発表値を採用。日立エナジーは日立製作所の完全子会社。"
+   "notes_ja": "日立エナジーは1億600万ドル、テネシー州は初期投資9,700万ドルと発表。本レコードは会社発表値を採用。日立エナジーは日立製作所の完全子会社。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_basis",
+     "evidence_note": "Sponsor gives $106m and trade follows announcement. Tennessee $97m figure is initial scope."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -593,7 +663,17 @@
     }
    ],
    "notes": "Nidec Power makes alternators for data centers, hospitals and defense. A 2018 Lexington expansion (USD 18.7 million) is below threshold.",
-   "notes_ja": "ニデックパワーはデータセンター・病院・防衛向けの発電機を製造。2018年のレキシントン拡張（1,870万ドル）は基準額未満。"
+   "notes_ja": "ニデックパワーはデータセンター・病院・防衛向けの発電機を製造。2018年のレキシントン拡張（1,870万ドル）は基準額未満。",
+   "audit": {
+    "codex_b": {
+     "date": "2026-12-07",
+     "result": "unresolved_independence",
+     "evidence_note": "Trade publication reports $52.4m. Primary Tennessee link blocked."
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -671,7 +751,19 @@
     }
    ],
    "notes": "Beam Suntory is wholly owned by Suntory Holdings (Beam acquired in 2014, counted separately as an acquisition). Later trade reporting says the project raises capacity by about 50 percent and pairs with a renewable natural gas plant. No dated completion source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "ビーム サントリーはサントリーホールディングスの完全子会社（2014年のビーム買収は別途買収として計上）。業界報道によれば生産能力を約5割増強し、再生可能天然ガス設備と併設。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "ビーム サントリーはサントリーホールディングスの完全子会社（2014年のビーム買収は別途買収として計上）。業界報道によれば生産能力を約5割増強し、再生可能天然ガス設備と併設。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 400m. Reviewed USD 400m (announced_total). AP and Area Development report the same $400m state announcement. Establish separate distillery/sponsor amount. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -738,7 +830,24 @@
     }
    ],
    "notes": "Announced at the groundbreaking on 25 July 2019, with the distillery expected to run by 2021. No dated opening source was opened, so the latest evidence is construction.",
-   "notes_ja": "2019年7月25日の起工時に発表され、2021年の稼働を予定。稼働を示す日付入り資料は確認していないため、最新の根拠は建設中。"
+   "notes_ja": "2019年7月25日の起工時に発表され、2021年の稼働を予定。稼働を示す日付入り資料は確認していないため、最新の根拠は建設中。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 60m. Reviewed USD 60m (announced_total). Operator gives $60m. Trade coverage calls the visitor-center work part of larger $60m announcement. Verify scope and separate budget source. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://whiskyadvocate.com/fred-b-noe-craft-whiskey-distillery-beam-suntory",
+       "finding": "Independent trade reporting on Clermont groundbreaking corroborating Beam Suntory $60M investment."
+      }
+     ]
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -816,7 +925,19 @@
     }
    ],
    "notes": "Mizkan America makes Ragu and Bertolli sauces at Owensboro; the parent is privately held Mizkan of Handa, Japan. Ground was broken on 17 March 2025.",
-   "notes_ja": "ミツカンアメリカはオーエンズボロでラグー、ベルトーリのソースを製造。親会社は愛知県半田市の非上場企業ミツカン。2025年3月17日に起工。"
+   "notes_ja": "ミツカンアメリカはオーエンズボロでラグー、ベルトーリのソースを製造。親会社は愛知県半田市の非上場企業ミツカン。2025年3月17日に起工。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 156m. Reviewed USD 156m (announced_total). Both state releases confirm $156m and are the same origin. Area Development repeats the announced budget. Prior pass: uncount.",
+     "prior_verdict": "uncount"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -895,7 +1016,19 @@
     }
    ],
    "notes": "First phase of more than USD 112 million; the state says the full multi-phase project could reach USD 379 million and 282 jobs. Separate from the 2023 Berea expansion (USD 153 million, ky-astemo-berea-2023).",
-   "notes_ja": "第1期は1億1,200万ドル超。州によれば多段階計画全体で最大3億7,900万ドル、282人の雇用となる可能性。2023年のベレア拡張（1億5,300万ドル）とは別件。"
+   "notes_ja": "第1期は1億1,200万ドル超。州によれば多段階計画全体で最大3億7,900万ドル、282人の雇用となる可能性。2023年のベレア拡張（1億5,300万ドル）とは別件。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 112m. Reviewed USD 112m (announced_total). WEKU attributes $112m to governor, and Area Development repeats state details. Preserve more-than qualifier. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -985,7 +1118,25 @@
     }
    ],
    "notes": "USD 65 million covers the first two phases; the state added a planned USD 30 million third phase (USD 95 million in all, the figure cited at the April 2016 ribbon cutting). Kuraray's own release gives about USD 25 million for phase one. MonoSol has been wholly owned by Kuraray since 2012. The value is the announced budget for this project.",
-   "notes_ja": "6,500万ドルは第1・2期分。州は第3期3,000万ドルを別途計画と発表（合計9,500万ドル、2016年4月の開所式でもこの額）。クラレ発表では第1期は約2,500万ドル。モノソルは2012年からクラレの完全子会社。記載額は当該事業の公表予算である。"
+   "notes_ja": "6,500万ドルは第1・2期分。州は第3期3,000万ドルを別途計画と発表（合計9,500万ドル、2016年4月の開所式でもこの額）。クラレ発表では第1期は約2,500万ドル。モノソルは2012年からクラレの完全子会社。記載額は当該事業の公表予算である。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 65m. Reviewed USD 65m (announced_total). Area Development describes same $65m project as IEDC. No distinct project budget established. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.insideindianabusiness.com/articles/construction-begins-on-monosol-plant",
+       "finding": "Independent business press corroborating MonoSol Portage plant construction and investment."
+      }
+     ]
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1075,7 +1226,19 @@
     }
    ],
    "notes": "USD 128.59 million, of which about USD 116.7 million is equipment. The December 2018 release describes the enlarged 436,700-square-foot plant in operation and announces a further USD 24 million expansion (below threshold). The value is the announced budget for this project.",
-   "notes_ja": "1億2,859万ドルのうち約1億1,670万ドルが設備。2018年12月の州発表は拡張後の43万6,700平方フィート工場の稼働を示し、さらに2,400万ドルの追加拡張（基準額未満）を発表。記載額は当該事業の公表予算である。"
+   "notes_ja": "1億2,859万ドルのうち約1億1,670万ドルが設備。2018年12月の州発表は拡張後の43万6,700平方フィート工場の稼働を示し、さらに2,400万ドルの追加拡張（基準額未満）を発表。記載額は当該事業の公表予算である。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 128.59m. Reviewed USD 128.59m (announced_total). All three publish verbatim $128.59m description originating with IEDC. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1110,7 +1273,7 @@
    "sector_naics2": "33",
    "record_kind": "expansion",
    "value_usd_m": 52,
-   "announce_date": "2016-01-11",
+   "announce_date": "2016-03-22",
    "status": "operating",
    "sources": [
     {
@@ -1135,9 +1298,16 @@
      "supports": [
       "value",
       "location",
-      "parent"
+      "parent",
+      "date"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://wishtv.com/news/honda-to-add-100-jobs-invest-52m-in-greensburg-plant",
@@ -1169,12 +1339,10 @@
      "date": "2016-01-11",
      "type": "primary",
      "supports": [
-      "date",
       "location",
       "parent"
      ],
      "independent_supports": [
-      "date",
       "location",
       "parent"
      ],
@@ -1187,7 +1355,6 @@
      "date": "2016-01-11",
      "type": "secondary",
      "supports": [
-      "date",
       "location",
       "parent"
      ],
@@ -1203,12 +1370,14 @@
      "supports": [
       "value",
       "location",
-      "parent"
+      "parent",
+      "date"
      ],
      "independent_supports": [
       "value",
       "location",
-      "parent"
+      "parent",
+      "date"
      ],
      "archived_url": null
     },
@@ -1234,7 +1403,18 @@
     }
    ],
    "notes": "Honda announced the addition of CR-V production on January 11, 2016. On March 22 it disclosed the $52 million budget, including about $40 million for CR-V production flexibility and about $12 million for a career development center. CR-V production began in February 2017. The Indianapolis Business Journal’s retrospective confirms the $52 million using its own reporting on the state incentive package. The value is the announced budget for this project.",
-   "notes_ja": "ホンダは2016年1月11日にCR-Vの生産追加を発表した。3月22日に公表した5,200万米ドルの予算には、CR-Vの生産対応に向けた設備改修約4,000万米ドルと人材育成センター約1,200万米ドルが含まれる。CR-Vの生産は2017年2月に始まった。インディアナポリス・ビジネス・ジャーナルは後年、州の優遇措置を独自に取材し、5,200万米ドルの投資額を確認した。記載額は当該事業の公表予算である。"
+   "notes_ja": "ホンダは2016年1月11日にCR-Vの生産追加を発表した。3月22日に公表した5,200万米ドルの予算には、CR-Vの生産対応に向けた設備改修約4,000万米ドルと人材育成センター約1,200万米ドルが含まれる。CR-Vの生産は2017年2月に始まった。インディアナポリス・ビジネス・ジャーナルは後年、州の優遇措置を独自に取材し、5,200万米ドルの投資額を確認した。記載額は当該事業の公表予算である。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 52m. Reviewed USD 52m (announced_total). Honda announces $52m and local independent retrospective ties same amount to incentives and preparation. Announced budget covers line flexibility and career center. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "confirmed"
+   }
   },
   {
    "target": null,
@@ -1281,9 +1461,15 @@
      "supports": [
       "date",
       "location",
-      "parent"
+      "parent",
+      "value"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "parent"
+     ]
     },
     {
      "url": "https://events.in.gov/event/iedc-japans-largest-steel-producer-adding-operations-in-shelby-county",
@@ -1294,9 +1480,15 @@
      "supports": [
       "value",
       "location",
-      "parent"
+      "parent",
+      "status"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "status"
+     ]
     },
     {
      "url": "https://www.ibj.com/articles/59095-japanese-manufacturer-plans-50m-plant-70-jobs-in-indiana",
@@ -1323,7 +1515,18 @@
     }
    ],
    "notes": "Nippon Steel announced the company on 27 January 2016 without an amount; the USD 50 million value was first disclosed at the Indiana announcement on 21 June 2016. Co-investors are all Japanese (Matsubishi Metal, Nippon Steel & Sumikin Steel Processing, Miyazaki Seiko, Sanyu, Toyota Tsusho, Nippon Steel & Sumikin Bussan, Metal One, Sumitomo Corporation), so the Japanese share is 100 percent. Exactly at the USD 50 million threshold. The value is the announced budget for this project.",
-   "notes_ja": "2016年1月27日に新日鐵住金が金額非開示で設立を発表し、5,000万ドルの投資額は同年6月21日のインディアナ州発表で初めて開示。共同出資者（松菱金属工業、日鉄住金スチール加工、宮崎精鋼、三友、豊田通商、日鉄住金物産、メタルワン、住友商事）はすべて日本企業で、日本側比率は100%。基準額ちょうど。記載額は当該事業の公表予算である。"
+   "notes_ja": "2016年1月27日に新日鐵住金が金額非開示で設立を発表し、5,000万ドルの投資額は同年6月21日のインディアナ州発表で初めて開示。共同出資者（松菱金属工業、日鉄住金スチール加工、宮崎精鋼、三友、豊田通商、日鉄住金物産、メタルワン、住友商事）はすべて日本企業で、日本側比率は100%。基準額ちょうど。記載額は当該事業の公表予算である。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 50m. Reviewed USD 50m (announced_total). Nippon Steel Japanese-parent release and IEDC independently give $50m for wire plant. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "confirmed"
+   }
   },
   {
    "target": null,
@@ -1401,7 +1604,18 @@
     }
    ],
    "notes": "Purchase and equipping of a building next to the existing campus, to raise structural and engine-block die casting; the new plant was expected to open by late 2017. No dated opening source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "既存拠点に隣接する建屋を取得・設備導入し、構造部品とエンジンブロックのダイカストを増産。2017年末の稼働予定だったが、稼働を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "既存拠点に隣接する建屋を取得・設備導入し、構造部品とエンジンブロックのダイカストを増産。2017年末の稼働予定だったが、稼働を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 97.5m. Reviewed USD 97.5m (announced_total). IEDC and local business outlet cite $97.5m. Separate source of price beyond IEDC announcement requires confirmation. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1467,7 +1681,18 @@
     }
    ],
    "notes": "More than USD 99.9 million phased over four years, to accommodate customer design changes. No dated completion source was found. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "4年間で段階的に9,990万ドル超を投資し、顧客の設計変更に対応。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "4年間で段階的に9,990万ドル超を投資し、顧客の設計変更に対応。完成を示す日付入り資料は未確認。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 99.9m. Reviewed USD 99.9m (announced_total). IEDC figure is over $99.9m. Indianapolis Business Journal's rounded $100m is useful but its separate price origin requires verification. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1533,7 +1758,18 @@
     }
    ],
    "notes": "ELSA is a subsidiary of Japan-based Sakamoto Industries; the expansion supports Subaru of Indiana Automotive. Incentives were tied to 83 jobs while the company announced 114. An earlier USD 42 million expansion (2014) is below threshold. No dated source after the announcement was located that establishes the project's status at the November 27, 2026 cutoff, so the status is unconfirmed and the status date and source are those of the announcement.",
-   "notes_ja": "ELSAは坂本工業の子会社で、スバル・オブ・インディアナ向けの拡張。州の優遇措置は83人分、会社発表は114人。2014年の別件拡張（4,200万ドル）は基準額未満。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。"
+   "notes_ja": "ELSAは坂本工業の子会社で、スバル・オブ・インディアナ向けの拡張。州の優遇措置は83人分、会社発表は114人。2014年の別件拡張（4,200万ドル）は基準額未満。発表後の資料のうち、2026年11月27日時点の状況を示す日付入りのものは見つからなかった。このため状況は未確認とし、状況の日付と出典には発表時の資料を用いる。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "provenance_unresolved",
+     "evidence_note": "Baseline USD 111m. Reviewed USD 111m (announced_total). IEDC and local business outlet give $111m. Verify same price and different originating documents. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1600,7 +1836,25 @@
     }
    ],
    "notes": "NTK Precision Axle is an NTN subsidiary; the release names it Japan-based (NTN's exact equity share in NTK was not opened). Separate from NTN Driveshaft's 2015 Anderson plant (in-ntn-anderson-plant-2015). Production was planned for October 2018; the latest evidence found is the June 2017 groundbreaking.",
-   "notes_ja": "NTKプレシジョンアクスルはNTNの子会社（NTNの正確な出資比率は未確認）。2015年のNTNドライブシャフト・アンダーソン工場とは別件。2018年10月の生産開始予定で、確認できた最新の根拠は2017年6月の起工。"
+   "notes_ja": "NTKプレシジョンアクスルはNTNの子会社（NTNの正確な出資比率は未確認）。2015年のNTNドライブシャフト・アンダーソン工場とは別件。2018年10月の生産開始予定で、確認できた最新の根拠は2017年6月の起工。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 100m. Reviewed USD 100m (announced_total). Area Development repeats IEDC language about $100m. Validate partnership ownership and scope separately. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.insideindianabusiness.com/articles/manufacturing-facility-to-bring-200-jobs-to-anderson",
+       "finding": "Independent Indiana business press corroborating >$100M NTK Precision Axle plant in Anderson."
+      }
+     ]
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1690,7 +1944,25 @@
     }
    ],
    "notes": "Ribbon cutting on 16 July 2020. MonoSol is a wholly owned Kuraray subsidiary. The value is the announced budget for this project.",
-   "notes_ja": "2020年7月16日に開所式。モノソルはクラレの完全子会社。記載額は当該事業の公表予算である。"
+   "notes_ja": "2020年7月16日に開所式。モノソルはクラレの完全子会社。記載額は当該事業の公表予算である。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 72m. Reviewed USD 72m (announced_total). IEDC budget repeated by trade outlets. Ribbon-cutting IEDC repeats same source origin. Prior pass: added_source.",
+     "prior_verdict": "added_source",
+     "unverified_prior_leads": [
+      {
+       "url": "https://www.ibj.com/articles/67867-manufacturer-plans-72-million-plant-89-jobs-in-lebanon",
+       "finding": "Independent local business reporting corroborating $72M Lebanon plant."
+      }
+     ]
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   },
   {
    "target": null,
@@ -1753,7 +2025,13 @@
       "location",
       "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "date",
+      "location",
+      "parent"
+     ]
     },
     {
      "url": "https://www.columbus.in.gov/new-100m-tmhna-plant-positions-columbus-as-electric-forklift-hub/",
@@ -1764,9 +2042,16 @@
      "supports": [
       "value",
       "status",
-      "location"
+      "location",
+      "parent"
      ],
-     "archived_url": null
+     "archived_url": null,
+     "independent_supports": [
+      "value",
+      "location",
+      "parent",
+      "status"
+     ]
     },
     {
      "url": "https://events.in.gov/event/governor-braun-celebrates-new-100m-factory-at-toyota-material-handling-north-america",
@@ -1782,7 +2067,18 @@
     }
    ],
    "notes": "Announced at the 29 May 2024 groundbreaking as a nearly USD 100 million plant on the Columbus campus; it opened on 5 August 2026. Jobs were 85 in 2024 and more than 140 at the opening. Toyota Material Handling North America belongs to Toyota Industries. The value is the announced budget for this project.",
-   "notes_ja": "2024年5月29日の起工時に約1億ドルの工場として発表され、2026年8月5日に開所。雇用は2024年時点で85人、開所時に140人超。トヨタ・マテリアル・ハンドリング・ノースアメリカは豊田自動織機グループ。記載額は当該事業の公表予算である。"
+   "notes_ja": "2024年5月29日の起工時に約1億ドルの工場として発表され、2026年8月5日に開所。雇用は2024年時点で85人、開所時に140人超。トヨタ・マテリアル・ハンドリング・ノースアメリカは豊田自動織機グループ。記載額は当該事業の公表予算である。",
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "ok",
+     "evidence_note": "Baseline USD 100m. Reviewed USD 100m (announced_total). Toyota Material Handling and city materials independently establish nearly $100m for Columbus facility. State gives compatible amount. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "confirmed"
+   }
   },
   {
    "target": null,
@@ -1861,7 +2157,19 @@
     }
    ],
    "notes": "Joint venture of Kennedy Wilson and Shimizu Corporation; the equity split is not disclosed, although the release calls Kennedy Wilson the \"steward\" of Shimizu's investment, implying Shimizu is a major equity holder. The USD 139 million project value comes from trade and local press (a USD 90 million construction loan from Santander is part of it). Medium confidence because the Japanese share is not disclosed. Opening expected 2028.",
-   "notes_ja": "ケネディ・ウィルソンと清水建設の共同事業。出資比率は非開示だが、発表文はケネディ・ウィルソンを清水建設の投資の「管理者」と記載しており、清水建設が主要出資者とみられる。総事業費1億3,900万ドルは業界・地元報道による（サンタンデール銀行の建設融資9,000万ドルを含む）。日本側比率が非開示のため信頼度は中。2028年開業予定。"
+   "notes_ja": "ケネディ・ウィルソンと清水建設の共同事業。出資比率は非開示だが、発表文はケネディ・ウィルソンを清水建設の投資の「管理者」と記載しており、清水建設が主要出資者とみられる。総事業費1億3,900万ドルは業界・地元報道による（サンタンデール銀行の建設融資9,000万ドルを含む）。日本側比率が非開示のため信頼度は中。2028年開業予定。",
+   "single_source_searched": 1,
+   "audit": {
+    "codex_a": {
+     "date": "2026-12-07",
+     "result": "single_source",
+     "evidence_note": "Baseline USD 139m. Reviewed USD 139m (announced_total). Trade and TV coverage repeat the JV's $139m announcement. Need separate source for project budget. Prior pass: ok.",
+     "prior_verdict": "ok"
+    },
+    "audited_by": "Codex",
+    "date": "2026-12-07",
+    "result": "downgraded"
+   }
   }
  ],
  "exclusions": [
