@@ -148,7 +148,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.travelweekly.com/Hawaii-Travel/Landmark-no-longer-managing-Kahala-Hotel",
@@ -161,7 +167,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.hawaiimagazine.com/alan-wongs-opens-at-the-kahala-hotel-resort/",
@@ -174,7 +181,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://www.resorttrust.co.jp/english/corporate/news/pdf/141217.pdf",
@@ -188,7 +196,13 @@
             "status",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "parent",
+            "status",
+            "location"
+          ]
         },
         {
           "url": "https://www.rt-group.jp/corporate/about/outline/",
@@ -200,7 +214,8 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "ja"
+          "language": "ja",
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
@@ -218,7 +233,8 @@
           "prior_verdict": "uncount",
           "prior_uncount_reason": "single independent source: Resorttrust ($290M) is the only accessible source for the dollar value; Travel Weekly and IREI return HTTP 403."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ak-unisea-dock-2015",
@@ -267,7 +283,13 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status",
+            "parent"
+          ]
         },
         {
           "url": "https://www.poa.usace.army.mil/Portals/34/docs/regulatory/publicnotices/POA-1988-735-M6%2C%20Iliuliuk%20Harbor_PN.pdf",
@@ -278,7 +300,8 @@
           "supports": [
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.nissui.co.jp/corporate/group/overseas.html",
@@ -289,7 +312,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://archive.kucb.org/news/article/enlow-takes-over-as-unisea-president/",
@@ -302,7 +328,11 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.portofastoria.com/files/904a06829/2023%2B0207%2BRegular%2BSession%2BPacket%2B%28WEB%29.pdf",
@@ -314,7 +344,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/",
@@ -326,7 +357,11 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20260412170217/https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/"
+          "archived_url": "https://web.archive.org/web/20260412170217/https://www.akbizmag.com/industry/engineering/engineering-excellence-project-of-the-year-submissions/",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -343,7 +378,8 @@
           "evidence_note": "Baseline USD 20m. Reviewed USD 20m (reported_cost). Company history reports over $20m spent on the dock area. KUCB independently interviewed the president about a planned $20m replacement. Match is approximate and crosses planned versus spent basis. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-mitsui-figueroa-eight-2016",
@@ -606,7 +642,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://rebusinessonline.com/takenaka-corp-buys-290573-sf-office-building-in-seattle-for-268-5m/",
@@ -620,7 +661,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.costar.com/article/185815/takenaka-buys-newly-constructed-tilt49-office-tower",
@@ -634,7 +681,8 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.takenaka.co.jp/corp/outline/index.html",
@@ -646,7 +694,26 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "ja"
+          "language": "ja",
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.djc.com/news/re/12106962.html",
+          "title": "Tilt49 office tower sells for $269M",
+          "publisher": "Seattle Daily Journal of Commerce",
+          "date": "2017-12-20",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
@@ -662,7 +729,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Trade price $268.5m accessible, CoStar blocked. Seek local transfer record."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "hi-mitsui-halepuna-2019",
@@ -710,7 +778,12 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.northstarmeetingsgroup.com/Incentive/Travel/Halepuna-Halekulani-Waikiki-Hawaii-Opening",
@@ -723,7 +796,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2019/1029_01/",
@@ -736,7 +813,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.hotel-online.com/news/halepuna-waikiki-the-former-waikiki-parc-hotel-set-for-fall-opening",
@@ -749,7 +831,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.travelweekly.com/Travel-News/Hotel-News/Halepuna-Waikiki-reopens",
@@ -761,7 +844,8 @@
             "status",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
@@ -779,7 +863,8 @@
           "prior_verdict": "uncount",
           "prior_uncount_reason": "single independent source: Hotel Online ($60M) is the only accessible source for the dollar value; Mitsui Fudosan releases omit value and Northstar/Travel Weekly return HTTP 403."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "hi-kokusai-sheraton-waikiki-renovation-2019",
@@ -819,7 +904,7 @@
         {
           "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=18318",
           "title": "Kyo-ya / Osano Family: major investment milestones",
-          "publisher": "Kyo-ya (Honolulu public hearing submission)",
+          "publisher": "Kyo-ya Hotels & Resorts",
           "date": "2023",
           "type": "primary",
           "supports": [
@@ -828,7 +913,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.meetings-conventions.com/News/Hotels-and-Resorts/Sheraton-Waikiki-Room-Renovation-Oahu-Hawaii",
@@ -842,7 +932,11 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://static1.squarespace.com/static/5d289e4caad70300015b6415/t/5fa5b0f3b915971f2f267d8b/1604694303324/WWW2020_Nov2020_DRAFT2.pdf",
@@ -856,7 +950,11 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.kokusaikogyo.co.jp/corporateprofilebook/pageindices/index49.html",
@@ -868,7 +966,11 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.kyoyahotelsandresorts.com/history/",
@@ -883,7 +985,13 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -900,7 +1008,8 @@
           "evidence_note": "Baseline USD 200m. Reviewed USD 200m (reported_cost). Kyo-ya history confirms $200m. Permit materials and trade articles need accessible original price evidence. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "or-ntt-sunpower-2019",
@@ -949,7 +1058,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://washcotax.co.washington.or.us/Property-Detail/PropertyQuickRefID/R685967",
@@ -963,7 +1077,13 @@
             "date",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "date",
+            "status"
+          ]
         },
         {
           "url": "https://www.group.ntt/en/ir/library/annual/pdf/annual_report_19.pdf",
@@ -974,7 +1094,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://group.ntt/jp/newsrelease/2021/09/01/210901c.html",
@@ -987,7 +1110,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000010/spwr-20191229.htm",
@@ -1000,7 +1128,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1384,7 +1517,6 @@
           ],
           "archived_url": null,
           "independent_supports": [
-            "value",
             "location",
             "parent",
             "status"
@@ -1406,7 +1538,8 @@
           "prior_verdict": "uncount",
           "prior_uncount_reason": "single independent source: Astellas PRNewswire (2024-05-08) is the only accessible source for $90M; Commercial Property Executive omits value and MedCity News / Drug Discovery Trends return HTTP 403."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-takeda-la-plasma-2024",
@@ -1556,7 +1689,12 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20260720003030/https://www.apa.co.jp/slide_new/177228"
+          "archived_url": "https://web.archive.org/web/20260720003030/https://www.apa.co.jp/slide_new/177228",
+          "independent_supports": [
+            "parent",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years",
@@ -1570,7 +1708,12 @@
             "parent",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20260117221046/https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years"
+          "archived_url": "https://web.archive.org/web/20260117221046/https://www.costar.com/article/205139819/seattle-hilton-hotel-trades-in-one-of-areas-priciest-sales-in-recent-years",
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://document-tc.galaxy.tf/wdpdf-d70pihwvcachz1omatobmo6et/apa-group-and-apa-hotel-usa-make-landmark-acquisition-of-downtown-seattle-hotel.pdf",
@@ -1584,7 +1727,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://kidder.com/wp-content/uploads/market_report/hotel-market-research-seattle-2024-2q.pdf",
@@ -1596,7 +1745,11 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://www.apa.co.jp/company/history",
@@ -1609,7 +1762,11 @@
             "status"
           ],
           "archived_url": null,
-          "language": "ja"
+          "language": "ja",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1625,7 +1782,8 @@
           "result": "unresolved_independence",
           "evidence_note": "CoStar reports rounded price. Broker's coverage should be checked for precise amount and independent property record provenance."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-takeda-la-plasma-2025",
@@ -1774,7 +1932,11 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.parpacific.com/sites/par-pacific-holdings/files/2026-03/parpacific-2025-annual-report.pdf",
@@ -1789,7 +1951,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.ogj.com/refining-processing/article/55376176/hawaii-renewables-commissions-plant-at-par-pacifics-kapolei-refinery?trk=article-ssr-frontend-pulse_little-text-block",
@@ -1802,7 +1969,8 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm",
@@ -1815,7 +1983,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/821483/000119312525161924/d93285d8k.htm",
@@ -1828,7 +2001,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.parpacific.com/press-releases/par-pacific-holdings-reports-third-quarter-2026-results",
@@ -1840,7 +2018,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.parpacific.com/press-releases/par-pacific-announces-closing-hawaii-renewables-joint-venture",
@@ -1853,7 +2035,11 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/821483/000162828026020028/parpacific2025annualreport.pdf",
@@ -1867,7 +2053,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "parent",
+            "location"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1884,7 +2075,8 @@
           "evidence_note": "Baseline USD 120m. Reviewed USD 120m (announced_total). Par Pacific materials separately report $120m estimated build cost and $120m expected proceeds. Keep them distinct. No original second construction budget established. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "hi-daisho-royal-hawaiian-land-2025",
@@ -1934,7 +2126,14 @@
             "parent",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20260617190733/https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel"
+          "archived_url": "https://web.archive.org/web/20260617190733/https://www.ksbe.edu/article/kamehameha-schools-sells-its-remaining-interest-in-the-royal-hawaiian-hotel",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.costar.com/article/720718292/big-deal-for-land-under-waikiki-hotel-keeps-historical-landmark-intact",
@@ -1948,7 +2147,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.ao-aoyama.com/info/",
@@ -1959,7 +2163,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.daisho-aus.com/profile/",
@@ -1970,7 +2177,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.hawaiipublicradio.org/local-news/2025-11-14/kamehameha-schools-sells-waikiki-land-under-the-royal-hawaiian-for-510m",
@@ -1985,7 +2195,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://files.hawaii.gov/dbedt/economic/reports/Hawaii-Japan-Economic-Relationship-and-Impacts_May2026.pdf",
@@ -2000,7 +2211,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
@@ -2017,7 +2229,8 @@
           "evidence_note": "Baseline USD 510m. Reviewed USD 510m (reported_cost). Seller establishes $510m land only. HPR and state market summary give same figure. Trace price to independent public record before counting. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ca-shokken-seasoning-phase-two-2026",

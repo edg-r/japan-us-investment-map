@@ -553,7 +553,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://hondanews.com/en-US/releases/honda-s-new-210-million-vehicle-paint-system-will-significantly-reduce-environmental-impacts",
@@ -567,7 +568,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.taikisha-group.com/common/mtimg/20160209e.pdf",
@@ -580,7 +587,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://global.honda/jp/guide/corporate-profile/",
@@ -591,7 +603,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -841,7 +856,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://events.in.gov/event/iedc-toyota-announces-another-multi-million-dollar-investment-more-jobs-in-indiana",
@@ -855,7 +871,8 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=16815",
@@ -869,7 +886,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -880,7 +902,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -897,7 +922,8 @@
           "evidence_note": "Baseline USD 600m. Reviewed USD 600m (announced_total). WFYI original report quotes Toyota directly and Indiana refers to earlier Toyota announcement. Verify state or local underwriting as independent amount source. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-toyota-princeton-modernization-2020",
@@ -1300,7 +1326,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://global.toyota/en/newsroom/corporate/44129928.html",
@@ -1313,7 +1340,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=113224",
@@ -1327,7 +1359,8 @@
             "location",
             "parent"
           ],
-          "archived_url": "http://web.archive.org/web/20260716235056/https://pressroom.toyota.com/?generate_pdf=113224"
+          "archived_url": "http://web.archive.org/web/20260716235056/https://pressroom.toyota.com/?generate_pdf=113224",
+          "independent_supports": []
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -1338,7 +1371,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1355,7 +1391,8 @@
           "evidence_note": "Baseline USD 200m. Reviewed USD 200m (announced_total). Toyota and Free Press give $200m for Grand Highlander work. Inspect local amount origin beyond announced four-plant program. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-subaru-lafayette-capacity-2015",
@@ -1404,7 +1441,8 @@
             "location",
             "parent"
           ],
-          "archived_url": "http://web.archive.org/web/20210228133744/https://iedc.in.gov/news/details/2015/09/21/subaru"
+          "archived_url": "http://web.archive.org/web/20210228133744/https://iedc.in.gov/news/details/2015/09/21/subaru",
+          "independent_supports": []
         },
         {
           "url": "https://media.subaru.com/pressrelease/1276/subaru-ascent-production-begins-subaru-indiana-automotive",
@@ -1416,7 +1454,8 @@
             "status",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ibj.com/articles/54954-subaru-plans-1200-jobs-as-part-of-140m-expansion",
@@ -1430,7 +1469,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.subaru.co.jp/outline/profile.html",
@@ -1440,6 +1484,25 @@
           "type": "primary",
           "supports": [
             "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://agrinovusindiana.com/wp-content/uploads/2019/02/IEDC_2018AnnualReport.pdf#page=144",
+          "title": "2018 Annual Report, Active Contracts, Subaru contract 417949",
+          "publisher": "Indiana Economic Development Corporation",
+          "date": "2019",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
           ],
           "archived_url": null
         }
@@ -1598,7 +1661,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ibj.com/articles/subaru-proceeding-with-plans-for-158m-expansion-in-lafayette",
@@ -1611,7 +1675,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.subaru.co.jp/outline/profile.html",
@@ -1621,6 +1686,45 @@
           "type": "primary",
           "supports": [
             "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.lafayette.in.gov/DocumentCenter/View/11045/SIA-158m-Expansion-20200226#page=1",
+          "title": "Subaru Plans Major Expansion at Lafayette Assembly Plant, Hundreds of New Indiana Jobs",
+          "publisher": "Indiana Economic Development Corporation",
+          "date": "2020-02-26",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://mytownview.com/indiana/tippecanoe/lafayette/meetings/9731-city-council-2020-08-03",
+          "title": "Lafayette City Council meeting record, Subaru real estate tax abatement",
+          "publisher": "MyTownView",
+          "date": "2020-08-03",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
           ],
           "archived_url": null
         }
@@ -1835,7 +1939,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.ibj.com/articles/55830-anderson-auto-parts-plant-lands-5m-in-state-incentives",
@@ -1848,7 +1958,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://events.in.gov/event/iedc-japan-based-automotive-supplier-details-major-expansion-in-bartholomew-county",
@@ -1860,7 +1971,8 @@
             "status",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ntn.co.jp/japan/corporate/outline/index.html",
@@ -1869,6 +1981,25 @@
           "date": null,
           "type": "primary",
           "supports": [
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.ntnglobal.com/en/news/press/news201500083.html",
+          "title": "New Driveshaft Company Established in Indiana, U.S.A.",
+          "publisher": "NTN Corporation",
+          "date": "2015-11-18",
+          "type": "primary",
+          "supports": [
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
             "parent"
           ],
           "archived_url": null
@@ -1888,7 +2019,8 @@
           "evidence_note": "Baseline USD 87m. Reviewed USD 87m (announced_total). Indy Chamber reposts IEDC. IBJ's reporting gives $87m and $5m in incentives, with separate amount origin unclear. Parent profile blocked. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-ntn-columbus-forging-2018",
@@ -2027,7 +2159,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://events.in.gov/event/iedc-japanese-automotive-supplier-doubling-footprint-creating-jobs-in-boone-county",
@@ -2040,7 +2178,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://secure.in.gov/apps/iedc/transparencyportal/api/publicinformation/bed228c99198/pdf",
@@ -2052,7 +2191,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ibj.com/articles/49487-auto-supplier-plans-73-5m-plant-in-boone-county",
@@ -2066,7 +2206,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
@@ -2083,7 +2224,8 @@
           "evidence_note": "Baseline USD 73.5m. Reviewed USD 73.5m (announced_total). Both report $73.5m. Neither independently originated amount is established. Recover county incentive record or sponsor budget. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-fukai-toyotetsu-jamestown-expansion-2017",
@@ -2240,7 +2382,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://crothersvilletimes.com/crothersvilles-aisin-drivetrain-to-invest-over-55-million-add-141-jobs/",
@@ -2253,7 +2396,12 @@
             "location",
             "parent"
           ],
-          "archived_url": "http://web.archive.org/web/20241227094557/https://crothersvilletimes.com/crothersvilles-aisin-drivetrain-to-invest-over-55-million-add-141-jobs/"
+          "archived_url": "http://web.archive.org/web/20241227094557/https://crothersvilletimes.com/crothersvilles-aisin-drivetrain-to-invest-over-55-million-add-141-jobs/",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.aisin.com/jp/profile/outline/?columnid=2316&media=26459",
@@ -2264,7 +2412,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "medium",
@@ -2281,7 +2432,8 @@
           "evidence_note": "Baseline USD 55m. Reviewed USD 55m (announced_total). IEDC and local outlet give over $55m. Amount's independence from state announcement remains unclear. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mi-gm-honda-fcsm-brownstown-2017",
@@ -2637,7 +2789,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.wilx.com/2025/09/04/72m-investment-coming-michigan-japan/",
@@ -2649,7 +2807,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.cityofzeeland.com/wp-content/uploads/2026/04/00-Council-Packet-4-6-26.pdf",
@@ -2662,7 +2821,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.wgvunews.org/news/2025-09-18/jr-automation-breaks-ground-on-world-headquarters-in-zeeland",
@@ -2676,7 +2840,8 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.hitachi.com/ja-jp/about/hitachi/?columnid=1794&media=24598",
@@ -2687,7 +2852,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -3444,7 +3612,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.steelmarketupdate.com/2025/12/22/uss-board-oks-350m-bf-14-reline-project-at-gary-works",
@@ -3457,7 +3631,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.steelmarketupdate.com/2026/09/03/u-s-steel-restarts-gary-works-no-14-furnace-after-350m-reline-upgrades/",
@@ -3469,7 +3644,8 @@
             "status",
             "value"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.nipponsteel.com/company/about/index.html",
@@ -3479,6 +3655,26 @@
           "type": "primary",
           "supports": [
             "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.ussteel.com/es/media/newsroom/-/blogs/u-s-steel-completes-350-million-gary-works-blast-furnace-14-reline-returns-furnace-to-service?_com_liferay_blogs_web_portlet_BlogsPortlet_redirect=https%3A%2F%2Fwww.ussteel.com%3A443%2Fes%2Fmedia%2Fnewsroom%3Fp_p_id%3Dcom_liferay_blogs_web_portlet_BlogsPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_blogs_web_portlet_BlogsPortlet_mvcRenderCommandName%3D%252Fblogs%252Fview%26_com_liferay_blogs_web_portlet_BlogsPortlet_cur%3D1%26_com_liferay_blogs_web_portlet_BlogsPortlet_delta%3D20",
+          "title": "U. S. Steel completes $350 million Gary Works Blast Furnace #14 reline, returns furnace to service",
+          "publisher": "United States Steel Corporation",
+          "date": "2026-09-03",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "independent_supports": [
+            "location",
+            "status"
           ],
           "archived_url": null
         }
@@ -3497,7 +3693,8 @@
           "evidence_note": "Baseline USD 350m. Reviewed USD 350m (announced_total). Parent approved $350m. Steel Market Update reports completed reline with same figure, attributed to company. Need independently sourced cost evidence. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-nipponsteel-gary-hot-strip-mill-2025",
@@ -3649,7 +3846,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.taipeitimes.com/News/biz/archives/2025/08/05/2003841472",
@@ -3662,7 +3864,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/softbank-acquires-foxconns-ohio-facility-to-build-stargate-ai-servers-usd375-million-deal-says-foxconn-will-continue-to-operate-the-plant",
@@ -3674,7 +3877,8 @@
             "value",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://links.sgx.com/FileOpen/Foxconn%20Competition%20Team%20Technologies%20Limited%20-%20U.S5bn%20MTN%20Programme%20Offering%20Circular%20dtd%208%20August%202025.ashx?App=Prospectus&FileID=67068",
@@ -3683,6 +3887,25 @@
           "date": "2025-08-08",
           "type": "primary",
           "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null,
+          "independent_supports": []
+        },
+        {
+          "url": "https://www.lse.co.uk/rns/subsidiary-disposal-of-land-buildings-machinery-52xcymkpnw418lm.html?mobile_view=desktop",
+          "title": "Subsidiary Disposal of Land, Buildings & Machinery",
+          "publisher": "Hon Hai Precision Industry",
+          "date": "2025-08-04",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "independent_supports": [
             "value",
             "date",
             "location"
@@ -3698,7 +3921,8 @@
         "date": "2026-11-28",
         "result": "corrected",
         "changes": "Found the issuer’s securities prospectus documenting the asset disposal to Crescent Dune. Retained low confidence pending primary verification of the buyer’s ownership."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "oh-toagosei-west-jefferson-polymer-2024",
@@ -3746,7 +3970,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.areadevelopment.com/newsitems/4-11-2024/toagosei-america-west-jefferson-ohio.shtml",
@@ -3759,7 +3988,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://dam.assets.ohio.gov/image/upload/development.ohio.gov/annualreports/Development-Annual-Report-2025-Appendix.pdf",
@@ -3771,7 +4001,11 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -3787,7 +4021,8 @@
           "result": "unresolved_independence",
           "evidence_note": "State tax credit report confirms $105m capital commitment. Trade coverage references tax credit approval, with no independently derived amount identified."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "oh-honda-east-liberty-wind-tunnel-2017",
@@ -3836,7 +4071,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://spectrumnews1.com/oh/columbus/news/2022/03/18/inside-honda-s--124-million-wind-tunnel-research-lab",
@@ -3848,7 +4086,10 @@
             "value",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "status"
+          ]
         },
         {
           "url": "https://hondanews.com/en-US/releases/honda-invests-124-million-for-advanced-wind-tunnel-facility-in-ohio?downloadUrl=%2Fen-US%2Freleases%2Frelease-e0aacc07590749e8a5d4b3bcbc9a50ef%2Fdownload&la=1",
@@ -3862,7 +4103,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://global.honda/jp/guide/corporate-profile/",
@@ -3873,7 +4119,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -3889,7 +4138,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Honda initial $124m budget and Spectrum on-location tour confirming constructed facility cost. Establishes consistent amount across reported budget and cost, but separate source for Spectrum's cost unclear."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "in-honda-greensburg-civic-hatchback-2021",
@@ -4041,7 +4291,12 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.michigan.gov/whitmer/news/press-releases/2022/10/21/whitmer-launches-groundbreaking-on-new-375-million-expansion-of-hemlock",
@@ -4053,7 +4308,11 @@
             "value",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "status"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/0000024741/000002474115000063/exhibit991.htm",
@@ -4064,7 +4323,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.areadevelopment.com/newsItems/9-14-2022/hemlock-semiconductor-operations-thomas-township-michigan.shtml",
@@ -4073,6 +4335,23 @@
           "date": "2022-09-14",
           "type": "secondary",
           "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null,
+          "independent_supports": []
+        },
+        {
+          "url": "https://www.thomastwp.org/wp-content/uploads/Board-packet-4.17.23.pdf#page=11",
+          "title": "Hemlock Semiconductor letter in Thomas Township April 17 board packet",
+          "publisher": "Hemlock Semiconductor",
+          "date": "2023-04-17",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
             "value",
             "location"
           ],

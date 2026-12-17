@@ -394,7 +394,7 @@
       "value_usd_m": 77,
       "value_basis": "reported_cost",
       "value_qualifier": "exact",
-      "announce_date": "2024-06-04",
+      "announce_date": "2024-06-03",
       "date_precision": "day",
       "status": "closed_deal",
       "allocation_rule": "site",
@@ -410,7 +410,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://bankerandtradesman.com/?p=207249",
@@ -424,7 +428,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.mfamerica.com/press/tishman-speyer-eyes-700k-sf-redev-for-healthcare-hq-in-boston-suburb",
@@ -438,7 +443,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://nerej.com/tishman-speyer-acquires-60-acres-plans-to-build-four-warehouses",
@@ -451,7 +460,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.lpc.com/wp-content/uploads/IndustrialMarketReport_Boston_Q2_2024_.pdf",
@@ -464,7 +478,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://bankerandtradesman.com/tishman-speyer-buys-north-shore-development-site-for-77m/",
@@ -477,11 +495,50 @@
             "location",
             "parent"
           ],
+          "archived_url": null,
+          "independent_supports": []
+        },
+        {
+          "url": "https://peabody-ma.gov/assessor/Sales%20in%20Street%20Address%20Order.pdf#page=2",
+          "title": "Property Sales sorted by Address, 8 Centennial Drive",
+          "publisher": "City of Peabody Assessors Office",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.citybiz.co/article/562464/tishman-speyer-acquires-60-acre-industrial-development-site-at-key-northeast-regional-logistics-juncture/",
+          "title": "Tishman Speyer acquires 60-acre industrial development site at key Northeast regional logistics juncture",
+          "publisher": "Tishman Speyer / Mitsui Fudosan America",
+          "date": "2024-06-03",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
+          "independent_supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ],
           "archived_url": null
         }
       ],
-      "notes": "Purchase of the 60-acre former Analogic headquarters site by the Tishman Speyer-Mitsui Fudosan America Logistics Venture, its third acquisition. The USD 77 million price comes from press reports citing the Essex County deed; the developers' announcement did not state a price, so confidence is medium. The Japanese share of the venture is not disclosed (Mitsui Fudosan America seeded it with a USD 500 million commitment, with Tishman Speyer co-investing). The planned four-building, about 700,000 sq ft industrial park has no disclosed budget and is not included.",
-      "notes_ja": "ティシュマン・スパイヤーと三井不動産アメリカの物流施設共同事業による3件目の取得で、旧アナロジック本社の約60エーカーの用地を購入。取得額7,700万ドルはエセックス郡の登記を引用した報道に基づき、開発会社の発表には価格の記載がないため信頼度は中。共同事業における日本側の持分は非開示（三井不動産アメリカが5億ドルを拠出し、ティシュマン・スパイヤーが共同出資）。計画中の4棟・約70万平方フィートの物流施設は事業費が非開示のため含まない。",
+      "notes": "Purchase of the 60-acre former Analogic headquarters site by the Tishman Speyer-Mitsui Fudosan America Logistics Venture, its third acquisition. The developers’ announcement did not state a price. The Japanese share of the venture is not disclosed (Mitsui Fudosan America seeded it with a USD 500 million commitment, with Tishman Speyer co-investing). The planned four-building, about 700,000 sq ft industrial park has no disclosed budget and is not included. Peabody’s assessor records the $77 million sale from Analogic to 8 Centennial Drive Owner LLC on May 31, 2024. The buyers announced the acquisition on June 3.",
+      "notes_ja": "ティシュマン・スパイヤーと三井不動産アメリカの物流施設共同事業による3件目の取得で、旧アナロジック本社の約60エーカーの用地を購入。取得額7,700万ドルはエセックス郡の登記を引用した報道に基づき、開発会社の発表には価格の記載がないため信頼度は中。共同事業における日本側の持分は非開示（三井不動産アメリカが5億ドルを拠出し、ティシュマン・スパイヤーが共同出資）。計画中の4棟・約70万平方フィートの物流施設は事業費が非開示のため含まない。市の不動産評価資料によると、2024年5月31日にAnalogicから8 Centennial Drive Owner LLCへ7,700万米ドルで売却。買い手による取得発表は6月3日。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -808,7 +865,7 @@
         {
           "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074816000033/ex102panambuildingpsa.htm",
           "title": "Purchase and Sale Agreement, Pan Am Building (Exhibit 10.2)",
-          "publisher": "Pacific Office Properties Trust (SEC EDGAR)",
+          "publisher": "Pacific Office Properties Trust",
           "date": "2016-08-11",
           "type": "primary",
           "supports": [
@@ -817,19 +874,28 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074817000017/R16.htm",
           "title": "Form 10-Q note on Pan Am Building purchase and sale agreement (nine months ended 30 September 2017)",
-          "publisher": "Pacific Office Properties Trust (SEC EDGAR)",
+          "publisher": "Pacific Office Properties Trust",
           "date": "2017-11",
           "type": "primary",
           "supports": [
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
@@ -842,7 +908,8 @@
             "status",
             "location"
           ],
-          "archived_url": "http://web.archive.org/web/20250824091207/https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/"
+          "archived_url": "http://web.archive.org/web/20250824091207/https://www.staradvertiser.com/2018/11/10/hawaii-news/pacific-office-turns-profit-on-pan-am-sale/",
+          "independent_supports": []
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/830748/000083074818000014/pcfo8-kpabsaleandselpnote.htm",
@@ -880,9 +947,42 @@
           "archived_url": null,
           "language": "en",
           "independent_supports": [
+            "value",
             "date",
             "location"
           ]
+        },
+        {
+          "url": "https://ppih.co.jp/en/common/pdf/PPIHCorporateProfile_en.pdf#page=5",
+          "title": "Corporate Profile, Our History",
+          "publisher": "Pan Pacific International Holdings Corporation",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "parent"
+          ],
+          "independent_supports": [
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://thebrattonteam.com/wp-content/uploads/2019/03/4Q2018-Colliers-Hawaii-Oahu-Investment-Market-Report-S.pdf#page=8",
+          "title": "Colliers Hawaii Investment Research & Forecast Report, year-end 2018",
+          "publisher": "Colliers International Hawaii",
+          "date": "2019",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ],
+          "archived_url": null
         }
       ],
       "notes": "Don Quijote (USA) agreed on 11 August 2016 to buy the Pan Am Building from Pacific Office Properties Trust for USD 78.5 million in cash, as part of a USD 280.5 million loan arrangement in which Don Quijote was also a lender. Tax-protection terms delayed the sale until 2018; it closed on 13 August 2018. The loan is debt financing and is not counted. The Star-Advertiser article is paywalled; its closing date and price were read from the search summary of the article. The seller first disclosed the $78.5 million agreement in its August 12, 2016 filing. The agreement named Don Quijote when filed on November 9.",

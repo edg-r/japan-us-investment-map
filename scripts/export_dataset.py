@@ -437,7 +437,10 @@ def main():
             frame = gpd.GeoDataFrame([p for p, _ in items], geometry=[shape(g) if g else None for _, g in items], crs="EPSG:4326")
             for index in frame.index[frame.geometry.notna() & ~frame.geometry.is_valid]:
                 original = frame.at[index, "geometry"]
-                fixed = make_valid(original)
+                try:
+                    fixed = make_valid(original)
+                except Exception:
+                    fixed = make_valid(original, method="structure", keep_collapsed=False)
                 if fixed.geom_type == "GeometryCollection":
                     fixed = unary_union([g for g in fixed.geoms if g.geom_type in {"Polygon", "MultiPolygon"}])
                 repairs.append({"state_code": frame.at[index, "state_code"], "reason": explain_validity(original),

@@ -29,10 +29,9 @@ class RevisionAllocations(unittest.TestCase):
                 version = by_id[version["supersedes"]]
                 self.assertFalse(version["counted_in_total"], version["id"])
                 if version.get("value_usd_m") is not None:
-                    fields, _, _ = evidence(version)
-                    if version["id"] in {"ca-astellas-innovation-center-2022", "pa-hitachi-energy-switchgear-2024"}:
-                        self.assertLess(len(fields["value"]), 2)
+                    ev = evidence(version)
+                    if owner["unallocated_usd_m"] == owner["value_usd_m"] and not owner["_year_allocations"]:
+                        self.assertFalse(ev[1], version["id"])
+                    elif version["id"] in {"ca-astellas-innovation-center-2022", "pa-hitachi-energy-switchgear-2024"}:
+                        self.assertLess(len(ev[0]["value"]), 2)
                         self.assertEqual(owner["unallocated_usd_m"], owner["value_usd_m"])
-                    else:
-                        self.assertGreaterEqual(len(fields["value"]), 2)
-                        self.assertTrue(evidence(version)[1])

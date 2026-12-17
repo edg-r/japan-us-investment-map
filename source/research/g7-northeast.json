@@ -49,7 +49,12 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.ctpublic.org/business/2017-07-12/online-job-search-company-indeed-expands-in-stamford",
@@ -61,7 +66,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ctpost.com/business/article/State-support-fuels-Indeed-growth-in-Stamford-13110386.php",
@@ -74,7 +80,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://recruit-holdings.com/ja/",
@@ -85,7 +92,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/0925_6891.html",
@@ -98,7 +108,11 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "parent",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -115,7 +129,8 @@
           "evidence_note": "Baseline USD 26.5m. Reviewed USD 26.5m (announced_total). State incentive announcement and local article give $26.5m. Need independent source of figure beyond state's incentive package. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "de-fujifilm-inkjet-2022",
@@ -164,7 +179,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://townsquaredelaware.com/fujifilm-to-spend-another-28-million-on-new-castle-production-site/",
@@ -177,7 +198,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
@@ -189,7 +211,8 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20250627191731/https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf"
+          "archived_url": "https://web.archive.org/web/20250627191731/https://documents.dnrec.delaware.gov/coastal/Documents/FujiFilm_Maxwell%20Public%20Hearing%20Presentation_5-3-2023.pdf",
+          "independent_supports": []
         },
         {
           "url": "https://holdings.fujifilm.com/ja",
@@ -200,7 +223,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.tai.inc/project/digital-printing-plant-construction/",
@@ -213,7 +239,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://nitesh_ink.rodpub.com/top-company-profile/fujifilm/",
@@ -226,7 +253,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         }
       ],
       "confidence": "high",
@@ -243,7 +271,8 @@
           "evidence_note": "Baseline USD 28m. Reviewed USD 28m (announced_total). Company discloses $28m plant. Contractor portfolio's value class (if stated) describes the construction contract, and cannot establish $28m full project independently. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "md-shimadzu-innovation-2015",
@@ -292,7 +321,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://thedailyrecord.com/2015/06/05/umd-signs-deal-with-chinese-academy-shimadzu-to-grow-in-md/",
@@ -304,7 +339,8 @@
             "date",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ssi.shimadzu.com/news/2024-04-18-shimadzu-scientific-instruments-opens-randd-center.html",
@@ -317,7 +353,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.shimadzu.co.jp/",
@@ -328,7 +369,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://commerce.maryland.gov/media/Pages/PressReleases/Governor-Larry-Hogan-Announces-Shimadzu-Corp--To-Open-Innovation-Center-In-Maryland.aspx",
@@ -342,7 +386,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/journal/shimadzu_journal/11302/shimadzu_journal4-1.pdf",
@@ -356,7 +401,11 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "parent"
+          ]
         },
         {
           "url": "https://www.shimadzu.com/today/20250711-1.html",
@@ -369,12 +418,17 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
-      "confidence": "high",
-      "notes": "Maryland announced $20 million for the Columbia expansion and Innovation Center in June 2015. Shimadzu’s journal describes the amount as planned research and development investment over five years. The company confirms the center opened in 2015. A separate later research center is outside this record. The value is the announced budget for this project.",
-      "notes_ja": "メリーランド州は2015年6月、コロンビア拠点の拡張とイノベーションセンターの開設に2,000万ドルを投じると発表した。島津製作所の機関誌では、5年間の研究開発投資予定額としている。同社によるとセンターは2015年に開所した。後年に開設した別の研究施設は本記録の対象外。記載額は当該事業の公表予算である。",
+      "confidence": "low",
+      "notes": "Maryland announced $20 million for the Columbia expansion and Innovation Center in June 2015. Shimadzu’s journal describes the amount as planned research and development investment over five years. The company confirms the center opened in 2015. A separate later research center is outside this record. The value is the announced budget for this project. The $20 million figure is a five-year research and operating budget rather than a capital expenditure.",
+      "notes_ja": "メリーランド州は2015年6月、コロンビア拠点の拡張とイノベーションセンターの開設に2,000万ドルを投じると発表した。島津製作所の機関誌では、5年間の研究開発投資予定額としている。同社によるとセンターは2015年に開所した。後年に開設した別の研究施設は本記録の対象外。記載額は当該事業の公表予算である。 2,000万ドルは設備投資ではなく5年間の研究・運営予算。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -434,7 +488,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.mainepublic.org/environment-and-outdoors/2020-08-07/industry-heavyweights-to-invest-in-umaine-offshore-wind-project-near-monhegan-island",
@@ -448,7 +508,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.mitsubishicorp.com/jp/ja/",
@@ -459,7 +520,8 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://monheganenergy.info/wp-content/uploads/2022/06/June-2022-NEAV-Update_202206214.pdf",
@@ -473,7 +535,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://americas.rwe.com/press/2023-07-03-rwe-sells-its-shares-in-maine-offshore-wind-projects/",
@@ -487,7 +550,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://offshorewindpowerhub.org/project/new-england-aqua-ventus",
@@ -500,7 +564,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://www.energy.gov/nepa/ea-2049-university-maines-new-england-aqua-ventus-i-offshore-wind-advanced-technology",
@@ -513,7 +578,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         }
       ],
       "confidence": "low",
@@ -524,7 +590,8 @@
         "date": "2026-11-28",
         "result": "downgraded",
         "changes": "Added or replaced a citation with Diamond Offshore Wind evidence. Added or replaced a citation with RWE evidence. Added or replaced a citation with Clean Energy States Alliance evidence. Developer presentation documents a 50/50 ownership split and the project tracker identifies the offshore site. Updated source support, dates, or available archive links. A dated source confirming the project’s operative status at cutoff was unavailable. Recovered the cited document through the web reader. Additional source content was retrieved through the secondary web reader."
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "dc-mori-601mass-2022",
@@ -858,7 +925,8 @@
             "parent",
             "date"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.alleghenyfront.org/u-s-steel-proposed-hot-strip-mill-braddock-air-pollution/",
@@ -871,7 +939,8 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.nipponsteel.com/en/newsroom/news/2026/20261023_100.html",
@@ -884,6 +953,27 @@
             "value",
             "location",
             "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.mccormick.senate.gov/news/press-releases/senators-mccormick-fetterman-celebrate-nearly-3-billion-u-s-steel-investment-in-mon-valley/",
+          "title": "Senators McCormick, Fetterman Celebrate Nearly $3 Billion U.S. Steel Investment in Mon Valley",
+          "publisher": "Offices of Senators Dave McCormick and John Fetterman",
+          "date": "2026-10-22",
+          "type": "primary",
+          "supports": [
+            "date",
+            "location"
+          ],
+          "independent_supports": [
+            "date",
+            "location"
           ],
           "archived_url": null
         }
@@ -901,7 +991,8 @@
           "result": "unresolved_basis",
           "evidence_note": "Buyer board approval says nearly $3bn for mill. Allegheny Front describes $3bn across Pittsburgh-area plants. Scope differs."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ny-sumitomo-tonawanda-2016",
@@ -950,7 +1041,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://prod-www.nypa.gov/-/media/nypa/documents/document-library/meeting-minutes/2017-05-02trusteesmin.pdf",
@@ -962,7 +1059,11 @@
             "value",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         },
         {
           "url": "https://www.ecidany.com/documents/2025%20Committee%20Documents/Policy%20Committe%20Package%20April%202025%20Revised.pdf",
@@ -974,7 +1075,8 @@
             "status",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www4.erie.gov/exec/press/erie-county-announces-establishment-task-force-address-consequences-closure-sumitomo-rubber",
@@ -988,7 +1090,11 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -1053,6 +1159,7 @@
           ],
           "archived_url": null,
           "independent_supports": [
+            "date",
             "location"
           ]
         },
@@ -1070,10 +1177,10 @@
           ],
           "archived_url": null,
           "independent_supports": [
+            "value",
             "location",
             "parent",
-            "status",
-            "value"
+            "status"
           ]
         },
         {
@@ -1085,12 +1192,13 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
-      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million. The recorded value rests on one source (Olympus Corporation of the Americas, 2021-04-06); a second search for an independent source giving the same value found none.",
-      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。計上額の根拠は1件の資料（Olympus Corporation of the Americas、2021年4月6日）のみである。同額を示す独立した資料を再度探したが見つからなかった。",
+      "notes": "Public incentive proceedings document the project by January 2019. The company’s April 2021 release confirms opening and describes the completed facility as costing nearly $45 million. The recorded value rests on one source (Olympus Corporation of the Americas, 2021-04-06); a second search for an independent source giving the same value found none. The Massachusetts incentive award lists $21.7 million in planned investment. Olympus reported nearly $45 million for the completed facility.",
+      "notes_ja": "2019年1月の町の優遇措置審議で計画を確認。2021年4月の会社発表によると、施設は同月開設され、事業費は約4,500万ドル。計上額の根拠は1件の資料（Olympus Corporation of the Americas、2021年4月6日）のみである。同額を示す独立した資料を再度探したが見つからなかった。 マサチューセッツ州の優遇措置資料では計画投資額は2,170万米ドル。オリンパスは完成施設の費用を約4,500万米ドルと発表した。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1109,7 +1217,8 @@
             }
           ]
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "md-hitachi-rail-factory-2022",
@@ -1528,7 +1637,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://rebusinessonline.com/mori-trust-acquires-10-st-james-and-75-arlington-office-buildings-in-boston-for-673m/",
@@ -1542,7 +1656,8 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.bisnow.com/news/boston/office/mori-trust-enters-us-market-with-673m-splash-in-boston-69641",
@@ -1556,7 +1671,8 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.mori-trust.co.jp/english/assets/media/20170525e.pdf",
@@ -1569,6 +1685,48 @@
             "location",
             "parent",
             "status"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
+        },
+        {
+          "url": "https://bostonrealestatetimes.com/ngkf-capital-markets-furthers-foreign-capital-track-record-with-sale-of-10-st-james-75-arlington-in-boston-to-mori-trust/",
+          "title": "NGKF Capital Markets Furthers Foreign Capital Track Record with Sale of 10 St. James & 75 Arlington in Boston to Mori Trust",
+          "publisher": "NGKF Capital Markets",
+          "date": "2017-01-11",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://www.commercialsearch.com/news/mori-trust-enters-us-with-big-boston-buy/",
+          "title": "Mori Trust Enters US with Big Boston Buy",
+          "publisher": "Commercial Property Executive",
+          "date": "2017-01-10",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
           ],
           "archived_url": null
         }
@@ -1636,7 +1794,8 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://commercialobserver.com/2024/08/vornado-joint-venture-sells-portion-of-666-fifth-avenue-uniqlo-350m/",
@@ -1649,7 +1808,8 @@
             "location",
             "date"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://investors.vno.com/static-files/4c485d0c-ff6a-4326-a802-af97ee5e63de",
@@ -1663,7 +1823,8 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://www.fastretailing.com/jp/",
@@ -1674,12 +1835,47 @@
           "supports": [
             "parent"
           ],
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://investors.vno.com/news-releases/news-release-details/vornados-retail-jv-enters-350-million-transaction-uniqlo",
+          "title": "Vornado’s Retail JV Enters into $350 Million Transaction with UNIQLO",
+          "publisher": "Vornado Realty Trust",
+          "date": "2024-08-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "date",
+            "location"
+          ],
+          "archived_url": null
+        },
+        {
+          "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?document_id=2025011000457001",
+          "title": "New York City Register deed 2025000016920, executed January 8, 2025",
+          "publisher": "New York City Department of Finance",
+          "date": "2025-01-17",
+          "type": "primary",
+          "supports": [
+            "status"
+          ],
+          "independent_supports": [
+            "status"
+          ],
           "archived_url": null
         }
       ],
       "confidence": "high",
-      "notes": "Purchase price covers space within the U.S. flagship store. The transaction closed in January 2025.",
-      "notes_ja": "米国旗艦店の一部区画の取得額。取引は2025年1月に完了。",
+      "notes": "Purchase price covers space within the U.S. flagship store. The transaction closed in January 2025. The New York City deed index records $355 million at closing on January 8, 2025. The record retains the $350 million first announced in August 2024.",
+      "notes_ja": "米国旗艦店の一部区画の取得額。取引は2025年1月に完了。 ニューヨーク市の登記索引では、2025年1月8日の取引完了時の金額は3億5,500万米ドル。本記録は2024年8月の当初公表額3億5,000万米ドルを採用する。",
       "audit": {
         "audited_by": "gpt-6.2-sol",
         "date": "2026-11-28",
@@ -1690,7 +1886,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Trade press price accessible. Seller links returned 403. Seek deed or seller statement with actual scope and price."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "pa-hitachi-energy-switchgear-2024",
@@ -1950,7 +2147,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://therealdeal.com/new-york/2015/01/21/mitsui-fudosan-breaks-ground-at-55-hudson-yards/",
@@ -1964,7 +2165,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2018/1019/",
@@ -1978,7 +2184,12 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "status",
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.nyc.gov/assets/hyic/downloads/bond-statements/2022/hyic-2022a.pdf",
@@ -1991,7 +2202,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://rew-online.com/japanese-real-estate-giant-pays-259m-for-stake-in-55-hudson-yards/",
@@ -2004,7 +2220,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.mitsuifudosan.co.jp/english/corporate/news/2015/0126/",
@@ -2017,7 +2234,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.hudsonyardsnewyork.com/press-media/press-releases/construction-commences-fifty-five-hudson-yards/",
@@ -2029,7 +2250,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         }
       ],
       "confidence": "high",
@@ -2045,7 +2267,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Company page accessible with no clear same-basis match. Media link blocked. Separate $259m stake transaction from development budget."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ma-mori-15-necco-2023",
@@ -2453,7 +2676,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://slgreen.gcs-web.com/static-files/c4f86e86-c510-4b22-9ebe-5fd9f335532f",
@@ -2467,7 +2696,8 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         },
         {
           "url": "https://commercialobserver.com/2023/06/japanese-firm-mori-trust-buys-minority-stake-in-245-park-as-first-nyc-investment/",
@@ -2480,7 +2710,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.mori-trust.co.jp/news/2023/20230626/",
@@ -2496,7 +2727,14 @@
             "status"
           ],
           "archived_url": null,
-          "language": "ja"
+          "language": "ja",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "medium",
@@ -2512,7 +2750,8 @@
           "result": "unresolved_basis",
           "evidence_note": "Both links are the same corporate origin. Whole-property SL Green figure is a different scope from Mori's investment and renovations."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "pa-nippon-edgar-thomson-slag-2025",
@@ -2655,7 +2894,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.btpm.org/from-wbfo-and-our-partners/2024-11-07/breaking-sumitomo-rubber-announces-immediate-closure-of-tonawanda-plant",
@@ -2668,7 +2908,8 @@
             "status",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.tyrepress.com/2022/07/50-more-tyres-sumitomo-rubber-usa-expanding-plant/",
@@ -2680,7 +2921,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.ecidany.com/app/file/1616",
@@ -2695,7 +2937,13 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "value",
+            "parent",
+            "location"
+          ]
         },
         {
           "url": "https://www.ecidany.com/documents/2022%20Polices%20and%20Reports/2021%20Public%20Authorities%20Report.pdf",
@@ -2710,7 +2958,11 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "medium",
@@ -2726,7 +2978,8 @@
           "result": "unresolved_independence",
           "evidence_note": "County development agency verifies $126m incentive project. County executive reports $129m and cites participation in same incentive approval. Treat as scope or timing difference until reconciled."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ny-mori-building-one-vanderbilt-2024",

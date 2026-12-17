@@ -49,7 +49,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/Fujifilm-Completes-88-Million-Expansion-of-its-Facility-in-Mesa-Arizona-to-Supply-the-Semiconductor-Industry.html",
@@ -62,7 +67,12 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20261116042120/https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/fujifilm-completes-88-million-expansion-of-its-facility-in-mesa-arizona-to-supply-the-semiconductor-industry.html"
+          "archived_url": "https://web.archive.org/web/20261116042120/https://www.globenewswire.com/news-release/2022/03/30/2412904/0/en/fujifilm-completes-88-million-expansion-of-its-facility-in-mesa-arizona-to-supply-the-semiconductor-industry.html",
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground",
@@ -75,7 +85,11 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20240329144002/https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground"
+          "archived_url": "https://web.archive.org/web/20240329144002/https://www.axios.com/local/phoenix/2022/06/29/massive-industrial-park-mesa-gateway-breaks-ground",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
@@ -87,7 +101,11 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20261016074700/https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx"
+          "archived_url": "https://web.archive.org/web/20261016074700/https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-to-Expand-CMP-Slurry-Production-Capacity-in-the-United-States/default.aspx",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://holdings.fujifilm.com/ja/about/companyprofile",
@@ -98,7 +116,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://85209.com/mesanews/fujifilm-breaks-ground-on-massive-expansion-in-east-mesa-more-jobs-planned/",
@@ -112,7 +133,8 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": []
         }
       ],
       "confidence": "high",
@@ -129,7 +151,8 @@
           "evidence_note": "Baseline USD 88m. Reviewed USD 88m (reported_cost). Fujifilm release and Arizona Republic report $88m. Direct release link access is intermittent. Independent provenance of local press amount remains unresolved. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "CO-terumo-douglas-2022",
@@ -283,7 +306,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.chron.com/neighborhood/katy/news/article/Daikin-breaks-ground-on-new-plant-off-Grand-6199618.php",
@@ -296,7 +325,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.constructiondive.com/news/hvac-manufacturer-daikin-completes-417m-houston-area-campus/444213/",
@@ -309,7 +342,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.daikin.co.jp/corporate/overview/summary/data",
@@ -320,7 +357,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.northamerica-daikin.com/assets/files/2026-daikin-u-s-business-and-innovation-report.pdf",
@@ -331,6 +371,27 @@
           "supports": [
             "status",
             "location"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "status",
+            "location"
+          ]
+        },
+        {
+          "url": "https://hcad.org/assets/uploads/pdf/2016_Market_Trends_Report.pdf#page=28",
+          "title": "2016 Market Trends Report",
+          "publisher": "Harris County Appraisal District",
+          "date": "2016-02-10",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "independent_supports": [
+            "location",
+            "parent"
           ],
           "archived_url": null
         }
@@ -348,7 +409,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Daikin gives $417m original commitment. Chronicle at groundbreaking reports projected cost; construction completion stories may use different scope."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "MT-pastamontana-line-2017",
@@ -513,7 +575,12 @@
             "location",
             "parent"
           ],
-          "archived_url": "https://web.archive.org/web/20261108072732/https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/"
+          "archived_url": "https://web.archive.org/web/20261108072732/https://pressroom.toyota.com/toyota-texas-to-expand-and-add-more-than-400-new-jobs/",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.expressnews.com/business/article/toyota-texas-san-antonio-rear-axle-plant-21938809.php/",
@@ -526,7 +593,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.goodwillsa.org/toyota-texas-celebrates-workforce-and-community-milestones/",
@@ -538,7 +609,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://global.toyota/jp/company/profile/overview/",
@@ -549,7 +621,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://bexarcountytx.new.swagit.com/videos/305843",
@@ -563,7 +638,12 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://sanantonioreport.org/toyota-expansion-south-side-plant/",
@@ -577,7 +657,27 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.bexar.org/DocumentCenter/View/51565/Budget-Overview-FY-2025-26-PDF#page=80",
+          "title": "Budget Overview FY 2025–26, Toyota Expansion",
+          "publisher": "Bexar County",
+          "date": "2025",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "high",
@@ -593,7 +693,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Toyota $531m and Express-News construction coverage match. Recover county board packet supporting original $531.7m proposal and date."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tx-aisin-cibolo-2019",
@@ -613,7 +714,7 @@
       "record_kind": "greenfield",
       "value_usd_m": 400,
       "value_basis": "announced_total",
-      "value_qualifier": "about",
+      "value_qualifier": "up_to",
       "orig_currency": null,
       "orig_value_m": null,
       "fx_rate": null,
@@ -1302,7 +1403,13 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.abqjournal.com/business/carbon-technology-company-announces-expansion-into-new-mexico/384996",
@@ -1316,7 +1423,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.edd.newmexico.gov/wp-content/uploads/2026/03/JTIP-FY24-Awarded-companies.pdf",
@@ -1328,7 +1436,11 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.kuraray.com/jp-ja/company/overview/",
@@ -1339,7 +1451,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1775570.015",
@@ -1352,7 +1467,11 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -1368,7 +1487,8 @@
           "result": "unresolved_independence",
           "evidence_note": "New Mexico's signed incentive announcement gives the ten-year investment plan. Albuquerque Journal explicitly credits the state."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "az-komatsu-mesa-service-2024",
@@ -1416,7 +1536,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://ktar.com/arizona-business/komatsu-east-valley-facility",
@@ -1429,7 +1554,8 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.komatsu.com/en-us/newsroom/2026/komatsu-highlights-continued-north-american-manufacturing-and-service-investments",
@@ -1442,7 +1568,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/",
@@ -1454,7 +1585,11 @@
             "location",
             "status"
           ],
-          "archived_url": "https://web.archive.org/web/20260212000615/https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/"
+          "archived_url": "https://web.archive.org/web/20260212000615/https://www.azcommerce.com/news-events/news/2025/4/komatsu-breaks-ground-on-major-new-mining-facility-in-mesa/",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.komatsu.jp/ja/aboutus/profile",
@@ -1465,7 +1600,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://www.komatsu.com/en-us/newsroom/2025/komatsu-breaks-ground-on-new-mining-sales-and-service-facility-in-mesa-arizona",
@@ -1480,7 +1618,13 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -1497,7 +1641,8 @@
           "evidence_note": "Baseline USD 80m. Reviewed USD 80m (announced_total). Both Komatsu and Arizona Commerce Authority report $80m but the authority text follows company release language. KTAR likewise draws on company materials. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "az-ntt-pecos-crismon-2025",
@@ -1546,7 +1691,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/",
@@ -1560,7 +1710,10 @@
             "location",
             "parent"
           ],
-          "archived_url": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/"
+          "archived_url": "https://web.archive.org/web/20250725202135/https://www.datacenterdynamics.com/en/news/ntt-acquires-173-acre-planned-data-center-park-in-mesa-arizona-for-300m/",
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://mesa.legistar.com/LegislationDetail.aspx?GUID=1C637793-42B6-4D6D-B9B3-B34657005237&ID=8008694",
@@ -1571,7 +1724,10 @@
           "supports": [
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://group.ntt/jp/corporate/overview/index.html",
@@ -1582,7 +1738,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf",
@@ -1596,7 +1755,27 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
+        },
+        {
+          "url": "https://srpmic-nsn.gov/wp-content/uploads/2025/12/Dobson-Redevelopment-Project-Aite-Appraisal_April-2025.pdf#page=202",
+          "title": "Affidavit of Property Value, recording 20250159794",
+          "publisher": "Maricopa County Recorder",
+          "date": "2025-03-25",
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "independent_supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null
         }
       ],
       "confidence": "medium",
@@ -1613,7 +1792,8 @@
           "evidence_note": "Baseline USD 296.3788m. Reviewed USD 296.3788m (reported_cost). Appraisal verifies $296,378,800 and March 25 closing. Trade coverage reports approximately $300m. Need traceable same-precision sale record. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "nv-panasonic-gigafactory-cells-2014",
@@ -1660,7 +1840,11 @@
             "date",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "parent"
+          ]
         },
         {
           "url": "https://lasvegassun.com/news/2016/feb/03/tesla-factory-investment-hiring-lags-state-project/",
@@ -1671,7 +1855,10 @@
           "supports": [
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020047486/R16.htm",
@@ -1685,7 +1872,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.greencarreports.com/news/1101903_panasonic-commits-1-6-billion-for-tesla-battery-gigafactory",
@@ -1696,7 +1889,8 @@
           "supports": [
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://holdings.panasonic/jp/corporate/phd/profile.html",
@@ -1707,7 +1901,10 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
         },
         {
           "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020047486/tsla-10q_20200930-gen.pdf",
@@ -1720,7 +1917,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         }
       ],
       "confidence": "medium",
@@ -1736,7 +1934,8 @@
           "result": "unresolved_basis",
           "evidence_note": "Tesla's filing reports equipment costs under supply arrangement. Do not substitute Panasonic's lower commitment for costs capitalized by Tesla."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "tx-kyoei-vinton-2024",

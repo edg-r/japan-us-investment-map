@@ -126,7 +126,7 @@ rename category_tmp value_qualifier
 label variable value_qualifier "exact, at_least, about or up_to."
 assert _N == 409
 quietly summarize value_usd_m if counted_in_total == 1
-assert abs(r(sum) - 134789.00215882) < 0.001
+assert abs(r(sum) - 331789.2421103068) < 0.001
 save "japan_us_investment_records.dta", replace
 
 import delimited using "japan_us_investment_states.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)
@@ -170,7 +170,7 @@ label variable no_state_total "1 if the state has no counted value. Missing does
 label variable as_of "Research cutoff of this release."
 assert _N == 51
 quietly summarize documented_total_usd_million
-assert abs(r(sum) - 134789.00215882) < 0.001
+assert abs(r(sum) - 331789.2421103068) < 0.001
 save "japan_us_investment_states.dta", replace
 
 import delimited using "japan_us_investment_sources.csv", clear varnames(1) encoding("utf-8") stringcols(_all) bindquote(strict)
@@ -190,6 +190,6 @@ encode type, gen(category_tmp)
 drop type
 rename category_tmp type
 label variable type "primary or secondary."
-assert _N == 1830
+assert _N == 1930
 save "japan_us_investment_sources.dta", replace
 

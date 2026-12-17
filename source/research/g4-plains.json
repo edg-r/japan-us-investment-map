@@ -355,7 +355,6 @@
           "archived_url": null,
           "language": "en",
           "independent_supports": [
-            "value",
             "location"
           ]
         }
@@ -374,7 +373,8 @@
           "evidence_note": "Baseline USD 4000m. Reviewed USD 4000m (announced_total). Independent state, city budget, and utility financial reporting corroborate the rounded $4bn De Soto project. Prior pass: ok.",
           "prior_verdict": "ok"
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mn-sumitomo-sps-tower-2019",
@@ -423,7 +423,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.startribune.com/sps-tower-in-downtown-minneapolis-sells-for-144m-to-japanese-buyer/505427012",
@@ -438,7 +444,14 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/",
@@ -451,7 +464,12 @@
             "location",
             "parent"
           ],
-          "archived_url": "https://web.archive.org/web/20230411093058/https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/"
+          "archived_url": "https://web.archive.org/web/20230411093058/https://www.commercialsearch.com/news/sumitomo-corp-buys-144m-minneapolis-office-asset/",
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.sumitomocorp.com/ja/jp/about/company",
@@ -462,7 +480,42 @@
           "supports": [
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent"
+          ]
+        },
+        {
+          "url": "https://www.mncar.org/wp-content/uploads/files/MNCAR_NotTrans_Q1-2019_SCREEN.pdf#page=14",
+          "title": "Notable Transactions, First Quarter 2019",
+          "publisher": "Minnesota Commercial Association of Real Estate/Realtors",
+          "date": "2019",
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
+        },
+        {
+          "url": "https://gis.hennepin.us/arcgis/rest/services/HennepinData/LAND_PROPERTY/MapServer/1/query?where=HOUSE_NO%3D333%20AND%20STREET_NM%20LIKE%20%277%25%27%20AND%20MUNIC_NM%20LIKE%20%27MINNEAPOLIS%25%27&outFields=PID_TEXT%2CHOUSE_NO%2CSTREET_NM%2COWNER_NM%2CSALE_DATE%2CSALE_PRICE%2CSALE_CODE_NAME&returnGeometry=false&f=pjson",
+          "title": "Hennepin County parcel sale history for 333 South Seventh Street",
+          "publisher": "Hennepin County",
+          "date": null,
+          "type": "primary",
+          "supports": [
+            "value",
+            "location"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -1102,7 +1155,12 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.missourinet.com/2019/03/15/toyota-to-drive-62-million-into-companys-lone-missouri-plant/",
@@ -1115,7 +1173,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=10231",
@@ -1130,7 +1191,13 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
@@ -1143,7 +1210,28 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "status",
+            "location"
+          ]
+        },
+        {
+          "url": "https://www.missouripartnership.com/wp-content/uploads/2019/04/MO-Connections_Japan.pdf#page=2",
+          "title": "Missouri Connections: Japan",
+          "publisher": "Missouri Partnership",
+          "date": null,
+          "type": "secondary",
+          "supports": [
+            "value",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1159,7 +1247,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Toyota multi-state announcement supplies state allocation. Local link inaccessible. Check Missouri award packet or project agreement."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mo-toyota-troy-2022",
@@ -1207,7 +1296,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://spectrumlocalnews.com/mo/st-louis/news/2022/04/19/toyota-to-invest--109m-at-lincoln-county-plant-",
@@ -1221,7 +1313,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/?generate_pdf=74090",
@@ -1236,7 +1331,13 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "date",
+            "value",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/casting-legacy-toyota-missouri-celebrates-35-years-of-excellence/",
@@ -1249,7 +1350,11 @@
             "location"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "status",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -1265,7 +1370,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Local development organization and Spectrum report Toyota's announced allocation. Toyota link inaccessible. Search state or municipal incentive binding commitment."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "mo-toyoda-perryville-2024",
@@ -1404,7 +1510,8 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://www.kcur.org/housing-development-section/2025-11-19/toyota-hybrid-missouri-factory",
@@ -1417,7 +1524,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://spectrumlocalnews.com/mo/st-louis/news/2025/11/18/hybrid-toyota-corolla-troy-missouri-",
@@ -1431,7 +1542,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://pressroom.toyota.com/facility/toyota-motor-manufacturing-missouri/",
@@ -1445,7 +1559,31 @@
             "parent"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
+        },
+        {
+          "url": "https://pressroom.toyota.com/?generate_pdf=111192#page=2",
+          "title": "Toyota Boosts Hybrid Production with $912 Million Investment Creating 252 New U.S. Manufacturing Jobs",
+          "publisher": "Toyota Motor North America",
+          "date": "2025-11-18",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1461,7 +1599,8 @@
           "result": "unresolved_basis",
           "evidence_note": "Spectrum gives exact amount. KCUR rounds to $57m. Toyota link inaccessible in direct retrieval."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "ne-kawasaki-lincoln",
@@ -1510,7 +1649,13 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.1011now.com/2021/07/19/kawasaki-add-550-jobs-amid-expansion-lincoln-plant/",
@@ -1524,7 +1669,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "date",
+            "location"
+          ]
         },
         {
           "url": "https://www.khi.co.jp/news/detail/20250930_2.html",
@@ -1536,7 +1685,11 @@
             "parent",
             "location"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "parent",
+            "location"
+          ]
         }
       ],
       "confidence": "high",
@@ -1552,7 +1705,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Kawasaki plant president reports $200m in testimony. KOLN directly credits Kawasaki as its source for same scope."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wi-fujifilm-madison-cell-2023",
@@ -1601,7 +1755,8 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": []
         },
         {
           "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/41748a6",
@@ -1615,7 +1770,32 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
+        },
+        {
+          "url": "https://www.fujifilm.com/jp/en/news/hq/10925",
+          "title": "Fujifilm to Invest USD 200 Million to Expand Cell Therapy Development and Manufacturing Capabilities",
+          "publisher": "FUJIFILM Corporation",
+          "date": "2023-12-05",
+          "type": "primary",
+          "supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ],
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         }
       ],
       "confidence": "high",
@@ -1631,7 +1811,8 @@
           "result": "unresolved_basis",
           "evidence_note": "State confirms $200m across Madison and Thousand Oaks. Company link blocked. No standalone Wisconsin allocation confirmed."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "WI-kikkoman-jefferson-2024",
@@ -1781,7 +1962,13 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "date",
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://siteselection.com/getting-saucy-in-the-great-lakes/",
@@ -1794,7 +1981,10 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location"
+          ]
         },
         {
           "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/429db79",
@@ -1807,7 +1997,12 @@
             "location",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "value",
+            "location",
+            "status"
+          ]
         },
         {
           "url": "https://www.kikkoman.com/jp/news/2026/20260918.html",
@@ -1820,7 +2015,12 @@
             "parent",
             "status"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent",
+            "status"
+          ]
         },
         {
           "url": "https://www.jetro.go.jp/biznews/2024/06/a9a0760cbc6975fe.html",
@@ -1833,7 +2033,11 @@
             "location",
             "parent"
           ],
-          "archived_url": null
+          "archived_url": null,
+          "independent_supports": [
+            "location",
+            "parent"
+          ]
         },
         {
           "url": "https://www.kikkoman.com/en/news/2026/20261023_1611.html",
@@ -1846,7 +2050,11 @@
             "status"
           ],
           "archived_url": null,
-          "language": "en"
+          "language": "en",
+          "independent_supports": [
+            "location",
+            "status"
+          ]
         }
       ],
       "confidence": "high",
@@ -1862,7 +2070,8 @@
           "result": "unresolved_independence",
           "evidence_note": "Wisconsin grants coverage gives $800m statewide. Trade and JETRO rely on Wisconsin announcement. Sponsor's standalone factory budget has narrower scope."
         }
-      }
+      },
+      "single_source_searched": 1
     },
     {
       "id": "wi-yaskawa-franklin-2025",

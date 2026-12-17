@@ -462,14 +462,78 @@ SECTOR_RANGE = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45"
                 "48": "48-49", "49": "48-49"}
 
 
+GROUP_PUBLISHER_ALIASES = {
+    "unitedstatessteel": "nipponsteel",
+    "unitedstatessteelcorp": "nipponsteel",
+    "unitedstatessteelcorporation": "nipponsteel",
+    "ussteel": "nipponsteel",
+    "bridgestoneamericas": "bridgestone",
+    "pharmavite": "otsuka",
+    "hino": "toyota",
+    "hinomotors": "toyota",
+    "toyotamotornorthamerica": "toyota",
+    "americanhonda": "honda",
+    "americanhondamotor": "honda",
+    "sony": "sony",
+}
+
+_PUBLISHER_SUFFIX_RE = re.compile(
+    r"\s*\((?:sec filing|pressroom|newsroom|ir|investor relations)\)\s*$",
+    re.I,
+)
+
+
+def _norm_pub_part(text):
+    cleaned = _PUBLISHER_SUFFIX_RE.sub("", (text or "").strip())
+    return publisher_key(cleaned)
+
+
+def canonical_publisher(publisher, rec):
+    """Merge parent, subsidiary, SEC-filing, and joint-release labels within the same corporate group."""
+    raw = (publisher or "").strip()
+    if not raw:
+        return ""
+    group_terms = []
+    for field in ("group_en", "parent_en", "investing_entity"):
+        val = _norm_pub_part(rec.get(field) or "")
+        if val and len(val) >= 4:
+            group_terms.append(val)
+    canonical_group = group_terms[0] if group_terms else None
+
+    # Split joint releases like "X and Y" or "X & Y" to detect overlap with the corporate group
+    parts = [p.strip() for p in re.split(r"\s+(?:and|&)\s+", raw, flags=re.I) if p.strip()]
+    if not parts:
+        parts = [raw]
+
+    for part in parts:
+        k = _norm_pub_part(part)
+        if not k:
+            continue
+        for alias, grp in GROUP_PUBLISHER_ALIASES.items():
+            if k == alias or k.startswith(alias):
+                return "group:" + grp
+        if canonical_group:
+            for term in group_terms:
+                if k == term or k.startswith(term) or term.startswith(k):
+                    return "group:" + canonical_group
+
+    return _norm_pub_part(raw) or publisher_key(raw)
+
+
 def evidence(rec):
     """Count attested original reporting by field, never publisher labels alone."""
     publishers = defaultdict(set)
     primary = False
+    primary_value_supported = False
+    supported_fields = set()
     all_publishers = set()
     voting_evidence = False
     for source in rec["sources"]:
-        publisher = publisher_key(source["publisher"])
+        sup = source.get("supports") or []
+        supported_fields.update(sup)
+        if source["type"] == "primary" and "value" in sup:
+            primary_value_supported = True
+        publisher = canonical_publisher(source["publisher"], rec)
         fields = source.get("independent_supports", [])
         if not publisher or not fields:
             continue
@@ -482,20 +546,20 @@ def evidence(rec):
     corroborated = (primary and len(all_publishers) >= 2 and
                     all(publishers[field] for field in required) and
                     len(publishers["value"]) >= 2)
-    return publishers, corroborated, voting_evidence
+    primary_verified = primary_value_supported and required <= supported_fields
+    return publishers, corroborated, voting_evidence, primary, primary_verified, primary_value_supported
 
 
 def assess(rec, superseded):
     if rec["confidence"] == "v1_unverified":
         return False, "confidence v1_unverified"
-    publishers, corroborated, voting_evidence = evidence(rec)
+    publishers, corroborated, voting_evidence, primary, primary_verified, primary_value_supported = evidence(rec)
     low = rec["confidence"] == "low"
     needs_vote = rec["record_kind"] == "minority_stake" or rec.get("fund_investment")
     voting_ok = not needs_vote or (voting_evidence and (rec.get("target_voting_pct") or 0) >= 10)
     if rec.get("fund_investment"):
         voting_ok = voting_ok and bool(publishers["jp_share"]) and (rec.get("jp_share_pct") or 0) >= 10
-    high = all(len(publishers[field]) >= 2 for field in ("value", "date", "location"))
-    rec["confidence"] = ("high" if high else "medium") if corroborated and voting_ok and not low else "low"
+    rec["confidence"] = ("high" if corroborated else "medium") if primary_verified and voting_ok and not low else "low"
     if rec.get("value_usd_m") is None:
         return False, "value undisclosed"
     if rec["id"] in superseded:
@@ -504,11 +568,11 @@ def assess(rec, superseded):
         return False, "status " + rec["status"]
     if not voting_ok:
         return False, "voting power under 10% or unverified"
-    if not corroborated:
-        return False, "single independent source" if rec.get("single_source_searched") else "independence review pending"
+    if not primary_verified:
+        return False, "no primary value source" if not primary_value_supported else "missing required source fields"
     if low:
         return False, "confidence low"
-    if rec.get("value_qualifier") == "up_to":
+    if rec.get("value_qualifier") == "up_to" and rec.get("record_kind") in ("acquisition", "minority_stake"):
         return False, "maximum contingent value"
     return True, None
 
