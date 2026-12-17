@@ -1,7 +1,7 @@
 // Offline-first cache for repeat visits. Assets carry ?v= versions, so a cached
 // copy is always the right one; the page itself is served from cache at once and
 // refreshed in the background, so the next visit picks up a new deploy.
-const CACHE = "jim-v1";
+const CACHE = "jim-v2";
 const ASSET = /\.(?:js|css|woff2|png|svg|json)$/;
 
 self.addEventListener("install", () => self.skipWaiting());
